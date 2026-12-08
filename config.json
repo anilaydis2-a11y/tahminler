@@ -2,7 +2,7 @@
   "markets": ["htft", "ms", "ou25", "btts"],
   "output": "docs/index.html",
   "leagues": [
-    {"name": "İtalya Serie B", "provider": "footballdata-couk", "code": "I2", "season": "2627", "days": 7},
-    {"name": "Türkiye Süper Lig", "provider": "footballdata-couk", "code": "T1", "season": "2627", "days": 7}
+    {"name": "İtalya Serie B", "provider": "hybrid", "code": "I2", "season": "2627", "league_id": 136, "api_season": 2026, "days": 7},
+    {"name": "Türkiye Süper Lig", "provider": "hybrid", "code": "T1", "season": "2627", "league_id": 203, "api_season": 2026, "days": 7}
   ]
 }
