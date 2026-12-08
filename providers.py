@@ -116,10 +116,12 @@ class FootballDataCoUk:
 
     def fixtures(self):
         t0 = datetime.now(TR).date(); t1 = t0 + timedelta(days=self.days)
-        out = []
-        for r in self._rows(self.base + "/fixtures.csv"):
-            if r.get("Div") != self.div:
-                continue
+        out = []; rows = self._rows(self.base + "/fixtures.csv")
+        mine = [r for r in rows if (r.get("Div") or "").strip() == self.div]
+        dates = sorted(d for d in (self._d(r.get("Date", "")) for r in mine) if d)
+        self.note = "[Tanı: fixtures.csv toplam %d satır, bu lig %d satır, tarih aralığı %s – %s, aranan %s – %s]" % (
+            len(rows), len(mine), dates[0] if dates else "-", dates[-1] if dates else "-", t0, t1)
+        for r in mine:
             d = self._d(r.get("Date", ""))
             if d and t0 <= d <= t1:
                 out.append({"date": d.isoformat(), "time": r.get("Time", ""), "home": r["HomeTeam"], "away": r["AwayTeam"]})
