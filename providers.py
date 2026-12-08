@@ -174,7 +174,75 @@ class Hybrid(FootballDataCoUk):
         return out
 
 
+def sportsdb_fixtures(league_id, days=7, key="3"):
+    """TheSportsDB ucretsiz anahtar ("3"): ligin siradaki maclari. Donus: (liste, hata_notu)."""
+    url = "https://www.thesportsdb.com/api/v1/json/%s/eventsnextleague.php?id=%s" % (key, league_id)
+    try:
+        ev = json.loads(_get(url)).get("events") or []
+    except Exception as e:
+        return [], "TheSportsDB hatasi: %s: %s" % (type(e).__name__, e)
+    t0 = datetime.now(TR).date(); t1 = t0 + timedelta(days=days)
+    out = []
+    for e in ev:
+        try:
+            ts = e.get("strTimestamp") or (e["dateEvent"] + "T" + (e.get("strTime") or "00:00:00"))
+            d = datetime.fromisoformat(ts.replace("Z", "")).replace(tzinfo=timezone.utc).astimezone(TR)
+            if t0 <= d.date() <= t1:
+                out.append((d.strftime("%Y-%m-%d"), d.strftime("%H:%M"), e["strHomeTeam"], e["strAwayTeam"]))
+        except (KeyError, ValueError):
+            continue
+    return out, "TheSportsDB: %d mac geldi, %d tanesi aranan tarihte" % (len(ev), len(out))
+
+
+class WithManual:
+    """Otomatik programa ek olarak config.json'daki elle yazilmis maclari ekler.
+    Takim adlari gecmis verideki adlara benzerlikle eslestirilir (Sudtirol = Sud Tirol)."""
+    def __init__(self, src, manual, sportsdb_id=None, days=7):
+        self.src = src; self.manual = list(manual or []); self.note = ""
+        self.sdb = sportsdb_id; self.days = days
+
+    def finished(self):
+        self._done = self.src.finished()
+        if hasattr(self.src, "_done"):
+            self.src._done = self._done
+        return self._done
+
+    def fixtures(self):
+        import difflib
+        auto = self.src.fixtures()
+        sdb_note = ""
+        if self.sdb:
+            extra, sdb_note = sportsdb_fixtures(self.sdb, self.days)
+            have = {(f["date"], _norm(f["home"])) for f in auto}
+            self.manual += [x for x in extra if (x[0], _norm(x[2])) not in have]
+        names = sorted({m["home"] for m in self._done} | {m["away"] for m in self._done})
+        key = {_norm(n): n for n in names}
+        def match(n):
+            k = _norm(n)
+            if k in key:
+                return key[k], True
+            c = difflib.get_close_matches(k, list(key), n=1, cutoff=0.6)
+            return (key[c[0]], True) if c else (n, False)
+        out, bad = list(auto), []
+        for d, t, h, a in self.manual:
+            h2, o1 = match(h); a2, o2 = match(a)
+            if not o1: bad.append(h)
+            if not o2: bad.append(a)
+            out.append({"date": d, "time": t, "home": h2, "away": a2})
+        self.note = "[co.uk program: %d mac; %s; toplam eklenen: %d%s]" % (
+            len(auto), sdb_note or "TheSportsDB kapali", len(self.manual),
+            "; eslesmeyen takim: " + ", ".join(sorted(set(bad))) if bad else "")
+        return out
+
+
 def make(league, keys):
+    src = _make(league, keys)
+    if league.get("manual") or league.get("sportsdb_id"):
+        return WithManual(src, league.get("manual"), league.get("sportsdb_id"), league.get("days", 7))
+    return src
+
+
+def _make(league, keys):
     p = league["provider"]
     days = league.get("days", 7)
     if p == "football-data.org":
