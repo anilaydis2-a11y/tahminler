@@ -128,6 +128,47 @@ class FootballDataCoUk:
         return out
 
 
+def _norm(n):
+    import unicodedata, re
+    n = n.replace("ı", "i").replace("İ", "I")
+    n = unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower()
+    n = re.sub(r"[^a-z0-9 ]", " ", n)
+    stop = {"fc", "ac", "as", "us", "ssc", "sc", "afc", "cf", "calcio", "spor", "sk", "ss", "fk", "a", "s", "1", "sv"}
+    return " ".join(w for w in n.split() if w not in stop)
+
+
+class Hybrid(FootballDataCoUk):
+    """Gecmis skorlar football-data.co.uk'tan, program (fikstur) API-Football'dan.
+    Takim adlari iki kaynakta farkli yazildigi icin benzerlikle eslestirilir."""
+    def __init__(self, div, season, league_id, api_season, api_key, days=7):
+        super().__init__(div, season, days)
+        self.api = ApiFootball(api_key, league_id, api_season, days)
+        self._done = None
+
+    def finished(self):
+        self._done = super().finished()
+        return self._done
+
+    def fixtures(self):
+        import difflib
+        names = sorted({m["home"] for m in (self._done or [])} | {m["away"] for m in (self._done or [])})
+        key = {_norm(n): n for n in names}
+        def match(n):
+            k = _norm(n)
+            if k in key:
+                return key[k], True
+            c = difflib.get_close_matches(k, list(key), n=1, cutoff=0.6)
+            return (key[c[0]], True) if c else (n, False)
+        out, bad = [], []
+        for f in self.api.fixtures():
+            h, ok1 = match(f["home"]); a, ok2 = match(f["away"])
+            if not ok1: bad.append(f["home"])
+            if not ok2: bad.append(f["away"])
+            out.append(dict(f, home=h, away=a))
+        self.note = "[Program API-Football'dan: %d mac%s]" % (len(out), "; eslesmeyen takim: " + ", ".join(sorted(set(bad))) if bad else "")
+        return out
+
+
 def make(league, keys):
     p = league["provider"]
     days = league.get("days", 7)
@@ -137,4 +178,7 @@ def make(league, keys):
         return ApiFootball(keys["api-football"], league["league_id"], league["season"], days)
     if p == "footballdata-couk":
         return FootballDataCoUk(league["code"], league.get("season", "2627"), days)
+    if p == "hybrid":
+        return Hybrid(league["code"], league.get("season", "2627"), league["league_id"], league["api_season"],
+                      keys["api-football"], days)
     raise ValueError("bilinmeyen saglayici: " + p)
