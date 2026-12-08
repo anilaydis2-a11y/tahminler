@@ -127,7 +127,14 @@ class FootballDataCoUk:
         for r in mine:
             d = self._d(r.get("Date", ""))
             if d and t0 <= d <= t1:
-                out.append({"date": d.isoformat(), "time": r.get("Time", ""), "home": r["HomeTeam"], "away": r["AwayTeam"]})
+                date_s, time_s = d.isoformat(), r.get("Time", "")
+                try:  # football-data.co.uk saatleri Ingiltere saatidir -> Istanbul'a cevir
+                    hh, mm = time_s.split(":")
+                    dt = datetime(d.year, d.month, d.day, int(hh), int(mm), tzinfo=ZoneInfo("Europe/London")).astimezone(TR)
+                    date_s, time_s = dt.strftime("%Y-%m-%d"), dt.strftime("%H:%M")
+                except ValueError:
+                    pass
+                out.append({"date": date_s, "time": time_s, "home": r["HomeTeam"], "away": r["AwayTeam"]})
         return out
 
 
