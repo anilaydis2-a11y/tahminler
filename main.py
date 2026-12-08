@@ -22,6 +22,8 @@ def build(cfg, keys, source=None):
         best = backtest.choose(done)
         k, hl, st = best if best else (12, None, None)
         badge, why = backtest.verdict(st)
+        if not fx and getattr(src, 'note', None):
+            why += ' ' + src.note
         items = [(f, model.predict(f["home"], f["away"], done, k, hl)) for f in sorted(fx, key=lambda f: (f["date"], f.get("time", "")))]
         sections.append(dict(name=lg["name"], badge=badge, why=why, k=k, stats=st, items=items))
     return sections
