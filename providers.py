@@ -59,7 +59,10 @@ class ApiFootball:
 
     def _fx(self, **q):
         q.update(league=self.lid, season=self.season, timezone="Europe/Istanbul")
-        return json.loads(_get(self.base + "?" + urllib.parse.urlencode(q), self.h))["response"]
+        d = json.loads(_get(self.base + "?" + urllib.parse.urlencode(q), self.h))
+        self.errors = d.get("errors") or None  # API hatalari 200 kodu ile "errors" icinde gelir
+        self.results = d.get("results")
+        return d["response"]
 
     def finished(self):
         out = []
@@ -165,7 +168,9 @@ class Hybrid(FootballDataCoUk):
             if not ok1: bad.append(f["home"])
             if not ok2: bad.append(f["away"])
             out.append(dict(f, home=h, away=a))
-        self.note = "[Program API-Football'dan: %d mac%s]" % (len(out), "; eslesmeyen takim: " + ", ".join(sorted(set(bad))) if bad else "")
+        self.note = "[Program API-Football'dan: %d mac%s%s]" % (
+            len(out), "; eslesmeyen takim: " + ", ".join(sorted(set(bad))) if bad else "",
+            "; API HATASI: %s" % json.dumps(self.api.errors, ensure_ascii=False) if getattr(self.api, "errors", None) else "")
         return out
 
 
