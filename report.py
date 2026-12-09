@@ -2,7 +2,7 @@
 import html
 from datetime import datetime
 from zoneinfo import ZoneInfo
-from model import COMBOS
+COMBOS = ["1/1", "1/X", "1/2", "X/1", "X/X", "X/2", "2/1", "2/X", "2/2"]
 
 BADGE = {"iyi": ("Güvenilir", "#1a7f4b"), "orta": ("Orta", "#b7791f"),
          "zayif": ("Zayıf sinyal", "#c53030"), "veri-az": ("Veri az", "#718096")}
@@ -45,8 +45,10 @@ def card(f, p, mk):
     s = '<div class="card"><div class="t">%s – %s</div><div class="tm">%s %s' % (e(f["home"]), e(f["away"]), e(f["date"]), e(f.get("time", "")))
     if p is None:
         return s + '</div><div class="box">Bu takımlardan biri için yeterli geçmiş veri yok.</div></div>'
-    xg = p["xg"]["ft"]
-    s += ' · beklenen gol %.2f–%.2f</div>' % xg
+    if p.get("xg"):
+        s += ' · beklenen gol %.2f–%.2f</div>' % p["xg"]["ft"]
+    else:
+        s += ' · piyasa oranlarına dayalı</div>'
     if "htft" in mk:
         top = sorted(p["htft"].items(), key=lambda x: -x[1])
         s += '<div class="mk">İY/MS · en olası 3</div>' + "".join(bar(c, v, i == 0) for i, (c, v) in enumerate(top[:3]))
