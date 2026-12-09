@@ -79,14 +79,14 @@ def summary(sections, top_n):
         for f, p in s["items"]:
             if p is None:
                 continue
-            for c in OZET_SECENEKLER:
-                rows.append((p["htft"][c], f, c, s["name"]))
+            c = max(OZET_SECENEKLER, key=lambda k: p["htft"][k])  # maç başına yalnızca en yüksek olan
+            rows.append((p["htft"][c], f, c, s["name"]))
     rows.sort(key=lambda r: -r[0])
     if not rows:
         return ""
     rows = rows[:top_n]
     e = html.escape
-    out = ['<h2>En yüksek 1/X ve 2/X olasılıkları</h2><p class="note">İlk yarı önde (1/X) ya da geride (2/X) biten, maç sonunda berabere kalan seçenekler; olasılığa göre sıralı (ilk %d).</p>' % len(rows),
+    out = ['<h2>En yüksek 1/X ve 2/X olasılıkları</h2><p class="note">Her maç için 1/X (ilk yarı ev sahibi önde, maç sonu beraberlik) ve 2/X (ilk yarı deplasman önde, maç sonu beraberlik) seçeneklerinden olasılığı yüksek olan; olasılığa göre sıralı (ilk %d maç).</p>' % len(rows),
            '<table class="ozet"><tr><th>Maç</th><th>Seçenek</th><th style="text-align:right">Olasılık</th></tr>']
     for v, f, c, lg in rows:
         out.append('<tr><td>%s – %s<span class="tm">%s · %s %s</span></td><td class="s">%s</td><td class="o">%s</td></tr>' % (
