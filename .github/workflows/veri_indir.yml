@@ -17,6 +17,8 @@ jobs:
                 && echo "indi: ${lig} ${s}" || echo "INMEDI: ${lig} ${s}"
             done
           done
+          curl -sSL --fail -A "Mozilla/5.0" -o data/fixtures.csv "https://www.football-data.co.uk/fixtures.csv" \
+            && echo "indi: fixtures.csv" || echo "INMEDI: fixtures.csv"
           ls -l data
       - name: Depoya kaydet
         run: |
