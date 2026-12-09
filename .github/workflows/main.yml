@@ -1,21 +1,31 @@
-name: Haftalik rapor
+
+name: Gunluk futbol analizi
+
 on:
   schedule:
-    - cron: "0 7 * * *"   # her gun 10:00 (Istanbul)
+    - cron: "0 7 * * *"
   workflow_dispatch: {}
+
 permissions:
   contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: pip install pandas numpy scikit-learn
-      - run: python main.py --download
-      - run: |
-          git config user.name "rapor-bot"; git config user.email "bot@users.noreply.github.com"
+        with:
+          python-version: "3.12"
+
+      - name: Verileri indir ve gunluk raporu olustur
+        run: python main.py --download
+
+      - name: Raporu ve verileri depoya kaydet
+        run: |
+          git config user.name "rapor-bot"
+          git config user.email "bot@users.noreply.github.com"
           git add docs/index.html data
-          git commit -m "rapor guncellendi" || echo "degisiklik yok"
+          git commit -m "gunluk futbol analizi guncellendi" || echo "degisiklik yok"
           git push
