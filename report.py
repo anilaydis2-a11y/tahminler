@@ -14,9 +14,8 @@ header{padding:20px 0 8px}h1{font-size:1.3rem;margin:0}.sub{color:var(--mu);font
 h2{font-size:1.05rem;margin:22px 0 4px}.note{font-size:.82rem;color:var(--mu);margin:0 0 8px}
 .card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:10px 0}
 .t{font-weight:600}.tm{color:var(--mu);font-size:.8rem}
-.row{display:flex;align-items:center;gap:8px;font-size:.85rem;margin:3px 0}
-.row .l{width:34px;color:var(--mu)}.row .b{flex:1;height:8px;background:var(--bd);border-radius:4px;overflow:hidden}
-.row .b i{display:block;height:100%;background:var(--bar)}.row .v{width:46px;text-align:right;font-variant-numeric:tabular-nums}
+.row{display:flex;justify-content:space-between;font-size:.95rem;padding:3px 0;border-bottom:1px solid var(--bd)}
+.row .l{color:var(--mu)}.row .v{font-variant-numeric:tabular-nums}
 .row.top .l,.row.top .v{font-weight:700;color:var(--tx)}
 .mk{margin-top:8px;font-size:.78rem;color:var(--mu);text-transform:uppercase;letter-spacing:.04em}
 .pill{display:inline-block;color:#fff;border-radius:99px;padding:2px 10px;font-size:.75rem;margin-left:6px;vertical-align:middle}
@@ -31,13 +30,13 @@ def pct(x):
 
 
 def bar(label, p, top=False):
-    return '<div class="row%s"><span class="l">%s</span><span class="b"><i style="width:%.0f%%"></i></span><span class="v">%s</span></div>' % (
-        " top" if top else "", html.escape(label), min(100, 100 * p / 0.6 if p < .6 else 100), pct(p))
+    return '<div class="row%s"><span class="l">%s</span><span class="v">%s</span></div>' % (
+        " top" if top else "", html.escape(label), pct(p))
 
 
 def group(title, d, order, labels=None):
     mx = max(d.values())
-    rows = "".join(bar((labels or {}).get(k, k), d[k], d[k] == mx) for k in order)
+    rows = "".join(bar((labels or {}).get(k, k), d[k], d[k] == mx) for k in sorted(order, key=lambda k: -d[k]))
     return '<div class="mk">%s</div>%s' % (title, rows)
 
 
