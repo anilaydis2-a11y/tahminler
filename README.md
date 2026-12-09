@@ -1,35 +1,70 @@
-# Kişisel haftalık olasılık sayfası
+# Günlük Futbol Analiz Sistemi
 
-Seçtiğin liglerin geçmiş maçlarını (yarı ve maç sonu skorlarıyla) çeker, bu hafta oynanacak maçlar için
-İY/MS, maç sonucu, ilk yarı, alt/üst 2,5 ve karşılıklı gol olasılıklarını hesaplar ve telefonda açılan tek bir HTML sayfası üretir.
+Bu proje, desteklenen liglerdeki yaklaşan karşılaşmaları geçmiş takım performanslarıyla değerlendirir ve her gün sıralama puanı en yüksek **3 maçı** HTML raporunda gösterir.
 
-## Önemli dürüstlük notu
-Model basit bir istatistik modeli. Sayfadaki **rozet** her lig için "geriye dönük test" sonucudur: model, her maçı yalnızca
-o maçtan önceki verilerle tahmin edip lig ortalaması taban çizgisiyle kıyaslanır. "Zayıf sinyal" yazıyorsa o ligde model
-lig ortalamasını geçemiyor demektir. Kendi Serie B verinde de böyleydi (takım başına 12 maç çok az).
-Bahis kararı için garanti değildir.
+## Tahmin pazarları
 
-## Hızlı deneme (anahtarsız)
-    python main.py          # docs/index.html üretir (Python 3.9+, ek paket gerekmez)
-Varsayılan kaynak football-data.co.uk CSV'leri (anahtar gerekmez; Serie B = I2, Süper Lig = T1). Bu adresleri
-bu geliştirme ortamında canlı deneyemedim; ilk çalıştırmada hata olursa sayfada ligin altında hata mesajı görünür.
+- **1X2:** Ev sahibi / beraberlik / deplasman
+- **OU:** 1.5, 2.5 ve 3.5 toplam gol üst olasılıkları (alt olasılığı tamamlayıcıdır)
+- **BTTS:** Karşılıklı gol var / yok
+- **HTFT:** İlk yarı ve maç sonu 9 kombinasyon
+- **AH:** Ev sahibi -0.5 / deplasman +0.5
+- **CORNER:** 8.5, 9.5 ve 10.5 toplam korner çizgileri
 
-## Ligleri değiştirme: config.json
-| provider | gerekenler | not |
-|---|---|---|
-| footballdata-couk | code, season ("2627") | anahtarsız; kod listesi football-data.co.uk |
-| football-data.org | code (PL, SA...), env FOOTBALL_DATA_KEY | ücretsiz: 12 yarışma, 10 istek/dk; ikinci ligler genelde yok |
-| api-football | league_id, season, env API_FOOTBALL_KEY | ücretsiz: günde 100 istek |
+Korner pazarı yalnızca geçmiş maçlarda yeterli `HC` ve `AC` verisi olduğunda gösterilir. Veri yoksa sistem bu pazarı tahmin etmiş gibi davranmaz.
 
-`markets`: htft, ms, ht, ou25, btts. Hangilerini istersen listede bırak.
+## Lig kapsamı
 
-## Telefondan açma (GitHub Pages)
-1. Özel bir GitHub deposu aç, bu klasörü yükle.
-2. Settings → Pages → Branch: main, klasör: /docs. (Ücretsiz hesapta Pages sayfası herkese açık adrestedir; adresi paylaşma.)
-3. API kullanacaksan Settings → Secrets → Actions altına anahtarı ekle.
-4. Actions sekmesinden "Haftalik rapor"u bir kez elle çalıştır. Sonra her Perşembe-Cumartesi otomatik güncellenir.
-5. Sayfa adresini telefonda "Ana ekrana ekle" ile kısayol yap.
+`config.json`, football-data.co.uk veri kaynağında bu proje için tanımlanmış 12 ligi kapsar: Almanya 2. Bundesliga; İngiltere Premier League, Championship, League One ve League Two; Fransa Ligue 2; İtalya Serie B; İskoçya Premiership, Championship, League One ve League Two; İspanya Segunda División.
+
+**“Tüm ligler” sınırı:** Bu, dünyadaki bütün ligler anlamına gelmez. Mevcut veri sağlayıcısının dosya ve fikstür kapsamıyla sınırlıdır. Başka ülkeleri eklemek için ayrı veri sağlayıcı/erişim anahtarı ve takım eşleştirme çalışması gerekir.
+
+## Model yaklaşımı
+
+`markets.py`, geçmiş maçlardan ev sahibi ve deplasman gol üretimi/yeme ortalamalarını çıkarır, küçük örneklemleri lig ortalamasına doğru yumuşatır ve Poisson dağılımıyla olasılık üretir. İlk yarı gol beklentisi toplam gol beklentisinin %43'ü olarak varsayılır. Korner tahmini, aynı saha rolündeki geçmiş `HC` / `AC` ortalamalarına dayanır.
+
+Bahis oranları tahmin üretmek için zorunlu değildir. Modelin sıralama puanı, farklı pazarların en olası sonuçlarını ve mevcut geçmiş maç örneklemini bir araya getiren bir sıralama ölçüsüdür; kalibre edilmiş kazanma olasılığı veya beklenen getiri değildir. Bu sürümde yeni pazarlar için geriye dönük doğrulama henüz tamamlanmış değildir; sonuçları deneysel kabul edin.
+
+## Yerel çalıştırma
+
+Python 3.9 veya üzeri yeterlidir; harici Python paketi gerekmez.
+
+```bash
+python main.py
+```
+
+Verileri football-data.co.uk kaynağından güncellemek ve ardından rapor üretmek için:
+
+```bash
+python main.py --download
+```
+
+Rapor: `docs/index.html`
+
+## Günlük otomasyon
+
+`.github/workflows/main.yml` her gün 07:00 UTC'de (Türkiye saatiyle 10:00) çalışır. Fikstür ve geçmiş CSV verilerini indirir, raporu üretir ve değişiklikleri depoya gönderir. GitHub Actions sekmesinden `workflow_dispatch` ile elle de çalıştırılabilir.
+
+## GitHub Pages kurulumu
+
+1. Depoda **Settings → Pages** bölümünü açın.
+2. Build and deployment altında **Deploy from a branch** seçin.
+3. Branch `main`, klasör `/docs` olarak ayarlayın.
+4. Actions sekmesinden **Günlük futbol analizi** iş akışını bir kez elle çalıştırın.
 
 ## Dosyalar
-model.py (Poisson modeli), backtest.py (test + rozet), providers.py (veri), report.py (sayfa), main.py, tests/synth_test.py.
-Test: `python tests/synth_test.py`
+
+- `main.py`: Veri indirme, ligleri tarama, günlük üç maçı seçme
+- `markets.py`: Geçmiş veri okuma ve altı pazarın olasılık motoru
+- `report.py`: Mobil uyumlu HTML raporu
+- `config.json`: Ligler, pazarlar ve günlük maç sayısı
+- `data/`: Geçmiş sezon CSV dosyaları ve fikstür
+- `.github/workflows/`: Günlük rapor ve manuel veri indirme otomasyonu
+
+## Sınırlamalar
+
+- Fikstür ve geçmiş veri sağlayıcının yayınladığı liglerle sınırlıdır.
+- Bazı liglerde veya maçlarda yeterli geçmiş veri bulunmayabilir.
+- Korner verisi her lig/sezonda mevcut değildir.
+- Kadro, sakatlık, ceza, hava durumu ve maç önü haberleri bu sürümde modele dahil değildir.
+- Tahminler kesin sonuç vermez; finansal/bahis kararı için tek başına kullanılmamalıdır.

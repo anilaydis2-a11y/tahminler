@@ -1,121 +1,81 @@
-"""Telefona uygun tek dosyalik HTML rapor."""
+"""Mobil uyumlu, tek dosyalik gunluk tahmin raporu."""
 import html
 from datetime import datetime
 from zoneinfo import ZoneInfo
-COMBOS = ["1/1", "1/X", "1/2", "X/1", "X/X", "X/2", "2/1", "2/X", "2/2"]
 
-BADGE = {"iyi": ("Güvenilir", "#1a7f4b"), "orta": ("Orta", "#b7791f"),
-         "zayif": ("Zayıf sinyal", "#c53030"), "veri-az": ("Veri az", "#718096")}
-CSS = """
-:root{--bg:#f6f7f9;--card:#fff;--tx:#1a202c;--mu:#64748b;--bar:#2b6cb0;--bd:#e2e8f0;--hl:#fff7e0}
-@media(prefers-color-scheme:dark){:root{--bg:#0f1318;--card:#181e26;--tx:#e8edf3;--mu:#94a3b8;--bar:#63a4ff;--bd:#2a3340;--hl:#2b2612}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,sans-serif;padding:0 16px 40px}
-header{padding:20px 0 8px}h1{font-size:1.3rem;margin:0}.sub{color:var(--mu);font-size:.85rem}
-h2{font-size:1.05rem;margin:22px 0 4px}.note{font-size:.82rem;color:var(--mu);margin:0 0 8px}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:10px 0}
-.t{font-weight:600}.tm{color:var(--mu);font-size:.8rem}
-.row{display:flex;justify-content:space-between;font-size:.95rem;padding:3px 0;border-bottom:1px solid var(--bd)}
-.row .l{color:var(--mu)}.row .v{font-variant-numeric:tabular-nums}
-.row.top .l,.row.top .v{font-weight:700;color:var(--tx)}
-.mk{margin-top:8px;font-size:.78rem;color:var(--mu);text-transform:uppercase;letter-spacing:.04em}
-.pill{display:inline-block;color:#fff;border-radius:99px;padding:2px 10px;font-size:.75rem;margin-left:6px;vertical-align:middle}
-.box{background:var(--hl);border-radius:10px;padding:8px 12px;font-size:.82rem;margin:6px 0}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 10px}
-table.ozet{width:100%;border-collapse:collapse;font-size:.9rem;background:var(--card);border:1px solid var(--bd);border-radius:12px;overflow:hidden}
-table.ozet th{font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mu);text-align:left;padding:8px 10px;border-bottom:1px solid var(--bd)}
-table.ozet td{padding:8px 10px;border-bottom:1px solid var(--bd);vertical-align:top}
-table.ozet tr:last-child td{border-bottom:0}table.ozet td.s{white-space:nowrap;font-weight:600}table.ozet td.o{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
-table.ozet .tm{display:block;font-size:.75rem}
-footer{color:var(--mu);font-size:.78rem;margin-top:24px}
+TR = ZoneInfo("Europe/Istanbul")
+CSS = r"""
+:root{--bg:#f5f7fa;--card:#fff;--tx:#172033;--muted:#657187;--line:#e3e8ef;--accent:#245db2;--soft:#edf3fc}
+@media(prefers-color-scheme:dark){:root{--bg:#10151d;--card:#1a2230;--tx:#edf2f8;--muted:#a2aec0;--line:#303b4b;--accent:#8bb8ff;--soft:#202e43}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,sans-serif;padding:0 14px 38px;max-width:920px;margin-inline:auto}
+header{padding:22px 0 12px}h1{font-size:1.45rem;margin:0}.sub,.muted{color:var(--muted);font-size:.82rem}h2{font-size:1.08rem;margin:22px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}.match{font-weight:750;font-size:1.04rem}.meta{color:var(--muted);font-size:.82rem;margin:2px 0 10px}
+.pills{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0}.pill{background:var(--soft);padding:4px 8px;border-radius:7px;font-size:.78rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.market{border:1px solid var(--line);border-radius:10px;padding:10px}.market h3{font-size:.84rem;margin:0 0 6px;color:var(--muted)}
+.line{display:flex;justify-content:space-between;gap:8px;padding:2px 0;font-size:.9rem}.line b{font-variant-numeric:tabular-nums}.best{font-weight:750}.bar{height:5px;background:var(--line);border-radius:9px;overflow:hidden;margin:3px 0 6px}.bar i{display:block;height:100%;background:var(--accent)}
+.note{background:var(--soft);border-radius:10px;padding:10px;font-size:.82rem;margin-top:9px}.small{font-size:.78rem;color:var(--muted)}table{width:100%;border-collapse:collapse;font-size:.82rem}td,th{text-align:left;padding:7px;border-bottom:1px solid var(--line)}th{color:var(--muted)}footer{margin-top:24px;color:var(--muted);font-size:.78rem}
+@media(max-width:540px){.grid{grid-template-columns:1fr}.card{padding:12px}}
 """
 
 
 def pct(x):
-    return "%.0f%%" % (100 * x) if x >= .095 else "%.1f%%" % (100 * x)
+    return f"{100*x:.1f}%"
 
 
-def bar(label, p, top=False):
-    return '<div class="row%s"><span class="l">%s</span><span class="v">%s</span></div>' % (
-        " top" if top else "", html.escape(label), pct(p))
+def line(label, value, best=False):
+    cls = "line best" if best else "line"
+    return f'<div class="{cls}"><span>{html.escape(str(label))}</span><b>{pct(value)}</b></div><div class="bar"><i style="width:{max(0,min(100,100*value)):.1f}%"></i></div>'
 
 
-def group(title, d, order, labels=None):
-    mx = max(d.values())
-    rows = "".join(bar((labels or {}).get(k, k), d[k], d[k] == mx) for k in sorted(order, key=lambda k: -d[k]))
-    return '<div class="mk">%s</div>%s' % (title, rows)
-
-
-def card(f, p, mk):
-    e = html.escape
-    s = '<div class="card"><div class="t">%s – %s</div><div class="tm">%s %s' % (e(f["home"]), e(f["away"]), e(f["date"]), e(f.get("time", "")))
-    if p is None:
-        return s + '</div><div class="box">Bu takımlardan biri için yeterli geçmiş veri yok.</div></div>'
-    if p.get("xg"):
-        s += ' · beklenen gol %.2f–%.2f</div>' % p["xg"]["ft"]
-    else:
-        s += ' · piyasa oranlarına dayalı</div>'
-    if "htft" in mk:
-        top = sorted(p["htft"].items(), key=lambda x: -x[1])
-        s += '<div class="mk">İY/MS · en olası 3</div>' + "".join(bar(c, v, i == 0) for i, (c, v) in enumerate(top[:3]))
-        s += '<details><summary class="tm">9 kombinasyonun hepsi</summary><div class="grid">' + "".join(
-            '<span class="tm">%s <b>%s</b></span>' % (c, pct(p["htft"][c])) for c in COMBOS) + '</div></details>'
-    if "ms" in mk:
-        s += group("Maç sonucu", p["ms"], "1X2")
-    if "ht" in mk:
-        s += group("İlk yarı sonucu", p["ht"], "1X2")
-    if "ou25" in mk:
-        s += group("Toplam gol 2,5", p["ou25"], ["alt", "ust"], {"alt": "Alt", "ust": "Üst"})
-    if "btts" in mk:
-        s += group("Karşılıklı gol", p["btts"], ["var", "yok"], {"var": "Var", "yok": "Yok"})
-    return s + "</div>"
-
-
-OZET_SECENEKLER = ("1/X", "2/X")
-
-
-def summary(sections, top_n):
-    rows = []
-    for s in sections:
-        for f, p in s["items"]:
-            if p is None:
-                continue
-            c = max(OZET_SECENEKLER, key=lambda k: p["htft"][k])  # maç başına yalnızca en yüksek olan
-            rows.append((p["htft"][c], f, c, s["name"]))
-    rows.sort(key=lambda r: -r[0])
+def market_box(title, rows):
     if not rows:
         return ""
-    rows = rows[:top_n]
-    e = html.escape
-    out = ['<h2>En yüksek 1/X ve 2/X olasılıkları</h2><p class="note">Her maç için 1/X (ilk yarı ev sahibi önde, maç sonu beraberlik) ve 2/X (ilk yarı deplasman önde, maç sonu beraberlik) seçeneklerinden olasılığı yüksek olan; olasılığa göre sıralı (ilk %d maç).</p>' % len(rows),
-           '<table class="ozet"><tr><th>Maç</th><th>Seçenek</th><th style="text-align:right">Olasılık</th></tr>']
-    for v, f, c, lg in rows:
-        out.append('<tr><td>%s – %s<span class="tm">%s · %s %s</span></td><td class="s">%s</td><td class="o">%s</td></tr>' % (
-            e(f["home"]), e(f["away"]), e(lg), e(f["date"][5:].replace("-", ".")), e(f.get("time", "")), e(c), pct(v)))
-    out.append("</table>")
-    return "".join(out)
+    best_key = max(rows, key=lambda x: x[1])
+    body = "".join(line(k, v, k == best_key[0]) for k, v in rows)
+    return f'<div class="market"><h3>{html.escape(title)}</h3>{body}</div>'
 
 
-def render(sections, markets, path, top_n=15):
-    """sections: [{name, k, half_life, stats, badge, why, n_matches, items:[(fixture, pred)]}]"""
-    now = datetime.now(ZoneInfo("Europe/Istanbul")).strftime("%d.%m.%Y %H:%M")
-    out = ['<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-           '<title>Haftalık Olasılıklar</title><style>%s</style></head><body><header><h1>Haftalık olasılıklar</h1>'
-           '<div class="sub">Güncellendi: %s</div></header>' % (CSS, now)]
-    for s in sections:
-        name, color = BADGE[s["badge"]]
-        out.append('<h2>%s<span class="pill" style="background:%s">%s</span></h2>' % (html.escape(s["name"]), color, name))
-        st = s.get("stats")
-        if st:
-            out.append('<p class="note">%s Geriye dönük test: %d maç; İY/MS log-kayıp model %.3f / taban %.3f (rastgele %.3f); 1X2 isabet %.0f%% / taban %.0f%%. Ayar: k=%s.</p>' % (
-                html.escape(s["why"]), st["n"], st["ll_h"], st["ll_hb"], st["uniform_h"], 100 * st["top_m"], 100 * st["top_mb"], s["k"]))
-        else:
-            out.append('<p class="note">%s</p>' % html.escape(s["why"]))
-        if not s["items"]:
-            out.append('<div class="box">Önümüzdeki günlerde program bulunamadı.</div>')
-        for f, p in s["items"]:
-            out.append(card(f, p, markets))
-    out.append(summary(sections, top_n))
-    out.append('<footer>Olasılıklar geçmiş skorlardan hesaplanan istatistiksel tahmindir; sonucu garanti etmez. '
-               'Rozet, modelin lig-sıklığı tabanına karşı geçmiş performansını gösterir.</footer></body></html>')
-    with open(path, "w", encoding="utf-8") as fh:
-        fh.write("".join(out))
+def fixture_card(item, index):
+    f, p = item["fixture"], item["prediction"]
+    home, away = html.escape(f["home"]), html.escape(f["away"])
+    date = html.escape(f["date"]); time = html.escape(f.get("time", ""))
+    xg = p["xg"]
+    markets = [
+        market_box("1X2 · Maç sonucu", [("1 · Ev sahibi", p["1x2"]["1"]), ("X · Beraberlik", p["1x2"]["X"]), ("2 · Deplasman", p["1x2"]["2"])]),
+        market_box("OU · Toplam gol", [(f"1.5 Üst", p["ou"]["1.5"]["over"]), (f"2.5 Üst", p["ou"]["2.5"]["over"]), (f"3.5 Üst", p["ou"]["3.5"]["over"])]),
+        market_box("BTTS · Karşılıklı gol", [("Var", p["btts"]["yes"]), ("Yok", p["btts"]["no"])]),
+        market_box("HTFT · İlk yarı / maç sonu", sorted(p["htft"].items(), key=lambda x: x[1], reverse=True)[:4]),
+        market_box("AH · Asya handikapı", [("Ev sahibi -0.5", p["ah"]["home_minus_0_5"]), ("Deplasman +0.5", p["ah"]["away_plus_0_5"])]),
+    ]
+    c = p.get("corners")
+    if c:
+        markets.append(market_box("CORNER · Toplam korner", [("8.5 Üst", c["over_8_5"]), ("9.5 Üst", c["over_9_5"]), ("10.5 Üst", c["over_10_5"])]))
+        corner_note = f'Beklenen korner: {c["expected"][0]:.1f} – {c["expected"][1]:.1f}; korner örneklemi: {c["samples"]} maç.'
+    else:
+        markets.append('<div class="market"><h3>CORNER · Toplam korner</h3><div class="small">Yeterli geçmiş HC/AC verisi bulunamadı; korner olasılığı üretilmedi.</div></div>')
+        corner_note = "Korner tahmini için yeterli geçmiş veri bulunamadı."
+    return (f'<article class="card"><div class="match">{index}. {home} – {away}</div>'
+            f'<div class="meta">{date} · {time} · {html.escape(item["league"])}</div>'
+            f'<div class="pills"><span class="pill">Beklenen gol: {xg[0]:.2f} – {xg[1]:.2f}</span>'
+            f'<span class="pill">Geçmiş maç: {p["samples"]["home"]} / {p["samples"]["away"]}</span>'
+            f'<span class="pill">Sıralama puanı: {p["rank_score"]:.3f}</span></div>'
+            f'<div class="grid">{"".join(markets)}</div><div class="note">{html.escape(corner_note)}</div></article>')
+
+
+def render(selected, diagnostics, path, daily_matches=3, candidate_count=0):
+    now = datetime.now(TR).strftime("%d.%m.%Y %H:%M")
+    out = [f'<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Günlük Futbol Analizi</title><style>{CSS}</style></head><body>',
+           f'<header><h1>Günlük Futbol Analizi</h1><div class="sub">Son güncelleme: {now} · Hedef: {daily_matches} maç · Pazar: 1X2, OU, BTTS, HTFT, AH, CORNER</div></header>',
+           '<div class="note">Seçimler, mevcut veri kapsamındaki fikstürler arasından model sıralama puanına göre yapılır. Puan bir kazanma garantisi veya bahis tavsiyesi değildir.</div>',
+           f'<h2>Günün öne çıkan {len(selected)} karşılaşması</h2>']
+    if selected:
+        out.extend(fixture_card(x, i) for i, x in enumerate(selected, 1))
+    else:
+        out.append('<div class="card">Seçim yapılabilecek yeterli veriyle eşleşen fikstür bulunamadı. Veri indirme iş akışını kontrol edin.</div>')
+    out.append('<h2>Lig ve veri kapsamı kontrolü</h2><div class="card"><table><thead><tr><th>Lig</th><th>Geçmiş</th><th>Fikstür</th><th>Analiz</th><th>Durum</th></tr></thead><tbody>')
+    for d in diagnostics:
+        out.append('<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
+            html.escape(d["league"]), d["history"], d["fixtures"], d["usable"], html.escape(d["status"])))
+    out.append('</tbody></table><p class="small">Uygun veriyle analiz edilebilen toplam karşılaşma: %d. Rapor en yüksek sıralama puanına sahip ilk %d maçı gösterir.</p></div>' % (candidate_count, daily_matches))
+    out.append('<footer>Model, geçmiş maç skorları ve mevcutsa korner istatistiklerinden Poisson tabanlı olasılıklar üretir. OU çizgileri 1.5 / 2.5 / 3.5; AH çizgisi ev sahibi -0.5 / deplasman +0.5; korner çizgileri 8.5 / 9.5 / 10.5 olarak raporlanır. Veri kalitesi ve lig kapsamı kaynak dosyalara bağlıdır. Olasılıklar kesin sonuç değildir.</footer></body></html>')
+    with open(path, "w", encoding="utf-8") as f: f.write("".join(out))
