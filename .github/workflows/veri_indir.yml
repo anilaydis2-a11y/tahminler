@@ -12,7 +12,7 @@ jobs:
         run: |
           mkdir -p data
           for s in 2627 2526 2425 2324 2223; do
-            for lig in E1; do
+            for lig in E0 E1; do
               curl -sSL --fail -A "Mozilla/5.0" -o "data/${lig}_${s}.csv" "https://www.football-data.co.uk/mmz4281/${s}/${lig}.csv" \
                 && echo "indi: ${lig} ${s}" || echo "INMEDI: ${lig} ${s}"
             done
