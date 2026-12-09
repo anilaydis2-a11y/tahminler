@@ -2,7 +2,7 @@
 --download: gecmis sezon dosyalarini ve fixtures.csv'yi football-data.co.uk'tan indirir."""
 import argparse, json, os, sys, urllib.request
 import report
-import oran_model as om
+import model as om
 
 BASE = "https://www.football-data.co.uk"
 
