@@ -1,27 +1,12 @@
 {
-  "markets": [
-    "htft",
-    "ms",
-    "ou25",
-    "btts"
-  ],
+  "markets": ["htft"],
   "output": "docs/index.html",
+  "seasons": ["2223", "2324", "2425", "2526", "2627"],
   "leagues": [
-    {
-      "name": "İngiltere Premier Lig",
-      "provider": "footballdata-couk",
-      "code": "E0",
-      "season": "2627",
-      "days": 7,
-      "manual": []
-    },
-    {
-      "name": "İngiltere Championship",
-      "provider": "footballdata-couk",
-      "code": "E1",
-      "season": "2627",
-      "days": 7,
-      "manual": []
-    }
+    {"name": "İngiltere Championship", "code": "E1", "days": 7},
+    {"name": "İtalya Serie B", "code": "I2", "days": 7},
+    {"name": "İspanya 2. Lig (Segunda)", "code": "SP2", "days": 7},
+    {"name": "Almanya Bundesliga 2", "code": "D2", "days": 7},
+    {"name": "Fransa Ligue 2", "code": "F2", "days": 7}
   ]
 }
