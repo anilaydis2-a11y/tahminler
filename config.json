@@ -8,25 +8,9 @@
   "output": "docs/index.html",
   "leagues": [
     {
-      "name": "İtalya Serie B",
+      "name": "İngiltere Premier Lig",
       "provider": "footballdata-couk",
-      "code": "I2",
-      "season": "2627",
-      "days": 7,
-      "manual": []
-    },
-    {
-      "name": "Türkiye Süper Lig",
-      "provider": "footballdata-couk",
-      "code": "T1",
-      "season": "2627",
-      "days": 7,
-      "manual": []
-    },
-    {
-      "name": "Almanya Bundesliga 2",
-      "provider": "footballdata-couk",
-      "code": "D2",
+      "code": "E0",
       "season": "2627",
       "days": 7,
       "manual": []
@@ -35,14 +19,6 @@
       "name": "İngiltere Championship",
       "provider": "footballdata-couk",
       "code": "E1",
-      "season": "2627",
-      "days": 7,
-      "manual": []
-    },
-    {
-      "name": "İspanya 2. Lig (Segunda)",
-      "provider": "footballdata-couk",
-      "code": "SP2",
       "season": "2627",
       "days": 7,
       "manual": []
