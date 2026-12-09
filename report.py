@@ -21,6 +21,11 @@ h2{font-size:1.05rem;margin:22px 0 4px}.note{font-size:.82rem;color:var(--mu);ma
 .pill{display:inline-block;color:#fff;border-radius:99px;padding:2px 10px;font-size:.75rem;margin-left:6px;vertical-align:middle}
 .box{background:var(--hl);border-radius:10px;padding:8px 12px;font-size:.82rem;margin:6px 0}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 10px}
+table.ozet{width:100%;border-collapse:collapse;font-size:.9rem;background:var(--card);border:1px solid var(--bd);border-radius:12px;overflow:hidden}
+table.ozet th{font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mu);text-align:left;padding:8px 10px;border-bottom:1px solid var(--bd)}
+table.ozet td{padding:8px 10px;border-bottom:1px solid var(--bd);vertical-align:top}
+table.ozet tr:last-child td{border-bottom:0}table.ozet td.s{white-space:nowrap;font-weight:600}table.ozet td.o{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.ozet .tm{display:block;font-size:.75rem}
 footer{color:var(--mu);font-size:.78rem;margin-top:24px}
 """
 
@@ -65,7 +70,29 @@ def card(f, p, mk):
     return s + "</div>"
 
 
-def render(sections, markets, path):
+def summary(sections, top_n):
+    rows = []
+    for s in sections:
+        for f, p in s["items"]:
+            if p is None:
+                continue
+            c, v = max(p["htft"].items(), key=lambda kv: kv[1])
+            rows.append((v, f, c, s["name"]))
+    rows.sort(key=lambda r: -r[0])
+    if not rows:
+        return ""
+    rows = rows[:top_n]
+    e = html.escape
+    out = ['<h2>En yüksek olasılıklı İY/MS seçenekleri</h2><p class="note">Her maçın en olası kombinasyonu, olasılığa göre sıralı (ilk %d).</p>' % len(rows),
+           '<table class="ozet"><tr><th>Maç</th><th>Seçenek</th><th style="text-align:right">Olasılık</th></tr>']
+    for v, f, c, lg in rows:
+        out.append('<tr><td>%s – %s<span class="tm">%s · %s %s</span></td><td class="s">%s</td><td class="o">%s</td></tr>' % (
+            e(f["home"]), e(f["away"]), e(lg), e(f["date"][5:].replace("-", ".")), e(f.get("time", "")), e(c), pct(v)))
+    out.append("</table>")
+    return "".join(out)
+
+
+def render(sections, markets, path, top_n=15):
     """sections: [{name, k, half_life, stats, badge, why, n_matches, items:[(fixture, pred)]}]"""
     now = datetime.now(ZoneInfo("Europe/Istanbul")).strftime("%d.%m.%Y %H:%M")
     out = ['<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -84,6 +111,7 @@ def render(sections, markets, path):
             out.append('<div class="box">Önümüzdeki günlerde program bulunamadı.</div>')
         for f, p in s["items"]:
             out.append(card(f, p, markets))
+    out.append(summary(sections, top_n))
     out.append('<footer>Olasılıklar geçmiş skorlardan hesaplanan istatistiksel tahmindir; sonucu garanti etmez. '
                'Rozet, modelin lig-sıklığı tabanına karşı geçmiş performansını gösterir.</footer></body></html>')
     with open(path, "w", encoding="utf-8") as fh:
