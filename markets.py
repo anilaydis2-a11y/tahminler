@@ -49,11 +49,12 @@ def load_fixtures(path, code, days=7, today=None):
                 continue
             try:
                 d = datetime.strptime(r["Date"], "%d/%m/%Y").date()
-                if not (today <= d <= today.fromordinal(today.toordinal() + days)):
-                    continue
                 time_s = (r.get("Time") or "12:00").strip()
                 hh, mm = [int(x) for x in time_s.split(":")[:2]]
                 local = datetime(d.year, d.month, d.day, hh, mm, tzinfo=UK).astimezone(TR)
+                # Filtre, Turkiye saatindeki gune gore yapilir (Ingiltere saati ile gun kaymasi olabilir)
+                if not (today <= local.date() <= today.fromordinal(today.toordinal() + days)):
+                    continue
                 out.append({"date": local.strftime("%Y-%m-%d"), "time": local.strftime("%H:%M"),
                             "home": r["HomeTeam"], "away": r["AwayTeam"], "league_code": code})
             except (ValueError, KeyError, TypeError):
