@@ -14,6 +14,7 @@ header{padding:22px 0 12px}h1{font-size:1.45rem;margin:0}.sub,.muted{color:var(-
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.market{border:1px solid var(--line);border-radius:10px;padding:10px}.market h3{font-size:.84rem;margin:0 0 6px;color:var(--muted)}
 .line{display:flex;justify-content:space-between;gap:8px;padding:2px 0;font-size:.9rem}.line b{font-variant-numeric:tabular-nums}.best{font-weight:750}.bar{height:5px;background:var(--line);border-radius:9px;overflow:hidden;margin:3px 0 6px}.bar i{display:block;height:100%;background:var(--accent)}
 .note{background:var(--soft);border-radius:10px;padding:10px;font-size:.82rem;margin-top:9px}.small{font-size:.78rem;color:var(--muted)}table{width:100%;border-collapse:collapse;font-size:.82rem}td,th{text-align:left;padding:7px;border-bottom:1px solid var(--line)}th{color:var(--muted)}footer{margin-top:24px;color:var(--muted);font-size:.78rem}
+a{color:var(--accent);text-decoration:none}table.liste td.o{font-variant-numeric:tabular-nums;white-space:nowrap}
 @media(max-width:540px){.grid{grid-template-columns:1fr}.card{padding:12px}}
 """
 
@@ -54,7 +55,7 @@ def fixture_card(item, index):
     else:
         markets.append('<div class="market"><h3>CORNER · Toplam korner</h3><div class="small">Yeterli geçmiş HC/AC verisi bulunamadı; korner olasılığı üretilmedi.</div></div>')
         corner_note = "Korner tahmini için yeterli geçmiş veri bulunamadı."
-    return (f'<article class="card"><div class="match">{index}. {home} – {away}</div>'
+    return (f'<article class="card" id="m{index}"><div class="match">{index}. {home} – {away}</div>'
             f'<div class="meta">{date} · {time} · {html.escape(item["league"])}</div>'
             f'<div class="pills"><span class="pill">Beklenen gol: {xg[0]:.2f} – {xg[1]:.2f}</span>'
             f'<span class="pill">Geçmiş maç: {p["samples"]["home"]} / {p["samples"]["away"]}</span>'
@@ -62,20 +63,38 @@ def fixture_card(item, index):
             f'<div class="grid">{"".join(markets)}</div><div class="note">{html.escape(corner_note)}</div></article>')
 
 
-def render(selected, diagnostics, path, daily_matches=3, candidate_count=0):
+def summary_table(selected):
+    if not selected:
+        return ""
+    rows = []
+    for i, x in enumerate(selected, 1):
+        f, p = x["fixture"], x["prediction"]
+        ms = max(p["1x2"].items(), key=lambda kv: kv[1])
+        hf = max(p["htft"].items(), key=lambda kv: kv[1])
+        rows.append('<tr><td>%s</td><td><a href="#m%d">%s – %s</a><div class="small">%s</div></td><td class="o">%s %s</td><td class="o">%s %s</td></tr>' % (
+            html.escape(f["time"]), i, html.escape(f["home"]), html.escape(f["away"]), html.escape(x["league"]),
+            ms[0], pct(ms[1]), hf[0], pct(hf[1])))
+    return ('<div class="card"><table class="liste"><thead><tr><th>Saat</th><th>Maç</th><th>En olası MS</th><th>En olası İY/MS</th></tr></thead><tbody>'
+            + "".join(rows) + '</tbody></table></div>')
+
+
+def render(selected, diagnostics, path, daily_matches=0, candidate_count=0):
     now = datetime.now(TR).strftime("%d.%m.%Y %H:%M")
+    leagues = sorted({x["league"] for x in selected})
+    title = f"Analiz edilen {len(selected)} karşılaşma" if not daily_matches else f"Günün öne çıkan {len(selected)} karşılaşması"
     out = [f'<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Günlük Futbol Analizi</title><style>{CSS}</style></head><body>',
-           f'<header><h1>Günlük Futbol Analizi</h1><div class="sub">Son güncelleme: {now} · Hedef: {daily_matches} maç · Pazar: 1X2, OU, BTTS, HTFT, AH, CORNER</div></header>',
-           '<div class="note">Seçimler, mevcut veri kapsamındaki fikstürler arasından model sıralama puanına göre yapılır. Puan bir kazanma garantisi veya bahis tavsiyesi değildir.</div>',
-           f'<h2>Günün öne çıkan {len(selected)} karşılaşması</h2>']
+           f'<header><h1>Günlük Futbol Analizi</h1><div class="sub">Son güncelleme: {now} · {len(leagues)} lig · Pazar: 1X2, OU, BTTS, HTFT, AH, CORNER</div></header>',
+           '<div class="note">Bültende maçı olan ve geçmiş verisi yeterli olan tüm karşılaşmalar başlama saatine göre listelenir. Olasılıklar bir kazanç garantisi veya bahis tavsiyesi değildir.</div>',
+           f'<h2>{title}</h2>']
     if selected:
+        out.append(summary_table(selected))
         out.extend(fixture_card(x, i) for i, x in enumerate(selected, 1))
     else:
-        out.append('<div class="card">Seçim yapılabilecek yeterli veriyle eşleşen fikstür bulunamadı. Veri indirme iş akışını kontrol edin.</div>')
+        out.append('<div class="card">Seçilen gün aralığında, yeterli veriyle eşleşen fikstür bulunamadı. Aşağıdaki kontrol tablosuna bakın.</div>')
     out.append('<h2>Lig ve veri kapsamı kontrolü</h2><div class="card"><table><thead><tr><th>Lig</th><th>Geçmiş</th><th>Fikstür</th><th>Analiz</th><th>Durum</th></tr></thead><tbody>')
     for d in diagnostics:
         out.append('<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
             html.escape(d["league"]), d["history"], d["fixtures"], d["usable"], html.escape(d["status"])))
-    out.append('</tbody></table><p class="small">Uygun veriyle analiz edilebilen toplam karşılaşma: %d. Rapor en yüksek sıralama puanına sahip ilk %d maçı gösterir.</p></div>' % (candidate_count, daily_matches))
+    out.append('</tbody></table><p class="small">Uygun veriyle analiz edilebilen toplam karşılaşma: %d. "Fikstür" ile "Analiz" arasındaki fark, en az 3 geçmiş maçı olmayan takımlardan kaynaklanır.</p></div>' % candidate_count)
     out.append('<footer>Model, geçmiş maç skorları ve mevcutsa korner istatistiklerinden Poisson tabanlı olasılıklar üretir. OU çizgileri 1.5 / 2.5 / 3.5; AH çizgisi ev sahibi -0.5 / deplasman +0.5; korner çizgileri 8.5 / 9.5 / 10.5 olarak raporlanır. Veri kalitesi ve lig kapsamı kaynak dosyalara bağlıdır. Olasılıklar kesin sonuç değildir.</footer></body></html>')
     with open(path, "w", encoding="utf-8") as f: f.write("".join(out))
