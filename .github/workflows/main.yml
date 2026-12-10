@@ -31,6 +31,9 @@ jobs:
 
       - name: Deneysel model karsilastirmasi
         run: python compare.py
+ 
+      - name: Hibrit model testi
+        run: python ensemble.py
 
       - name: Arsivlenen tahminleri degerlendir
         run: python audit.py
@@ -42,6 +45,8 @@ jobs:
           test -s docs/performance.html
           test -s docs/comparison.html
           test -s docs/comparison.json
+          test -s docs/ensemble.html
+          test -s docs/ensemble.json
           test -s docs/live-audit.html
           test -s docs/live-audit.json
 
