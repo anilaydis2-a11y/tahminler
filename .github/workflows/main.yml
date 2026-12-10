@@ -12,6 +12,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
 
@@ -19,13 +20,30 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Verileri indir ve gunluk raporu olustur
+      - name: Birim testleri
+        run: python -m unittest test_markets
+
+      - name: Gunluk analiz raporu
         run: python main.py --download
 
-      - name: Raporu ve verileri depoya kaydet
+      - name: Gecmis performans analizi
+        run: python evaluation.py
+
+      - name: Deneysel model karsilastirmasi
+        run: python compare.py
+
+      - name: Rapor dosyalarini kontrol et
+        run: |
+          ls -la docs
+          test -s docs/index.html
+          test -s docs/performance.html
+          test -s docs/comparison.html
+          test -s docs/comparison.json
+
+      - name: Raporlari depoya kaydet
         run: |
           git config user.name "rapor-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add docs/index.html data
-          git commit -m "gunluk futbol analizi guncellendi" || echo "degisiklik yok"
+          git add docs data predictions
+          git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
