@@ -66,7 +66,7 @@ def render(selected, diagnostics, path, daily_matches=None, candidate_count=0):
     now = datetime.now(TR).strftime("%d.%m.%Y %H:%M")
     out = [f'<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Günlük Futbol Analizi</title><style>{CSS}</style></head><body>',
            f'<header><h1>Günlük Futbol Analizi</h1><div class="sub">Son güncelleme: {now} · Kapsam: bugün analiz edilebilen tüm maçlar · Pazar: 1X2, OU, BTTS, HTFT, AH, CORNER</div></header>',
-           '<div class="note">Maçlar başlama saatine göre sıralanır. Olasılıklar kalibre edilmiş başarı oranı değildir. <a href="performance.html">Geçmiş performans</a> · <a href="comparison.html">Deneysel model karşılaştırması</a> · <a href="live-audit.html">Gerçekleşen tahminler</a> · <a href="ensemble.html">Hibrit model testi</a> · <a href="adaptive.html">Adaptif model testi</a></div>',
+           '<div class="note">Maçlar başlama saatine göre sıralanır. Olasılıklar kalibre edilmiş başarı oranı değildir. <a href="performance.html">Geçmiş performans</a> · <a href="comparison.html">Deneysel model karşılaştırması</a> · <a href="live-audit.html">Gerçekleşen tahminler</a> · <a href="ensemble.html">Hibrit model testi</a> · <a href="adaptive.html">Adaptif model testi</a> · <a href="dynamic.html">Dinamik ağırlıklı model testi</a></div>',
            f'<h2>Günün analiz edilen {len(selected)} karşılaşması</h2>']
     if selected:
         out.extend(fixture_card(x, i) for i, x in enumerate(selected, 1))
