@@ -38,6 +38,9 @@ jobs:
       - name: Adaptif model testi
         run: python adaptive.py
 
+      - name: Dinamik agirlikli model testi
+        run: python dynamic.py
+
       - name: Arsivlenen tahminleri degerlendir
         run: python audit.py
 
@@ -53,6 +56,9 @@ jobs:
           test -s docs/adaptive.html
           test -s docs/adaptive.json
           test -s docs/adaptive-calibration.csv
+          test -s docs/dynamic.html
+          test -s docs/dynamic-results.csv
+          test -s docs/dynamic-weights.csv
           test -s docs/live-audit.html
           test -s docs/live-audit.json
 
