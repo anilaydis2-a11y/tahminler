@@ -1,0 +1,920 @@
+<meta charset="utf-8"><meta name="viewport" content="width=device-width"><style>body{font:15px system-ui;margin:24px}td,th{padding:8px;border-bottom:1px solid #ddd}section{overflow:auto}</style><a href="index.html">Günlük rapor</a><h1>V3.2 Adaptif model testi</h1><p>Yalnızca önceki günlerin sonuçlarıyla seçim; 30/90/180 gün, en az 60 maç, yetersiz veride Poisson. Üretim değişmedi.</p><a href="adaptive-calibration.csv" download>Kalibrasyon CSV indir</a><section><table><tr><th>Lig</th><th>Pazar</th><th>Model</th><th>N</th><th>İsabet</th><th>Log loss</th><th>Brier</th></tr><tr><td>B1</td><td>1X2</td><td>ELO</td><td>710</td><td>48.0%</td><td>1.0151</td><td>0.6071</td></tr><tr><td>B1</td><td>1X2</td><td>Ensemble</td><td>710</td><td>48.3%</td><td>1.0165</td><td>0.6092</td></tr><tr><td>B1</td><td>1X2</td><td>Adaptive</td><td>710</td><td>47.7%</td><td>1.0187</td><td>0.6107</td></tr><tr><td>B1</td><td>1X2</td><td>Dixon-Coles</td><td>710</td><td>47.0%</td><td>1.0209</td><td>0.6128</td></tr><tr><td>B1</td><td>1X2</td><td>Poisson</td><td>710</td><td>47.0%</td><td>1.0498</td><td>0.6322</td></tr><tr><td>B1</td><td>OU 2.5</td><td>Ensemble</td><td>710</td><td>54.2%</td><td>0.6958</td><td>0.5022</td></tr><tr><td>B1</td><td>OU 2.5</td><td>Dixon-Coles</td><td>710</td><td>54.2%</td><td>0.7000</td><td>0.5059</td></tr><tr><td>B1</td><td>OU 2.5</td><td>Adaptive</td><td>710</td><td>54.5%</td><td>0.7020</td><td>0.5073</td></tr><tr><td>B1</td><td>OU 2.5</td><td>Poisson</td><td>710</td><td>54.9%</td><td>0.7066</td><td>0.5107</td></tr><tr><td>D1</td><td>1X2</td><td>ELO</td><td>689</td><td>52.0%</td><td>0.9954</td><td>0.5925</td></tr><tr><td>D1</td><td>1X2</td><td>Dixon-Coles</td><td>689</td><td>52.1%</td><td>1.0022</td><td>0.5975</td></tr><tr><td>D1</td><td>1X2</td><td>Ensemble</td><td>689</td><td>53.6%</td><td>1.0055</td><td>0.5996</td></tr><tr><td>D1</td><td>1X2</td><td>Adaptive</td><td>689</td><td>50.8%</td><td>1.0069</td><td>0.6015</td></tr><tr><td>D1</td><td>1X2</td><td>Poisson</td><td>689</td><td>49.5%</td><td>1.0338</td><td>0.6183</td></tr><tr><td>D1</td><td>OU 2.5</td><td>Ensemble</td><td>689</td><td>62.6%</td><td>0.6541</td><td>0.4618</td></tr><tr><td>D1</td><td>OU 2.5</td><td>Dixon-Coles</td><td>689</td><td>62.6%</td><td>0.6547</td><td>0.4620</td></tr><tr><td>D1</td><td>OU 2.5</td><td>Adaptive</td><td>689</td><td>62.3%</td><td>0.6555</td><td>0.4629</td></tr><tr><td>D1</td><td>OU 2.5</td><td>Poisson</td><td>689</td><td>62.0%</td><td>0.6814</td><td>0.4848</td></tr><tr><td>D2</td><td>1X2</td><td>Dixon-Coles</td><td>697</td><td>45.9%</td><td>1.0554</td><td>0.6348</td></tr><tr><td>D2</td><td>1X2</td><td>ELO</td><td>697</td><td>44.2%</td><td>1.0575</td><td>0.6376</td></tr><tr><td>D2</td><td>1X2</td><td>Ensemble</td><td>697</td><td>42.8%</td><td>1.0591</td><td>0.6390</td></tr><tr><td>D2</td><td>1X2</td><td>Adaptive</td><td>697</td><td>44.6%</td><td>1.0592</td><td>0.6388</td></tr><tr><td>D2</td><td>1X2</td><td>Poisson</td><td>697</td><td>43.3%</td><td>1.0732</td><td>0.6498</td></tr><tr><td>D2</td><td>OU 2.5</td><td>Ensemble</td><td>697</td><td>55.5%</td><td>0.6846</td><td>0.4912</td></tr><tr><td>D2</td><td>OU 2.5</td><td>Adaptive</td><td>697</td><td>54.7%</td><td>0.6875</td><td>0.4939</td></tr><tr><td>D2</td><td>OU 2.5</td><td>Dixon-Coles</td><td>697</td><td>55.5%</td><td>0.6913</td><td>0.4965</td></tr><tr><td>D2</td><td>OU 2.5</td><td>Poisson</td><td>697</td><td>49.6%</td><td>0.7147</td><td>0.5190</td></tr><tr><td>E0</td><td>1X2</td><td>Dixon-Coles</td><td>877</td><td>48.9%</td><td>1.0134</td><td>0.6082</td></tr><tr><td>E0</td><td>1X2</td><td>Ensemble</td><td>877</td><td>49.6%</td><td>1.0136</td><td>0.6081</td></tr><tr><td>E0</td><td>1X2</td><td>ELO</td><td>877</td><td>50.5%</td><td>1.0143</td><td>0.6074</td></tr><tr><td>E0</td><td>1X2</td><td>Adaptive</td><td>877</td><td>50.6%</td><td>1.0161</td><td>0.6095</td></tr><tr><td>E0</td><td>1X2</td><td>Poisson</td><td>877</td><td>49.3%</td><td>1.0344</td><td>0.6207</td></tr><tr><td>E0</td><td>OU 2.5</td><td>Dixon-Coles</td><td>877</td><td>55.9%</td><td>0.6932</td><td>0.4996</td></tr><tr><td>E0</td><td>OU 2.5</td><td>Ensemble</td><td>877</td><td>55.9%</td><td>0.6932</td><td>0.4996</td></tr><tr><td>E0</td><td>OU 2.5</td><td>Adaptive</td><td>877</td><td>56.1%</td><td>0.6975</td><td>0.5031</td></tr><tr><td>E0</td><td>OU 2.5</td><td>Poisson</td><td>877</td><td>54.5%</td><td>0.7086</td><td>0.5128</td></tr><tr><td>E1</td><td>1X2</td><td>Dixon-Coles</td><td>1293</td><td>44.9%</td><td>1.0540</td><td>0.6369</td></tr><tr><td>E1</td><td>1X2</td><td>Adaptive</td><td>1293</td><td>44.5%</td><td>1.0568</td><td>0.6385</td></tr><tr><td>E1</td><td>1X2</td><td>ELO</td><td>1293</td><td>44.9%</td><td>1.0568</td><td>0.6374</td></tr><tr><td>E1</td><td>1X2</td><td>Ensemble</td><td>1293</td><td>44.9%</td><td>1.0611</td><td>0.6406</td></tr><tr><td>E1</td><td>1X2</td><td>Poisson</td><td>1293</td><td>43.7%</td><td>1.0776</td><td>0.6531</td></tr><tr><td>E1</td><td>OU 2.5</td><td>Ensemble</td><td>1293</td><td>52.2%</td><td>0.6987</td><td>0.5053</td></tr><tr><td>E1</td><td>OU 2.5</td><td>Adaptive</td><td>1293</td><td>52.4%</td><td>0.7015</td><td>0.5077</td></tr><tr><td>E1</td><td>OU 2.5</td><td>Dixon-Coles</td><td>1293</td><td>52.0%</td><td>0.7052</td><td>0.5113</td></tr><tr><td>E1</td><td>OU 2.5</td><td>Poisson</td><td>1293</td><td>52.4%</td><td>0.7260</td><td>0.5291</td></tr><tr><td>E2</td><td>1X2</td><td>Ensemble</td><td>1228</td><td>49.4%</td><td>1.0369</td><td>0.6229</td></tr><tr><td>E2</td><td>1X2</td><td>Adaptive</td><td>1228</td><td>48.7%</td><td>1.0387</td><td>0.6239</td></tr><tr><td>E2</td><td>1X2</td><td>ELO</td><td>1228</td><td>48.9%</td><td>1.0397</td><td>0.6249</td></tr><tr><td>E2</td><td>1X2</td><td>Dixon-Coles</td><td>1228</td><td>49.0%</td><td>1.0411</td><td>0.6255</td></tr><tr><td>E2</td><td>1X2</td><td>Poisson</td><td>1228</td><td>45.4%</td><td>1.0671</td><td>0.6428</td></tr><tr><td>E2</td><td>OU 2.5</td><td>Ensemble</td><td>1228</td><td>54.6%</td><td>0.6903</td><td>0.4970</td></tr><tr><td>E2</td><td>OU 2.5</td><td>Adaptive</td><td>1228</td><td>54.8%</td><td>0.6928</td><td>0.4995</td></tr><tr><td>E2</td><td>OU 2.5</td><td>Dixon-Coles</td><td>1228</td><td>54.7%</td><td>0.6961</td><td>0.5023</td></tr><tr><td>E2</td><td>OU 2.5</td><td>Poisson</td><td>1228</td><td>53.7%</td><td>0.7088</td><td>0.5130</td></tr><tr><td>E3</td><td>1X2</td><td>ELO</td><td>1244</td><td>44.9%</td><td>1.0634</td><td>0.6421</td></tr><tr><td>E3</td><td>1X2</td><td>Ensemble</td><td>1244</td><td>44.9%</td><td>1.0640</td><td>0.6427</td></tr><tr><td>E3</td><td>1X2</td><td>Adaptive</td><td>1244</td><td>44.5%</td><td>1.0675</td><td>0.6453</td></tr><tr><td>E3</td><td>1X2</td><td>Dixon-Coles</td><td>1244</td><td>45.0%</td><td>1.0704</td><td>0.6471</td></tr><tr><td>E3</td><td>1X2</td><td>Poisson</td><td>1244</td><td>41.2%</td><td>1.0896</td><td>0.6609</td></tr><tr><td>E3</td><td>OU 2.5</td><td>Ensemble</td><td>1244</td><td>51.3%</td><td>0.6953</td><td>0.5021</td></tr><tr><td>E3</td><td>OU 2.5</td><td>Dixon-Coles</td><td>1244</td><td>52.9%</td><td>0.6976</td><td>0.5042</td></tr><tr><td>E3</td><td>OU 2.5</td><td>Adaptive</td><td>1244</td><td>51.1%</td><td>0.7004</td><td>0.5064</td></tr><tr><td>E3</td><td>OU 2.5</td><td>Poisson</td><td>1244</td><td>50.2%</td><td>0.7221</td><td>0.5258</td></tr><tr><td>EC</td><td>1X2</td><td>Dixon-Coles</td><td>1286</td><td>49.1%</td><td>1.0161</td><td>0.6086</td></tr><tr><td>EC</td><td>1X2</td><td>Adaptive</td><td>1286</td><td>49.5%</td><td>1.0181</td><td>0.6098</td></tr><tr><td>EC</td><td>1X2</td><td>Ensemble</td><td>1286</td><td>49.2%</td><td>1.0210</td><td>0.6119</td></tr><tr><td>EC</td><td>1X2</td><td>ELO</td><td>1286</td><td>49.3%</td><td>1.0289</td><td>0.6172</td></tr><tr><td>EC</td><td>1X2</td><td>Poisson</td><td>1286</td><td>47.4%</td><td>1.0420</td><td>0.6260</td></tr><tr><td>EC</td><td>OU 2.5</td><td>Ensemble</td><td>1286</td><td>55.3%</td><td>0.6823</td><td>0.4893</td></tr><tr><td>EC</td><td>OU 2.5</td><td>Adaptive</td><td>1286</td><td>55.9%</td><td>0.6847</td><td>0.4914</td></tr><tr><td>EC</td><td>OU 2.5</td><td>Dixon-Coles</td><td>1286</td><td>55.9%</td><td>0.6860</td><td>0.4926</td></tr><tr><td>EC</td><td>OU 2.5</td><td>Poisson</td><td>1286</td><td>55.0%</td><td>0.6985</td><td>0.5035</td></tr><tr><td>F1</td><td>1X2</td><td>ELO</td><td>711</td><td>53.4%</td><td>0.9893</td><td>0.5891</td></tr><tr><td>F1</td><td>1X2</td><td>Ensemble</td><td>711</td><td>53.9%</td><td>0.9910</td><td>0.5905</td></tr><tr><td>F1</td><td>1X2</td><td>Dixon-Coles</td><td>711</td><td>53.3%</td><td>0.9962</td><td>0.5944</td></tr><tr><td>F1</td><td>1X2</td><td>Adaptive</td><td>711</td><td>52.6%</td><td>0.9983</td><td>0.5960</td></tr><tr><td>F1</td><td>1X2</td><td>Poisson</td><td>711</td><td>51.9%</td><td>1.0200</td><td>0.6095</td></tr><tr><td>F1</td><td>OU 2.5</td><td>Ensemble</td><td>711</td><td>58.6%</td><td>0.6839</td><td>0.4907</td></tr><tr><td>F1</td><td>OU 2.5</td><td>Dixon-Coles</td><td>711</td><td>58.6%</td><td>0.6879</td><td>0.4940</td></tr><tr><td>F1</td><td>OU 2.5</td><td>Adaptive</td><td>711</td><td>57.1%</td><td>0.6909</td><td>0.4965</td></tr><tr><td>F1</td><td>OU 2.5</td><td>Poisson</td><td>711</td><td>55.1%</td><td>0.6963</td><td>0.5009</td></tr><tr><td>F2</td><td>1X2</td><td>ELO</td><td>682</td><td>44.7%</td><td>1.0594</td><td>0.6391</td></tr><tr><td>F2</td><td>1X2</td><td>Ensemble</td><td>682</td><td>44.6%</td><td>1.0613</td><td>0.6405</td></tr><tr><td>F2</td><td>1X2</td><td>Dixon-Coles</td><td>682</td><td>47.2%</td><td>1.0624</td><td>0.6398</td></tr><tr><td>F2</td><td>1X2</td><td>Adaptive</td><td>682</td><td>46.6%</td><td>1.0667</td><td>0.6435</td></tr><tr><td>F2</td><td>1X2</td><td>Poisson</td><td>682</td><td>42.2%</td><td>1.0809</td><td>0.6537</td></tr><tr><td>F2</td><td>OU 2.5</td><td>Ensemble</td><td>682</td><td>53.8%</td><td>0.6934</td><td>0.5001</td></tr><tr><td>F2</td><td>OU 2.5</td><td>Dixon-Coles</td><td>682</td><td>53.8%</td><td>0.7011</td><td>0.5070</td></tr><tr><td>F2</td><td>OU 2.5</td><td>Adaptive</td><td>682</td><td>54.3%</td><td>0.7013</td><td>0.5071</td></tr><tr><td>F2</td><td>OU 2.5</td><td>Poisson</td><td>682</td><td>53.2%</td><td>0.7109</td><td>0.5159</td></tr><tr><td>G1</td><td>1X2</td><td>Ensemble</td><td>534</td><td>54.7%</td><td>0.9549</td><td>0.5650</td></tr><tr><td>G1</td><td>1X2</td><td>Adaptive</td><td>534</td><td>55.8%</td><td>0.9585</td><td>0.5685</td></tr><tr><td>G1</td><td>1X2</td><td>ELO</td><td>534</td><td>53.9%</td><td>0.9611</td><td>0.5685</td></tr><tr><td>G1</td><td>1X2</td><td>Dixon-Coles</td><td>534</td><td>54.7%</td><td>0.9644</td><td>0.5718</td></tr><tr><td>G1</td><td>1X2</td><td>Poisson</td><td>534</td><td>56.2%</td><td>0.9657</td><td>0.5752</td></tr><tr><td>G1</td><td>OU 2.5</td><td>Dixon-Coles</td><td>534</td><td>55.1%</td><td>0.6924</td><td>0.4987</td></tr><tr><td>G1</td><td>OU 2.5</td><td>Adaptive</td><td>534</td><td>53.6%</td><td>0.6998</td><td>0.5055</td></tr><tr><td>G1</td><td>OU 2.5</td><td>Ensemble</td><td>534</td><td>51.3%</td><td>0.7021</td><td>0.5086</td></tr><tr><td>G1</td><td>OU 2.5</td><td>Poisson</td><td>534</td><td>51.3%</td><td>0.7185</td><td>0.5229</td></tr><tr><td>I1</td><td>1X2</td><td>Dixon-Coles</td><td>876</td><td>53.0%</td><td>0.9807</td><td>0.5840</td></tr><tr><td>I1</td><td>1X2</td><td>Ensemble</td><td>876</td><td>53.0%</td><td>0.9807</td><td>0.5840</td></tr><tr><td>I1</td><td>1X2</td><td>Adaptive</td><td>876</td><td>53.4%</td><td>0.9813</td><td>0.5846</td></tr><tr><td>I1</td><td>1X2</td><td>ELO</td><td>876</td><td>53.4%</td><td>0.9872</td><td>0.5872</td></tr><tr><td>I1</td><td>1X2</td><td>Poisson</td><td>876</td><td>51.6%</td><td>1.0077</td><td>0.6020</td></tr><tr><td>I1</td><td>OU 2.5</td><td>Ensemble</td><td>876</td><td>50.2%</td><td>0.6948</td><td>0.5016</td></tr><tr><td>I1</td><td>OU 2.5</td><td>Adaptive</td><td>876</td><td>50.6%</td><td>0.6960</td><td>0.5025</td></tr><tr><td>I1</td><td>OU 2.5</td><td>Dixon-Coles</td><td>876</td><td>51.3%</td><td>0.7017</td><td>0.5079</td></tr><tr><td>I1</td><td>OU 2.5</td><td>Poisson</td><td>876</td><td>51.5%</td><td>0.7183</td><td>0.5221</td></tr><tr><td>I2</td><td>1X2</td><td>Dixon-Coles</td><td>843</td><td>42.9%</td><td>1.0556</td><td>0.6369</td></tr><tr><td>I2</td><td>1X2</td><td>Ensemble</td><td>843</td><td>42.9%</td><td>1.0556</td><td>0.6367</td></tr><tr><td>I2</td><td>1X2</td><td>Adaptive</td><td>843</td><td>42.8%</td><td>1.0615</td><td>0.6405</td></tr><tr><td>I2</td><td>1X2</td><td>ELO</td><td>843</td><td>43.8%</td><td>1.0649</td><td>0.6421</td></tr><tr><td>I2</td><td>1X2</td><td>Poisson</td><td>843</td><td>42.1%</td><td>1.0826</td><td>0.6548</td></tr><tr><td>I2</td><td>OU 2.5</td><td>Ensemble</td><td>843</td><td>52.1%</td><td>0.6998</td><td>0.5064</td></tr><tr><td>I2</td><td>OU 2.5</td><td>Adaptive</td><td>843</td><td>51.4%</td><td>0.7040</td><td>0.5102</td></tr><tr><td>I2</td><td>OU 2.5</td><td>Dixon-Coles</td><td>843</td><td>51.4%</td><td>0.7102</td><td>0.5159</td></tr><tr><td>I2</td><td>OU 2.5</td><td>Poisson</td><td>843</td><td>50.9%</td><td>0.7213</td><td>0.5246</td></tr><tr><td>N1</td><td>1X2</td><td>ELO</td><td>722</td><td>51.8%</td><td>0.9887</td><td>0.5889</td></tr><tr><td>N1</td><td>1X2</td><td>Adaptive</td><td>722</td><td>51.7%</td><td>0.9982</td><td>0.5962</td></tr><tr><td>N1</td><td>1X2</td><td>Dixon-Coles</td><td>722</td><td>51.8%</td><td>1.0024</td><td>0.5984</td></tr><tr><td>N1</td><td>1X2</td><td>Ensemble</td><td>722</td><td>51.0%</td><td>1.0048</td><td>0.6002</td></tr><tr><td>N1</td><td>1X2</td><td>Poisson</td><td>722</td><td>50.3%</td><td>1.0134</td><td>0.6057</td></tr><tr><td>N1</td><td>OU 2.5</td><td>Ensemble</td><td>722</td><td>60.1%</td><td>0.6660</td><td>0.4741</td></tr><tr><td>N1</td><td>OU 2.5</td><td>Dixon-Coles</td><td>722</td><td>60.2%</td><td>0.6687</td><td>0.4769</td></tr><tr><td>N1</td><td>OU 2.5</td><td>Adaptive</td><td>722</td><td>59.6%</td><td>0.6722</td><td>0.4800</td></tr><tr><td>N1</td><td>OU 2.5</td><td>Poisson</td><td>722</td><td>57.9%</td><td>0.6773</td><td>0.4841</td></tr><tr><td>P1</td><td>1X2</td><td>Ensemble</td><td>700</td><td>54.6%</td><td>0.9425</td><td>0.5578</td></tr><tr><td>P1</td><td>1X2</td><td>Dixon-Coles</td><td>700</td><td>54.6%</td><td>0.9443</td><td>0.5587</td></tr><tr><td>P1</td><td>1X2</td><td>Adaptive</td><td>700</td><td>54.4%</td><td>0.9489</td><td>0.5623</td></tr><tr><td>P1</td><td>1X2</td><td>ELO</td><td>700</td><td>54.0%</td><td>0.9504</td><td>0.5618</td></tr><tr><td>P1</td><td>1X2</td><td>Poisson</td><td>700</td><td>53.4%</td><td>0.9679</td><td>0.5747</td></tr><tr><td>P1</td><td>OU 2.5</td><td>Ensemble</td><td>700</td><td>58.4%</td><td>0.6795</td><td>0.4865</td></tr><tr><td>P1</td><td>OU 2.5</td><td>Dixon-Coles</td><td>700</td><td>58.4%</td><td>0.6807</td><td>0.4875</td></tr><tr><td>P1</td><td>OU 2.5</td><td>Adaptive</td><td>700</td><td>58.3%</td><td>0.6839</td><td>0.4901</td></tr><tr><td>P1</td><td>OU 2.5</td><td>Poisson</td><td>700</td><td>53.4%</td><td>0.6982</td><td>0.5029</td></tr><tr><td>SC0</td><td>1X2</td><td>ELO</td><td>551</td><td>52.8%</td><td>0.9686</td><td>0.5747</td></tr><tr><td>SC0</td><td>1X2</td><td>Adaptive</td><td>551</td><td>53.7%</td><td>0.9715</td><td>0.5764</td></tr><tr><td>SC0</td><td>1X2</td><td>Ensemble</td><td>551</td><td>52.5%</td><td>0.9741</td><td>0.5786</td></tr><tr><td>SC0</td><td>1X2</td><td>Dixon-Coles</td><td>551</td><td>51.5%</td><td>0.9824</td><td>0.5836</td></tr><tr><td>SC0</td><td>1X2</td><td>Poisson</td><td>551</td><td>50.3%</td><td>1.0127</td><td>0.6029</td></tr><tr><td>SC0</td><td>OU 2.5</td><td>Ensemble</td><td>551</td><td>55.7%</td><td>0.6869</td><td>0.4935</td></tr><tr><td>SC0</td><td>OU 2.5</td><td>Dixon-Coles</td><td>551</td><td>55.7%</td><td>0.6888</td><td>0.4950</td></tr><tr><td>SC0</td><td>OU 2.5</td><td>Adaptive</td><td>551</td><td>54.3%</td><td>0.6943</td><td>0.5000</td></tr><tr><td>SC0</td><td>OU 2.5</td><td>Poisson</td><td>551</td><td>53.2%</td><td>0.7058</td><td>0.5107</td></tr><tr><td>SC1</td><td>1X2</td><td>Ensemble</td><td>414</td><td>48.1%</td><td>1.0399</td><td>0.6258</td></tr><tr><td>SC1</td><td>1X2</td><td>Dixon-Coles</td><td>414</td><td>47.6%</td><td>1.0403</td><td>0.6259</td></tr><tr><td>SC1</td><td>1X2</td><td>ELO</td><td>414</td><td>48.6%</td><td>1.0412</td><td>0.6260</td></tr><tr><td>SC1</td><td>1X2</td><td>Adaptive</td><td>414</td><td>46.1%</td><td>1.0530</td><td>0.6346</td></tr><tr><td>SC1</td><td>1X2</td><td>Poisson</td><td>414</td><td>44.4%</td><td>1.0723</td><td>0.6478</td></tr><tr><td>SC1</td><td>OU 2.5</td><td>Ensemble</td><td>414</td><td>51.7%</td><td>0.6980</td><td>0.5047</td></tr><tr><td>SC1</td><td>OU 2.5</td><td>Dixon-Coles</td><td>414</td><td>51.7%</td><td>0.7067</td><td>0.5127</td></tr><tr><td>SC1</td><td>OU 2.5</td><td>Adaptive</td><td>414</td><td>51.7%</td><td>0.7166</td><td>0.5206</td></tr><tr><td>SC1</td><td>OU 2.5</td><td>Poisson</td><td>414</td><td>51.4%</td><td>0.7345</td><td>0.5359</td></tr><tr><td>SC2</td><td>1X2</td><td>Ensemble</td><td>406</td><td>46.6%</td><td>1.0511</td><td>0.6359</td></tr><tr><td>SC2</td><td>1X2</td><td>Dixon-Coles</td><td>406</td><td>46.1%</td><td>1.0535</td><td>0.6370</td></tr><tr><td>SC2</td><td>1X2</td><td>ELO</td><td>406</td><td>46.6%</td><td>1.0536</td><td>0.6356</td></tr><tr><td>SC2</td><td>1X2</td><td>Adaptive</td><td>406</td><td>45.3%</td><td>1.0641</td><td>0.6432</td></tr><tr><td>SC2</td><td>1X2</td><td>Poisson</td><td>406</td><td>43.6%</td><td>1.0707</td><td>0.6501</td></tr><tr><td>SC2</td><td>OU 2.5</td><td>Dixon-Coles</td><td>406</td><td>52.0%</td><td>0.6891</td><td>0.4957</td></tr><tr><td>SC2</td><td>OU 2.5</td><td>Adaptive</td><td>406</td><td>51.7%</td><td>0.7065</td><td>0.5094</td></tr><tr><td>SC2</td><td>OU 2.5</td><td>Ensemble</td><td>406</td><td>52.2%</td><td>0.7138</td><td>0.5178</td></tr><tr><td>SC2</td><td>OU 2.5</td><td>Poisson</td><td>406</td><td>52.2%</td><td>0.7240</td><td>0.5258</td></tr><tr><td>SC3</td><td>1X2</td><td>ELO</td><td>421</td><td>44.9%</td><td>1.0593</td><td>0.6389</td></tr><tr><td>SC3</td><td>1X2</td><td>Dixon-Coles</td><td>421</td><td>44.9%</td><td>1.0668</td><td>0.6439</td></tr><tr><td>SC3</td><td>1X2</td><td>Ensemble</td><td>421</td><td>44.4%</td><td>1.0722</td><td>0.6481</td></tr><tr><td>SC3</td><td>1X2</td><td>Adaptive</td><td>421</td><td>43.9%</td><td>1.0835</td><td>0.6552</td></tr><tr><td>SC3</td><td>1X2</td><td>Poisson</td><td>421</td><td>41.8%</td><td>1.1053</td><td>0.6696</td></tr><tr><td>SC3</td><td>OU 2.5</td><td>Ensemble</td><td>421</td><td>55.3%</td><td>0.6895</td><td>0.4962</td></tr><tr><td>SC3</td><td>OU 2.5</td><td>Dixon-Coles</td><td>421</td><td>55.3%</td><td>0.6943</td><td>0.5003</td></tr><tr><td>SC3</td><td>OU 2.5</td><td>Adaptive</td><td>421</td><td>54.6%</td><td>0.7001</td><td>0.5055</td></tr><tr><td>SC3</td><td>OU 2.5</td><td>Poisson</td><td>421</td><td>52.3%</td><td>0.7185</td><td>0.5226</td></tr><tr><td>SP1</td><td>1X2</td><td>Ensemble</td><td>877</td><td>53.6%</td><td>0.9770</td><td>0.5798</td></tr><tr><td>SP1</td><td>1X2</td><td>ELO</td><td>877</td><td>52.9%</td><td>0.9793</td><td>0.5813</td></tr><tr><td>SP1</td><td>1X2</td><td>Adaptive</td><td>877</td><td>51.0%</td><td>0.9853</td><td>0.5859</td></tr><tr><td>SP1</td><td>1X2</td><td>Dixon-Coles</td><td>877</td><td>52.0%</td><td>0.9858</td><td>0.5857</td></tr><tr><td>SP1</td><td>1X2</td><td>Poisson</td><td>877</td><td>50.4%</td><td>0.9994</td><td>0.5956</td></tr><tr><td>SP1</td><td>OU 2.5</td><td>Ensemble</td><td>877</td><td>57.6%</td><td>0.6741</td><td>0.4812</td></tr><tr><td>SP1</td><td>OU 2.5</td><td>Dixon-Coles</td><td>877</td><td>57.6%</td><td>0.6755</td><td>0.4824</td></tr><tr><td>SP1</td><td>OU 2.5</td><td>Adaptive</td><td>877</td><td>57.9%</td><td>0.6770</td><td>0.4838</td></tr><tr><td>SP1</td><td>OU 2.5</td><td>Poisson</td><td>877</td><td>57.7%</td><td>0.6808</td><td>0.4866</td></tr><tr><td>SP2</td><td>1X2</td><td>Ensemble</td><td>1043</td><td>48.2%</td><td>1.0391</td><td>0.6247</td></tr><tr><td>SP2</td><td>1X2</td><td>ELO</td><td>1043</td><td>47.3%</td><td>1.0399</td><td>0.6249</td></tr><tr><td>SP2</td><td>1X2</td><td>Adaptive</td><td>1043</td><td>47.3%</td><td>1.0424</td><td>0.6264</td></tr><tr><td>SP2</td><td>1X2</td><td>Dixon-Coles</td><td>1043</td><td>47.4%</td><td>1.0432</td><td>0.6279</td></tr><tr><td>SP2</td><td>1X2</td><td>Poisson</td><td>1043</td><td>45.3%</td><td>1.0589</td><td>0.6371</td></tr><tr><td>SP2</td><td>OU 2.5</td><td>Ensemble</td><td>1043</td><td>53.4%</td><td>0.6925</td><td>0.4992</td></tr><tr><td>SP2</td><td>OU 2.5</td><td>Dixon-Coles</td><td>1043</td><td>53.4%</td><td>0.7005</td><td>0.5064</td></tr><tr><td>SP2</td><td>OU 2.5</td><td>Adaptive</td><td>1043</td><td>52.8%</td><td>0.7006</td><td>0.5062</td></tr><tr><td>SP2</td><td>OU 2.5</td><td>Poisson</td><td>1043</td><td>52.8%</td><td>0.7161</td><td>0.5190</td></tr><tr><td>T1</td><td>1X2</td><td>Adaptive</td><td>728</td><td>54.4%</td><td>0.9640</td><td>0.5714</td></tr><tr><td>T1</td><td>1X2</td><td>Ensemble</td><td>728</td><td>54.5%</td><td>0.9671</td><td>0.5729</td></tr><tr><td>T1</td><td>1X2</td><td>ELO</td><td>728</td><td>55.2%</td><td>0.9707</td><td>0.5757</td></tr><tr><td>T1</td><td>1X2</td><td>Dixon-Coles</td><td>728</td><td>53.8%</td><td>0.9711</td><td>0.5762</td></tr><tr><td>T1</td><td>1X2</td><td>Poisson</td><td>728</td><td>51.9%</td><td>0.9956</td><td>0.5919</td></tr><tr><td>T1</td><td>OU 2.5</td><td>Dixon-Coles</td><td>728</td><td>56.0%</td><td>0.6782</td><td>0.4854</td></tr><tr><td>T1</td><td>OU 2.5</td><td>Adaptive</td><td>728</td><td>54.0%</td><td>0.6836</td><td>0.4907</td></tr><tr><td>T1</td><td>OU 2.5</td><td>Ensemble</td><td>728</td><td>53.7%</td><td>0.6845</td><td>0.4915</td></tr><tr><td>T1</td><td>OU 2.5</td><td>Poisson</td><td>728</td><td>50.7%</td><td>0.7099</td><td>0.5149</td></tr></table></section><h2>Model seçim sayıları</h2><pre>[
+  {
+    &quot;league&quot;: &quot;B1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 136
+  },
+  {
+    &quot;league&quot;: &quot;B1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 325
+  },
+  {
+    &quot;league&quot;: &quot;B1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 189
+  },
+  {
+    &quot;league&quot;: &quot;B1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 60
+  },
+  {
+    &quot;league&quot;: &quot;B1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 95
+  },
+  {
+    &quot;league&quot;: &quot;B1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 364
+  },
+  {
+    &quot;league&quot;: &quot;B1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 251
+  },
+  {
+    &quot;league&quot;: &quot;D1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 198
+  },
+  {
+    &quot;league&quot;: &quot;D1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 367
+  },
+  {
+    &quot;league&quot;: &quot;D1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 16
+  },
+  {
+    &quot;league&quot;: &quot;D1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 108
+  },
+  {
+    &quot;league&quot;: &quot;D1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 211
+  },
+  {
+    &quot;league&quot;: &quot;D1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 411
+  },
+  {
+    &quot;league&quot;: &quot;D1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 67
+  },
+  {
+    &quot;league&quot;: &quot;D2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 275
+  },
+  {
+    &quot;league&quot;: &quot;D2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 238
+  },
+  {
+    &quot;league&quot;: &quot;D2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 74
+  },
+  {
+    &quot;league&quot;: &quot;D2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 110
+  },
+  {
+    &quot;league&quot;: &quot;D2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 16
+  },
+  {
+    &quot;league&quot;: &quot;D2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 621
+  },
+  {
+    &quot;league&quot;: &quot;D2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 60
+  },
+  {
+    &quot;league&quot;: &quot;E0&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 291
+  },
+  {
+    &quot;league&quot;: &quot;E0&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 334
+  },
+  {
+    &quot;league&quot;: &quot;E0&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 191
+  },
+  {
+    &quot;league&quot;: &quot;E0&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 61
+  },
+  {
+    &quot;league&quot;: &quot;E0&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 746
+  },
+  {
+    &quot;league&quot;: &quot;E0&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 131
+  },
+  {
+    &quot;league&quot;: &quot;E1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 681
+  },
+  {
+    &quot;league&quot;: &quot;E1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 481
+  },
+  {
+    &quot;league&quot;: &quot;E1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 55
+  },
+  {
+    &quot;league&quot;: &quot;E1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 76
+  },
+  {
+    &quot;league&quot;: &quot;E1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 274
+  },
+  {
+    &quot;league&quot;: &quot;E1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 906
+  },
+  {
+    &quot;league&quot;: &quot;E1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 113
+  },
+  {
+    &quot;league&quot;: &quot;E2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 428
+  },
+  {
+    &quot;league&quot;: &quot;E2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 487
+  },
+  {
+    &quot;league&quot;: &quot;E2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 249
+  },
+  {
+    &quot;league&quot;: &quot;E2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 64
+  },
+  {
+    &quot;league&quot;: &quot;E2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 278
+  },
+  {
+    &quot;league&quot;: &quot;E2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 886
+  },
+  {
+    &quot;league&quot;: &quot;E2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 64
+  },
+  {
+    &quot;league&quot;: &quot;E3&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 273
+  },
+  {
+    &quot;league&quot;: &quot;E3&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 543
+  },
+  {
+    &quot;league&quot;: &quot;E3&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 364
+  },
+  {
+    &quot;league&quot;: &quot;E3&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 64
+  },
+  {
+    &quot;league&quot;: &quot;E3&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 341
+  },
+  {
+    &quot;league&quot;: &quot;E3&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 839
+  },
+  {
+    &quot;league&quot;: &quot;E3&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 64
+  },
+  {
+    &quot;league&quot;: &quot;EC&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 898
+  },
+  {
+    &quot;league&quot;: &quot;EC&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 128
+  },
+  {
+    &quot;league&quot;: &quot;EC&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 150
+  },
+  {
+    &quot;league&quot;: &quot;EC&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 110
+  },
+  {
+    &quot;league&quot;: &quot;EC&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 535
+  },
+  {
+    &quot;league&quot;: &quot;EC&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 673
+  },
+  {
+    &quot;league&quot;: &quot;EC&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 78
+  },
+  {
+    &quot;league&quot;: &quot;F1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 97
+  },
+  {
+    &quot;league&quot;: &quot;F1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 311
+  },
+  {
+    &quot;league&quot;: &quot;F1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 119
+  },
+  {
+    &quot;league&quot;: &quot;F1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 184
+  },
+  {
+    &quot;league&quot;: &quot;F1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 93
+  },
+  {
+    &quot;league&quot;: &quot;F1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 351
+  },
+  {
+    &quot;league&quot;: &quot;F1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 267
+  },
+  {
+    &quot;league&quot;: &quot;F2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 177
+  },
+  {
+    &quot;league&quot;: &quot;F2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 242
+  },
+  {
+    &quot;league&quot;: &quot;F2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 198
+  },
+  {
+    &quot;league&quot;: &quot;F2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 65
+  },
+  {
+    &quot;league&quot;: &quot;F2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 96
+  },
+  {
+    &quot;league&quot;: &quot;F2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 439
+  },
+  {
+    &quot;league&quot;: &quot;F2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 147
+  },
+  {
+    &quot;league&quot;: &quot;G1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 14
+  },
+  {
+    &quot;league&quot;: &quot;G1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 106
+  },
+  {
+    &quot;league&quot;: &quot;G1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 230
+  },
+  {
+    &quot;league&quot;: &quot;G1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 184
+  },
+  {
+    &quot;league&quot;: &quot;G1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 384
+  },
+  {
+    &quot;league&quot;: &quot;G1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 81
+  },
+  {
+    &quot;league&quot;: &quot;G1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 69
+  },
+  {
+    &quot;league&quot;: &quot;I1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 711
+  },
+  {
+    &quot;league&quot;: &quot;I1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 80
+  },
+  {
+    &quot;league&quot;: &quot;I1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 12
+  },
+  {
+    &quot;league&quot;: &quot;I1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 73
+  },
+  {
+    &quot;league&quot;: &quot;I1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 81
+  },
+  {
+    &quot;league&quot;: &quot;I1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 708
+  },
+  {
+    &quot;league&quot;: &quot;I1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 87
+  },
+  {
+    &quot;league&quot;: &quot;I2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 362
+  },
+  {
+    &quot;league&quot;: &quot;I2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 168
+  },
+  {
+    &quot;league&quot;: &quot;I2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 253
+  },
+  {
+    &quot;league&quot;: &quot;I2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 60
+  },
+  {
+    &quot;league&quot;: &quot;I2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 32
+  },
+  {
+    &quot;league&quot;: &quot;I2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 722
+  },
+  {
+    &quot;league&quot;: &quot;I2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 89
+  },
+  {
+    &quot;league&quot;: &quot;N1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 8
+  },
+  {
+    &quot;league&quot;: &quot;N1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 481
+  },
+  {
+    &quot;league&quot;: &quot;N1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 114
+  },
+  {
+    &quot;league&quot;: &quot;N1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 119
+  },
+  {
+    &quot;league&quot;: &quot;N1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 248
+  },
+  {
+    &quot;league&quot;: &quot;N1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 277
+  },
+  {
+    &quot;league&quot;: &quot;N1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 197
+  },
+  {
+    &quot;league&quot;: &quot;P1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 231
+  },
+  {
+    &quot;league&quot;: &quot;P1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 86
+  },
+  {
+    &quot;league&quot;: &quot;P1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 258
+  },
+  {
+    &quot;league&quot;: &quot;P1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 125
+  },
+  {
+    &quot;league&quot;: &quot;P1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 286
+  },
+  {
+    &quot;league&quot;: &quot;P1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 344
+  },
+  {
+    &quot;league&quot;: &quot;P1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 70
+  },
+  {
+    &quot;league&quot;: &quot;SC0&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 106
+  },
+  {
+    &quot;league&quot;: &quot;SC0&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 325
+  },
+  {
+    &quot;league&quot;: &quot;SC0&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 44
+  },
+  {
+    &quot;league&quot;: &quot;SC0&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 76
+  },
+  {
+    &quot;league&quot;: &quot;SC0&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 90
+  },
+  {
+    &quot;league&quot;: &quot;SC0&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 340
+  },
+  {
+    &quot;league&quot;: &quot;SC0&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 121
+  },
+  {
+    &quot;league&quot;: &quot;SC1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 124
+  },
+  {
+    &quot;league&quot;: &quot;SC1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 27
+  },
+  {
+    &quot;league&quot;: &quot;SC1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 103
+  },
+  {
+    &quot;league&quot;: &quot;SC1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 160
+  },
+  {
+    &quot;league&quot;: &quot;SC1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 13
+  },
+  {
+    &quot;league&quot;: &quot;SC1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 225
+  },
+  {
+    &quot;league&quot;: &quot;SC1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 176
+  },
+  {
+    &quot;league&quot;: &quot;SC2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 85
+  },
+  {
+    &quot;league&quot;: &quot;SC2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 111
+  },
+  {
+    &quot;league&quot;: &quot;SC2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 29
+  },
+  {
+    &quot;league&quot;: &quot;SC2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 181
+  },
+  {
+    &quot;league&quot;: &quot;SC2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 223
+  },
+  {
+    &quot;league&quot;: &quot;SC2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 30
+  },
+  {
+    &quot;league&quot;: &quot;SC2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 153
+  },
+  {
+    &quot;league&quot;: &quot;SC3&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 53
+  },
+  {
+    &quot;league&quot;: &quot;SC3&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 160
+  },
+  {
+    &quot;league&quot;: &quot;SC3&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 74
+  },
+  {
+    &quot;league&quot;: &quot;SC3&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 134
+  },
+  {
+    &quot;league&quot;: &quot;SC3&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 20
+  },
+  {
+    &quot;league&quot;: &quot;SC3&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 267
+  },
+  {
+    &quot;league&quot;: &quot;SC3&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 134
+  },
+  {
+    &quot;league&quot;: &quot;SP1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 130
+  },
+  {
+    &quot;league&quot;: &quot;SP1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 260
+  },
+  {
+    &quot;league&quot;: &quot;SP1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 413
+  },
+  {
+    &quot;league&quot;: &quot;SP1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 74
+  },
+  {
+    &quot;league&quot;: &quot;SP1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 110
+  },
+  {
+    &quot;league&quot;: &quot;SP1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 419
+  },
+  {
+    &quot;league&quot;: &quot;SP1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 348
+  },
+  {
+    &quot;league&quot;: &quot;SP2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 183
+  },
+  {
+    &quot;league&quot;: &quot;SP2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 647
+  },
+  {
+    &quot;league&quot;: &quot;SP2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 144
+  },
+  {
+    &quot;league&quot;: &quot;SP2&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 69
+  },
+  {
+    &quot;league&quot;: &quot;SP2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 49
+  },
+  {
+    &quot;league&quot;: &quot;SP2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 850
+  },
+  {
+    &quot;league&quot;: &quot;SP2&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 144
+  },
+  {
+    &quot;league&quot;: &quot;T1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 208
+  },
+  {
+    &quot;league&quot;: &quot;T1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;ELO&quot;,
+    &quot;n&quot;: 124
+  },
+  {
+    &quot;league&quot;: &quot;T1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 300
+  },
+  {
+    &quot;league&quot;: &quot;T1&quot;,
+    &quot;market&quot;: &quot;1X2&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 96
+  },
+  {
+    &quot;league&quot;: &quot;T1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Dixon-Coles&quot;,
+    &quot;n&quot;: 594
+  },
+  {
+    &quot;league&quot;: &quot;T1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Ensemble&quot;,
+    &quot;n&quot;: 74
+  },
+  {
+    &quot;league&quot;: &quot;T1&quot;,
+    &quot;market&quot;: &quot;OU 2.5&quot;,
+    &quot;model&quot;: &quot;Poisson&quot;,
+    &quot;n&quot;: 60
+  }
+]</pre>
