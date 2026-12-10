@@ -32,6 +32,9 @@ jobs:
       - name: Deneysel model karsilastirmasi
         run: python compare.py
 
+      - name: Arsivlenen tahminleri degerlendir
+        run: python audit.py
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
@@ -39,6 +42,8 @@ jobs:
           test -s docs/performance.html
           test -s docs/comparison.html
           test -s docs/comparison.json
+          test -s docs/live-audit.html
+          test -s docs/live-audit.json
 
       - name: Raporlari depoya kaydet
         run: |
