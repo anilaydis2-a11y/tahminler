@@ -1,23 +1,9 @@
 {
   "project_name": "Gunluk Futbol Analiz Sistemi",
-  "daily_matches": 3,
-  "fixture_days": 3,
+  "auto_leagues": true,
+  "fixture_days": 0,
+  "daily_matches": 0,
+  "exclude": [],
   "output": "docs/index.html",
-  "seasons": ["2223", "2324", "2425", "2526", "2627"],
-  "markets": ["1X2", "OU", "BTTS", "HTFT", "AH", "CORNER"],
-  "league_scope": "all_available_football_data_co_uk",
-  "leagues": [
-    {"name": "Almanya Bundesliga 2", "code": "D2", "days": 3},
-    {"name": "İngiltere Premier League", "code": "E0", "days": 3},
-    {"name": "İngiltere Championship", "code": "E1", "days": 3},
-    {"name": "İngiltere League One", "code": "E2", "days": 3},
-    {"name": "İngiltere League Two", "code": "EC", "days": 3},
-    {"name": "Fransa Ligue 2", "code": "F2", "days": 3},
-    {"name": "İtalya Serie B", "code": "I2", "days": 3},
-    {"name": "İskoçya Premiership", "code": "SC0", "days": 3},
-    {"name": "İskoçya Championship", "code": "SC1", "days": 3},
-    {"name": "İskoçya League One", "code": "SC2", "days": 3},
-    {"name": "İskoçya League Two", "code": "SC3", "days": 3},
-    {"name": "İspanya Segunda División", "code": "SP2", "days": 3}
-  ]
+  "leagues": []
 }
