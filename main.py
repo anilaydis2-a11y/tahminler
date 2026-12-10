@@ -40,6 +40,8 @@ def build(cfg, data_dir, today=None):
             history = [m for m in history if m["date"] < today]
             usable = 0
             for fx in fixtures:
+                if today == datetime.now(TR).date() and fx["time"] <= datetime.now(TR).strftime("%H:%M"):
+                    continue
                 pred = markets.predict(history, fx)
                 if pred is not None:
                     usable += 1
@@ -49,7 +51,7 @@ def build(cfg, data_dir, today=None):
         except Exception as e:
             diagnostics.append({"league": name, "history": 0, "fixtures": 0, "usable": 0,
                                 "status": f"hata: {type(e).__name__}: {e}"})
-    candidates.sort(key=lambda x: x["prediction"]["rank_score"], reverse=True)
+    candidates.sort(key=lambda x: (x["fixture"]["time"], x["league"]))
     # Ayni macin tekrarlanmasini engelle.
     selected, seen = [], set()
     for item in candidates:
@@ -74,4 +76,13 @@ if __name__ == "__main__":
     out = cfg.get("output", "docs/index.html")
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
     report.render(selected, diagnostics, out, None, total)
+    # First pre-match snapshot per fixture; repeated runs never overwrite it.
+    archive = os.path.join("predictions", datetime.now(TR).date().isoformat()+".json")
+    os.makedirs("predictions", exist_ok=True)
+    saved = json.load(open(archive, encoding="utf-8")) if os.path.exists(archive) else {}
+    for item in selected:
+        f=item["fixture"]
+        key="|".join([f["league_code"],f["date"],f["home"],f["away"]])
+        saved.setdefault(key, dict(item, captured_at=datetime.now(TR).isoformat(), model_version="poisson-baseline-v3.0"))
+    with open(archive,"w",encoding="utf-8") as f: json.dump(saved,f,ensure_ascii=False,indent=2)
     print(f"Rapor yazildi: {out}; uygun mac: {total}; secilen: {len(selected)}")

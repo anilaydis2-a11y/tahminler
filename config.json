@@ -18,7 +18,7 @@
     "AH",
     "CORNER"
   ],
-  "league_scope": "all_available_football_data_co_uk",
+  "league_scope": "13_configured_leagues",
   "leagues": [
     {
       "name": "Almanya Bundesliga 2",
@@ -41,7 +41,7 @@
       "days": 0
     },
     {
-      "name": "İngiltere League Two",
+      "name": "İngiltere National League",
       "code": "EC",
       "days": 0
     },
@@ -78,6 +78,11 @@
     {
       "name": "İspanya Segunda División",
       "code": "SP2",
+      "days": 0
+    },
+    {
+      "name": "İngiltere League Two",
+      "code": "E3",
       "days": 0
     }
   ]

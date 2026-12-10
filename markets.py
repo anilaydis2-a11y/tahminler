@@ -51,7 +51,7 @@ def load_fixtures(path, code, days=7, today=None):
                 d = datetime.strptime(r["Date"], "%d/%m/%Y").date()
                 if not (today.fromordinal(today.toordinal() - 1) <= d <= today.fromordinal(today.toordinal() + days)):
                     continue
-                time_s = (r.get("Time") or "12:00").strip()
+                time_s = (r.get("Time") or "").strip()
                 hh, mm = [int(x) for x in time_s.split(":")[:2]]
                 local = datetime(d.year, d.month, d.day, hh, mm, tzinfo=UK).astimezone(TR)
                 out.append({"date": local.strftime("%Y-%m-%d"), "time": local.strftime("%H:%M"),

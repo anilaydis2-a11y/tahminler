@@ -58,7 +58,7 @@ def fixture_card(item, index):
             f'<div class="meta">{date} · {time} · {html.escape(item["league"])}</div>'
             f'<div class="pills"><span class="pill">Beklenen gol: {xg[0]:.2f} – {xg[1]:.2f}</span>'
             f'<span class="pill">Geçmiş maç: {p["samples"]["home"]} / {p["samples"]["away"]}</span>'
-            f'<span class="pill">Sıralama puanı: {p["rank_score"]:.3f}</span></div>'
+            '</div>'
             f'<div class="grid">{"".join(markets)}</div><div class="note">{html.escape(corner_note)}</div></article>')
 
 
@@ -66,7 +66,7 @@ def render(selected, diagnostics, path, daily_matches=None, candidate_count=0):
     now = datetime.now(TR).strftime("%d.%m.%Y %H:%M")
     out = [f'<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Günlük Futbol Analizi</title><style>{CSS}</style></head><body>',
            f'<header><h1>Günlük Futbol Analizi</h1><div class="sub">Son güncelleme: {now} · Kapsam: bugün analiz edilebilen tüm maçlar · Pazar: 1X2, OU, BTTS, HTFT, AH, CORNER</div></header>',
-           '<div class="note">Seçimler, mevcut veri kapsamındaki fikstürler arasından model sıralama puanına göre yapılır. Puan bir kazanma garantisi veya bahis tavsiyesi değildir.</div>',
+           '<div class="note">Maçlar başlama saatine göre sıralanır. Olasılıklar kalibre edilmiş başarı oranı değildir. <a href="performance.html">Geçmiş performans</a></div>',
            f'<h2>Günün analiz edilen {len(selected)} karşılaşması</h2>']
     if selected:
         out.extend(fixture_card(x, i) for i, x in enumerate(selected, 1))
