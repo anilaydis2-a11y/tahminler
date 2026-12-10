@@ -18,7 +18,7 @@
     "AH",
     "CORNER"
   ],
-  "league_scope": "13_configured_leagues",
+  "league_scope": "22_configured_leagues",
   "leagues": [
     {
       "name": "Almanya Bundesliga 2",
@@ -83,6 +83,51 @@
     {
       "name": "İngiltere League Two",
       "code": "E3",
+      "days": 0
+    },
+    {
+      "code": "T1",
+      "name": "Türkiye Süper Lig",
+      "days": 0
+    },
+    {
+      "code": "D1",
+      "name": "Almanya Bundesliga",
+      "days": 0
+    },
+    {
+      "code": "SP1",
+      "name": "İspanya La Liga",
+      "days": 0
+    },
+    {
+      "code": "I1",
+      "name": "İtalya Serie A",
+      "days": 0
+    },
+    {
+      "code": "F1",
+      "name": "Fransa Ligue 1",
+      "days": 0
+    },
+    {
+      "code": "N1",
+      "name": "Hollanda Eredivisie",
+      "days": 0
+    },
+    {
+      "code": "B1",
+      "name": "Belçika Pro League",
+      "days": 0
+    },
+    {
+      "code": "P1",
+      "name": "Portekiz Primeira Liga",
+      "days": 0
+    },
+    {
+      "code": "G1",
+      "name": "Yunanistan Super League",
       "days": 0
     }
   ]

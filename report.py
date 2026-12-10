@@ -44,7 +44,7 @@ def fixture_card(item, index):
         market_box("1X2 · Maç sonucu", [("1 · Ev sahibi", p["1x2"]["1"]), ("X · Beraberlik", p["1x2"]["X"]), ("2 · Deplasman", p["1x2"]["2"])]),
         market_box("OU · Toplam gol", [(f"1.5 Üst", p["ou"]["1.5"]["over"]), (f"2.5 Üst", p["ou"]["2.5"]["over"]), (f"3.5 Üst", p["ou"]["3.5"]["over"])]),
         market_box("BTTS · Karşılıklı gol", [("Var", p["btts"]["yes"]), ("Yok", p["btts"]["no"])]),
-        market_box("HTFT · İlk yarı / maç sonu", sorted(p["htft"].items(), key=lambda x: x[1], reverse=True)[:4]),
+        market_box("HTFT · İlk yarı / maç sonu", sorted(p["htft"].items(), key=lambda x: x[1], reverse=True)),
         market_box("AH · Asya handikapı", [("Ev sahibi -0.5", p["ah"]["home_minus_0_5"]), ("Deplasman +0.5", p["ah"]["away_plus_0_5"])]),
     ]
     c = p.get("corners")
@@ -66,7 +66,7 @@ def render(selected, diagnostics, path, daily_matches=None, candidate_count=0):
     now = datetime.now(TR).strftime("%d.%m.%Y %H:%M")
     out = [f'<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Günlük Futbol Analizi</title><style>{CSS}</style></head><body>',
            f'<header><h1>Günlük Futbol Analizi</h1><div class="sub">Son güncelleme: {now} · Kapsam: bugün analiz edilebilen tüm maçlar · Pazar: 1X2, OU, BTTS, HTFT, AH, CORNER</div></header>',
-           '<div class="note">Maçlar başlama saatine göre sıralanır. Olasılıklar kalibre edilmiş başarı oranı değildir. <a href="performance.html">Geçmiş performans</a></div>',
+           '<div class="note">Maçlar başlama saatine göre sıralanır. Olasılıklar kalibre edilmiş başarı oranı değildir. <a href="performance.html">Geçmiş performans</a> · <a href="comparison.html">Deneysel model karşılaştırması</a></div>',
            f'<h2>Günün analiz edilen {len(selected)} karşılaşması</h2>']
     if selected:
         out.extend(fixture_card(x, i) for i, x in enumerate(selected, 1))

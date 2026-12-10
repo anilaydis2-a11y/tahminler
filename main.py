@@ -47,7 +47,7 @@ def build(cfg, data_dir, today=None):
                     usable += 1
                     candidates.append({"league": name, "fixture": fx, "prediction": pred})
             diagnostics.append({"league": name, "history": len(history), "fixtures": len(fixtures),
-                                "usable": usable, "status": "ok" if usable else "veri veya fikstur yetersiz"})
+                                "usable": usable, "status": "ok" if usable else ("gecmis veri yok" if not history else "gunluk fikstur yok" if not fixtures else "baslamis veya gecmis veri yetersiz")})
         except Exception as e:
             diagnostics.append({"league": name, "history": 0, "fixtures": 0, "usable": 0,
                                 "status": f"hata: {type(e).__name__}: {e}"})
