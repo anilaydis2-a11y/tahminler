@@ -35,6 +35,9 @@ jobs:
       - name: Hibrit model testi
         run: python ensemble.py
 
+      - name: Adaptif model testi
+        run: python adaptive.py
+
       - name: Arsivlenen tahminleri degerlendir
         run: python audit.py
 
@@ -47,6 +50,9 @@ jobs:
           test -s docs/comparison.json
           test -s docs/ensemble.html
           test -s docs/ensemble.json
+          test -s docs/adaptive.html
+          test -s docs/adaptive.json
+          test -s docs/adaptive-calibration.csv
           test -s docs/live-audit.html
           test -s docs/live-audit.json
 
