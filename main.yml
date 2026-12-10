@@ -24,6 +24,7 @@ jobs:
           python -m unittest test_markets
           python main.py --download
           python evaluation.py
+          python compare.py
 
       - name: Raporu ve verileri depoya kaydet
         run: |
