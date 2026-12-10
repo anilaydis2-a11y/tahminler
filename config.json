@@ -1,9 +1,84 @@
 {
   "project_name": "Gunluk Futbol Analiz Sistemi",
-  "auto_leagues": true,
-  "fixture_days": 1,
-  "daily_matches": 0,
-  "exclude": [],
+  "daily_matches": null,
+  "fixture_days": 0,
   "output": "docs/index.html",
-  "leagues": []
+  "seasons": [
+    "2223",
+    "2324",
+    "2425",
+    "2526",
+    "2627"
+  ],
+  "markets": [
+    "1X2",
+    "OU",
+    "BTTS",
+    "HTFT",
+    "AH",
+    "CORNER"
+  ],
+  "league_scope": "all_available_football_data_co_uk",
+  "leagues": [
+    {
+      "name": "Almanya Bundesliga 2",
+      "code": "D2",
+      "days": 0
+    },
+    {
+      "name": "İngiltere Premier League",
+      "code": "E0",
+      "days": 0
+    },
+    {
+      "name": "İngiltere Championship",
+      "code": "E1",
+      "days": 0
+    },
+    {
+      "name": "İngiltere League One",
+      "code": "E2",
+      "days": 0
+    },
+    {
+      "name": "İngiltere League Two",
+      "code": "EC",
+      "days": 0
+    },
+    {
+      "name": "Fransa Ligue 2",
+      "code": "F2",
+      "days": 0
+    },
+    {
+      "name": "İtalya Serie B",
+      "code": "I2",
+      "days": 0
+    },
+    {
+      "name": "İskoçya Premiership",
+      "code": "SC0",
+      "days": 0
+    },
+    {
+      "name": "İskoçya Championship",
+      "code": "SC1",
+      "days": 0
+    },
+    {
+      "name": "İskoçya League One",
+      "code": "SC2",
+      "days": 0
+    },
+    {
+      "name": "İskoçya League Two",
+      "code": "SC3",
+      "days": 0
+    },
+    {
+      "name": "İspanya Segunda División",
+      "code": "SP2",
+      "days": 0
+    }
+  ]
 }
