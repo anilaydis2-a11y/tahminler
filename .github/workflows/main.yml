@@ -59,6 +59,8 @@ jobs:
 
       - name: Arsivlenen tahminleri degerlendir
         run: python audit.py
+      - name: Paralel model performansi
+        run: python selector_audit.py
 
       - name: Rapor dosyalarini kontrol et
         run: |
@@ -82,6 +84,6 @@ jobs:
         run: |
           git config user.name "rapor-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add docs data predictions
+          git add docs data predictions selector_predictions
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
