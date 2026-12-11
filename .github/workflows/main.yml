@@ -53,6 +53,10 @@ jobs:
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
         run: python dynamic.py
 
+      - name: Akilli model secimi testi
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
+        run: python selector.py
+
       - name: Arsivlenen tahminleri degerlendir
         run: python audit.py
 
