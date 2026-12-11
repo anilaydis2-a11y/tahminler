@@ -45,7 +45,7 @@ def run(cfg,data='data'):
                     w,t=params[market]; base['Ensemble']=ensemble.calibrate(ensemble.blend(list(base.values()),w),t)
                 name,_,_=choose(records[market],d,list(base)); selections[(code,market,name)]+=1
                 weights=dynamic_weights(records[market],d,list(base))
-                blended=[sum(weights[k]*base[k][i] for k in weights) for i in range(len(probs))]
+                blended={label:sum(weights[k]*base[k][label] for k in weights) for label in probs}
                 weight_rows.extend((code,market,str(d),k,v) for k,v in weights.items())
                 for model,v in list(base.items())+[('Adaptive',base[name]),('Dynamic',blended)]: evaluation.add(acc,(code,market,model),v,y)
                 records[market].append((d,{k:-math.log(max(1e-15,v[y])) for k,v in base.items()}))
@@ -64,7 +64,7 @@ def render(rows,selections,weight_rows):
             for i,(n,p,y) in enumerate(r['calibration']):
                 if n:w.writerow([r['league'],r['market'],r['model'],i,n,p/n,y/n])
     with open('docs/dynamic.html','w',encoding='utf-8') as f:
-        f.write('<meta charset="utf-8"><meta name="viewport" content="width=device-width"><style>body{font:15px system-ui;margin:24px}td,th{padding:8px;border-bottom:1px solid #ddd}section{overflow:auto}</style><a href="index.html">Günlük rapor</a><h1>V3.2.1 Dinamik ağırlıklı model testi</h1><p>Önceki günlerin sonuçlarıyla 30/90/180 günlük ağırlıklandırma; 60 maç eşdeğeri önsel düzeltme. Üretim değişmedi.</p><a href="adaptive-calibration.csv" download>Kalibrasyon CSV indir</a> · <a href="dynamic-results.csv" download>Performans CSV</a> · <a href="dynamic-weights.csv" download>Ağırlık CSV</a><section><table><tr><th>Lig</th><th>Pazar</th><th>Model</th><th>N</th><th>İsabet</th><th>Log loss</th><th>Brier</th></tr>')
+        f.write('<meta charset="utf-8"><meta name="viewport" content="width=device-width"><style>body{font:15px system-ui;margin:24px}td,th{padding:8px;border-bottom:1px solid #ddd}section{overflow:auto}</style><a href="index.html">Günlük rapor</a><h1>V3.2.1 Dinamik ağırlıklı model testi</h1><p>Önceki günlerin sonuçlarıyla 30/90/180 günlük ağırlıklandırma; 60 maç eşdeğeri önsel düzeltme. Üretim değişmedi.</p><a href="dynamic-calibration.csv" download>Kalibrasyon CSV indir</a> · <a href="dynamic-results.csv" download>Performans CSV</a> · <a href="dynamic-weights.csv" download>Ağırlık CSV</a><section><table><tr><th>Lig</th><th>Pazar</th><th>Model</th><th>N</th><th>İsabet</th><th>Log loss</th><th>Brier</th></tr>')
         for r in sorted(rows,key=lambda r:(r['league'],r['market'],r['log_loss'])):
             vals=[r['league'],r['market'],r['model'],r['n'],f"{r['accuracy']:.1%}",f"{r['log_loss']:.4f}",f"{r['brier']:.4f}"]; f.write('<tr>'+''.join('<td>'+html.escape(str(v))+'</td>' for v in vals)+'</tr>')
         f.write('</table></section><h2>Model seçim sayıları</h2><pre>'+html.escape(json.dumps(selections,indent=2))+'</pre>')
