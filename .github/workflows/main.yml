@@ -3,8 +3,13 @@ name: Gunluk futbol analizi
 
 on:
   schedule:
+    - cron: "0 4,10,13,16,19 * * *"
     - cron: "0 7 * * *"
   workflow_dispatch: {}
+
+concurrency:
+  group: daily-football
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -24,21 +29,28 @@ jobs:
         run: python -m unittest test_markets
 
       - name: Gunluk analiz raporu
+        env:
+          PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
         run: python main.py --download
 
       - name: Gecmis performans analizi
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
         run: python evaluation.py
 
       - name: Deneysel model karsilastirmasi
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
         run: python compare.py
  
       - name: Hibrit model testi
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
         run: python ensemble.py
 
       - name: Adaptif model testi
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
         run: python adaptive.py
 
       - name: Dinamik agirlikli model testi
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
         run: python dynamic.py
 
       - name: Arsivlenen tahminleri degerlendir
