@@ -1,5 +1,6 @@
 """Mobil uyumlu, tek dosyalik gunluk tahmin raporu."""
 import html
+from pathlib import Path
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -35,7 +36,7 @@ def market_box(title, rows):
     return f'<div class="market"><h3>{html.escape(title)}</h3>{body}</div>'
 
 
-def fixture_card(item, index):
+def fixture_card(item, index, detailed=False):
     f, p = item["fixture"], item["prediction"]
     home, away = html.escape(f["home"]), html.escape(f["away"])
     date = html.escape(f["date"]); time = html.escape(f.get("time", ""))
@@ -68,7 +69,11 @@ def fixture_card(item, index):
         comparison += '</table></div>'
     comparison += '<p class="small">'+html.escape(' · '.join(item.get('shadow_notes',[])))+'</p>'
     league_attr = html.escape(item["league"], quote=True)
-    return (f'<article class="card fixture" data-league="{league_attr}" data-time="{time}"><div class="match">{index}. {home} – {away}</div>'
+    if not detailed:
+        return (f'<article class="card fixture" data-league="{league_attr}" data-time="{time}"><div class="match">{index}. {home} – {away}</div>'
+                f'<div class="meta">{date} · {time} · {league_attr}</div><div class="grid">{"".join(markets)}</div>'
+                f'<p><a class="navbutton" href="reports.html#match-{index}">Detaylı maç analizi</a></p></article>')
+    return (f'<article id="match-{index}" class="card fixture" data-league="{league_attr}" data-time="{time}"><div class="match">{index}. {home} – {away}</div>'
             f'<div class="meta">{date} · {time} · {html.escape(item["league"])} · {html.escape(f.get("source", "Football-data.co.uk"))}</div>'
             f'<div class="pills"><span class="pill">Beklenen gol: {xg[0]:.2f} – {xg[1]:.2f}</span>'
             f'<span class="pill">Geçmiş maç: {p["samples"]["home"]} / {p["samples"]["away"]}</span>'
@@ -76,25 +81,41 @@ def fixture_card(item, index):
             f'<div class="grid">{"".join(markets)}</div><div class="note">{html.escape(corner_note)}</div>{comparison}</article>')
 
 
-def render(selected, diagnostics, path, daily_matches=None, candidate_count=0):
+def _render(selected, diagnostics, path, daily_matches=None, candidate_count=0, detailed=False):
     now = datetime.now(TR).strftime("%d.%m.%Y %H:%M")
     out = [f'<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Günlük Futbol Analizi</title><style>{CSS}</style></head><body>',
            f'<header><h1>Günlük Futbol Analizi</h1><div class="sub">Son güncelleme: {now} · Kapsam: bugün analiz edilebilen tüm maçlar · Pazar: 1X2, OU, BTTS, HTFT, AH, CORNER</div></header>',
            '<div class="note">Maçlar başlama saatine göre sıralanır. Olasılıklar kalibre edilmiş başarı oranı değildir. <a href="performance.html">Geçmiş performans</a> · <a href="comparison.html">Deneysel model karşılaştırması</a> · <a href="live-audit.html">Gerçekleşen tahminler</a> · <a href="ensemble.html">Hibrit model testi</a> · <a href="adaptive.html">Adaptif model testi</a> · <a href="dynamic.html">Dinamik ağırlıklı model testi</a> · <a href="selector.html">Akıllı model seçimi</a> · <a href="selector-live.html">Canlı model karşılaştırması</a> · <a href="calibration.html">Olasılık kalibrasyonu</a> · <a href="htft.html">HTFT model testi</a> · <a href="corners.html">Korner model testi</a></div>',
            f'<h2>Günün analiz edilen {len(selected)} karşılaşması</h2>']
-    out.append(PANEL)
+    if detailed:
+        out[1] = out[1].replace("Günlük Futbol Analizi", "Raporlar ve Analizler") + '<p><a class="navbutton" href="index.html">Ana sayfa</a></p>'
+    else:
+        out[1] = f'<header><h1>Günlük Futbol Analizi</h1><div class="sub">Son güncelleme: {now}</div><p><a class="navbutton" href="reports.html">Raporlar ve Analizler</a></p></header>'
+        out[2] = '<div class="note">Olasılıklar istatistiksel model çıktılarıdır; kesin sonuç garantisi değildir.</div>'
+    out.append(PANEL if detailed else HOME_PANEL)
     if selected:
-        out.extend(fixture_card(x, i) for i, x in enumerate(selected, 1))
+        out.extend(fixture_card(x, i, detailed) for i, x in enumerate(selected, 1))
     else:
         out.append('<div class="card">Seçim yapılabilecek yeterli veriyle eşleşen fikstür bulunamadı. Veri indirme iş akışını kontrol edin.</div>')
-    out.append('<h2>Lig ve veri kapsamı kontrolü</h2><div class="card"><table><thead><tr><th>Lig</th><th>Geçmiş</th><th>Fikstür</th><th>Analiz</th><th>Durum</th></tr></thead><tbody>')
-    for d in diagnostics:
-        out.append('<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
-            html.escape(d["league"]), d["history"], d["fixtures"], d["usable"], html.escape(d["status"] + (" | " + d["source_notes"] if d.get("source_notes") else ""))))
-    out.append('</tbody></table><p class="small">Uygun veriyle analiz edilebilen toplam karşılaşma: %d. Raporda gösterilen benzersiz karşılaşma: %d.</p></div>' % (candidate_count, len(selected)))
-    out.append(SCRIPT)
+    if detailed:
+        out.append('<h2>Lig ve veri kapsamı kontrolü</h2><div class="card"><table><thead><tr><th>Lig</th><th>Geçmiş</th><th>Fikstür</th><th>Analiz</th><th>Durum</th></tr></thead><tbody>')
+        for d in diagnostics:
+            out.append('<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
+                html.escape(d["league"]), d["history"], d["fixtures"], d["usable"], html.escape(d["status"] + (" | " + d["source_notes"] if d.get("source_notes") else ""))))
+        out.append('</tbody></table><p class="small">Uygun veriyle analiz edilebilen toplam karşılaşma: %d. Raporda gösterilen benzersiz karşılaşma: %d.</p></div>' % (candidate_count, len(selected)))
+    out.append(SCRIPT if detailed else HOME_SCRIPT)
     out.append('<footer>Model, geçmiş maç skorları ve mevcutsa korner istatistiklerinden Poisson tabanlı olasılıklar üretir. OU çizgileri 1.5 / 2.5 / 3.5; AH çizgisi ev sahibi -0.5 / deplasman +0.5; korner çizgileri 8.5 / 9.5 / 10.5 olarak raporlanır. Veri kalitesi ve lig kapsamı kaynak dosyalara bağlıdır. Olasılıklar kesin sonuç değildir.</footer></body></html>')
+    if not detailed:
+        out[-1] = '<footer>Olasılıklar kesin sonuç değildir.</footer></body></html>'
     with open(path, "w", encoding="utf-8") as f: f.write("".join(out))
 
-PANEL = r"""<style>a{color:var(--accent)}.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end}.controls label{display:grid;gap:4px;flex:1;min-width:130px}.controls input,.controls select,.controls button{font:inherit;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--tx)}[hidden]{display:none!important}.reportlinks{display:flex;flex-wrap:wrap;gap:12px} .tablewrap{overflow-x:auto}</style><section class="card"><h2>V3.6 · Analiz paneli</h2><div class="controls"><label>Takım ara<input id="q" type="search" placeholder="Takım adı"></label><label>Lig<select id="lg"><option value="">Tüm ligler</option></select></label><label>Pazar<select id="mk"><option value="">Tüm pazarlar</option><option>1X2</option><option>OU</option><option>BTTS</option><option>HTFT</option><option>AH</option><option>CORNER</option></select></label><label>Sıralama<select id="sort"><option value="time">Maç saati</option><option value="league">Lig</option></select></label><button id="export" type="button">Görünen maçlar CSV</button></div><p id="count" role="status"></p><details><summary>Rapor merkezi · deneysel modeller</summary><p><a href="validation.html">V3.6 Merkezi model doğrulaması</a></p><p class="reportlinks"><a href="selector.csv">Model seçimi CSV</a><a href="selector-live.csv">Canlı karşılaştırma CSV</a><a href="calibration.csv">Kalibrasyon CSV</a><a href="htft.csv">HTFT özet</a><a href="htft-matches.csv">HTFT maçlar</a><a href="corners.csv">Korner özet</a><a href="corners-matches.csv">Korner maçlar</a></p><p class="small">HTFT ve korner alternatifleri deneysel maç öncesi tahminlerdir. <a href="shadow-live.html">İleri dönem performansı</a> · <a href="shadow-live.csv">CSV</a></p></details></section>"""
+PANEL = r"""<style>a{color:var(--accent)}.navbutton{display:inline-block;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);text-decoration:none}article{scroll-margin-top:12px}.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end}.controls label{display:grid;gap:4px;flex:1;min-width:130px}.controls input,.controls select,.controls button{font:inherit;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--tx)}[hidden]{display:none!important}.reportlinks{display:flex;flex-wrap:wrap;gap:12px} .tablewrap{overflow-x:auto}</style><section class="card"><h2>V3.6.1 · Rapor merkezi</h2><div class="controls"><label>Takım ara<input id="q" type="search" placeholder="Takım adı"></label><label>Lig<select id="lg"><option value="">Tüm ligler</option></select></label><label>Pazar<select id="mk"><option value="">Tüm pazarlar</option><option>1X2</option><option>OU</option><option>BTTS</option><option>HTFT</option><option>AH</option><option>CORNER</option></select></label><label>Sıralama<select id="sort"><option value="time">Maç saati</option><option value="league">Lig</option></select></label><button id="export" type="button">Görünen maçlar CSV</button></div><p id="count" role="status"></p><details><summary>Rapor merkezi · deneysel modeller</summary><p><a href="validation.html">V3.6 Merkezi model doğrulaması</a></p><p class="reportlinks"><a href="selector.csv">Model seçimi CSV</a><a href="selector-live.csv">Canlı karşılaştırma CSV</a><a href="calibration.csv">Kalibrasyon CSV</a><a href="htft.csv">HTFT özet</a><a href="htft-matches.csv">HTFT maçlar</a><a href="corners.csv">Korner özet</a><a href="corners-matches.csv">Korner maçlar</a></p><p class="small">HTFT ve korner alternatifleri deneysel maç öncesi tahminlerdir. <a href="shadow-live.html">İleri dönem performansı</a> · <a href="shadow-live.csv">CSV</a></p></details></section>"""
 SCRIPT = r"""<script>(()=>{const cards=[...document.querySelectorAll('article.fixture')], $=id=>document.getElementById(id), norm=s=>s.toLocaleLowerCase('tr'); for(const l of [...new Set(cards.map(c=>c.dataset.league))].sort((a,b)=>a.localeCompare(b,'tr'))) $('lg').add(new Option(l,l)); function apply(){let n=0;for(const c of cards){c.hidden=!!(($('lg').value&&c.dataset.league!==$('lg').value)||!norm(c.querySelector('.match').textContent).includes(norm($('q').value.trim())));if(!c.hidden)n++;for(const m of c.querySelectorAll('.market'))m.hidden=!!($('mk').value&&!m.querySelector('h3').textContent.startsWith($('mk').value+' ·'));}const ordered=[...cards].sort((a,b)=>$('sort').value==='league'?a.dataset.league.localeCompare(b.dataset.league,'tr')||a.dataset.time.localeCompare(b.dataset.time):a.dataset.time.localeCompare(b.dataset.time));if(cards.length){const marker=document.createComment('matches');cards[0].parentNode.insertBefore(marker, [...document.querySelectorAll('article.fixture')][0]);for(const c of ordered)marker.parentNode.insertBefore(c,marker);marker.remove();}$('count').textContent=n+' / '+cards.length+' maç gösteriliyor';}for(const id of ['q','lg','mk','sort'])$(id).addEventListener(id==='q'?'input':'change',apply);$('export').addEventListener('click',()=>{const quote=v=>'"'+String(v).replace(/^[=+@-]/,"'$&").replace(/"/g,'""')+'"';const rows=[['Lig','Maç','Saat','Pazar','Sonuç','Olasılık']];for(const c of document.querySelectorAll('article.fixture:not([hidden])'))for(const m of c.querySelectorAll('.market:not([hidden])'))for(const r of m.querySelectorAll('.line'))rows.push([c.dataset.league,c.querySelector('.match').textContent,c.dataset.time,m.querySelector('h3').textContent,r.querySelector('span').textContent,r.querySelector('b').textContent]);const url=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(quote).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='gunluk-analiz.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});apply();})();</script>"""
+
+
+HOME_PANEL = PANEL.split('<details>')[0].replace('V3.6.1 · Rapor merkezi','Maç filtreleri').replace('<button id="export" type="button">Görünen maçlar CSV</button>','') + '</section>'
+HOME_SCRIPT = SCRIPT.replace("$('export').addEventListener", "$('export')?.addEventListener")
+
+def render(selected, diagnostics, path, daily_matches=None, candidate_count=0):
+    _render(selected, diagnostics, Path(path).with_name('reports.html'), daily_matches, candidate_count, detailed=True)
+    _render(selected, diagnostics, path, daily_matches, candidate_count, detailed=False)
