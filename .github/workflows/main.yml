@@ -65,6 +65,10 @@ jobs:
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
         run: python htft.py
 
+      - name: Korner model testi
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
+        run: python corners.py
+
       - name: Arsivlenen tahminleri degerlendir
         run: python audit.py
       - name: Paralel model performansi
