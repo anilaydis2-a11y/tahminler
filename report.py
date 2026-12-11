@@ -55,7 +55,7 @@ def fixture_card(item, index):
         markets.append('<div class="market"><h3>CORNER · Toplam korner</h3><div class="small">Yeterli geçmiş HC/AC verisi bulunamadı; korner olasılığı üretilmedi.</div></div>')
         corner_note = "Korner tahmini için yeterli geçmiş veri bulunamadı."
     return (f'<article class="card"><div class="match">{index}. {home} – {away}</div>'
-            f'<div class="meta">{date} · {time} · {html.escape(item["league"])}</div>'
+            f'<div class="meta">{date} · {time} · {html.escape(item["league"])} · {html.escape(f.get("source", "Football-data.co.uk"))}</div>'
             f'<div class="pills"><span class="pill">Beklenen gol: {xg[0]:.2f} – {xg[1]:.2f}</span>'
             f'<span class="pill">Geçmiş maç: {p["samples"]["home"]} / {p["samples"]["away"]}</span>'
             '</div>'
@@ -75,7 +75,7 @@ def render(selected, diagnostics, path, daily_matches=None, candidate_count=0):
     out.append('<h2>Lig ve veri kapsamı kontrolü</h2><div class="card"><table><thead><tr><th>Lig</th><th>Geçmiş</th><th>Fikstür</th><th>Analiz</th><th>Durum</th></tr></thead><tbody>')
     for d in diagnostics:
         out.append('<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
-            html.escape(d["league"]), d["history"], d["fixtures"], d["usable"], html.escape(d["status"])))
+            html.escape(d["league"]), d["history"], d["fixtures"], d["usable"], html.escape(d["status"] + (" | " + d["source_notes"] if d.get("source_notes") else ""))))
     out.append('</tbody></table><p class="small">Uygun veriyle analiz edilebilen toplam karşılaşma: %d. Raporda gösterilen benzersiz karşılaşma: %d.</p></div>' % (candidate_count, len(selected)))
     out.append('<footer>Model, geçmiş maç skorları ve mevcutsa korner istatistiklerinden Poisson tabanlı olasılıklar üretir. OU çizgileri 1.5 / 2.5 / 3.5; AH çizgisi ev sahibi -0.5 / deplasman +0.5; korner çizgileri 8.5 / 9.5 / 10.5 olarak raporlanır. Veri kalitesi ve lig kapsamı kaynak dosyalara bağlıdır. Olasılıklar kesin sonuç değildir.</footer></body></html>')
     with open(path, "w", encoding="utf-8") as f: f.write("".join(out))

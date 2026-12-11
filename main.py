@@ -4,6 +4,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 import markets
 import report
+import fixture_engine
 
 BASE = "https://www.football-data.co.uk"
 TR = ZoneInfo("Europe/Istanbul")
@@ -27,9 +28,14 @@ def download(codes, seasons, data_dir):
             print("indirilemedi:", name, e, file=sys.stderr)
 
 
-def build(cfg, data_dir, today=None):
+def build(cfg, data_dir, today=None, api_rows=None):
     today = today or datetime.now(TR).date()
     candidates, diagnostics = [], []
+    if api_rows is None:
+        api_rows, notes = fixture_engine.fetch(today)
+    else:
+        notes = ["Kayitli API testi"]
+    print("; ".join(notes))
     for lg in cfg["leagues"]:
         code, name = lg["code"], lg["name"]
         try:
@@ -38,6 +44,8 @@ def build(cfg, data_dir, today=None):
                                              1, today)
             fixtures = [f for f in fixtures if f["date"] == today.isoformat()]
             history = [m for m in history if m["date"] < today]
+            fixtures, issues = fixture_engine.merge(code, history, fixtures, api_rows, today)
+            print(code, *issues, sep=" | ")
             usable = 0
             for fx in fixtures:
                 if today == datetime.now(TR).date() and fx["time"] <= datetime.now(TR).strftime("%H:%M"):
@@ -47,7 +55,7 @@ def build(cfg, data_dir, today=None):
                     usable += 1
                     candidates.append({"league": name, "fixture": fx, "prediction": pred})
             diagnostics.append({"league": name, "history": len(history), "fixtures": len(fixtures),
-                                "usable": usable, "status": "ok" if usable else ("gecmis veri yok" if not history else "gunluk fikstur yok" if not fixtures else "baslamis veya gecmis veri yetersiz")})
+                                "usable": usable, "source_notes": "; ".join(notes + issues), "status": "ok" if usable else ("gecmis veri yok" if not history else "gunluk fikstur yok" if not fixtures else "baslamis veya gecmis veri yetersiz")})
         except Exception as e:
             diagnostics.append({"league": name, "history": 0, "fixtures": 0, "usable": 0,
                                 "status": f"hata: {type(e).__name__}: {e}"})
@@ -56,7 +64,7 @@ def build(cfg, data_dir, today=None):
     selected, seen = [], set()
     for item in candidates:
         f = item["fixture"]
-        key = (f["date"], f["home"], f["away"])
+        key = (f["league_code"], f["date"], f["home"], f["away"])
         if key in seen: continue
         selected.append(item); seen.add(key)
 
