@@ -6,6 +6,7 @@ import markets
 import report
 import fixture_engine
 import live_selector
+import live_halves_corners
 
 BASE = "https://www.football-data.co.uk"
 TR = ZoneInfo("Europe/Istanbul")
@@ -85,6 +86,8 @@ if __name__ == "__main__":
     out = cfg.get("output", "docs/index.html")
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
     live_selector.attach(selected, args.data, datetime.now(TR).date())
+    live_halves_corners.attach(selected, args.data, datetime.now(TR).date())
+    live_halves_corners.archive(selected, datetime.now(TR))
     report.render(selected, diagnostics, out, None, total)
     # First pre-match snapshot per fixture; repeated runs never overwrite it.
     archive = os.path.join("predictions", datetime.now(TR).date().isoformat()+".json")
