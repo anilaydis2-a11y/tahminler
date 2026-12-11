@@ -77,9 +77,13 @@ jobs:
       - name: HTFT ve korner ileri donem performansi
         run: python live_halves_corners.py
 
+      - name: Merkezi model dogrulamasi
+        run: python validation.py
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
+          test -s docs/validation.html
           test -s docs/index.html
           test -s docs/performance.html
           test -s docs/comparison.html
