@@ -54,19 +54,26 @@ def fixture_card(item, index):
     else:
         markets.append('<div class="market"><h3>CORNER · Toplam korner</h3><div class="small">Yeterli geçmiş HC/AC verisi bulunamadı; korner olasılığı üretilmedi.</div></div>')
         corner_note = "Korner tahmini için yeterli geçmiş veri bulunamadı."
+    comparison = ''
+    for market,r in item.get('live_selector',{}).items():
+        comparison += '<h3>'+html.escape(market+' · '+r['model'])+'</h3><table><tr><th>Sonuç</th><th>Poisson</th><th>V3.3.1</th></tr>'
+        for k,v in r['probabilities'].items():
+            comparison += '<tr><td>'+html.escape(k)+'</td><td>'+pct(r['baseline'][k])+'</td><td>'+pct(v)+'</td></tr>'
+        comparison += '</table><p class="small">Aday: '+html.escape(r['requested'])+'</p>'
+    if comparison: comparison='<div class="note"><strong>V3.3.1 Paralel model · deneysel</strong>'+comparison+'</div>'
     return (f'<article class="card"><div class="match">{index}. {home} – {away}</div>'
             f'<div class="meta">{date} · {time} · {html.escape(item["league"])} · {html.escape(f.get("source", "Football-data.co.uk"))}</div>'
             f'<div class="pills"><span class="pill">Beklenen gol: {xg[0]:.2f} – {xg[1]:.2f}</span>'
             f'<span class="pill">Geçmiş maç: {p["samples"]["home"]} / {p["samples"]["away"]}</span>'
             '</div>'
-            f'<div class="grid">{"".join(markets)}</div><div class="note">{html.escape(corner_note)}</div></article>')
+            f'<div class="grid">{"".join(markets)}</div><div class="note">{html.escape(corner_note)}</div>{comparison}</article>')
 
 
 def render(selected, diagnostics, path, daily_matches=None, candidate_count=0):
     now = datetime.now(TR).strftime("%d.%m.%Y %H:%M")
     out = [f'<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Günlük Futbol Analizi</title><style>{CSS}</style></head><body>',
            f'<header><h1>Günlük Futbol Analizi</h1><div class="sub">Son güncelleme: {now} · Kapsam: bugün analiz edilebilen tüm maçlar · Pazar: 1X2, OU, BTTS, HTFT, AH, CORNER</div></header>',
-           '<div class="note">Maçlar başlama saatine göre sıralanır. Olasılıklar kalibre edilmiş başarı oranı değildir. <a href="performance.html">Geçmiş performans</a> · <a href="comparison.html">Deneysel model karşılaştırması</a> · <a href="live-audit.html">Gerçekleşen tahminler</a> · <a href="ensemble.html">Hibrit model testi</a> · <a href="adaptive.html">Adaptif model testi</a> · <a href="dynamic.html">Dinamik ağırlıklı model testi</a> · <a href="selector.html">Akıllı model seçimi</a></div>',
+           '<div class="note">Maçlar başlama saatine göre sıralanır. Olasılıklar kalibre edilmiş başarı oranı değildir. <a href="performance.html">Geçmiş performans</a> · <a href="comparison.html">Deneysel model karşılaştırması</a> · <a href="live-audit.html">Gerçekleşen tahminler</a> · <a href="ensemble.html">Hibrit model testi</a> · <a href="adaptive.html">Adaptif model testi</a> · <a href="dynamic.html">Dinamik ağırlıklı model testi</a> · <a href="selector.html">Akıllı model seçimi</a> · <a href="selector-live.html">Canlı model karşılaştırması</a></div>',
            f'<h2>Günün analiz edilen {len(selected)} karşılaşması</h2>']
     if selected:
         out.extend(fixture_card(x, i) for i, x in enumerate(selected, 1))

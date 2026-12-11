@@ -5,6 +5,7 @@ from zoneinfo import ZoneInfo
 import markets
 import report
 import fixture_engine
+import live_selector
 
 BASE = "https://www.football-data.co.uk"
 TR = ZoneInfo("Europe/Istanbul")
@@ -83,6 +84,7 @@ if __name__ == "__main__":
     selected, diagnostics, total = build(cfg, args.data)
     out = cfg.get("output", "docs/index.html")
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
+    live_selector.attach(selected, args.data, datetime.now(TR).date())
     report.render(selected, diagnostics, out, None, total)
     # First pre-match snapshot per fixture; repeated runs never overwrite it.
     archive = os.path.join("predictions", datetime.now(TR).date().isoformat()+".json")
@@ -93,4 +95,13 @@ if __name__ == "__main__":
         key="|".join([f["league_code"],f["date"],f["home"],f["away"]])
         saved.setdefault(key, dict(item, captured_at=datetime.now(TR).isoformat(), model_version="poisson-baseline-v3.0"))
     with open(archive,"w",encoding="utf-8") as f: json.dump(saved,f,ensure_ascii=False,indent=2)
+    os.makedirs('selector_predictions', exist_ok=True)
+    live_path=os.path.join('selector_predictions',datetime.now(TR).date().isoformat()+'.json')
+    live_saved=json.load(open(live_path,encoding='utf-8')) if os.path.exists(live_path) else {}
+    for item in selected:
+        f=item['fixture']; now=datetime.now(TR)
+        if now>=datetime.fromisoformat(f['date']+'T'+f['time']).replace(tzinfo=TR): continue
+        key='|'.join([f['league_code'],f['date'],f['home'],f['away']])
+        live_saved.setdefault(key,dict(item,captured_at=now.isoformat(),model_version='selector-shadow-v3.3.1'))
+    with open(live_path,'w',encoding='utf-8') as f: json.dump(live_saved,f,ensure_ascii=False,indent=2)
     print(f"Rapor yazildi: {out}; uygun mac: {total}; secilen: {len(selected)}")
