@@ -29,6 +29,8 @@ def line(label, value, best=False):
 
 
 def market_box(title, rows):
+    if "Toplam gol" in title or "Toplam korner" in title:
+        rows = sorted(rows, key=lambda x: x[1], reverse=True)
     if not rows:
         return ""
     best_key = max(rows, key=lambda x: x[1])
