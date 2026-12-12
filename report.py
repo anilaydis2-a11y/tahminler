@@ -88,7 +88,7 @@ def _render(selected, diagnostics, path, daily_matches=None, candidate_count=0, 
            '<div class="note">Maçlar başlama saatine göre sıralanır. Olasılıklar kalibre edilmiş başarı oranı değildir. <a href="performance.html">Geçmiş performans</a> · <a href="comparison.html">Deneysel model karşılaştırması</a> · <a href="live-audit.html">Gerçekleşen tahminler</a> · <a href="ensemble.html">Hibrit model testi</a> · <a href="adaptive.html">Adaptif model testi</a> · <a href="dynamic.html">Dinamik ağırlıklı model testi</a> · <a href="selector.html">Akıllı model seçimi</a> · <a href="selector-live.html">Canlı model karşılaştırması</a> · <a href="calibration.html">Olasılık kalibrasyonu</a> · <a href="htft.html">HTFT model testi</a> · <a href="corners.html">Korner model testi</a> · <a href="validation.html">Merkezi model doğrulaması</a></div>',
            f'<h2>Günün analiz edilen {len(selected)} karşılaşması</h2>']
     if detailed:
-        out[1] = out[1].replace("Günlük Futbol Analizi", "Raporlar ve Analizler") + '<p><a class="navbutton" href="index.html">Ana sayfa</a></p>'
+        out[1] = out[1].replace("Günlük Futbol Analizi", "Raporlar ve Analizler") + '<p><a class="navbutton" href="index.html">Ana sayfa</a> · <a class="navbutton" href="performance-live.html">Canlı Performans Takibi</a></p>'
     else:
         out[1] = f'<header><h1>Günlük Futbol Analizi</h1><div class="sub">Son güncelleme: {now}</div><p><a class="navbutton" href="reports.html">Raporlar ve Analizler</a> <a class="navbutton" href="live-audit.html">Gerçekleşen Tahminler</a></p></header>'
         out[2] = '<div class="note">Olasılıklar istatistiksel model çıktılarıdır; kesin sonuç garantisi değildir.</div>'
