@@ -96,6 +96,9 @@ jobs:
       - name: Gunun onerileri performansi
         run: python picks_performance.py
 
+      - name: Lig ve bahis performans matrisi
+        run: python performance_matrix.py
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
@@ -116,6 +119,7 @@ jobs:
           test -s docs/live-audit.json
           test -s docs/performance-live.html
           test -s docs/daily-picks-performance.html
+          test -s docs/performance-matrix.html
 
       - name: Raporlari depoya kaydet
         run: |
