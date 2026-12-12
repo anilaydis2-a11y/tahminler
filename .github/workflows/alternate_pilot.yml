@@ -1,0 +1,27 @@
+name: Alternatif Sonuc E2 Testi
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        required: true
+        default: '2026-12-11'
+        description: 'Mac tarihi YYYY-MM-DD'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Alternatif sonuc testi
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          TEST_DATE: ${{ inputs.date }}
+        run: python alternate_results.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alternate-pilot
+          path: alternate-pilot.json
