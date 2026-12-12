@@ -90,7 +90,7 @@ def _render(selected, diagnostics, path, daily_matches=None, candidate_count=0, 
     if detailed:
         out[1] = out[1].replace("Günlük Futbol Analizi", "Raporlar ve Analizler") + '<p><a class="navbutton" href="index.html">Ana sayfa</a> · <a class="navbutton" href="performance-live.html">Canlı Performans Takibi</a></p>'
     else:
-        out[1] = f'<header><h1>Günlük Futbol Analizi</h1><div class="sub">Son güncelleme: {now}</div><p><a class="navbutton" href="reports.html">Raporlar ve Analizler</a> <a class="navbutton" href="live-audit.html">Gerçekleşen Tahminler</a></p></header>'
+        out[1] = f'<header><h1>Günlük Futbol Analizi</h1><div class="sub">Son güncelleme: {now}</div><p><a class="navbutton" href="reports.html">Raporlar ve Analizler</a> <a class="navbutton" href="live-audit.html">Gerçekleşen Tahminler</a> <a class="navbutton" href="daily-picks.html">Günün Önerileri</a></p></header>'
         out[2] = '<div class="note">Olasılıklar istatistiksel model çıktılarıdır; kesin sonuç garantisi değildir.</div>'
     out.append(PANEL if detailed else HOME_PANEL)
     if selected:
@@ -119,3 +119,50 @@ HOME_SCRIPT = SCRIPT.replace("$('export').addEventListener", "$('export')?.addEv
 def render(selected, diagnostics, path, daily_matches=None, candidate_count=0):
     _render(selected, diagnostics, Path(path).with_name('reports.html'), daily_matches, candidate_count, detailed=True)
     _render(selected, diagnostics, path, daily_matches, candidate_count, detailed=False)
+    render_daily_picks(selected, Path(path).with_name("daily-picks.html"))
+
+
+def high_probability_options(item):
+    p = item["prediction"]
+    rows = []
+    def add(market, label, value):
+        if isinstance(value, (int, float)) and not isinstance(value, bool) and 0.8 < value <= 1:
+            rows.append((market, label, value))
+    for k, label in [("1", "Ev sahibi"), ("X", "Beraberlik"), ("2", "Deplasman")]:
+        add("1X2", label, p.get("1x2", {}).get(k))
+    for threshold in ("1.5", "2.5", "3.5"):
+        for k, label in [("over", "Üst"), ("under", "Alt")]:
+            add("OU " + threshold, threshold + " " + label, p.get("ou", {}).get(threshold, {}).get(k))
+    for k, label in [("yes", "Var"), ("no", "Yok")]:
+        add("BTTS", "Karşılıklı gol " + label, p.get("btts", {}).get(k))
+    for k, v in p.get("htft", {}).items():
+        add("HTFT", k, v)
+    for k, label in [("home_minus_0_5", "Ev sahibi -0.5"), ("away_plus_0_5", "Deplasman +0.5")]:
+        add("AH -0.5", label, p.get("ah", {}).get(k))
+    for threshold in ("8.5", "9.5", "10.5"):
+        for k, label in [("over", "Üst"), ("under", "Alt")]:
+            add("CORNER " + threshold, threshold + " korner " + label, (p.get("corners") or {}).get(k + "_" + threshold.replace(".", "_")))
+    return sorted(rows, key=lambda r: -r[2])
+
+
+def render_daily_picks(selected, path, now=None):
+    now = now or datetime.now(TR)
+    esc = html.escape
+    cards = []
+    for item in selected:
+        f = item["fixture"]
+        try:
+            kickoff = datetime.fromisoformat(f["date"] + "T" + f["time"]).replace(tzinfo=TR)
+        except (ValueError, TypeError, KeyError):
+            continue
+        if kickoff.date() != now.date() or kickoff <= now:
+            continue
+        rows = high_probability_options(item)
+        if not rows:
+            continue
+        body = "".join(line(m + " · " + label, v) for m, label, v in rows)
+        cards.append((rows[0][2], f'<article class="card pick" data-kickoff="{kickoff.isoformat()}" data-count="{len(rows)}"><div class="match">{esc(f["home"])} – {esc(f["away"])}</div><div class="meta">{esc(item["league"])} · {esc(f["time"])} (TSİ)</div>{body}</article>'))
+    cards.sort(key=lambda x: -x[0])
+    page = f'<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Günün Önerileri</title><style>{CSS} a{{color:var(--accent)}}[hidden]{{display:none!important}}</style></head><body><header><a href="index.html">← Ana sayfa</a><h1>Günün Önerileri</h1><div class="sub">{now:%d.%m.%Y} · Güncelleme {now:%H:%M} TSİ</div></header><div class="note">Referans modelin %80 üzerindeki olasılıkları. Bunlar kalibre edilmiş isabet oranı veya garanti değildir. Aynı maçtaki seçenekler bağımsız değildir. Deneysel modeller dahil değildir.</div><p id="count" role="status"></p><p id="empty" hidden>Bugün henüz başlamamış uygun karşılaşma bulunamadı veya günlük liste güncellenmedi.</p>' + ''.join(c[1] for c in cards)
+    page += """<script>function refresh(){let n=0,k=0;for(const c of document.querySelectorAll('.pick')){c.hidden=Date.parse(c.dataset.kickoff)<=Date.now();if(!c.hidden){n++;k+=Number(c.dataset.count);}}document.getElementById('count').textContent=n+' maç · '+k+' seçenek';document.getElementById('empty').hidden=n!==0;}refresh();setInterval(refresh,1000);</script></body></html>"""
+    Path(path).write_text(page, encoding="utf-8")
