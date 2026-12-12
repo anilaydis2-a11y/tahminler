@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-10",
+  "date_errors": [],
+  "stats_calls": 1,
+  "rows": [
+    {
+      "key": "E2|2026-12-10|Leicester|Sheffield Weds",
+      "fixture": {
+        "date": "2026-12-10",
+        "time": "23:00",
+        "home": "Leicester",
+        "away": "Sheffield Weds",
+        "league_code": "E2"
+      },
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
+      "half": null,
+      "corners": [
+        3,
+        3
+      ],
+      "match_id": "m_0hcd9x",
+      "source": "PitchAPI",
+      "provider_status": "finished",
+      "stats_status": "ok"
+    }
+  ]
+}
