@@ -30,5 +30,5 @@ def main():
                         if k+'_source' in prev: r[k+'_source']=prev[k+'_source']
                 if 'api_football_id' in prev: r['api_football_id']=prev['api_football_id']
             saved[r['key']]=r
-        fresh['rows']=list(saved.values()); temp=dest.with_suffix('.tmp'); temp.write_text(json.dumps(fresh,ensure_ascii=False,indent=2)); temp.replace(dest)
+        fresh={**old,**fresh}; fresh['rows']=list(saved.values()); temp=dest.with_suffix('.tmp'); temp.write_text(json.dumps(fresh,ensure_ascii=False,indent=2)); temp.replace(dest)
 if __name__=='__main__': main()

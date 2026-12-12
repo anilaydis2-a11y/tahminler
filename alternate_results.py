@@ -9,6 +9,9 @@ def norm(s):
 ALIASES={'T1':[('Corum','Corum FK'),('Amedspor','Amed SK','Amed Sportif')],'D2':[('Magdeburg','1. FC Magdeburg'),('Nurnberg','1. FC Nürnberg','FC Nurnberg'),('Bielefeld','Arminia Bielefeld'),('Kaiserslautern','1. FC Kaiserslautern')],'F2':[('Nancy','AS Nancy Lorraine','AS Nancy'),('Clermont','Clermont Foot')],'D1':[('Hamburg','Hamburger SV','Hamburger SV Hamburg'),('Schalke 04','FC Schalke 04')],'B1':[('Genk','KRC Genk'),('Oud-Heverlee Leuven','OH Leuven','Oud Heverlee Leuven')],'SC1':[('Partick','Partick Thistle')]}
 def canonical(code,s):
     n=norm(s)
+    from fixture_engine import ALIASES as shared
+    for alias,target in shared.get(code,{}).items():
+        if n==norm(alias): n=norm(target); break
     for group in ALIASES.get(code,[]):
         if n in map(norm,group): return norm(group[0])
     return n
@@ -18,11 +21,37 @@ def score(v):
     p=[v.get('home'),v.get('away')] if isinstance(v,dict) else None
     return p if pair(p) else None
 
+class ProviderError(RuntimeError):
+    pass
+
 def get(endpoint,**params):
-    req=urllib.request.Request('https://v3.football.api-sports.io/'+endpoint+'?'+urllib.parse.urlencode(params),headers={'x-apisports-key':os.environ['API_FOOTBALL_KEY']})
-    with urllib.request.urlopen(req,timeout=40) as r: d=json.load(r)
-    if d.get('errors') or d.get('paging',{}).get('total',1)>1: raise RuntimeError('API error or incomplete pagination')
-    return d['response']
+    # Only fixed diagnostic categories are logged, never provider text or credentials.
+    import urllib.error
+    key=os.getenv('API_FOOTBALL_KEY')
+    if not key: raise ProviderError('missing_key')
+    out=[]; page=1
+    while True:
+        query=dict(params)
+        if page>1: query['page']=page
+        req=urllib.request.Request('https://v3.football.api-sports.io/'+endpoint+'?'+urllib.parse.urlencode(query),headers={'x-apisports-key':key})
+        try:
+            with urllib.request.urlopen(req,timeout=40) as r: d=json.load(r)
+        except urllib.error.HTTPError as e: raise ProviderError('http_'+str(e.code)) from None
+        except (ValueError,TypeError): raise ProviderError('invalid_json') from None
+        except (OSError,urllib.error.URLError): raise ProviderError('network_or_timeout') from None
+        if not isinstance(d,dict): raise ProviderError('invalid_payload')
+        errors=d.get('errors')
+        if errors:
+            keys=set(errors) if isinstance(errors,dict) else set()
+            known=keys & {'token','requests','rateLimit','plan','subscription','access','timezone','date','page','league','season'}
+            raise ProviderError('api_'+('_'.join(sorted(known)) if known else 'other_error'))
+        paging=d.get('paging') or {}; total=paging.get('total',1); current=paging.get('current',page)
+        if type(total) is not int or total<0 or total>3 or current!=page: raise ProviderError('pagination_limit_or_invalid')
+        rows=d.get('response')
+        if not isinstance(rows,list): raise ProviderError('invalid_response')
+        out.extend(rows)
+        if page>=total: return out
+        page+=1
 
 def candidates(f,batch):
     code=f['league_code']; out=[]
@@ -46,7 +75,7 @@ def enrich(payload,batch,fetch,limit=5):
         ft=score(m['score'].get('fulltime')); ht=score(m['score'].get('halftime'))
         if not ft or (r.get('score') is not None and r['score']!=ft): d['status']='score_conflict_or_missing'; continue
         if r.get('status')=='finished' and not pair(r.get('score')): continue
-        if r.get('status')!='finished' and r.get('status') not in ('unmatched','source_error'): continue
+        if r.get('status')!='finished' and r.get('status') not in ('unmatched','source_error','not_finished','missing_score','ambiguous'): continue
         if r.get('status')!='finished': r.update(status='finished',score=ft,source='API-Football',match_id=str(mid),provider_status='FT')
         r['api_football_id']=mid; d['status']='matched'
         if ht is not None and all(x<=y for x,y in zip(ht,ft)):
@@ -59,7 +88,7 @@ def enrich(payload,batch,fetch,limit=5):
                 for side in ('home','away'):
                     teamid=m['teams'][side]['id']; v=[i['value'] for s in stats if s['team']['id']==teamid for i in s['statistics'] if i['type']=='Corner Kicks']; vals.append(v[0] if len(v)==1 else None)
                 if pair(vals): r.update(corners=vals,corners_source='API-Football')
-            except Exception as e: d['stats_error']=type(e).__name__
+            except Exception as e: d['stats_error']=str(e) if isinstance(e,ProviderError) else type(e).__name__
         d.update(half=r.get('half'),corners=r.get('corners'))
     return out,diagnostics,calls
 
