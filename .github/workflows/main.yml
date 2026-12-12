@@ -99,6 +99,9 @@ jobs:
       - name: Lig ve bahis performans matrisi
         run: python performance_matrix.py
 
+      - name: Veri kalitesi raporu
+        run: python data_quality.py
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
@@ -120,6 +123,7 @@ jobs:
           test -s docs/performance-live.html
           test -s docs/daily-picks-performance.html
           test -s docs/performance-matrix.html
+          test -s docs/data-quality.html
 
       - name: Raporlari depoya kaydet
         run: |
