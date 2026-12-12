@@ -1,0 +1,28 @@
+name: Ilk Yari Sonuc Testi
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Mac tarihi YYYY-MM-DD'
+        required: true
+        default: '2026-12-11'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test API Football
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          TEST_DATE: ${{ inputs.date }}
+        run: python half_pilot.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: half-pilot
+          path: half-pilot.json
