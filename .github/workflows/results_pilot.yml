@@ -1,0 +1,27 @@
+name: Merkezi Sonuc Motoru Pilot
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Mac tarihi YYYY-MM-DD'
+        required: true
+        default: '2026-12-11'
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Sonuc testi
+        env:
+          PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
+          TEST_DATE: ${{ inputs.date }}
+        run: python results_engine.py --date "$TEST_DATE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-pilot
+          path: results/*.json
