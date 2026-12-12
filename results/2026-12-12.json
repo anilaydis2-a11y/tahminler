@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "date_errors": [],
-  "stats_calls": 4,
+  "stats_calls": 3,
   "rows": [
     {
       "key": "T1|2026-12-12|Erzurumspor|Kasimpasa",
@@ -1978,13 +1978,20 @@
         "league_code": "E0",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        3,
+        3
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        13,
+        5
+      ],
       "match_id": "m_0chCVz",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "SC2|2026-12-12|East Kilbride|East Fife",
@@ -2061,13 +2068,20 @@
         "league_code": "N1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        3,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        4,
+        4
+      ],
       "match_id": "m_3TYMvY",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "P1|2026-12-12|Maritimo|Rio Ave",
@@ -2079,13 +2093,20 @@
         "league_code": "P1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        10,
+        2
+      ],
       "match_id": "m_2sQVJM",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I2|2026-12-12|Sampdoria|Vicenza",
