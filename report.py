@@ -37,25 +37,15 @@ def market_box(title, rows):
 
 
 def expectation_panel(p):
-    # Reference model uses 43% of full-match goal rates for the first half.
-    # Half-time corner history is not available in the current CSV schema.
-    # 45% is an explicit illustrative assumption, not a fitted model.
     def fmt(v):
-        return f"{v:.2f}".replace(".", ",")
-    def row(label, h, a):
-        return f'<tr><th scope="row">{label}</th><td>{fmt(h)}</td><td>{fmt(a)}</td><td>{fmt(h+a)}</td></tr>'
-    h, a = p["xg"]
-    out = '<section class="market"><h3>Beklenen gol sayıları</h3><table><thead><tr><th>Dönem</th><th>Ev sahibi</th><th>Deplasman</th><th>Toplam</th></tr></thead><tbody>'
-    out += row('İlk yarı', h*.43, a*.43) + row('Maç geneli', h, a) + '</tbody></table><p class="small">İlk yarı: mevcut referans modelin %43 varsayımı.</p></section>'
-    out += '<section class="market"><h3>Beklenen korner sayıları</h3>'
-    c = p.get('corners')
-    if c and c.get('expected') is not None:
-        h, a = c['expected']
-        out += '<table><thead><tr><th>Dönem</th><th>Ev sahibi</th><th>Deplasman</th><th>Toplam</th></tr></thead><tbody>' + row('Maç geneli', h, a)
-        out += f'<tr><th scope="row">İlk yarı (yaklaşık)</th><td>—</td><td>—</td><td>{fmt((h+a)*.45)}</td></tr></tbody></table><p class="small">İlk yarı korneri: maç toplamının %45’i varsayılmıştır; geçmiş ilk yarı korner verisiyle doğrulanmamıştır.</p>'
-    else:
-        out += '<p class="small">Korner beklentisi için yeterli geçmiş veri yok.</p>'
-    return out + '</section>'
+        return '-' if v is None else f"{v:.2f}".replace('.', ',')
+    def row(label, pair):
+        h, a = pair or (None, None)
+        total = h+a if h is not None and a is not None else None
+        return f'<tr><th scope="row">{label}</th><td>{fmt(h)}</td><td>{fmt(a)}</td><td>{fmt(total)}</td></tr>'
+    def table(title, half, full):
+        return '<section class="market"><h3>'+title+'</h3><table><thead><tr><th>Dönem</th><th>Ev sahibi</th><th>Deplasman</th><th>Toplam</th></tr></thead><tbody>'+row('İlk yarı',half)+row('Maç geneli',full)+'</tbody></table></section>'
+    return table('Beklenen gol sayıları',p.get('half_goal_expected'),p['xg']) + table('Beklenen korner sayıları',p.get('half_corner_expected'),(p.get('corners') or {}).get('expected'))
 
 
 def simple_markets(p):
@@ -64,12 +54,12 @@ def simple_markets(p):
     names = {'1':'Ev sahibi önde', 'X':'Beraberlik', '2':'Deplasman önde'}
     rows = [(f'İlk yarı: {names[k[0]]} / Maç sonu: {names[k[2]]}', v) for k,v in sorted(p['htft'].items(), key=lambda x:-x[1])]
     out = [box('1X2','Maç sonucu', [('Ev sahibi kazanır',p['1x2']['1']),('Beraberlik',p['1x2']['X']),('Deplasman kazanır',p['1x2']['2'])]),
-           box('OU','Toplam gol sayısı', [(label,p['ou'][k][side]) for k in ('1.5','2.5','3.5') for side,label in [('over',f'En az {int(float(k))+1} gol'),('under',f'En fazla {int(float(k))} gol')]]),
-           box('BTTS','İki takım da gol atar mı?', [('Evet',p['btts']['yes']),('Hayır',p['btts']['no'])]),
+           box('OU','Toplam gol sayısı', [(label,p['ou'][k][side]) for k in ('1.5','2.5','3.5') for side,label in [('over',k.replace('.', ',')+' Üst' ),('under',k.replace('.', ',')+' Alt' )]]),
+           box('BTTS','Karşılıklı gol', [('Evet',p['btts']['yes']),('Hayır',p['btts']['no'])]),
            box('HTFT','İlk yarı ve maç sonucu',rows)]
     c=p.get('corners')
     if c:
-        out.append(box('CORNER','Toplam korner sayısı',[(label,c[side+'_'+str(n)+'_5']) for n in (8,9,10) for side,label in [('over',f'En az {n+1} korner'),('under',f'En fazla {n} korner')]]))
+        out.append(box('CORNER','Toplam korner sayısı',[(label,c[side+'_'+str(n)+'_5']) for n in (8,9,10) for side,label in [('over',f'{n},5 Üst'),('under',f'{n},5 Alt')]]))
     else:
         out.append('<div class="market" data-market="CORNER"><h3>Toplam korner sayısı</h3><p class="small">Yeterli geçmiş veri yok.</p></div>')
     return ''.join(out)
@@ -153,12 +143,31 @@ SCRIPT = r"""<script>(()=>{const cards=[...document.querySelectorAll('article.fi
 
 
 HOME_PANEL = PANEL.split('<details>')[0].replace('V3.6.3 · Rapor merkezi','Maç filtreleri').replace('<button id="export" type="button">Görünen maçlar CSV</button>','') + '</section>'
-HOME_PANEL = HOME_PANEL.replace('<option>AH</option>', '').replace('Pazar<select','Gösterge<select')
-for code, label in [('1X2','Maç sonucu'),('OU','Toplam gol'),('BTTS','İki takım da gol atar mı?'),('HTFT','İlk yarı ve maç sonucu'),('CORNER','Toplam korner')]:
+HOME_PANEL = HOME_PANEL.replace('<option>AH</option>', '').replace('Pazar<select','Bahisler<select')
+HOME_PANEL = HOME_PANEL.replace('Tüm pazarlar','Tüm bahisler')
+for code, label in [('1X2','Maç sonucu'),('OU','Toplam gol'),('BTTS','Karşılıklı gol'),('HTFT','İlk yarı ve maç sonucu'),('CORNER','Toplam korner')]:
     HOME_PANEL = HOME_PANEL.replace(f'<option>{code}</option>', f'<option value="{code}">{label}</option>')
 HOME_SCRIPT = SCRIPT.replace("$('export').addEventListener", "$('export')?.addEventListener").replace("!m.querySelector('h3').textContent.startsWith($('mk').value+' ·')", "m.dataset.market&&m.dataset.market!==$('mk').value")
 
+def attach_half_expectations(selected, data_dir='data'):
+    import markets, htft
+    cache = {}
+    for item in selected:
+        f, p = item['fixture'], item['prediction']
+        p['half_goal_expected'] = None
+        p['half_corner_expected'] = None
+        day = datetime.fromisoformat(f['date']).date()
+        key = (f['league_code'], day)
+        if key not in cache:
+            past = [m for m in markets.load_history(data_dir, key[0]) if m['date'] < day and 0 <= m['hh'] <= m['hg'] and 0 <= m['ah'] <= m['ag']]
+            cache[key] = (past, htft.fit(past, day) if len(past) >= 30 else None)
+        past, fitted = cache[key]
+        if fitted and sum(m['home']==f['home'] for m in past)>=5 and sum(m['away']==f['away'] for m in past)>=5:
+            if min(fitted[1].get(('h',f['home']),[0])[-1], fitted[1].get(('a',f['away']),[0])[-1]) >= 5:
+                p['half_goal_expected'] = htft.rates(fitted,f)[0]
+
 def render(selected, diagnostics, path, daily_matches=None, candidate_count=0):
+    attach_half_expectations(selected)
     _render(selected, diagnostics, Path(path).with_name('reports.html'), daily_matches, candidate_count, detailed=True)
     _render(selected, diagnostics, path, daily_matches, candidate_count, detailed=False)
     render_daily_picks(selected, Path(path).with_name("daily-picks.html"))
@@ -171,19 +180,17 @@ def high_probability_options(item):
         if isinstance(value, (int, float)) and not isinstance(value, bool) and 0.8 < value <= 1:
             rows.append((market, label, value))
     for k, label in [("1", "Ev sahibi"), ("X", "Beraberlik"), ("2", "Deplasman")]:
-        add("1X2", label, p.get("1x2", {}).get(k))
+        add("Maç sonucu", label, p.get("1x2", {}).get(k))
     for threshold in ("1.5", "2.5", "3.5"):
         for k, label in [("over", "Üst"), ("under", "Alt")]:
-            add("OU " + threshold, threshold + " " + label, p.get("ou", {}).get(threshold, {}).get(k))
+            add("Toplam gol", threshold.replace(".", ",") + " " + label, p.get("ou", {}).get(threshold, {}).get(k))
     for k, label in [("yes", "Var"), ("no", "Yok")]:
-        add("BTTS", "Karşılıklı gol " + label, p.get("btts", {}).get(k))
+        add("Karşılıklı gol", label, p.get("btts", {}).get(k))
     for k, v in p.get("htft", {}).items():
-        add("HTFT", k, v)
-    for k, label in [("home_minus_0_5", "Ev sahibi -0.5"), ("away_plus_0_5", "Deplasman +0.5")]:
-        add("AH -0.5", label, p.get("ah", {}).get(k))
+        add("İlk yarı ve maç sonucu", k, v)
     for threshold in ("8.5", "9.5", "10.5"):
         for k, label in [("over", "Üst"), ("under", "Alt")]:
-            add("CORNER " + threshold, threshold + " korner " + label, (p.get("corners") or {}).get(k + "_" + threshold.replace(".", "_")))
+            add("Toplam korner", threshold.replace(".", ",") + " " + label, (p.get("corners") or {}).get(k + "_" + threshold.replace(".", "_")))
     return sorted(rows, key=lambda r: -r[2])
 
 
