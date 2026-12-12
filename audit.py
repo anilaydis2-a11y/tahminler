@@ -4,10 +4,11 @@ from pathlib import Path
 from collections import defaultdict
 from datetime import datetime, timedelta
 import markets
+import result_lookup as rl
 
 def collect(cfg, data='data', archive='predictions', now=None):
     now=now or datetime.now(markets.TR)
-    idx=defaultdict(list); rows=[]; snapshots={}
+    live=rl.load(); idx=defaultdict(list); rows=[]; snapshots={}
     for lg in cfg['leagues']:
         for m in markets.load_history(data,lg['code']):
             idx[lg['code'],m['date'],m['home'],m['away']].append(m)
@@ -23,9 +24,9 @@ def collect(cfg, data='data', archive='predictions', now=None):
             if key not in snapshots or cap<snapshots[key][0]: snapshots[key]=(cap,kick,item)
     def outcome(h,a): return '1' if h>a else '2' if h<a else 'X'
     for key,(cap,kick,item) in sorted(snapshots.items(),key=lambda x:x[1][1],reverse=True):
-        f=item['fixture']; p=item['prediction']; ms=idx[key]; m=ms[0] if len(ms)==1 and kick<now else None
-        if m and not (0<=m['hh']<=m['hg'] and 0<=m['ah']<=m['ag']): m=None
-        events=[('1X2',p['1x2'],outcome(m['hg'],m['ag']) if m else None),('BTTS',p['btts'],('yes' if min(m['hg'],m['ag'])>0 else 'no') if m else None),('HTFT',p['htft'],outcome(m['hh'],m['ah'])+'/'+outcome(m['hg'],m['ag']) if m else None),('AH -0.5',p['ah'],('home_minus_0_5' if m['hg']>m['ag'] else 'away_plus_0_5') if m else None)]
+        f=item['fixture']; p=item['prediction']; ms=idx[key]; m=rl.resolve(live,f,ms) if kick<now else None
+        
+        events=[('1X2',p['1x2'],outcome(m['hg'],m['ag']) if m else None),('BTTS',p['btts'],('yes' if min(m['hg'],m['ag'])>0 else 'no') if m else None),('HTFT',p['htft'],outcome(m['hh'],m['ah'])+'/'+outcome(m['hg'],m['ag']) if rl.half_ok(m) else None),('AH -0.5',p['ah'],('home_minus_0_5' if m['hg']>m['ag'] else 'away_plus_0_5') if m else None)]
         for line,q in p['ou'].items(): events.append(('OU '+line,q,('over' if m['hg']+m['ag']>float(line) else 'under') if m else None))
         corners=m['hc']+m['ac'] if m and all(v is not None and v>=0 for v in (m['hc'],m['ac'])) else None
         if p.get('corners'):
@@ -34,7 +35,7 @@ def collect(cfg, data='data', archive='predictions', now=None):
         for market,q,y in events:
             if not q or not all(math.isfinite(v) and 0<=v<=1 for v in q.values()) or abs(sum(q.values())-1)>1e-6: continue
             best=max(q,key=q.get); status=('Doğru' if best==y else 'Yanlış') if y in q else ('Veri eksik' if m else 'Bekleyen/eşleşmeyen')
-            rows.append(dict(date=f['date'],time=f['time'],league=item.get('league',key[0]),home=f['home'],away=f['away'],market=market,prediction=best,probability=q[best],actual=y or '',status=status,score=f"{m['hg']}–{m['ag']}" if m else '',half=f"{m['hh']}–{m['ah']}" if m else '',corners=corners,captured_at=cap.isoformat(),version=item.get('model_version','unknown')))
+            rows.append(dict(date=f['date'],time=f['time'],league=item.get('league',key[0]),home=f['home'],away=f['away'],market=market,prediction=best,probability=q[best],actual=y or '',status=status,score=f"{m['hg']}–{m['ag']}" if m else '',half=f"{m['hh']}–{m['ah']}" if rl.half_ok(m) else '',corners=corners,captured_at=cap.isoformat(),version=item.get('model_version','unknown')))
     return rows
 
 PAGE='''<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gerçekleşen Tahminler</title><style>body{font:15px system-ui;background:#f4f6fa;color:#17243a;max-width:1200px;margin:24px auto;padding:16px}section,article{background:white;border:1px solid #ddd;border-radius:12px;padding:16px;margin:14px 0;overflow:auto}label{display:inline-grid;margin:6px;gap:4px}input,select,button{font:inherit;padding:8px;border:1px solid #ccc;border-radius:7px}table{width:100%;border-collapse:collapse}td,th{padding:8px;text-align:left;border-bottom:1px solid #eee}a{color:#245db2}.yes{color:#13743b}.no{color:#b42318}.wait{color:#667085}</style><a href="index.html">Ana sayfa</a> · <a href="reports.html">Raporlar ve Analizler</a><h1>Gerçekleşen Tahminler</h1><p>Maç öncesi arşivlenen referans modelinin her çizgide en yüksek olasılıklı sonucu değerlendirilir. Bekleyen, eşleşmeyen ve eksik veriler isabet hesabına katılmaz. Aynı maçın pazarları bağımsız değildir.</p><section><label>Dönem<select id="period"><option value="1">Seçilen gün</option><option value="7">Son 7 gün</option><option value="30">Son 30 gün</option><option value="0">Tümü</option></select></label><label>Bitiş tarihi<input type="date" id="day"></label><label>Lig<select id="league"><option value="">Tümü</option></select></label><label>Takım<input id="team" type="search"></label><label>Pazar<select id="market"><option value="">Tümü</option></select></label><label>Durum<select id="status"><option value="">Tümü</option><option>Doğru</option><option>Yanlış</option><option>Bekleyen/eşleşmeyen</option><option>Veri eksik</option></select></label><p id="summary" role="status"></p><div id="byMarket"></div><a href="realized-predictions.csv" download>Tüm kayıtlar CSV</a></section><main id="matches"></main><script type="application/json" id="data">PAYLOAD</script><script>

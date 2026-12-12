@@ -4,12 +4,13 @@ from collections import defaultdict, Counter
 from datetime import datetime, timedelta
 from pathlib import Path
 import markets, evaluation
+import result_lookup as rl
 
 def valid(p,y):
     return y in p and len(p)>1 and all(math.isfinite(v) and 0<=v<=1 for v in p.values()) and abs(sum(p.values())-1)<1e-6
 
 def collect(cfg, now):
-    index=defaultdict(list); counts=Counter(); rows=[]
+    live=rl.load(); index=defaultdict(list); counts=Counter(); rows=[]
     for lg in cfg['leagues']:
         for m in markets.load_history('data',lg['code']): index[(lg['code'],m['date'],m['home'],m['away'])].append(m)
     for folder,field in [('predictions',None),('selector_predictions','live_selector'),('shadow_predictions','shadow_v351')]:
@@ -24,10 +25,9 @@ def collect(cfg, now):
                 if key in seen: counts[folder+': duplicate']+=1; continue
                 seen.add(key)
                 ms=index[key]
-                if kick>=now or len(ms)!=1: counts[folder+': pending/unmatched' if len(ms)<=1 else folder+': ambiguous']+=1; continue
-                m=ms[0]
-                if not (0<=m['hh']<=m['hg'] and 0<=m['ah']<=m['ag']): counts[folder+': invalid result']+=1; continue
-                events={k:(p,y) for k,p,y in evaluation.events(item['prediction'],m) if not k.startswith('CORNER') or min(m['hc'],m['ac'])>=0}
+                m=rl.resolve(live,f,ms)
+                if kick>=now or m is None: counts[folder+': pending/unmatched' if len(ms)<=1 else folder+': ambiguous']+=1; continue
+                events={k:(p,y) for k,p,y in rl.events(item['prediction'],m)}
                 counts[folder+': matched']+=1
                 candidates=[]
                 if field is None:

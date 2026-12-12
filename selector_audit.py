@@ -1,10 +1,11 @@
+import result_lookup as rl
 import csv, json, glob, html
 from datetime import datetime
 from collections import defaultdict
 import markets, evaluation
 
 def run(cfg,data='data',archive='selector_predictions'):
-    results=defaultdict(list)
+    live=rl.load(); results=defaultdict(list)
     for lg in cfg['leagues']:
         for m in markets.load_history(data,lg['code']): results[(lg['code'],m['home'],m['away'],m['date'])].append(m)
     acc=defaultdict(lambda:[0,0,0.,0.,[[0,0.,0] for _ in range(10)]])
@@ -15,8 +16,9 @@ def run(cfg,data='data',archive='selector_predictions'):
             seen.add(key); f=item['fixture']; kick=datetime.fromisoformat(f['date']+'T'+f['time']).replace(tzinfo=markets.TR); captured=datetime.fromisoformat(item['captured_at'])
             if captured.tzinfo is None or captured>=kick: counts['invalid']+=1; continue
             ms=results[(f['league_code'],f['home'],f['away'],kick.astimezone(markets.UK).date())]
-            if len(ms)!=1: counts['pending']+=1; continue
-            counts['matched']+=1; m=ms[0]
+            m=rl.resolve(live,f,ms)
+            if kick>=datetime.now(markets.TR) or m is None: counts['pending']+=1; continue
+            counts['matched']+=1
             for market,r in item['live_selector'].items():
                 y=evaluation.outcome(m['hg'],m['ag']) if market=='1X2' else ('over' if m['hg']+m['ag']>2.5 else 'under')
                 if r['model']=='Poisson': continue

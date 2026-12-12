@@ -1,4 +1,5 @@
 """V3.5.1 shadow forecasts and matched prospective evaluation."""
+import result_lookup as rl
 import csv, json, math, html
 from pathlib import Path
 from collections import defaultdict
@@ -42,7 +43,7 @@ def archive(items,now,root='shadow_predictions'):
     path.write_text(json.dumps(saved,ensure_ascii=False,indent=2),encoding='utf-8')
 
 def audit(cfg,data='data',root='shadow_predictions',docs='docs'):
-    results=defaultdict(list); counts=defaultdict(int); acc=defaultdict(lambda:[0,0,0.,0.,[[0,0.,0] for _ in range(10)]])
+    live=rl.load(); results=defaultdict(list); counts=defaultdict(int); acc=defaultdict(lambda:[0,0,0.,0.,[[0,0.,0] for _ in range(10)]])
     for lg in cfg['leagues']:
         for m in markets.load_history(data,lg['code']): results[(lg['code'],m['home'],m['away'],m['date'])].append(m)
     seen=set()
@@ -52,11 +53,12 @@ def audit(cfg,data='data',root='shadow_predictions',docs='docs'):
             seen.add(key); f=item['fixture']; kick=datetime.fromisoformat(f['date']+'T'+f['time']).replace(tzinfo=markets.TR); captured=datetime.fromisoformat(item['captured_at'])
             if captured.tzinfo is None or captured>=kick: counts['invalid']+=1; continue
             ms=results[(f['league_code'],f['home'],f['away'],kick.astimezone(markets.UK).date())]
-            if len(ms)!=1: counts['pending_or_ambiguous']+=1; continue
-            m=ms[0]; counts['matched']+=1
+            m=rl.resolve(live,f,ms)
+            if kick>=datetime.now(markets.TR) or m is None: counts['pending_or_ambiguous']+=1; continue
+            counts['matched']+=1
             for market,r in item['shadow_v351'].items():
                 if market=='HTFT':
-                    if not (0<=m['hh']<=m['hg'] and 0<=m['ah']<=m['ag']): counts['missing_market']+=1; continue
+                    if not rl.half_ok(m): counts['missing_market']+=1; continue
                     y=htft.result(m['hh']-m['ah'])+'/'+htft.result(m['hg']-m['ag'])
                 else:
                     if not corners.valid(m): counts['missing_market']+=1; continue
