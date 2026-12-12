@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "date_errors": [],
-  "stats_calls": 25,
+  "stats_calls": 6,
   "rows": [
     {
       "key": "T1|2026-12-12|Erzurumspor|Kasimpasa",
@@ -1759,11 +1759,14 @@
         0
       ],
       "half": null,
-      "corners": null,
+      "corners": [
+        7,
+        10
+      ],
       "match_id": "m_1PC8y8",
       "source": "PitchAPI",
       "provider_status": "finished",
-      "stats_status": "budget_limit"
+      "stats_status": "ok"
     },
     {
       "key": "G1|2026-12-12|Iraklis|Aris",
@@ -1781,11 +1784,14 @@
         2
       ],
       "half": null,
-      "corners": null,
+      "corners": [
+        3,
+        7
+      ],
       "match_id": "m_4SIvgU",
       "source": "PitchAPI",
       "provider_status": "finished",
-      "stats_status": "budget_limit"
+      "stats_status": "ok"
     },
     {
       "key": "T1|2026-12-12|Eyupspor|Galatasaray",
@@ -1803,11 +1809,14 @@
         4
       ],
       "half": null,
-      "corners": null,
+      "corners": [
+        1,
+        2
+      ],
       "match_id": "m_4AphVc",
       "source": "PitchAPI",
       "provider_status": "finished",
-      "stats_status": "budget_limit"
+      "stats_status": "ok"
     },
     {
       "key": "F1|2026-12-12|Paris SG|Paris FC",
@@ -1819,13 +1828,20 @@
         "league_code": "F1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        9,
+        5
+      ],
       "match_id": "m_3IWMkY",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I2|2026-12-12|Cesena|Palermo",
@@ -1837,13 +1853,20 @@
         "league_code": "I2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        6,
+        6
+      ],
       "match_id": "m_0e6u6e",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "G1|2026-12-12|Levadeiakos|Asteras Tripolis",
@@ -1855,13 +1878,20 @@
         "league_code": "G1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        11,
+        4
+      ],
       "match_id": "m_15QYgl",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I1|2026-12-12|Lecce|Sassuolo",
