@@ -3,8 +3,8 @@ name: Gunluk futbol analizi
 
 on:
   schedule:
-    - cron: "0 4,10,13,16,19 * * *"
-    - cron: "0 7 * * *"
+    - cron: "17 4,10,13,16,19 * * *"
+    - cron: "17 7 * * *"
   workflow_dispatch: {}
 
 concurrency:
@@ -34,40 +34,45 @@ jobs:
         run: python main.py --download
 
       - name: Gecmis performans analizi
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
         run: python evaluation.py
 
       - name: Deneysel model karsilastirmasi
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
         run: python compare.py
  
       - name: Hibrit model testi
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
         run: python ensemble.py
 
       - name: Adaptif model testi
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
         run: python adaptive.py
 
       - name: Dinamik agirlikli model testi
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
         run: python dynamic.py
 
       - name: Akilli model secimi testi
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
         run: python selector.py
 
       - name: Olasilik kalibrasyonu testi
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
         run: python calibration.py
 
       - name: HTFT model testi
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
         run: python htft.py
 
       - name: Korner model testi
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 7 * * *'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
         run: python corners.py
+
+      - name: Merkezi sonuc toplama
+        env:
+          PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
+        run: python refresh_results.py
 
       - name: Arsivlenen tahminleri degerlendir
         run: python audit.py
@@ -103,6 +108,6 @@ jobs:
         run: |
           git config user.name "rapor-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add docs data predictions selector_predictions shadow_predictions
+          git add docs data predictions selector_predictions shadow_predictions results
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
