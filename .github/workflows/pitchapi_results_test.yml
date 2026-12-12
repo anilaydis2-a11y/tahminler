@@ -1,0 +1,66 @@
+name: PitchAPI Detayli Sonuc Testi
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Mac tarihi (YYYY-MM-DD)'
+        default: '2026-12-11'
+        required: true
+      match_id:
+        description: 'Tamamlanmis mac ID (m_...) - biliniyorsa'
+        required: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test API
+        env:
+          PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
+          TEST_DATE: ${{ inputs.date }}
+          MATCH_ID: ${{ inputs.match_id }}
+        run: |
+          python - <<'PY'
+          import os, json, urllib.request, urllib.error, re
+          key = os.environ['PITCHAPI_KEY']
+          if not key:
+              raise SystemExit('PITCHAPI_KEY secret missing')
+          def get(path):
+              req = urllib.request.Request('https://api.pitchapi.dev'+path, headers={'X-API-KEY':key,'Accept':'application/json'})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      print(path, 'HTTP', r.status)
+                      obj=json.load(r)
+                      print(json.dumps(obj, ensure_ascii=False).replace(key,'[REDACTED]'))
+                      return obj
+              except urllib.error.HTTPError as e:
+                  print(path, 'HTTP', e.code)
+                  print(e.read(2000).decode(errors='replace').replace(key,'[REDACTED]'))
+                  return None
+          date=os.environ['TEST_DATE']
+          if not re.fullmatch(r'\d{4}-\d{2}-\d{2}',date):
+              raise SystemExit('Invalid date')
+          data=get('/v1/date/'+date)
+          def walk(x):
+              if isinstance(x,dict):
+                  yield x
+                  for v in x.values(): yield from walk(v)
+              elif isinstance(x,list):
+                  for v in x: yield from walk(v)
+          ids=[]
+          mid=os.environ.get('MATCH_ID','').strip()
+          if mid:
+              if not re.fullmatch(r'm_[A-Za-z0-9_-]+',mid): raise SystemExit('Invalid match ID')
+              ids=[mid]
+          else:
+              for d in walk(data):
+                  status=str(d.get('status','')).lower()
+                  if status not in ('finished','ft','completed','ended','fulltime','full_time'): continue
+                  for field in ('id','match_id'):
+                      v=d.get(field)
+                      if isinstance(v,str) and re.fullmatch(r'm_[A-Za-z0-9_-]+',v) and v not in ids: ids.append(v)
+          print('Selected match IDs:',ids[:3])
+          if not ids: raise SystemExit('No recognized finished match ID; inspect date response and rerun with match_id')
+          for mid in ids[:3]:
+              get('/v1/matches/'+mid)
+              get('/v1/matches/'+mid+'/stats')
+          PY
