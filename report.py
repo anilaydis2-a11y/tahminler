@@ -36,6 +36,45 @@ def market_box(title, rows):
     return f'<div class="market"><h3>{html.escape(title)}</h3>{body}</div>'
 
 
+def expectation_panel(p):
+    # Reference model uses 43% of full-match goal rates for the first half.
+    # Half-time corner history is not available in the current CSV schema.
+    # 45% is an explicit illustrative assumption, not a fitted model.
+    def fmt(v):
+        return f"{v:.2f}".replace(".", ",")
+    def row(label, h, a):
+        return f'<tr><th scope="row">{label}</th><td>{fmt(h)}</td><td>{fmt(a)}</td><td>{fmt(h+a)}</td></tr>'
+    h, a = p["xg"]
+    out = '<section class="market"><h3>Beklenen gol sayıları</h3><table><thead><tr><th>Dönem</th><th>Ev sahibi</th><th>Deplasman</th><th>Toplam</th></tr></thead><tbody>'
+    out += row('İlk yarı', h*.43, a*.43) + row('Maç geneli', h, a) + '</tbody></table><p class="small">İlk yarı: mevcut referans modelin %43 varsayımı.</p></section>'
+    out += '<section class="market"><h3>Beklenen korner sayıları</h3>'
+    c = p.get('corners')
+    if c and c.get('expected') is not None:
+        h, a = c['expected']
+        out += '<table><thead><tr><th>Dönem</th><th>Ev sahibi</th><th>Deplasman</th><th>Toplam</th></tr></thead><tbody>' + row('Maç geneli', h, a)
+        out += f'<tr><th scope="row">İlk yarı (yaklaşık)</th><td>—</td><td>—</td><td>{fmt((h+a)*.45)}</td></tr></tbody></table><p class="small">İlk yarı korneri: maç toplamının %45’i varsayılmıştır; geçmiş ilk yarı korner verisiyle doğrulanmamıştır.</p>'
+    else:
+        out += '<p class="small">Korner beklentisi için yeterli geçmiş veri yok.</p>'
+    return out + '</section>'
+
+
+def simple_markets(p):
+    def box(code, title, rows):
+        return market_box(title, rows).replace('class="market"', f'class="market" data-market="{code}"', 1)
+    names = {'1':'Ev sahibi önde', 'X':'Beraberlik', '2':'Deplasman önde'}
+    rows = [(f'İlk yarı: {names[k[0]]} / Maç sonu: {names[k[2]]}', v) for k,v in sorted(p['htft'].items(), key=lambda x:-x[1])]
+    out = [box('1X2','Maç sonucu', [('Ev sahibi kazanır',p['1x2']['1']),('Beraberlik',p['1x2']['X']),('Deplasman kazanır',p['1x2']['2'])]),
+           box('OU','Toplam gol sayısı', [(label,p['ou'][k][side]) for k in ('1.5','2.5','3.5') for side,label in [('over',f'En az {int(float(k))+1} gol'),('under',f'En fazla {int(float(k))} gol')]]),
+           box('BTTS','İki takım da gol atar mı?', [('Evet',p['btts']['yes']),('Hayır',p['btts']['no'])]),
+           box('HTFT','İlk yarı ve maç sonucu',rows)]
+    c=p.get('corners')
+    if c:
+        out.append(box('CORNER','Toplam korner sayısı',[(label,c[side+'_'+str(n)+'_5']) for n in (8,9,10) for side,label in [('over',f'En az {n+1} korner'),('under',f'En fazla {n} korner')]]))
+    else:
+        out.append('<div class="market" data-market="CORNER"><h3>Toplam korner sayısı</h3><p class="small">Yeterli geçmiş veri yok.</p></div>')
+    return ''.join(out)
+
+
 def fixture_card(item, index, detailed=False):
     f, p = item["fixture"], item["prediction"]
     home, away = html.escape(f["home"]), html.escape(f["away"])
@@ -71,7 +110,7 @@ def fixture_card(item, index, detailed=False):
     league_attr = html.escape(item["league"], quote=True)
     if not detailed:
         return (f'<article class="card fixture" data-league="{league_attr}" data-time="{time}"><div class="match">{index}. {home} – {away}</div>'
-                f'<div class="meta">{date} · {time} · {league_attr}</div><div class="grid">{"".join(markets)}</div>'
+                f'<div class="meta">{date} · {time} · {league_attr}</div><div class="grid">{expectation_panel(p)}</div><div class="grid" style="margin-top:10px">{simple_markets(p)}</div>'
                 f'<p><a class="navbutton" href="reports.html#match-{index}">Detaylı maç analizi</a></p></article>')
     return (f'<article id="match-{index}" class="card fixture" data-league="{league_attr}" data-time="{time}"><div class="match">{index}. {home} – {away}</div>'
             f'<div class="meta">{date} · {time} · {html.escape(item["league"])} · {html.escape(f.get("source", "Football-data.co.uk"))}</div>'
@@ -91,7 +130,7 @@ def _render(selected, diagnostics, path, daily_matches=None, candidate_count=0, 
         out[1] = out[1].replace("Günlük Futbol Analizi", "Raporlar ve Analizler") + '<p><a class="navbutton" href="index.html">Ana sayfa</a> · <a class="navbutton" href="performance-live.html">Canlı Performans Takibi</a></p>'
     else:
         out[1] = f'<header><h1>Günlük Futbol Analizi</h1><div class="sub">Son güncelleme: {now}</div><p><a class="navbutton" href="reports.html">Raporlar ve Analizler</a> <a class="navbutton" href="live-audit.html">Gerçekleşen Tahminler</a> <a class="navbutton" href="daily-picks.html">Günün Önerileri</a></p></header>'
-        out[2] = '<div class="note">Olasılıklar istatistiksel model çıktılarıdır; kesin sonuç garantisi değildir.</div>'
+        out[2] = '<div class="note">Olasılıklar istatistiksel model çıktılarıdır; kesin sonuç garantisi değildir. Beklenen gol ve korner sayıları ortalama tahminlerdir, kesin skor değildir.</div>'
     out.append(PANEL if detailed else HOME_PANEL)
     if selected:
         out.extend(fixture_card(x, i, detailed) for i, x in enumerate(selected, 1))
@@ -114,7 +153,10 @@ SCRIPT = r"""<script>(()=>{const cards=[...document.querySelectorAll('article.fi
 
 
 HOME_PANEL = PANEL.split('<details>')[0].replace('V3.6.3 · Rapor merkezi','Maç filtreleri').replace('<button id="export" type="button">Görünen maçlar CSV</button>','') + '</section>'
-HOME_SCRIPT = SCRIPT.replace("$('export').addEventListener", "$('export')?.addEventListener")
+HOME_PANEL = HOME_PANEL.replace('<option>AH</option>', '').replace('Pazar<select','Gösterge<select')
+for code, label in [('1X2','Maç sonucu'),('OU','Toplam gol'),('BTTS','İki takım da gol atar mı?'),('HTFT','İlk yarı ve maç sonucu'),('CORNER','Toplam korner')]:
+    HOME_PANEL = HOME_PANEL.replace(f'<option>{code}</option>', f'<option value="{code}">{label}</option>')
+HOME_SCRIPT = SCRIPT.replace("$('export').addEventListener", "$('export')?.addEventListener").replace("!m.querySelector('h3').textContent.startsWith($('mk').value+' ·')", "m.dataset.market&&m.dataset.market!==$('mk').value")
 
 def render(selected, diagnostics, path, daily_matches=None, candidate_count=0):
     _render(selected, diagnostics, Path(path).with_name('reports.html'), daily_matches, candidate_count, detailed=True)
