@@ -74,6 +74,11 @@ jobs:
           PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
         run: python refresh_results.py
 
+      - name: Alternatif sonuc tamamlama
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: python refresh_alternate.py
+
       - name: Arsivlenen tahminleri degerlendir
         run: python audit.py
       - name: Paralel model performansi
