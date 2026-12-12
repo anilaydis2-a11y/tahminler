@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "date_errors": [],
-  "stats_calls": 6,
+  "stats_calls": 1,
   "rows": [
     {
       "key": "T1|2026-12-12|Erzurumspor|Kasimpasa",
@@ -1903,13 +1903,20 @@
         "league_code": "I1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        5,
+        4
+      ],
       "match_id": "m_0Q8rfJ",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "B1|2026-12-12|RAAL La Louviere|Antwerp",
