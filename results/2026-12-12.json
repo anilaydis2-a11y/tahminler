@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "date_errors": [],
-  "stats_calls": 3,
+  "stats_calls": 0,
   "rows": [
     {
       "key": "T1|2026-12-12|Erzurumspor|Kasimpasa",
@@ -2357,5 +2357,7 @@
       "source": "PitchAPI",
       "provider_status": "not_started"
     }
-  ]
+  ],
+  "alternate_error": "api_access",
+  "alternate_attempt": "2026-12-12T23:29:55.632310+03:00"
 }
