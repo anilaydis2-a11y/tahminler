@@ -93,6 +93,9 @@ jobs:
       - name: Canli performans paneli
         run: python performance_live.py
 
+      - name: Gunun onerileri performansi
+        run: python picks_performance.py
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
@@ -112,6 +115,7 @@ jobs:
           test -s docs/live-audit.html
           test -s docs/live-audit.json
           test -s docs/performance-live.html
+          test -s docs/daily-picks-performance.html
 
       - name: Raporlari depoya kaydet
         run: |
