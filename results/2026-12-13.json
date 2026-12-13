@@ -245,13 +245,20 @@
         "league_code": "F1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        8,
+        1
+      ],
       "match_id": "m_4aNtHe",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E1|2026-12-13|Lincoln|Norwich",
@@ -323,13 +330,20 @@
         "league_code": "I1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        3,
+        3
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        9,
+        6
+      ],
       "match_id": "m_2dl7KK",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I2|2026-12-13|Cremonese|Carrarese",
@@ -341,13 +355,20 @@
         "league_code": "I2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        2,
+        2
+      ],
       "match_id": "m_03bOue",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I2|2026-12-13|Sudtirol|Verona",
@@ -374,13 +395,20 @@
         "league_code": "I2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        4,
+        5
+      ],
       "match_id": "m_4V2baE",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "D1|2026-12-13|Mainz|Freiburg",
@@ -407,13 +435,20 @@
         "league_code": "B1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        9,
+        4
+      ],
       "match_id": "m_0XQ3wo",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "G1|2026-12-13|Atromitos|Olympiakos",
@@ -907,7 +942,7 @@
   ],
   "date": "2026-12-13",
   "date_errors": [],
-  "stats_calls": 4,
+  "stats_calls": 5,
   "alternate_error": "api_access",
-  "alternate_attempt": "2026-12-13T17:35:50.869988+03:00"
+  "alternate_attempt": "2026-12-13T20:19:20.059567+03:00"
 }
