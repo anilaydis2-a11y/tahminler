@@ -119,6 +119,14 @@ jobs:
           test -s docs/dynamic-form.html
           test -s docs/dynamic-form.csv
 
+      - name: Elo takim gucu testi
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
+        run: |
+          python elo_model.py
+          test -s docs/elo-model.html
+          test -s docs/elo-model.csv
+          test -s docs/elo-selection.json
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
