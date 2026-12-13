@@ -10,13 +10,20 @@
         "league_code": "T1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        5,
+        3
+      ],
       "match_id": "m_0eY1h5",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "N1|2026-12-13|PSV Eindhoven|Telstar",
@@ -28,13 +35,20 @@
         "league_code": "N1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        4,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        7,
+        2
+      ],
       "match_id": "m_0qV6HT",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I1|2026-12-13|Lazio|Roma",
@@ -46,13 +60,20 @@
         "league_code": "I1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        2,
+        13
+      ],
       "match_id": "m_3EPg1d",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "D2|2026-12-13|Bochum|Heidenheim",
@@ -79,13 +100,20 @@
         "league_code": "D2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        5,
+        3
+      ],
       "match_id": "m_0CgklG",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "D2|2026-12-13|Osnabruck|St Pauli",
@@ -879,7 +907,7 @@
   ],
   "date": "2026-12-13",
   "date_errors": [],
-  "stats_calls": 0,
+  "stats_calls": 4,
   "alternate_error": "api_access",
-  "alternate_attempt": "2026-12-13T14:32:06.010255+03:00"
+  "alternate_attempt": "2026-12-13T17:35:50.869988+03:00"
 }
