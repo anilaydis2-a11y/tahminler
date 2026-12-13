@@ -102,6 +102,9 @@ jobs:
       - name: Veri kalitesi raporu
         run: python data_quality.py
 
+      - name: Olasilik dogrulugu
+        run: python probability_quality.py
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
@@ -124,6 +127,8 @@ jobs:
           test -s docs/daily-picks-performance.html
           test -s docs/performance-matrix.html
           test -s docs/data-quality.html
+          test -s docs/probability-quality.html
+          test -s docs/probability-quality.csv
 
       - name: Raporlari depoya kaydet
         run: |
