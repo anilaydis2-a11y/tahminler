@@ -505,13 +505,20 @@
         "league_code": "SP2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        6,
+        3
+      ],
       "match_id": "m_2tBfgh",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "P1|2026-12-13|Casa Pia|Nacional",
@@ -538,13 +545,20 @@
         "league_code": "P1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        5,
+        6
+      ],
       "match_id": "m_0szjse",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "N1|2026-12-13|AZ Alkmaar|Nijmegen",
@@ -571,13 +585,20 @@
         "league_code": "T1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        3,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        3,
+        5
+      ],
       "match_id": "m_2R7loM",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "F1|2026-12-13|Rennes|Monaco",
@@ -589,13 +610,20 @@
         "league_code": "F1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        4,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        14,
+        3
+      ],
       "match_id": "m_46NjNS",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I2|2026-12-13|Avellino|Empoli",
@@ -607,13 +635,20 @@
         "league_code": "I2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        4,
+        3
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        4,
+        7
+      ],
       "match_id": "m_1R9hGk",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "D1|2026-12-13|Hoffenheim|Bayern Munich",
@@ -670,13 +705,20 @@
         "league_code": "I1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        4,
+        3
+      ],
       "match_id": "m_49hnCr",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "B1|2026-12-13|Mechelen|St. Gilloise",
@@ -733,13 +775,20 @@
         "league_code": "SP2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        4
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        7,
+        2
+      ],
       "match_id": "m_39B0cY",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "SP2|2026-12-13|Mallorca|Burgos",
@@ -942,7 +991,7 @@
   ],
   "date": "2026-12-13",
   "date_errors": [],
-  "stats_calls": 5,
+  "stats_calls": 7,
   "alternate_error": "api_access",
-  "alternate_attempt": "2026-12-13T20:19:20.059567+03:00"
+  "alternate_attempt": "2026-12-13T23:26:53.205736+03:00"
 }
