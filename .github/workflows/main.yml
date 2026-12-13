@@ -112,6 +112,13 @@ jobs:
           test -s docs/chronological.html
           test -s docs/chronological.csv
 
+      - name: Dinamik takim formu testi
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
+        run: |
+          python dynamic_form.py
+          test -s docs/dynamic-form.html
+          test -s docs/dynamic-form.csv
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
