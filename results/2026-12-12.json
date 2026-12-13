@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "date_errors": [],
-  "stats_calls": 0,
+  "stats_calls": 13,
   "rows": [
     {
       "key": "T1|2026-12-12|Erzurumspor|Kasimpasa",
@@ -2133,13 +2133,20 @@
         "league_code": "F2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        7,
+        4
+      ],
       "match_id": "m_1UfA0f",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "D2|2026-12-12|Dresden|Cottbus",
@@ -2151,13 +2158,20 @@
         "league_code": "D2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        3,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        2,
+        1
+      ],
       "match_id": "m_33e3c9",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "B1|2026-12-12|Beveren|Cercle Brugge",
@@ -2169,13 +2183,20 @@
         "league_code": "B1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        3,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        14,
+        4
+      ],
       "match_id": "m_1CvADY",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "B1|2026-12-12|Waregem|Standard",
@@ -2187,13 +2208,20 @@
         "league_code": "B1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        4,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        2,
+        7
+      ],
       "match_id": "m_4IDAhu",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "F1|2026-12-12|Angers|Strasbourg",
@@ -2205,13 +2233,20 @@
         "league_code": "F1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        5,
+        9
+      ],
       "match_id": "m_0b7SX2",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "F1|2026-12-12|Brest|Troyes",
@@ -2223,13 +2258,20 @@
         "league_code": "F1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        2,
+        5
+      ],
       "match_id": "m_0haaqY",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "F1|2026-12-12|Le Havre|Le Mans",
@@ -2241,13 +2283,20 @@
         "league_code": "F1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        3,
+        11
+      ],
       "match_id": "m_1FFcXp",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "F1|2026-12-12|Nice|Lens",
@@ -2259,13 +2308,20 @@
         "league_code": "F1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        3,
+        7
+      ],
       "match_id": "m_146ffC",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I1|2026-12-12|Como|Bologna",
@@ -2277,13 +2333,20 @@
         "league_code": "I1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        7,
+        3
+      ],
       "match_id": "m_2QD1uW",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "N1|2026-12-12|Zwolle|Excelsior",
@@ -2295,13 +2358,20 @@
         "league_code": "N1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        2,
+        6
+      ],
       "match_id": "m_3dh8in",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "SP1|2026-12-12|Betis|Santander",
@@ -2313,13 +2383,20 @@
         "league_code": "SP1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        7,
+        2
+      ],
       "match_id": "m_4NxA4l",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "SP2|2026-12-12|Las Palmas|Celta B",
@@ -2331,13 +2408,20 @@
         "league_code": "SP2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        6,
+        6
+      ],
       "match_id": "m_0jYSZF",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "P1|2026-12-12|Gil Vicente|Sp Lisbon",
@@ -2349,15 +2433,22 @@
         "league_code": "P1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        4
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        1,
+        6
+      ],
       "match_id": "m_2nHCfr",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     }
   ],
   "alternate_error": "api_access",
-  "alternate_attempt": "2026-12-12T23:29:55.632310+03:00"
+  "alternate_attempt": "2026-12-13T09:26:32.692477+03:00"
 }

@@ -190,5 +190,597 @@
     "probability": 0.8033924921248793,
     "captured_at": "2026-12-12T22:15:50.840927+03:00",
     "kickoff": "2026-12-12T23:00:00+03:00"
+  },
+  "[\"T1\", \"2026-12-13\", \"Kocaelispor\", \"Genclerbirligi\", \"Toplam gol\", \"3,5 Alt\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "13:30",
+      "home": "Kocaelispor",
+      "away": "Genclerbirligi",
+      "league_code": "T1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "Türkiye Süper Lig",
+    "market": "Toplam gol",
+    "option": "3,5 Alt",
+    "probability": 0.8869167714244733,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T13:30:00+03:00"
+  },
+  "[\"N1\", \"2026-12-13\", \"PSV Eindhoven\", \"Telstar\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "14:15",
+      "home": "PSV Eindhoven",
+      "away": "Telstar",
+      "league_code": "N1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "Hollanda Eredivisie",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.9099764317581409,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T14:15:00+03:00"
+  },
+  "[\"I1\", \"2026-12-13\", \"Lazio\", \"Roma\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "14:30",
+      "home": "Lazio",
+      "away": "Roma",
+      "league_code": "I1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "İtalya Serie A",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8971128581923246,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T14:30:00+03:00"
+  },
+  "[\"D2\", \"2026-12-13\", \"Bochum\", \"Heidenheim\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "15:30",
+      "home": "Bochum",
+      "away": "Heidenheim",
+      "league_code": "D2",
+      "source": "Football-data.co.uk"
+    },
+    "league": "Almanya Bundesliga 2",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.84115277607917,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T15:30:00+03:00"
+  },
+  "[\"T1\", \"2026-12-13\", \"Rizespor\", \"Buyuksehyr\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "16:00",
+      "home": "Rizespor",
+      "away": "Buyuksehyr",
+      "league_code": "T1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "Türkiye Süper Lig",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8341642599981431,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T16:00:00+03:00"
+  },
+  "[\"SP2\", \"2026-12-13\", \"Eibar\", \"Sp Gijon\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "16:00",
+      "home": "Eibar",
+      "away": "Sp Gijon",
+      "league_code": "SP2",
+      "source": "Football-data.co.uk"
+    },
+    "league": "İspanya Segunda División",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8298425249028543,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T16:00:00+03:00"
+  },
+  "[\"N1\", \"2026-12-13\", \"Groningen\", \"Feyenoord\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "16:30",
+      "home": "Groningen",
+      "away": "Feyenoord",
+      "league_code": "N1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "Hollanda Eredivisie",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.9124888492187104,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T16:30:00+03:00"
+  },
+  "[\"N1\", \"2026-12-13\", \"Willem II\", \"Den Haag\", \"Toplam korner\", \"8,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "16:30",
+      "home": "Willem II",
+      "away": "Den Haag",
+      "league_code": "N1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "Hollanda Eredivisie",
+    "market": "Toplam korner",
+    "option": "8,5 Üst",
+    "probability": 0.8024542401297358,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T16:30:00+03:00"
+  },
+  "[\"E1\", \"2026-12-13\", \"Lincoln\", \"Norwich\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "17:00",
+      "home": "Lincoln",
+      "away": "Norwich",
+      "league_code": "E1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "İngiltere Championship",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8987760097290695,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T17:00:00+03:00"
+  },
+  "[\"E0\", \"2026-12-13\", \"Arsenal\", \"Bournemouth\", \"Toplam gol\", \"3,5 Alt\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "17:00",
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "league_code": "E0",
+      "source": "Football-data.co.uk"
+    },
+    "league": "İngiltere Premier League",
+    "market": "Toplam gol",
+    "option": "3,5 Alt",
+    "probability": 0.8157921067536247,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T17:00:00+03:00"
+  },
+  "[\"I1\", \"2026-12-13\", \"Inter\", \"Torino\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "17:00",
+      "home": "Inter",
+      "away": "Torino",
+      "league_code": "I1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "İtalya Serie A",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8498464590845488,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T17:00:00+03:00"
+  },
+  "[\"I2\", \"2026-12-13\", \"Sudtirol\", \"Verona\", \"Toplam gol\", \"3,5 Alt\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "17:00",
+      "home": "Sudtirol",
+      "away": "Verona",
+      "league_code": "I2",
+      "source": "Football-data.co.uk"
+    },
+    "league": "İtalya Serie B",
+    "market": "Toplam gol",
+    "option": "3,5 Alt",
+    "probability": 0.8262146474620851,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T17:00:00+03:00"
+  },
+  "[\"B1\", \"2026-12-13\", \"Club Brugge\", \"Westerlo\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "18:00",
+      "home": "Club Brugge",
+      "away": "Westerlo",
+      "league_code": "B1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "Belçika Pro League",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8695476063047257,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T18:00:00+03:00"
+  },
+  "[\"G1\", \"2026-12-13\", \"Atromitos\", \"Olympiakos\", \"Toplam korner\", \"10,5 Alt\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "18:00",
+      "home": "Atromitos",
+      "away": "Olympiakos",
+      "league_code": "G1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "Yunanistan Super League",
+    "market": "Toplam korner",
+    "option": "10,5 Alt",
+    "probability": 0.8399025052290131,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T18:00:00+03:00"
+  },
+  "[\"SC0\", \"2026-12-13\", \"Hearts\", \"Motherwell\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "18:00",
+      "home": "Hearts",
+      "away": "Motherwell",
+      "league_code": "SC0",
+      "source": "Football-data.co.uk"
+    },
+    "league": "İskoçya Premiership",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8883196968002157,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T18:00:00+03:00"
+  },
+  "[\"SP1\", \"2026-12-13\", \"La Coruna\", \"Ath Bilbao\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "18:15",
+      "home": "La Coruna",
+      "away": "Ath Bilbao",
+      "league_code": "SP1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "İspanya La Liga",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8702121078744954,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T18:15:00+03:00"
+  },
+  "[\"SP2\", \"2026-12-13\", \"Granada\", \"Girona\", \"Toplam korner\", \"10,5 Alt\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "18:15",
+      "home": "Granada",
+      "away": "Girona",
+      "league_code": "SP2",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "İspanya Segunda División",
+    "market": "Toplam korner",
+    "option": "10,5 Alt",
+    "probability": 0.8141093174921149,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T18:15:00+03:00"
+  },
+  "[\"P1\", \"2026-12-13\", \"Casa Pia\", \"Nacional\", \"Toplam gol\", \"3,5 Alt\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "18:30",
+      "home": "Casa Pia",
+      "away": "Nacional",
+      "league_code": "P1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "Portekiz Primeira Liga",
+    "market": "Toplam gol",
+    "option": "3,5 Alt",
+    "probability": 0.8778095228440217,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T18:30:00+03:00"
+  },
+  "[\"N1\", \"2026-12-13\", \"AZ Alkmaar\", \"Nijmegen\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "18:45",
+      "home": "AZ Alkmaar",
+      "away": "Nijmegen",
+      "league_code": "N1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "Hollanda Eredivisie",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8400453532455219,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T18:45:00+03:00"
+  },
+  "[\"T1\", \"2026-12-13\", \"Fenerbahce\", \"Trabzonspor\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "19:00",
+      "home": "Fenerbahce",
+      "away": "Trabzonspor",
+      "league_code": "T1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "Türkiye Süper Lig",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8589552013713256,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T19:00:00+03:00"
+  },
+  "[\"F1\", \"2026-12-13\", \"Rennes\", \"Monaco\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "19:15",
+      "home": "Rennes",
+      "away": "Monaco",
+      "league_code": "F1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "Fransa Ligue 1",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8819324462509648,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T19:15:00+03:00"
+  },
+  "[\"D1\", \"2026-12-13\", \"Hoffenheim\", \"Bayern Munich\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "19:30",
+      "home": "Hoffenheim",
+      "away": "Bayern Munich",
+      "league_code": "D1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "Almanya Bundesliga",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8522446188372934,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T19:30:00+03:00"
+  },
+  "[\"E0\", \"2026-12-13\", \"Coventry\", \"Aston Villa\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "19:30",
+      "home": "Coventry",
+      "away": "Aston Villa",
+      "league_code": "E0",
+      "source": "Football-data.co.uk"
+    },
+    "league": "İngiltere Premier League",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8460514167617555,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T19:30:00+03:00"
+  },
+  "[\"G1\", \"2026-12-13\", \"AEK\", \"Volos NFC\", \"Maç sonucu\", \"Ev sahibi\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "20:00",
+      "home": "AEK",
+      "away": "Volos NFC",
+      "league_code": "G1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "Yunanistan Super League",
+    "market": "Maç sonucu",
+    "option": "Ev sahibi",
+    "probability": 0.9329537922494308,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T20:00:00+03:00"
+  },
+  "[\"G1\", \"2026-12-13\", \"AEK\", \"Volos NFC\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "20:00",
+      "home": "AEK",
+      "away": "Volos NFC",
+      "league_code": "G1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "Yunanistan Super League",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.9246981343057453,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T20:00:00+03:00"
+  },
+  "[\"I1\", \"2026-12-13\", \"Parma\", \"Fiorentina\", \"Toplam korner\", \"10,5 Alt\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "20:00",
+      "home": "Parma",
+      "away": "Fiorentina",
+      "league_code": "I1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "İtalya Serie A",
+    "market": "Toplam korner",
+    "option": "10,5 Alt",
+    "probability": 0.8032873218815937,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T20:00:00+03:00"
+  },
+  "[\"B1\", \"2026-12-13\", \"Mechelen\", \"St. Gilloise\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "20:30",
+      "home": "Mechelen",
+      "away": "St. Gilloise",
+      "league_code": "B1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "Belçika Pro League",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8858501564751887,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T20:30:00+03:00"
+  },
+  "[\"G1\", \"2026-12-13\", \"PAOK\", \"Panathinaikos\", \"Toplam gol\", \"3,5 Alt\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "20:30",
+      "home": "PAOK",
+      "away": "Panathinaikos",
+      "league_code": "G1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "Yunanistan Super League",
+    "market": "Toplam gol",
+    "option": "3,5 Alt",
+    "probability": 0.8520565198510079,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T20:30:00+03:00"
+  },
+  "[\"SP1\", \"2026-12-13\", \"Sociedad\", \"Getafe\", \"Toplam gol\", \"3,5 Alt\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "20:30",
+      "home": "Sociedad",
+      "away": "Getafe",
+      "league_code": "SP1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "İspanya La Liga",
+    "market": "Toplam gol",
+    "option": "3,5 Alt",
+    "probability": 0.819440786434378,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T20:30:00+03:00"
+  },
+  "[\"P1\", \"2026-12-13\", \"Guimaraes\", \"Alverca\", \"Toplam gol\", \"3,5 Alt\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "21:00",
+      "home": "Guimaraes",
+      "away": "Alverca",
+      "league_code": "P1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "Portekiz Primeira Liga",
+    "market": "Toplam gol",
+    "option": "3,5 Alt",
+    "probability": 0.8028484196025997,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T21:00:00+03:00"
+  },
+  "[\"D1\", \"2026-12-13\", \"Werder Bremen\", \"Leverkusen\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "21:30",
+      "home": "Werder Bremen",
+      "away": "Leverkusen",
+      "league_code": "D1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "Almanya Bundesliga",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.9023411973032575,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T21:30:00+03:00"
+  },
+  "[\"I2\", \"2026-12-13\", \"Modena\", \"Catanzaro\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "21:30",
+      "home": "Modena",
+      "away": "Catanzaro",
+      "league_code": "I2",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "İtalya Serie B",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8184401070893519,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T21:30:00+03:00"
+  },
+  "[\"N1\", \"2026-12-13\", \"Ajax\", \"Cambuur\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "22:00",
+      "home": "Ajax",
+      "away": "Cambuur",
+      "league_code": "N1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "Hollanda Eredivisie",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8981170488722575,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T22:00:00+03:00"
+  },
+  "[\"I1\", \"2026-12-13\", \"Napoli\", \"Milan\", \"Toplam gol\", \"3,5 Alt\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "22:45",
+      "home": "Napoli",
+      "away": "Milan",
+      "league_code": "I1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "İtalya Serie A",
+    "market": "Toplam gol",
+    "option": "3,5 Alt",
+    "probability": 0.8336863716583571,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T22:45:00+03:00"
+  },
+  "[\"SP1\", \"2026-12-13\", \"Real Madrid\", \"Osasuna\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "23:00",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "league_code": "SP1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "İspanya La Liga",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.94127486574982,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T23:00:00+03:00"
+  },
+  "[\"SP1\", \"2026-12-13\", \"Real Madrid\", \"Osasuna\", \"Maç sonucu\", \"Ev sahibi\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "23:00",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "league_code": "SP1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "İspanya La Liga",
+    "market": "Maç sonucu",
+    "option": "Ev sahibi",
+    "probability": 0.8398496259306903,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T23:00:00+03:00"
+  },
+  "[\"SP1\", \"2026-12-13\", \"Real Madrid\", \"Osasuna\", \"Toplam gol\", \"2,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-13",
+      "time": "23:00",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "league_code": "SP1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "İspanya La Liga",
+    "market": "Toplam gol",
+    "option": "2,5 Üst",
+    "probability": 0.831792756159306,
+    "captured_at": "2026-12-13T09:10:38.124437+03:00",
+    "kickoff": "2026-12-13T23:00:00+03:00"
   }
 }

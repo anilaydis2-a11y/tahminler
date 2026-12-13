@@ -1,134 +1,674 @@
 ﻿date,time,league,home,away,market,prediction,probability,actual,status,score,half,corners,captured_at,version
-2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,1X2,2,0.5274753429953825,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
-2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,BTTS,yes,0.5044566355472151,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
-2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,HTFT,2/2,0.31667883476215924,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
-2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,AH -0.5,away_plus_0_5,0.7735914680404198,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
-2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,OU 1.5,over,0.7370506765474979,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
-2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,OU 2.5,under,0.5126377593585832,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
-2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,OU 3.5,under,0.7309597597330568,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
-2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,CORNER 8.5,under,0.5519053596606934,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
-2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,CORNER 9.5,under,0.6798400729821864,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
-2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,CORNER 10.5,under,0.7859192727779243,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,1X2,2,0.5940325149469082,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,BTTS,yes,0.620514145354184,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,HTFT,2/2,0.3773149524807734,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,AH -0.5,away_plus_0_5,0.796100991070167,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,OU 1.5,over,0.8505720186523915,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,OU 2.5,over,0.655879253851267,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,OU 3.5,under,0.5633054968193771,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,CORNER 8.5,over,0.6856307769917014,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,CORNER 9.5,over,0.5627406491313732,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,CORNER 10.5,under,0.562197647526627,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya La Liga,Betis,Santander,1X2,1,0.6856121210217122,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya La Liga,Betis,Santander,BTTS,yes,0.6196598299775293,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya La Liga,Betis,Santander,HTFT,1/1,0.4561000438904309,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya La Liga,Betis,Santander,AH -0.5,home_minus_0_5,0.6856121210217122,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya La Liga,Betis,Santander,OU 1.5,over,0.8811817891325284,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya La Liga,Betis,Santander,OU 2.5,over,0.7097428566127708,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya La Liga,Betis,Santander,OU 3.5,under,0.5000800622521566,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya La Liga,Betis,Santander,CORNER 8.5,over,0.8033924921248793,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya La Liga,Betis,Santander,CORNER 9.5,over,0.7035425579400101,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya La Liga,Betis,Santander,CORNER 10.5,over,0.5894877819276506,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,1X2,1,0.5865126157336809,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,BTTS,yes,0.5362688623419167,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,HTFT,1/1,0.36448778288274164,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,AH -0.5,home_minus_0_5,0.5865126157336809,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,OU 1.5,over,0.7852955855191327,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,OU 2.5,over,0.5538717301713769,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,OU 3.5,under,0.6697829668188091,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,CORNER 8.5,over,0.6481047206916157,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,CORNER 9.5,over,0.5210527478565858,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
-2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,CORNER 10.5,under,0.6038816920978602,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,1X2,1,0.4981489579259599,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,BTTS,yes,0.5919832732182996,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,HTFT,1/1,0.30143838185831234,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,AH -0.5,away_plus_0_5,0.5018510420740401,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,OU 1.5,over,0.8042564936376163,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,OU 2.5,over,0.5819365720402551,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,OU 3.5,under,0.6420856336864682,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,CORNER 8.5,over,0.8704236304939043,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,CORNER 9.5,over,0.7921181152662375,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,CORNER 10.5,over,0.6948887671918847,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Waregem,Standard,1X2,2,0.4953374174273114,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Waregem,Standard,BTTS,yes,0.7119981610206184,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Waregem,Standard,HTFT,2/2,0.30764057359273644,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Waregem,Standard,AH -0.5,away_plus_0_5,0.7025662913282562,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Waregem,Standard,OU 1.5,over,0.8915438202124703,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Waregem,Standard,OU 2.5,over,0.7290614173455805,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Waregem,Standard,OU 3.5,over,0.5239330375669715,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Waregem,Standard,CORNER 8.5,over,0.6718523456345085,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Waregem,Standard,CORNER 9.5,over,0.5472722234597912,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Belçika Pro League,Waregem,Standard,CORNER 10.5,under,0.5778269825573208,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,1X2,2,0.6216032628045032,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,BTTS,yes,0.6012627106951612,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,HTFT,2/2,0.3984878295063151,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,AH -0.5,away_plus_0_5,0.8178876788777698,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,OU 1.5,over,0.8463366912105066,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,OU 2.5,over,0.6487656346268931,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,OU 3.5,under,0.5712708896177305,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,CORNER 8.5,over,0.5165983164827785,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,CORNER 9.5,under,0.6148350310679117,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,CORNER 10.5,under,0.7303868491228935,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,1X2,1,0.7053213945428358,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,BTTS,no,0.5176195648115163,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,HTFT,1/1,0.46184062653061936,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,AH -0.5,home_minus_0_5,0.7053213945428358,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,OU 1.5,over,0.8027066382351052,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,OU 2.5,over,0.5795980614222905,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,OU 3.5,under,0.6444379552508803,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,CORNER 8.5,over,0.5277673474510423,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,CORNER 9.5,under,0.6038729017540926,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,CORNER 10.5,under,0.7207036229236499,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,1X2,2,0.5158537377316507,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,BTTS,yes,0.5126673594599449,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,HTFT,2/2,0.3087240925705949,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,AH -0.5,away_plus_0_5,0.7632193972381723,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,OU 1.5,over,0.7407525377214127,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,OU 2.5,under,0.5077644535291167,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,OU 3.5,under,0.7266827725895171,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,CORNER 8.5,under,0.5925473414375915,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,CORNER 9.5,under,0.716624258727011,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,CORNER 10.5,under,0.8158857925585465,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,1X2,2,0.4665432952124605,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,BTTS,yes,0.6885751031954532,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,HTFT,2/2,0.28503031374573745,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,AH -0.5,away_plus_0_5,0.6829500219805045,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,OU 1.5,over,0.8725774585376613,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,OU 2.5,over,0.6941406070129517,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,OU 3.5,under,0.5189420726172478,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,CORNER 8.5,over,0.7120951598250356,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,CORNER 9.5,over,0.5929997518154864,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,CORNER 10.5,under,0.5310579648611274,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,İtalya Serie A,Como,Bologna,1X2,1,0.4940253803813081,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,İtalya Serie A,Como,Bologna,BTTS,no,0.5758075784239909,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,İtalya Serie A,Como,Bologna,HTFT,1/1,0.28659668978294656,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,İtalya Serie A,Como,Bologna,AH -0.5,away_plus_0_5,0.5059746196186918,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,İtalya Serie A,Como,Bologna,OU 1.5,over,0.6486008467952573,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,İtalya Serie A,Como,Bologna,OU 2.5,under,0.619215364531194,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,İtalya Serie A,Como,Bologna,OU 3.5,under,0.816779328919962,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,İtalya Serie A,Como,Bologna,CORNER 8.5,over,0.5109817932491453,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,İtalya Serie A,Como,Bologna,CORNER 9.5,under,0.620308533043718,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
-2026-12-12,22:45,İtalya Serie A,Como,Bologna,CORNER 10.5,under,0.7351875685499736,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
-2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,1X2,1,0.6488141836557452,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
-2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,BTTS,yes,0.5074873999210288,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
-2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,HTFT,1/1,0.4135372369640158,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
-2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,AH -0.5,home_minus_0_5,0.6488141836557452,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
-2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,OU 1.5,over,0.7902259574828846,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
-2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,OU 2.5,over,0.5610573379923527,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
-2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,OU 3.5,under,0.6628012822534042,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
-2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,CORNER 8.5,over,0.827051750719176,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
-2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,CORNER 9.5,over,0.7339783382970295,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
-2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,CORNER 10.5,over,0.6247278803824623,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
-2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,1X2,2,0.4297887530806789,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
-2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,BTTS,yes,0.6167002719436413,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
-2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,HTFT,2/2,0.25464247461816525,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
-2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,AH -0.5,away_plus_0_5,0.6670386751141271,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
-2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,OU 1.5,over,0.8143051835785754,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
-2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,OU 2.5,over,0.5972993311066843,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
-2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,OU 3.5,under,0.6264268990579804,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
-2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,CORNER 8.5,over,0.5821084844729895,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
-2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,CORNER 9.5,under,0.5490390100522511,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
-2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,CORNER 10.5,under,0.6708968903819539,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
+2026-12-13,23:30,Portekiz Primeira Liga,Porto,Estrela,1X2,1,0.7594387167748294,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128914+03:00,poisson-baseline-v3.0
+2026-12-13,23:30,Portekiz Primeira Liga,Porto,Estrela,BTTS,no,0.5757513120538903,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128914+03:00,poisson-baseline-v3.0
+2026-12-13,23:30,Portekiz Primeira Liga,Porto,Estrela,HTFT,1/1,0.5090943551571758,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128914+03:00,poisson-baseline-v3.0
+2026-12-13,23:30,Portekiz Primeira Liga,Porto,Estrela,AH -0.5,home_minus_0_5,0.7594387167748294,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128914+03:00,poisson-baseline-v3.0
+2026-12-13,23:30,Portekiz Primeira Liga,Porto,Estrela,OU 1.5,over,0.7989634337083749,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128914+03:00,poisson-baseline-v3.0
+2026-12-13,23:30,Portekiz Primeira Liga,Porto,Estrela,OU 2.5,over,0.5739834311206258,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128914+03:00,poisson-baseline-v3.0
+2026-12-13,23:30,Portekiz Primeira Liga,Porto,Estrela,OU 3.5,under,0.6500524417189344,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128914+03:00,poisson-baseline-v3.0
+2026-12-13,23:30,Portekiz Primeira Liga,Porto,Estrela,CORNER 8.5,over,0.555275116663175,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128914+03:00,poisson-baseline-v3.0
+2026-12-13,23:30,Portekiz Primeira Liga,Porto,Estrela,CORNER 9.5,under,0.5764300129921522,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128914+03:00,poisson-baseline-v3.0
+2026-12-13,23:30,Portekiz Primeira Liga,Porto,Estrela,CORNER 10.5,under,0.6960621724290744,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128914+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya La Liga,Real Madrid,Osasuna,1X2,1,0.8398496259306903,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128910+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya La Liga,Real Madrid,Osasuna,BTTS,yes,0.610757467314086,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128910+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya La Liga,Real Madrid,Osasuna,HTFT,1/1,0.6180877300089305,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128910+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya La Liga,Real Madrid,Osasuna,AH -0.5,home_minus_0_5,0.8398496259306903,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128910+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya La Liga,Real Madrid,Osasuna,OU 1.5,over,0.94127486574982,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128910+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya La Liga,Real Madrid,Osasuna,OU 2.5,over,0.831792756159306,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128910+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya La Liga,Real Madrid,Osasuna,OU 3.5,over,0.6658034112752329,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128910+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya La Liga,Real Madrid,Osasuna,CORNER 8.5,over,0.6529310369698297,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128910+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya La Liga,Real Madrid,Osasuna,CORNER 9.5,over,0.5263371027020645,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128910+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya La Liga,Real Madrid,Osasuna,CORNER 10.5,under,0.5986744073873537,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128910+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya Segunda División,Valladolid,Tenerife,1X2,1,0.5777117727444374,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128912+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya Segunda División,Valladolid,Tenerife,BTTS,yes,0.5542203920077317,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128912+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya Segunda División,Valladolid,Tenerife,HTFT,1/1,0.35895341320344126,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128912+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya Segunda División,Valladolid,Tenerife,AH -0.5,home_minus_0_5,0.5777117727444374,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128912+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya Segunda División,Valladolid,Tenerife,OU 1.5,over,0.7963188895404725,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128912+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya Segunda División,Valladolid,Tenerife,OU 2.5,over,0.5700448248724544,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128912+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya Segunda División,Valladolid,Tenerife,OU 3.5,under,0.6539630497709856,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128912+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya Segunda División,Valladolid,Tenerife,CORNER 8.5,over,0.5768003204943971,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128912+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya Segunda División,Valladolid,Tenerife,CORNER 9.5,under,0.5545068987501869,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128912+03:00,poisson-baseline-v3.0
+2026-12-13,23:00,İspanya Segunda División,Valladolid,Tenerife,CORNER 10.5,under,0.675966076551427,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128912+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,Fransa Ligue 1,Lyon,Marseille,1X2,1,0.45411873718542123,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128905+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,Fransa Ligue 1,Lyon,Marseille,BTTS,yes,0.57932722781593,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128905+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,Fransa Ligue 1,Lyon,Marseille,HTFT,1/1,0.2691708265457488,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128905+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,Fransa Ligue 1,Lyon,Marseille,AH -0.5,away_plus_0_5,0.5458812628145788,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128905+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,Fransa Ligue 1,Lyon,Marseille,OU 1.5,over,0.7856857485764402,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128905+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,Fransa Ligue 1,Lyon,Marseille,OU 2.5,over,0.5544375659561128,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128905+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,Fransa Ligue 1,Lyon,Marseille,OU 3.5,under,0.6692358961376934,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128905+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,Fransa Ligue 1,Lyon,Marseille,CORNER 8.5,over,0.6577193219376575,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128905+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,Fransa Ligue 1,Lyon,Marseille,CORNER 9.5,over,0.5316019846219714,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128905+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,Fransa Ligue 1,Lyon,Marseille,CORNER 10.5,under,0.5934643748827506,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128905+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,İtalya Serie A,Napoli,Milan,1X2,1,0.3677936313721742,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128908+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,İtalya Serie A,Napoli,Milan,BTTS,no,0.5718594413409057,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128908+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,İtalya Serie A,Napoli,Milan,HTFT,X/X,0.20402722163256817,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128908+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,İtalya Serie A,Napoli,Milan,AH -0.5,away_plus_0_5,0.6322063686278259,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128908+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,İtalya Serie A,Napoli,Milan,OU 1.5,over,0.6270457117417565,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128908+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,İtalya Serie A,Napoli,Milan,OU 2.5,under,0.6425943544986579,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128908+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,İtalya Serie A,Napoli,Milan,OU 3.5,under,0.8336863716583571,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128908+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,İtalya Serie A,Napoli,Milan,CORNER 8.5,over,0.5333180397132204,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128908+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,İtalya Serie A,Napoli,Milan,CORNER 9.5,under,0.5983864626006604,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128908+03:00,poisson-baseline-v3.0
+2026-12-13,22:45,İtalya Serie A,Napoli,Milan,CORNER 10.5,under,0.7158229771638709,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128908+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,Hollanda Eredivisie,Ajax,Cambuur,1X2,1,0.6524356169691207,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128901+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,Hollanda Eredivisie,Ajax,Cambuur,BTTS,yes,0.6691070657555501,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128901+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,Hollanda Eredivisie,Ajax,Cambuur,HTFT,1/1,0.43060053955384986,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128901+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,Hollanda Eredivisie,Ajax,Cambuur,AH -0.5,home_minus_0_5,0.6524356169691207,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128901+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,Hollanda Eredivisie,Ajax,Cambuur,OU 1.5,over,0.8981170488722575,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128901+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,Hollanda Eredivisie,Ajax,Cambuur,OU 2.5,over,0.7416374588018254,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128901+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,Hollanda Eredivisie,Ajax,Cambuur,OU 3.5,over,0.5399741059465196,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128901+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,Hollanda Eredivisie,Ajax,Cambuur,CORNER 8.5,over,0.6671803212492811,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128901+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,Hollanda Eredivisie,Ajax,Cambuur,CORNER 9.5,over,0.5420702855281477,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128901+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,Hollanda Eredivisie,Ajax,Cambuur,CORNER 10.5,under,0.5830397501929856,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128901+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,İngiltere Premier League,Crystal Palace,Man United,1X2,2,0.38531339350011035,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128903+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,İngiltere Premier League,Crystal Palace,Man United,BTTS,yes,0.5312999633269684,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128903+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,İngiltere Premier League,Crystal Palace,Man United,HTFT,2/2,0.21991131520364335,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128903+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,İngiltere Premier League,Crystal Palace,Man United,AH -0.5,away_plus_0_5,0.6482974615363156,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128903+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,İngiltere Premier League,Crystal Palace,Man United,OU 1.5,over,0.7349873664340048,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128903+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,İngiltere Premier League,Crystal Palace,Man United,OU 2.5,under,0.5153383497023978,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128903+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,İngiltere Premier League,Crystal Palace,Man United,OU 3.5,under,0.7333162316650221,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128903+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,İngiltere Premier League,Crystal Palace,Man United,CORNER 8.5,over,0.6856307769917014,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128903+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,İngiltere Premier League,Crystal Palace,Man United,CORNER 9.5,over,0.5627406491313732,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128903+03:00,poisson-baseline-v3.0
+2026-12-13,22:00,İngiltere Premier League,Crystal Palace,Man United,CORNER 10.5,under,0.562197647526627,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128903+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,Almanya Bundesliga,Werder Bremen,Leverkusen,1X2,1,0.42998703929959886,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128897+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,Almanya Bundesliga,Werder Bremen,Leverkusen,BTTS,yes,0.7369657071956925,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128897+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,Almanya Bundesliga,Werder Bremen,Leverkusen,HTFT,1/1,0.2620678482282073,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128897+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,Almanya Bundesliga,Werder Bremen,Leverkusen,AH -0.5,away_plus_0_5,0.5700129607004012,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128897+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,Almanya Bundesliga,Werder Bremen,Leverkusen,OU 1.5,over,0.9023411973032575,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128897+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,Almanya Bundesliga,Werder Bremen,Leverkusen,OU 2.5,over,0.7498591115730293,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128897+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,Almanya Bundesliga,Werder Bremen,Leverkusen,OU 3.5,over,0.5506423906597584,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128897+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,Almanya Bundesliga,Werder Bremen,Leverkusen,CORNER 8.5,under,0.5059844824099601,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128897+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,Almanya Bundesliga,Werder Bremen,Leverkusen,CORNER 9.5,under,0.6366855076936999,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128897+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,Almanya Bundesliga,Werder Bremen,Leverkusen,CORNER 10.5,under,0.7494151420009255,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128897+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,İtalya Serie B,Modena,Catanzaro,1X2,1,0.6661103110043585,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128899+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,İtalya Serie B,Modena,Catanzaro,BTTS,yes,0.5345315750960854,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128899+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,İtalya Serie B,Modena,Catanzaro,HTFT,1/1,0.4310231541445005,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128899+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,İtalya Serie B,Modena,Catanzaro,AH -0.5,home_minus_0_5,0.6661103110043585,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128899+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,İtalya Serie B,Modena,Catanzaro,OU 1.5,over,0.8184401070893519,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128899+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,İtalya Serie B,Modena,Catanzaro,OU 2.5,over,0.6037244613163566,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128899+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,İtalya Serie B,Modena,Catanzaro,OU 3.5,under,0.6197709736342769,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128899+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,İtalya Serie B,Modena,Catanzaro,CORNER 8.5,over,0.5221938072551453,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128899+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,İtalya Serie B,Modena,Catanzaro,CORNER 9.5,under,0.6093561213129128,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128899+03:00,poisson-baseline-v3.0
+2026-12-13,21:30,İtalya Serie B,Modena,Catanzaro,CORNER 10.5,under,0.7255585582146975,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128899+03:00,poisson-baseline-v3.0
+2026-12-13,21:15,Belçika Pro League,Gent,St Truiden,1X2,1,0.5619948377853943,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128895+03:00,poisson-baseline-v3.0
+2026-12-13,21:15,Belçika Pro League,Gent,St Truiden,BTTS,no,0.5505254440226097,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128895+03:00,poisson-baseline-v3.0
+2026-12-13,21:15,Belçika Pro League,Gent,St Truiden,HTFT,1/1,0.33834574030807624,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128895+03:00,poisson-baseline-v3.0
+2026-12-13,21:15,Belçika Pro League,Gent,St Truiden,AH -0.5,home_minus_0_5,0.5619948377853943,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128895+03:00,poisson-baseline-v3.0
+2026-12-13,21:15,Belçika Pro League,Gent,St Truiden,OU 1.5,over,0.700083404218714,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128895+03:00,poisson-baseline-v3.0
+2026-12-13,21:15,Belçika Pro League,Gent,St Truiden,OU 2.5,under,0.5593953289491256,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128895+03:00,poisson-baseline-v3.0
+2026-12-13,21:15,Belçika Pro League,Gent,St Truiden,OU 3.5,under,0.770404171635102,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128895+03:00,poisson-baseline-v3.0
+2026-12-13,21:15,Belçika Pro League,Gent,St Truiden,CORNER 8.5,over,0.6624692015616559,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128895+03:00,poisson-baseline-v3.0
+2026-12-13,21:15,Belçika Pro League,Gent,St Truiden,CORNER 9.5,over,0.5368466284868243,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128895+03:00,poisson-baseline-v3.0
+2026-12-13,21:15,Belçika Pro League,Gent,St Truiden,CORNER 10.5,under,0.5882525172001954,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128895+03:00,poisson-baseline-v3.0
+2026-12-13,21:00,Portekiz Primeira Liga,Guimaraes,Alverca,1X2,1,0.48574586797545455,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128893+03:00,poisson-baseline-v3.0
+2026-12-13,21:00,Portekiz Primeira Liga,Guimaraes,Alverca,BTTS,no,0.5568396183808921,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128893+03:00,poisson-baseline-v3.0
+2026-12-13,21:00,Portekiz Primeira Liga,Guimaraes,Alverca,HTFT,1/1,0.28213252431689034,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128893+03:00,poisson-baseline-v3.0
+2026-12-13,21:00,Portekiz Primeira Liga,Guimaraes,Alverca,AH -0.5,away_plus_0_5,0.5142541320245455,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128893+03:00,poisson-baseline-v3.0
+2026-12-13,21:00,Portekiz Primeira Liga,Guimaraes,Alverca,OU 1.5,over,0.665144495241115,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128893+03:00,poisson-baseline-v3.0
+2026-12-13,21:00,Portekiz Primeira Liga,Guimaraes,Alverca,OU 2.5,under,0.6006230430067812,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128893+03:00,poisson-baseline-v3.0
+2026-12-13,21:00,Portekiz Primeira Liga,Guimaraes,Alverca,OU 3.5,under,0.8028484196025997,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128893+03:00,poisson-baseline-v3.0
+2026-12-13,21:00,Portekiz Primeira Liga,Guimaraes,Alverca,CORNER 8.5,over,0.6856307769917018,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128893+03:00,poisson-baseline-v3.0
+2026-12-13,21:00,Portekiz Primeira Liga,Guimaraes,Alverca,CORNER 9.5,over,0.5627406491313737,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128893+03:00,poisson-baseline-v3.0
+2026-12-13,21:00,Portekiz Primeira Liga,Guimaraes,Alverca,CORNER 10.5,under,0.5621976475266266,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128893+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Belçika Pro League,Mechelen,St. Gilloise,1X2,2,0.729555325416313,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128881+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Belçika Pro League,Mechelen,St. Gilloise,BTTS,yes,0.5958973088174755,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128881+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Belçika Pro League,Mechelen,St. Gilloise,HTFT,2/2,0.49561516302720215,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128881+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Belçika Pro League,Mechelen,St. Gilloise,AH -0.5,away_plus_0_5,0.882768977961427,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128881+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Belçika Pro League,Mechelen,St. Gilloise,OU 1.5,over,0.8858501564751887,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128881+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Belçika Pro League,Mechelen,St. Gilloise,OU 2.5,over,0.7183722955779682,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128881+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Belçika Pro League,Mechelen,St. Gilloise,OU 3.5,over,0.5105544042528964,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128881+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Belçika Pro League,Mechelen,St. Gilloise,CORNER 8.5,over,0.6718523456345086,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128881+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Belçika Pro League,Mechelen,St. Gilloise,CORNER 9.5,over,0.5472722234597913,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128881+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Belçika Pro League,Mechelen,St. Gilloise,CORNER 10.5,under,0.5778269825573207,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128881+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Yunanistan Super League,PAOK,Panathinaikos,1X2,1,0.3922495360058064,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128884+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Yunanistan Super League,PAOK,Panathinaikos,BTTS,no,0.5966090315373724,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128884+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Yunanistan Super League,PAOK,Panathinaikos,HTFT,1/1,0.2171262675546803,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128884+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Yunanistan Super League,PAOK,Panathinaikos,AH -0.5,away_plus_0_5,0.6077504639941935,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128884+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Yunanistan Super League,PAOK,Panathinaikos,OU 1.5,over,0.6014898048953419,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128884+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Yunanistan Super League,PAOK,Panathinaikos,OU 2.5,under,0.6691286254335334,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128884+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Yunanistan Super League,PAOK,Panathinaikos,OU 3.5,under,0.8520565198510079,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128884+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Yunanistan Super League,PAOK,Panathinaikos,CORNER 8.5,under,0.5231050450328871,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128884+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Yunanistan Super League,PAOK,Panathinaikos,CORNER 9.5,under,0.6529736580605252,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128884+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,Yunanistan Super League,PAOK,Panathinaikos,CORNER 10.5,under,0.7633619791340176,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128884+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya La Liga,Sociedad,Getafe,1X2,1,0.5307611963900162,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128886+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya La Liga,Sociedad,Getafe,BTTS,no,0.5930564181065117,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128886+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya La Liga,Sociedad,Getafe,HTFT,1/1,0.311653581407274,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128886+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya La Liga,Sociedad,Getafe,AH -0.5,home_minus_0_5,0.5307611963900162,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128886+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya La Liga,Sociedad,Getafe,OU 1.5,over,0.6453203278042611,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128886+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya La Liga,Sociedad,Getafe,OU 2.5,under,0.6228342596656813,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128886+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya La Liga,Sociedad,Getafe,OU 3.5,under,0.819440786434378,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128886+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya La Liga,Sociedad,Getafe,CORNER 8.5,over,0.6529310369698297,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128886+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya La Liga,Sociedad,Getafe,CORNER 9.5,over,0.5263371027020645,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128886+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya La Liga,Sociedad,Getafe,CORNER 10.5,under,0.5986744073873537,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128886+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Cordoba,Castellon,1X2,2,0.46714525370224536,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128888+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Cordoba,Castellon,BTTS,no,0.5005632691074309,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128888+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Cordoba,Castellon,HTFT,2/2,0.27301248799753525,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128888+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Cordoba,Castellon,AH -0.5,away_plus_0_5,0.7292973456764528,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128888+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Cordoba,Castellon,OU 1.5,over,0.7154390961510787,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128888+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Cordoba,Castellon,OU 2.5,under,0.5403832288754201,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128888+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Cordoba,Castellon,OU 3.5,under,0.7547102435604103,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128888+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Cordoba,Castellon,CORNER 8.5,over,0.6718523456345086,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128888+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Cordoba,Castellon,CORNER 9.5,over,0.5472722234597913,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128888+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Cordoba,Castellon,CORNER 10.5,under,0.5778269825573207,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128888+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Mallorca,Burgos,1X2,1,0.5661908613508301,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128890+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Mallorca,Burgos,BTTS,yes,0.5010469909625139,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128890+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Mallorca,Burgos,HTFT,1/1,0.3457093884621645,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128890+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Mallorca,Burgos,AH -0.5,home_minus_0_5,0.5661908613508301,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128890+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Mallorca,Burgos,OU 1.5,over,0.7480625297165117,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128890+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Mallorca,Burgos,OU 2.5,over,0.5019662004437574,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128890+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Mallorca,Burgos,OU 3.5,under,0.7180473458917555,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128890+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Mallorca,Burgos,CORNER 8.5,over,0.5579904067466712,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128890+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Mallorca,Burgos,CORNER 9.5,under,0.5736864399494053,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128890+03:00,poisson-baseline-v3.0
+2026-12-13,20:30,İspanya Segunda División,Mallorca,Burgos,CORNER 10.5,under,0.6935672357956248,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128890+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,Yunanistan Super League,AEK,Volos NFC,1X2,1,0.9329537922494308,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128878+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,Yunanistan Super League,AEK,Volos NFC,BTTS,no,0.6500016844441098,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128878+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,Yunanistan Super League,AEK,Volos NFC,HTFT,1/1,0.7341935329839769,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128878+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,Yunanistan Super League,AEK,Volos NFC,AH -0.5,home_minus_0_5,0.9329537922494308,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128878+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,Yunanistan Super League,AEK,Volos NFC,OU 1.5,over,0.9246981343057453,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128878+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,Yunanistan Super League,AEK,Volos NFC,OU 2.5,over,0.7954085121914383,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128878+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,Yunanistan Super League,AEK,Volos NFC,OU 3.5,over,0.6125422097060127,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128878+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,Yunanistan Super League,AEK,Volos NFC,CORNER 8.5,under,0.5461237997857712,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128878+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,Yunanistan Super League,AEK,Volos NFC,CORNER 9.5,under,0.6745001635359719,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128878+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,Yunanistan Super League,AEK,Volos NFC,CORNER 10.5,under,0.781480466661139,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128878+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,İtalya Serie A,Parma,Fiorentina,1X2,2,0.5072480609481331,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128879+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,İtalya Serie A,Parma,Fiorentina,BTTS,yes,0.5809995949860417,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128879+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,İtalya Serie A,Parma,Fiorentina,HTFT,2/2,0.3073296801152625,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128879+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,İtalya Serie A,Parma,Fiorentina,AH -0.5,away_plus_0_5,0.7407796745359683,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128879+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,İtalya Serie A,Parma,Fiorentina,OU 1.5,over,0.797286385421644,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128879+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,İtalya Serie A,Parma,Fiorentina,OU 2.5,over,0.5714830720536084,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128879+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,İtalya Serie A,Parma,Fiorentina,OU 3.5,under,0.6525376822947593,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128879+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,İtalya Serie A,Parma,Fiorentina,CORNER 8.5,under,0.5751046591374942,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128879+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,İtalya Serie A,Parma,Fiorentina,CORNER 9.5,under,0.7009985420307905,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128879+03:00,poisson-baseline-v3.0
+2026-12-13,20:00,İtalya Serie A,Parma,Fiorentina,CORNER 10.5,under,0.8032873218815937,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128879+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,Almanya Bundesliga,Hoffenheim,Bayern Munich,1X2,2,0.6202572331108113,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128874+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,Almanya Bundesliga,Hoffenheim,Bayern Munich,BTTS,yes,0.6107003888065078,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128874+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,Almanya Bundesliga,Hoffenheim,Bayern Munich,HTFT,2/2,0.3981416993014753,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128874+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,Almanya Bundesliga,Hoffenheim,Bayern Munich,AH -0.5,away_plus_0_5,0.8154010657194415,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128874+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,Almanya Bundesliga,Hoffenheim,Bayern Munich,OU 1.5,over,0.8522446188372934,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128874+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,Almanya Bundesliga,Hoffenheim,Bayern Munich,OU 2.5,over,0.6587098561922272,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128874+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,Almanya Bundesliga,Hoffenheim,Bayern Munich,OU 3.5,under,0.560111937442693,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128874+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,Almanya Bundesliga,Hoffenheim,Bayern Munich,CORNER 8.5,over,0.745058474602117,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128874+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,Almanya Bundesliga,Hoffenheim,Bayern Munich,CORNER 9.5,over,0.631753894693582,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128874+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,Almanya Bundesliga,Hoffenheim,Bayern Munich,CORNER 10.5,over,0.5099514712919069,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128874+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,İngiltere Premier League,Coventry,Aston Villa,1X2,1,0.46247462524832617,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128876+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,İngiltere Premier League,Coventry,Aston Villa,BTTS,yes,0.65263850914724,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128876+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,İngiltere Premier League,Coventry,Aston Villa,HTFT,1/1,0.27978493453212433,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128876+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,İngiltere Premier League,Coventry,Aston Villa,AH -0.5,away_plus_0_5,0.5375253747516738,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128876+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,İngiltere Premier League,Coventry,Aston Villa,OU 1.5,over,0.8460514167617555,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128876+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,İngiltere Premier League,Coventry,Aston Villa,OU 2.5,over,0.6482892377812556,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128876+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,İngiltere Premier League,Coventry,Aston Villa,OU 3.5,under,0.5718012653439248,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128876+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,İngiltere Premier League,Coventry,Aston Villa,CORNER 8.5,over,0.5660947839131591,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128876+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,İngiltere Premier League,Coventry,Aston Villa,CORNER 9.5,under,0.5654601583536658,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128876+03:00,poisson-baseline-v3.0
+2026-12-13,19:30,İngiltere Premier League,Coventry,Aston Villa,CORNER 10.5,under,0.686052188764922,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128876+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,Fransa Ligue 1,Rennes,Monaco,1X2,1,0.5196368429007886,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128870+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,Fransa Ligue 1,Rennes,Monaco,BTTS,yes,0.6920245177650699,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128870+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,Fransa Ligue 1,Rennes,Monaco,HTFT,1/1,0.3244518869591294,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128870+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,Fransa Ligue 1,Rennes,Monaco,AH -0.5,home_minus_0_5,0.5196368429007886,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128870+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,Fransa Ligue 1,Rennes,Monaco,OU 1.5,over,0.8819324462509648,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128870+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,Fransa Ligue 1,Rennes,Monaco,OU 2.5,over,0.7111224541250906,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128870+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,Fransa Ligue 1,Rennes,Monaco,OU 3.5,over,0.5016102701355157,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128870+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,Fransa Ligue 1,Rennes,Monaco,CORNER 8.5,over,0.6334016202063272,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128870+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,Fransa Ligue 1,Rennes,Monaco,CORNER 9.5,over,0.5050907395321969,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128870+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,Fransa Ligue 1,Rennes,Monaco,CORNER 10.5,under,0.6194777404556048,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128870+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,İtalya Serie B,Avellino,Empoli,1X2,1,0.7131981888701425,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128872+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,İtalya Serie B,Avellino,Empoli,BTTS,no,0.5368154386427872,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128872+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,İtalya Serie B,Avellino,Empoli,HTFT,1/1,0.46740627731238654,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128872+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,İtalya Serie B,Avellino,Empoli,AH -0.5,home_minus_0_5,0.7131981888701425,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128872+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,İtalya Serie B,Avellino,Empoli,OU 1.5,over,0.7939246410778558,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128872+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,İtalya Serie B,Avellino,Empoli,OU 2.5,over,0.566498793270378,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128872+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,İtalya Serie B,Avellino,Empoli,OU 3.5,under,0.6574643208379485,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128872+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,İtalya Serie B,Avellino,Empoli,CORNER 8.5,over,0.587385992276602,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128872+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,İtalya Serie B,Avellino,Empoli,CORNER 9.5,under,0.5435782674065779,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128872+03:00,poisson-baseline-v3.0
+2026-12-13,19:15,İtalya Serie B,Avellino,Empoli,CORNER 10.5,under,0.6658115764442124,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128872+03:00,poisson-baseline-v3.0
+2026-12-13,19:00,Türkiye Süper Lig,Fenerbahce,Trabzonspor,1X2,1,0.461506177636333,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128868+03:00,poisson-baseline-v3.0
+2026-12-13,19:00,Türkiye Süper Lig,Fenerbahce,Trabzonspor,BTTS,yes,0.6702068249719871,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128868+03:00,poisson-baseline-v3.0
+2026-12-13,19:00,Türkiye Süper Lig,Fenerbahce,Trabzonspor,HTFT,1/1,0.28022784100914244,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128868+03:00,poisson-baseline-v3.0
+2026-12-13,19:00,Türkiye Süper Lig,Fenerbahce,Trabzonspor,AH -0.5,away_plus_0_5,0.538493822363667,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128868+03:00,poisson-baseline-v3.0
+2026-12-13,19:00,Türkiye Süper Lig,Fenerbahce,Trabzonspor,OU 1.5,over,0.8589552013713256,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128868+03:00,poisson-baseline-v3.0
+2026-12-13,19:00,Türkiye Süper Lig,Fenerbahce,Trabzonspor,OU 2.5,over,0.6701909770920772,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128868+03:00,poisson-baseline-v3.0
+2026-12-13,19:00,Türkiye Süper Lig,Fenerbahce,Trabzonspor,OU 3.5,under,0.5470162515698224,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128868+03:00,poisson-baseline-v3.0
+2026-12-13,19:00,Türkiye Süper Lig,Fenerbahce,Trabzonspor,CORNER 8.5,over,0.7605312529220355,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128868+03:00,poisson-baseline-v3.0
+2026-12-13,19:00,Türkiye Süper Lig,Fenerbahce,Trabzonspor,CORNER 9.5,over,0.6503774945725224,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128868+03:00,poisson-baseline-v3.0
+2026-12-13,19:00,Türkiye Süper Lig,Fenerbahce,Trabzonspor,CORNER 10.5,over,0.5301263083743037,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128868+03:00,poisson-baseline-v3.0
+2026-12-13,18:45,Hollanda Eredivisie,AZ Alkmaar,Nijmegen,1X2,1,0.41593419534595827,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128866+03:00,poisson-baseline-v3.0
+2026-12-13,18:45,Hollanda Eredivisie,AZ Alkmaar,Nijmegen,BTTS,yes,0.6500145433870816,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128866+03:00,poisson-baseline-v3.0
+2026-12-13,18:45,Hollanda Eredivisie,AZ Alkmaar,Nijmegen,HTFT,1/1,0.24712463165394846,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128866+03:00,poisson-baseline-v3.0
+2026-12-13,18:45,Hollanda Eredivisie,AZ Alkmaar,Nijmegen,AH -0.5,away_plus_0_5,0.5840658046540417,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128866+03:00,poisson-baseline-v3.0
+2026-12-13,18:45,Hollanda Eredivisie,AZ Alkmaar,Nijmegen,OU 1.5,over,0.8400453532455219,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128866+03:00,poisson-baseline-v3.0
+2026-12-13,18:45,Hollanda Eredivisie,AZ Alkmaar,Nijmegen,OU 2.5,over,0.6383382119497069,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128866+03:00,poisson-baseline-v3.0
+2026-12-13,18:45,Hollanda Eredivisie,AZ Alkmaar,Nijmegen,OU 3.5,under,0.5827929107110732,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128866+03:00,poisson-baseline-v3.0
+2026-12-13,18:45,Hollanda Eredivisie,AZ Alkmaar,Nijmegen,CORNER 8.5,over,0.7289119294993949,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128866+03:00,poisson-baseline-v3.0
+2026-12-13,18:45,Hollanda Eredivisie,AZ Alkmaar,Nijmegen,CORNER 9.5,over,0.6126182867397622,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128866+03:00,poisson-baseline-v3.0
+2026-12-13,18:45,Hollanda Eredivisie,AZ Alkmaar,Nijmegen,CORNER 10.5,under,0.5104591518475159,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128866+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Casa Pia,Nacional,1X2,2,0.46290974646474464,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128861+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Casa Pia,Nacional,BTTS,no,0.6473629740233349,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128861+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Casa Pia,Nacional,HTFT,2/2,0.26010701551888926,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128861+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Casa Pia,Nacional,AH -0.5,away_plus_0_5,0.7719066050106144,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128861+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Casa Pia,Nacional,OU 1.5,over,0.5610364466697099,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128861+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Casa Pia,Nacional,OU 2.5,under,0.7086503308858956,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128861+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Casa Pia,Nacional,OU 3.5,under,0.8778095228440217,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128861+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Casa Pia,Nacional,CORNER 8.5,over,0.7077870279151766,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128861+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Casa Pia,Nacional,CORNER 9.5,over,0.5880234765186239,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128861+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Casa Pia,Nacional,CORNER 10.5,under,0.5362312080552994,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128861+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Moreirense,Famalicao,1X2,2,0.4903482511708652,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128863+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Moreirense,Famalicao,BTTS,yes,0.5094570035462105,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128863+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Moreirense,Famalicao,HTFT,2/2,0.29005200781891644,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128863+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Moreirense,Famalicao,AH -0.5,away_plus_0_5,0.7448633516411696,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128863+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Moreirense,Famalicao,OU 1.5,over,0.7305852718115985,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128863+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Moreirense,Famalicao,OU 2.5,under,0.5210630539241523,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128863+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Moreirense,Famalicao,OU 3.5,under,0.7382793914424346,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128863+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Moreirense,Famalicao,CORNER 8.5,over,0.587385992276602,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128863+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Moreirense,Famalicao,CORNER 9.5,under,0.5435782674065779,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128863+03:00,poisson-baseline-v3.0
+2026-12-13,18:30,Portekiz Primeira Liga,Moreirense,Famalicao,CORNER 10.5,under,0.6658115764442124,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128863+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya La Liga,La Coruna,Ath Bilbao,1X2,2,0.46837300461526843,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128857+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya La Liga,La Coruna,Ath Bilbao,BTTS,yes,0.684919131099193,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128857+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya La Liga,La Coruna,Ath Bilbao,HTFT,2/2,0.28610980100143707,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128857+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya La Liga,La Coruna,Ath Bilbao,AH -0.5,away_plus_0_5,0.6853702626151505,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128857+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya La Liga,La Coruna,Ath Bilbao,OU 1.5,over,0.8702121078744954,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128857+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya La Liga,La Coruna,Ath Bilbao,OU 2.5,over,0.689917647496893,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128857+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya La Liga,La Coruna,Ath Bilbao,OU 3.5,under,0.5239683750486999,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128857+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya La Liga,La Coruna,Ath Bilbao,CORNER 8.5,over,0.7139288237216505,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128857+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya La Liga,La Coruna,Ath Bilbao,CORNER 9.5,over,0.5951238658435206,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128857+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya La Liga,La Coruna,Ath Bilbao,CORNER 10.5,under,0.5288434503233611,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128857+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya Segunda División,Granada,Girona,1X2,2,0.4093716433127831,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128859+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya Segunda División,Granada,Girona,BTTS,yes,0.5755332542608699,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128859+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya Segunda División,Granada,Girona,HTFT,2/2,0.23832520784315422,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128859+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya Segunda División,Granada,Girona,AH -0.5,away_plus_0_5,0.6587848017986284,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128859+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya Segunda División,Granada,Girona,OU 1.5,over,0.777379014600224,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128859+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya Segunda División,Granada,Girona,OU 2.5,over,0.5424926273055188,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128859+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya Segunda División,Granada,Girona,OU 3.5,under,0.6806872748394692,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128859+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya Segunda División,Granada,Girona,CORNER 8.5,under,0.5900547413362173,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128859+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya Segunda División,Granada,Girona,CORNER 9.5,under,0.7144061413830981,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128859+03:00,poisson-baseline-v3.0
+2026-12-13,18:15,İspanya Segunda División,Granada,Girona,CORNER 10.5,under,0.8141093174921149,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128859+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Belçika Pro League,Club Brugge,Westerlo,1X2,1,0.7915410819758545,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128850+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Belçika Pro League,Club Brugge,Westerlo,BTTS,yes,0.5036604747305433,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128850+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Belçika Pro League,Club Brugge,Westerlo,HTFT,1/1,0.5513378070290418,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128850+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Belçika Pro League,Club Brugge,Westerlo,AH -0.5,home_minus_0_5,0.7915410819758545,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128850+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Belçika Pro League,Club Brugge,Westerlo,OU 1.5,over,0.8695476063047257,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128850+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Belçika Pro League,Club Brugge,Westerlo,OU 2.5,over,0.6887362730545366,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128850+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Belçika Pro League,Club Brugge,Westerlo,OU 3.5,under,0.5253685683468376,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128850+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Belçika Pro League,Club Brugge,Westerlo,CORNER 8.5,over,0.7370692896107277,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128850+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Belçika Pro League,Club Brugge,Westerlo,CORNER 9.5,over,0.6222483739544268,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128850+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Belçika Pro League,Club Brugge,Westerlo,CORNER 10.5,under,0.5002272694122942,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128850+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Yunanistan Super League,Atromitos,Olympiakos,1X2,2,0.5255344946760746,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128852+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Yunanistan Super League,Atromitos,Olympiakos,BTTS,yes,0.5101328471231791,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128852+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Yunanistan Super League,Atromitos,Olympiakos,HTFT,2/2,0.31566583175035046,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128852+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Yunanistan Super League,Atromitos,Olympiakos,AH -0.5,away_plus_0_5,0.7708536371881025,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128852+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Yunanistan Super League,Atromitos,Olympiakos,OU 1.5,over,0.7415066190441627,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128852+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Yunanistan Super League,Atromitos,Olympiakos,OU 2.5,under,0.5067672930498226,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128852+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Yunanistan Super League,Atromitos,Olympiakos,OU 3.5,under,0.7258037080621406,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128852+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Yunanistan Super League,Atromitos,Olympiakos,CORNER 8.5,under,0.6273978676313473,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128852+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Yunanistan Super League,Atromitos,Olympiakos,CORNER 9.5,under,0.7471187902215816,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128852+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,Yunanistan Super League,Atromitos,Olympiakos,CORNER 10.5,under,0.8399025052290131,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128852+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,İskoçya Premiership,Hearts,Motherwell,1X2,1,0.6552367647400766,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128855+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,İskoçya Premiership,Hearts,Motherwell,BTTS,yes,0.6502844101274031,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128855+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,İskoçya Premiership,Hearts,Motherwell,HTFT,1/1,0.4314751519828009,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128855+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,İskoçya Premiership,Hearts,Motherwell,AH -0.5,home_minus_0_5,0.6552367647400766,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128855+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,İskoçya Premiership,Hearts,Motherwell,OU 1.5,over,0.8883196968002157,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128855+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,İskoçya Premiership,Hearts,Motherwell,OU 2.5,over,0.7229859145468781,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128855+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,İskoçya Premiership,Hearts,Motherwell,OU 3.5,over,0.5163005688158432,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128855+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,İskoçya Premiership,Hearts,Motherwell,CORNER 8.5,over,0.7716935882481492,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128855+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,İskoçya Premiership,Hearts,Motherwell,CORNER 9.5,over,0.6639940719475639,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128855+03:00,poisson-baseline-v3.0
+2026-12-13,18:00,İskoçya Premiership,Hearts,Motherwell,CORNER 10.5,over,0.5450758560323342,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128855+03:00,poisson-baseline-v3.0
+2026-12-13,17:30,Almanya Bundesliga,Mainz,Freiburg,1X2,2,0.39019892052366856,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128848+03:00,poisson-baseline-v3.0
+2026-12-13,17:30,Almanya Bundesliga,Mainz,Freiburg,BTTS,yes,0.5908736617623495,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128848+03:00,poisson-baseline-v3.0
+2026-12-13,17:30,Almanya Bundesliga,Mainz,Freiburg,HTFT,2/2,0.22642508204018133,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128848+03:00,poisson-baseline-v3.0
+2026-12-13,17:30,Almanya Bundesliga,Mainz,Freiburg,AH -0.5,away_plus_0_5,0.6364204306150965,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128848+03:00,poisson-baseline-v3.0
+2026-12-13,17:30,Almanya Bundesliga,Mainz,Freiburg,OU 1.5,over,0.7900086543091266,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128848+03:00,poisson-baseline-v3.0
+2026-12-13,17:30,Almanya Bundesliga,Mainz,Freiburg,OU 2.5,over,0.5607390112905314,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128848+03:00,poisson-baseline-v3.0
+2026-12-13,17:30,Almanya Bundesliga,Mainz,Freiburg,OU 3.5,under,0.6631121594155961,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128848+03:00,poisson-baseline-v3.0
+2026-12-13,17:30,Almanya Bundesliga,Mainz,Freiburg,CORNER 8.5,over,0.5606988448417197,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128848+03:00,poisson-baseline-v3.0
+2026-12-13,17:30,Almanya Bundesliga,Mainz,Freiburg,CORNER 9.5,under,0.5709435207559331,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128848+03:00,poisson-baseline-v3.0
+2026-12-13,17:30,Almanya Bundesliga,Mainz,Freiburg,CORNER 10.5,under,0.6910671793637915,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128848+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,Fransa Ligue 1,Lorient,Lille,1X2,2,0.5589463142750691,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128828+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,Fransa Ligue 1,Lorient,Lille,BTTS,no,0.5814478170994545,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128828+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,Fransa Ligue 1,Lorient,Lille,HTFT,2/2,0.3335235858691824,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128828+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,Fransa Ligue 1,Lorient,Lille,AH -0.5,away_plus_0_5,0.8156381966603549,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128828+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,Fransa Ligue 1,Lorient,Lille,OU 1.5,over,0.6694323888601047,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128828+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,Fransa Ligue 1,Lorient,Lille,OU 2.5,under,0.595709177759113,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128828+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,Fransa Ligue 1,Lorient,Lille,OU 3.5,under,0.7990942526279841,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128828+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,Fransa Ligue 1,Lorient,Lille,CORNER 8.5,over,0.5606988448417197,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128828+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,Fransa Ligue 1,Lorient,Lille,CORNER 9.5,under,0.5709435207559331,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128828+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,Fransa Ligue 1,Lorient,Lille,CORNER 10.5,under,0.6910671793637915,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128828+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Championship,Lincoln,Norwich,1X2,2,0.681800606997329,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128831+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Championship,Lincoln,Norwich,BTTS,yes,0.6537652916154799,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128831+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Championship,Lincoln,Norwich,HTFT,2/2,0.45557770993253166,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128831+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Championship,Lincoln,Norwich,AH -0.5,away_plus_0_5,0.8476671547586703,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128831+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Championship,Lincoln,Norwich,OU 1.5,over,0.8987760097290695,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128831+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Championship,Lincoln,Norwich,OU 2.5,over,0.7429126580935513,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128831+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Championship,Lincoln,Norwich,OU 3.5,over,0.5416192555989006,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128831+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Championship,Lincoln,Norwich,CORNER 8.5,over,0.6314162323880474,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128831+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Championship,Lincoln,Norwich,CORNER 9.5,over,0.5029509335563276,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128831+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Championship,Lincoln,Norwich,CORNER 10.5,under,0.6215533518947475,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128831+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Arsenal,Bournemouth,1X2,1,0.5115322655177263,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128833+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Arsenal,Bournemouth,BTTS,no,0.5808692045417883,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128833+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Arsenal,Bournemouth,HTFT,1/1,0.298667752579614,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128833+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Arsenal,Bournemouth,AH -0.5,home_minus_0_5,0.5115322655177263,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128833+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Arsenal,Bournemouth,OU 1.5,over,0.6498075569417389,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128833+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Arsenal,Bournemouth,OU 2.5,under,0.6178786013691969,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128833+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Arsenal,Bournemouth,OU 3.5,under,0.8157921067536247,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128833+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Arsenal,Bournemouth,CORNER 8.5,over,0.6284273148605933,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128833+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Arsenal,Bournemouth,CORNER 9.5,under,0.5002635335430874,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128833+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Arsenal,Bournemouth,CORNER 10.5,under,0.6246646869999788,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128833+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Brighton,Everton,1X2,1,0.7078606235386181,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128835+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Brighton,Everton,BTTS,no,0.6089458070392086,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128835+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Brighton,Everton,HTFT,1/1,0.45527545275498815,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128835+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Brighton,Everton,AH -0.5,home_minus_0_5,0.7078606235386181,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128835+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Brighton,Everton,OU 1.5,over,0.7354437297442095,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128835+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Brighton,Everton,OU 2.5,under,0.5147419918641205,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128835+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Brighton,Everton,OU 3.5,under,0.732796700131028,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128835+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Brighton,Everton,CORNER 8.5,over,0.6946156174358423,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128835+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Brighton,Everton,CORNER 9.5,over,0.5729316626244167,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128835+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Brighton,Everton,CORNER 10.5,under,0.5517943910572946,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128835+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Sunderland,Nott'm Forest,1X2,2,0.6080963721848006,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128837+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Sunderland,Nott'm Forest,BTTS,no,0.5722227263562527,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128837+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Sunderland,Nott'm Forest,HTFT,2/2,0.37263165962828304,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128837+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Sunderland,Nott'm Forest,AH -0.5,away_plus_0_5,0.8426620835811282,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128837+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Sunderland,Nott'm Forest,OU 1.5,over,0.7028615510588251,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128837+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Sunderland,Nott'm Forest,OU 2.5,under,0.5559974395280334,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128837+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Sunderland,Nott'm Forest,OU 3.5,under,0.7676335765055468,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128837+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Sunderland,Nott'm Forest,CORNER 8.5,over,0.597846407852201,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128837+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Sunderland,Nott'm Forest,CORNER 9.5,under,0.5326820998267279,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128837+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İngiltere Premier League,Sunderland,Nott'm Forest,CORNER 10.5,under,0.6555964445577193,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128837+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie A,Inter,Torino,1X2,1,0.7106928881309512,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128839+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie A,Inter,Torino,BTTS,yes,0.5489666787195764,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128839+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie A,Inter,Torino,HTFT,1/1,0.47312746102075337,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128839+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie A,Inter,Torino,AH -0.5,home_minus_0_5,0.7106928881309512,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128839+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie A,Inter,Torino,OU 1.5,over,0.8498464590845488,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128839+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie A,Inter,Torino,OU 2.5,over,0.6546551432940197,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128839+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie A,Inter,Torino,OU 3.5,under,0.564682316546041,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128839+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie A,Inter,Torino,CORNER 8.5,over,0.5053451762574436,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128839+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie A,Inter,Torino,CORNER 9.5,under,0.6257755220480428,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128839+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie A,Inter,Torino,CORNER 10.5,under,0.7399597968224038,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128839+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Cremonese,Carrarese,1X2,1,0.4504101335603612,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128842+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Cremonese,Carrarese,BTTS,no,0.5270657964697428,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128842+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Cremonese,Carrarese,HTFT,1/1,0.2597312151355856,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128842+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Cremonese,Carrarese,AH -0.5,away_plus_0_5,0.5495898664396388,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128842+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Cremonese,Carrarese,OU 1.5,over,0.6857709520902197,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128842+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Cremonese,Carrarese,OU 2.5,under,0.5766160841928328,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128842+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Cremonese,Carrarese,OU 3.5,under,0.784218389279067,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128842+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Cremonese,Carrarese,CORNER 8.5,over,0.7163618479022689,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128842+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Cremonese,Carrarese,CORNER 9.5,over,0.5979479087766513,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128842+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Cremonese,Carrarese,CORNER 10.5,under,0.5258933358922239,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128842+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Sudtirol,Verona,1X2,2,0.3666312345686556,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128843+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Sudtirol,Verona,BTTS,no,0.5630184497559022,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128843+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Sudtirol,Verona,HTFT,2/2,0.20280966950502208,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128843+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Sudtirol,Verona,AH -0.5,away_plus_0_5,0.6606282410710418,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128843+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Sudtirol,Verona,OU 1.5,over,0.6367852810875473,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128843+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Sudtirol,Verona,OU 2.5,under,0.6321466710435195,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128843+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Sudtirol,Verona,OU 3.5,under,0.8262146474620851,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128843+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Sudtirol,Verona,CORNER 8.5,over,0.6118333558364293,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128843+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Sudtirol,Verona,CORNER 9.5,under,0.5179599845832581,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128843+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Sudtirol,Verona,CORNER 10.5,under,0.6416499476855911,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128843+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Virtus Entella,Arezzo,1X2,1,0.566298321237106,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128846+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Virtus Entella,Arezzo,BTTS,no,0.5343548233273472,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128846+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Virtus Entella,Arezzo,HTFT,1/1,0.34294867230984094,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128846+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Virtus Entella,Arezzo,AH -0.5,home_minus_0_5,0.566298321237106,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128846+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Virtus Entella,Arezzo,OU 1.5,over,0.7167802316080996,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128846+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Virtus Entella,Arezzo,OU 2.5,under,0.5386956194230368,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128846+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Virtus Entella,Arezzo,OU 3.5,under,0.753294514183854,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128846+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Virtus Entella,Arezzo,CORNER 8.5,under,0.54035186669619,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128846+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Virtus Entella,Arezzo,CORNER 9.5,under,0.6691424240227601,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128846+03:00,poisson-baseline-v3.0
+2026-12-13,17:00,İtalya Serie B,Virtus Entella,Arezzo,CORNER 10.5,under,0.7770045157837626,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128846+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Groningen,Feyenoord,1X2,2,0.6338216592079844,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128824+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Groningen,Feyenoord,BTTS,yes,0.704579805187184,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128824+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Groningen,Feyenoord,HTFT,2/2,0.41738070112173664,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128824+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Groningen,Feyenoord,AH -0.5,away_plus_0_5,0.809018112494067,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128824+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Groningen,Feyenoord,OU 1.5,over,0.9124888492187104,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128824+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Groningen,Feyenoord,OU 2.5,over,0.7700880265153468,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128824+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Groningen,Feyenoord,OU 3.5,over,0.5775287008135903,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128824+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Groningen,Feyenoord,CORNER 8.5,over,0.6081765174550605,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128824+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Groningen,Feyenoord,CORNER 9.5,under,0.5218260222372074,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128824+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Groningen,Feyenoord,CORNER 10.5,under,0.6453284349448619,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128824+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Willem II,Den Haag,1X2,2,0.40683489802734546,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128826+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Willem II,Den Haag,BTTS,yes,0.5515802845054766,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128826+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Willem II,Den Haag,HTFT,2/2,0.23523496434635158,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128826+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Willem II,Den Haag,AH -0.5,away_plus_0_5,0.6629089737763543,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128826+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Willem II,Den Haag,OU 1.5,over,0.7554236604647969,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128826+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Willem II,Den Haag,OU 2.5,over,0.511912076419845,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128826+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Willem II,Den Haag,OU 3.5,under,0.7090883679398874,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128826+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Willem II,Den Haag,CORNER 8.5,over,0.8024542401297358,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128826+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Willem II,Den Haag,CORNER 9.5,over,0.702352368277602,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128826+03:00,poisson-baseline-v3.0
+2026-12-13,16:30,Hollanda Eredivisie,Willem II,Den Haag,CORNER 10.5,over,0.5881289823606135,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128826+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Goztep,Konyaspor,1X2,1,0.38361146467039803,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128814+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Goztep,Konyaspor,BTTS,yes,0.5546967393199047,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128814+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Goztep,Konyaspor,HTFT,1/1,0.22009295449986369,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128814+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Goztep,Konyaspor,AH -0.5,away_plus_0_5,0.6163885353296019,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128814+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Goztep,Konyaspor,OU 1.5,over,0.7571129818848823,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128814+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Goztep,Konyaspor,OU 2.5,over,0.5142158040496076,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128814+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Goztep,Konyaspor,OU 3.5,under,0.7069939702471746,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128814+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Goztep,Konyaspor,CORNER 8.5,over,0.5768003204943971,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128814+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Goztep,Konyaspor,CORNER 9.5,under,0.5545068987501869,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128814+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Goztep,Konyaspor,CORNER 10.5,under,0.675966076551427,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128814+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Rizespor,Buyuksehyr,1X2,1,0.4732935165288419,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128817+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Rizespor,Buyuksehyr,BTTS,yes,0.6351962791902442,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128817+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Rizespor,Buyuksehyr,HTFT,1/1,0.2863837822091628,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128817+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Rizespor,Buyuksehyr,AH -0.5,away_plus_0_5,0.5267064834711581,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128817+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Rizespor,Buyuksehyr,OU 1.5,over,0.8341642599981431,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128817+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Rizespor,Buyuksehyr,OU 2.5,over,0.6287367907191098,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128817+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Rizespor,Buyuksehyr,OU 3.5,under,0.5932432231090066,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128817+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Rizespor,Buyuksehyr,CORNER 8.5,over,0.5926321806885748,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128817+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Rizespor,Buyuksehyr,CORNER 9.5,under,0.5381256439738529,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128817+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,Türkiye Süper Lig,Rizespor,Buyuksehyr,CORNER 10.5,under,0.6607111045948788,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128817+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya La Liga,Ath Madrid,Valencia,1X2,2,0.4253795611391849,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128819+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya La Liga,Ath Madrid,Valencia,BTTS,yes,0.5627825606586861,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128819+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya La Liga,Ath Madrid,Valencia,HTFT,2/2,0.24836289376058268,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128819+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya La Liga,Ath Madrid,Valencia,AH -0.5,away_plus_0_5,0.6768309778900518,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128819+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya La Liga,Ath Madrid,Valencia,OU 1.5,over,0.7673790245555008,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128819+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya La Liga,Ath Madrid,Valencia,OU 2.5,over,0.5283899718595655,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128819+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya La Liga,Ath Madrid,Valencia,OU 3.5,under,0.6939467726956691,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128819+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya La Liga,Ath Madrid,Valencia,CORNER 8.5,over,0.5978464078522008,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128819+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya La Liga,Ath Madrid,Valencia,CORNER 9.5,under,0.5326820998267281,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128819+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya La Liga,Ath Madrid,Valencia,CORNER 10.5,under,0.6555964445577195,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128819+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya Segunda División,Eibar,Sp Gijon,1X2,1,0.4792772471934958,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128821+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya Segunda División,Eibar,Sp Gijon,BTTS,yes,0.6284580684525691,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128821+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya Segunda División,Eibar,Sp Gijon,HTFT,1/1,0.29024033380905173,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128821+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya Segunda División,Eibar,Sp Gijon,AH -0.5,away_plus_0_5,0.5207227528065042,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128821+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya Segunda División,Eibar,Sp Gijon,OU 1.5,over,0.8298425249028543,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128821+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya Segunda División,Eibar,Sp Gijon,OU 2.5,over,0.6217684014433952,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128821+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya Segunda División,Eibar,Sp Gijon,OU 3.5,under,0.6007338705817258,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128821+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya Segunda División,Eibar,Sp Gijon,CORNER 8.5,over,0.5821084844729897,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128821+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya Segunda División,Eibar,Sp Gijon,CORNER 9.5,under,0.549039010052251,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128821+03:00,poisson-baseline-v3.0
+2026-12-13,16:00,İspanya Segunda División,Eibar,Sp Gijon,CORNER 10.5,under,0.6708968903819538,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128821+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Bochum,Heidenheim,1X2,1,0.4441657255265953,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128804+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Bochum,Heidenheim,BTTS,yes,0.6487698924993711,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128804+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Bochum,Heidenheim,HTFT,1/1,0.26659829777218635,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128804+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Bochum,Heidenheim,AH -0.5,away_plus_0_5,0.5558342744734047,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128804+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Bochum,Heidenheim,OU 1.5,over,0.84115277607917,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128804+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Bochum,Heidenheim,OU 2.5,over,0.6401618148243918,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128804+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Bochum,Heidenheim,OU 3.5,under,0.5807909475708908,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128804+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Bochum,Heidenheim,CORNER 8.5,over,0.6810778618246504,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128804+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Bochum,Heidenheim,CORNER 9.5,over,0.5576080958921327,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128804+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Bochum,Heidenheim,CORNER 10.5,under,0.5674050421145415,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128804+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Greuther Furth,Wolfsburg,1X2,1,0.3741439074538024,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128807+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Greuther Furth,Wolfsburg,BTTS,yes,0.5528550946839764,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128807+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Greuther Furth,Wolfsburg,HTFT,1/1,0.21383170095567633,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128807+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Greuther Furth,Wolfsburg,AH -0.5,away_plus_0_5,0.6258560925461976,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128807+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Greuther Furth,Wolfsburg,OU 1.5,over,0.7552373022583371,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128807+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Greuther Furth,Wolfsburg,OU 2.5,over,0.5116584291327124,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128807+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Greuther Furth,Wolfsburg,OU 3.5,under,0.7093185230741912,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128807+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Greuther Furth,Wolfsburg,CORNER 8.5,over,0.7737768613030024,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128807+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Greuther Furth,Wolfsburg,CORNER 9.5,over,0.6665526919841693,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128807+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Greuther Furth,Wolfsburg,CORNER 10.5,over,0.5479040427200558,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128807+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Osnabruck,St Pauli,1X2,2,0.511989204371142,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128809+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Osnabruck,St Pauli,BTTS,yes,0.5188615822775193,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128809+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Osnabruck,St Pauli,HTFT,2/2,0.3063479441468039,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128809+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Osnabruck,St Pauli,AH -0.5,away_plus_0_5,0.7588741932337885,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128809+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Osnabruck,St Pauli,OU 1.5,over,0.7451621917389721,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128809+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Osnabruck,St Pauli,OU 2.5,under,0.5019117914741076,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128809+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Osnabruck,St Pauli,OU 3.5,under,0.7215041532881197,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128809+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Osnabruck,St Pauli,CORNER 8.5,over,0.7120951598250356,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128809+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Osnabruck,St Pauli,CORNER 9.5,over,0.5929997518154864,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128809+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Almanya Bundesliga 2,Osnabruck,St Pauli,CORNER 10.5,under,0.5310579648611274,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128809+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Belçika Pro League,Anderlecht,Charleroi,1X2,2,0.4276013068238629,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128812+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Belçika Pro League,Anderlecht,Charleroi,BTTS,no,0.5000399258734993,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128812+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Belçika Pro League,Anderlecht,Charleroi,HTFT,2/2,0.2460225854505372,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128812+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Belçika Pro League,Anderlecht,Charleroi,AH -0.5,away_plus_0_5,0.6961666260636027,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128812+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Belçika Pro League,Anderlecht,Charleroi,OU 1.5,over,0.708437913977928,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128812+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Belçika Pro League,Anderlecht,Charleroi,OU 2.5,under,0.5491217898429563,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128812+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Belçika Pro League,Anderlecht,Charleroi,OU 3.5,under,0.7619817423136221,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128812+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Belçika Pro League,Anderlecht,Charleroi,CORNER 8.5,over,0.7034376086137842,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128812+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Belçika Pro League,Anderlecht,Charleroi,CORNER 9.5,over,0.5830196465985439,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128812+03:00,poisson-baseline-v3.0
+2026-12-13,15:30,Belçika Pro League,Anderlecht,Charleroi,CORNER 10.5,under,0.5414122474838712,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128812+03:00,poisson-baseline-v3.0
+2026-12-13,14:30,İtalya Serie A,Lazio,Roma,1X2,2,0.4985226385818349,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128802+03:00,poisson-baseline-v3.0
+2026-12-13,14:30,İtalya Serie A,Lazio,Roma,BTTS,yes,0.7201405555720709,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128802+03:00,poisson-baseline-v3.0
+2026-12-13,14:30,İtalya Serie A,Lazio,Roma,HTFT,2/2,0.3105696583739057,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128802+03:00,poisson-baseline-v3.0
+2026-12-13,14:30,İtalya Serie A,Lazio,Roma,AH -0.5,away_plus_0_5,0.7035124903012527,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128802+03:00,poisson-baseline-v3.0
+2026-12-13,14:30,İtalya Serie A,Lazio,Roma,OU 1.5,over,0.8971128581923246,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128802+03:00,poisson-baseline-v3.0
+2026-12-13,14:30,İtalya Serie A,Lazio,Roma,OU 2.5,over,0.739699334891901,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128802+03:00,poisson-baseline-v3.0
+2026-12-13,14:30,İtalya Serie A,Lazio,Roma,OU 3.5,over,0.5374803381997035,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128802+03:00,poisson-baseline-v3.0
+2026-12-13,14:30,İtalya Serie A,Lazio,Roma,CORNER 8.5,over,0.597846407852201,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128802+03:00,poisson-baseline-v3.0
+2026-12-13,14:30,İtalya Serie A,Lazio,Roma,CORNER 9.5,under,0.5326820998267279,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128802+03:00,poisson-baseline-v3.0
+2026-12-13,14:30,İtalya Serie A,Lazio,Roma,CORNER 10.5,under,0.6555964445577193,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128802+03:00,poisson-baseline-v3.0
+2026-12-13,14:15,Hollanda Eredivisie,PSV Eindhoven,Telstar,1X2,1,0.7571821731751402,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128798+03:00,poisson-baseline-v3.0
+2026-12-13,14:15,Hollanda Eredivisie,PSV Eindhoven,Telstar,BTTS,yes,0.620729470671206,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128798+03:00,poisson-baseline-v3.0
+2026-12-13,14:15,Hollanda Eredivisie,PSV Eindhoven,Telstar,HTFT,1/1,0.5256669296915777,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128798+03:00,poisson-baseline-v3.0
+2026-12-13,14:15,Hollanda Eredivisie,PSV Eindhoven,Telstar,AH -0.5,home_minus_0_5,0.7571821731751402,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128798+03:00,poisson-baseline-v3.0
+2026-12-13,14:15,Hollanda Eredivisie,PSV Eindhoven,Telstar,OU 1.5,over,0.9099764317581409,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128798+03:00,poisson-baseline-v3.0
+2026-12-13,14:15,Hollanda Eredivisie,PSV Eindhoven,Telstar,OU 2.5,over,0.765014238237191,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128798+03:00,poisson-baseline-v3.0
+2026-12-13,14:15,Hollanda Eredivisie,PSV Eindhoven,Telstar,OU 3.5,over,0.5706976992306341,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128798+03:00,poisson-baseline-v3.0
+2026-12-13,14:15,Hollanda Eredivisie,PSV Eindhoven,Telstar,CORNER 8.5,over,0.789459056539403,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128798+03:00,poisson-baseline-v3.0
+2026-12-13,14:15,Hollanda Eredivisie,PSV Eindhoven,Telstar,CORNER 9.5,over,0.6859932737729428,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128798+03:00,poisson-baseline-v3.0
+2026-12-13,14:15,Hollanda Eredivisie,PSV Eindhoven,Telstar,CORNER 10.5,over,0.5695942681606752,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128798+03:00,poisson-baseline-v3.0
+2026-12-13,13:30,Türkiye Süper Lig,Kocaelispor,Genclerbirligi,1X2,1,0.6101269846969525,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128790+03:00,poisson-baseline-v3.0
+2026-12-13,13:30,Türkiye Süper Lig,Kocaelispor,Genclerbirligi,BTTS,no,0.7342918458980283,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128790+03:00,poisson-baseline-v3.0
+2026-12-13,13:30,Türkiye Süper Lig,Kocaelispor,Genclerbirligi,HTFT,1/1,0.3595342021068184,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128790+03:00,poisson-baseline-v3.0
+2026-12-13,13:30,Türkiye Süper Lig,Kocaelispor,Genclerbirligi,AH -0.5,home_minus_0_5,0.6101269846969525,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128790+03:00,poisson-baseline-v3.0
+2026-12-13,13:30,Türkiye Süper Lig,Kocaelispor,Genclerbirligi,OU 1.5,over,0.5451446353248542,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128790+03:00,poisson-baseline-v3.0
+2026-12-13,13:30,Türkiye Süper Lig,Kocaelispor,Genclerbirligi,OU 2.5,under,0.723383974306166,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128790+03:00,poisson-baseline-v3.0
+2026-12-13,13:30,Türkiye Süper Lig,Kocaelispor,Genclerbirligi,OU 3.5,under,0.8869167714244733,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128790+03:00,poisson-baseline-v3.0
+2026-12-13,13:30,Türkiye Süper Lig,Kocaelispor,Genclerbirligi,CORNER 8.5,under,0.5519053596606934,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128790+03:00,poisson-baseline-v3.0
+2026-12-13,13:30,Türkiye Süper Lig,Kocaelispor,Genclerbirligi,CORNER 9.5,under,0.6798400729821864,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128790+03:00,poisson-baseline-v3.0
+2026-12-13,13:30,Türkiye Süper Lig,Kocaelispor,Genclerbirligi,CORNER 10.5,under,0.7859192727779243,,Bekleyen/eşleşmeyen,,,,2026-12-13T09:10:38.128790+03:00,poisson-baseline-v3.0
+2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,1X2,2,0.5274753429953825,2,Doğru,0–4,,7,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
+2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,BTTS,yes,0.5044566355472151,no,Yanlış,0–4,,7,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
+2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,HTFT,2/2,0.31667883476215924,,Veri eksik,0–4,,7,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
+2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,AH -0.5,away_plus_0_5,0.7735914680404198,away_plus_0_5,Doğru,0–4,,7,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
+2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,OU 1.5,over,0.7370506765474979,over,Doğru,0–4,,7,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
+2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,OU 2.5,under,0.5126377593585832,over,Yanlış,0–4,,7,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
+2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,OU 3.5,under,0.7309597597330568,over,Yanlış,0–4,,7,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
+2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,CORNER 8.5,under,0.5519053596606934,under,Doğru,0–4,,7,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
+2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,CORNER 9.5,under,0.6798400729821864,under,Doğru,0–4,,7,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
+2026-12-12,23:30,Portekiz Primeira Liga,Gil Vicente,Sp Lisbon,CORNER 10.5,under,0.7859192727779243,under,Doğru,0–4,,7,2026-12-12T07:36:58.785335+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,1X2,2,0.5940325149469082,2,Doğru,0–2,,8,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,BTTS,yes,0.620514145354184,no,Yanlış,0–2,,8,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,HTFT,2/2,0.3773149524807734,,Veri eksik,0–2,,8,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,AH -0.5,away_plus_0_5,0.796100991070167,away_plus_0_5,Doğru,0–2,,8,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,OU 1.5,over,0.8505720186523915,over,Doğru,0–2,,8,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,OU 2.5,over,0.655879253851267,under,Yanlış,0–2,,8,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,OU 3.5,under,0.5633054968193771,under,Doğru,0–2,,8,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,CORNER 8.5,over,0.6856307769917014,under,Yanlış,0–2,,8,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,CORNER 9.5,over,0.5627406491313732,under,Yanlış,0–2,,8,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,Hollanda Eredivisie,Zwolle,Excelsior,CORNER 10.5,under,0.562197647526627,under,Doğru,0–2,,8,2026-12-12T07:36:58.785327+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya La Liga,Betis,Santander,1X2,1,0.6856121210217122,X,Yanlış,1–1,,9,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya La Liga,Betis,Santander,BTTS,yes,0.6196598299775293,yes,Doğru,1–1,,9,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya La Liga,Betis,Santander,HTFT,1/1,0.4561000438904309,,Veri eksik,1–1,,9,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya La Liga,Betis,Santander,AH -0.5,home_minus_0_5,0.6856121210217122,away_plus_0_5,Yanlış,1–1,,9,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya La Liga,Betis,Santander,OU 1.5,over,0.8811817891325284,over,Doğru,1–1,,9,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya La Liga,Betis,Santander,OU 2.5,over,0.7097428566127708,under,Yanlış,1–1,,9,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya La Liga,Betis,Santander,OU 3.5,under,0.5000800622521566,under,Doğru,1–1,,9,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya La Liga,Betis,Santander,CORNER 8.5,over,0.8033924921248793,over,Doğru,1–1,,9,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya La Liga,Betis,Santander,CORNER 9.5,over,0.7035425579400101,under,Yanlış,1–1,,9,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya La Liga,Betis,Santander,CORNER 10.5,over,0.5894877819276506,under,Yanlış,1–1,,9,2026-12-12T07:36:58.785330+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,1X2,1,0.5865126157336809,X,Yanlış,1–1,,12,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,BTTS,yes,0.5362688623419167,yes,Doğru,1–1,,12,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,HTFT,1/1,0.36448778288274164,,Veri eksik,1–1,,12,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,AH -0.5,home_minus_0_5,0.5865126157336809,away_plus_0_5,Yanlış,1–1,,12,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,OU 1.5,over,0.7852955855191327,over,Doğru,1–1,,12,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,OU 2.5,over,0.5538717301713769,under,Yanlış,1–1,,12,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,OU 3.5,under,0.6697829668188091,under,Doğru,1–1,,12,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,CORNER 8.5,over,0.6481047206916157,over,Doğru,1–1,,12,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,CORNER 9.5,over,0.5210527478565858,over,Doğru,1–1,,12,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
+2026-12-12,23:00,İspanya Segunda División,Las Palmas,Celta B,CORNER 10.5,under,0.6038816920978602,over,Yanlış,1–1,,12,2026-12-12T07:36:58.785332+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,1X2,1,0.4981489579259599,1,Doğru,3–0,,18,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,BTTS,yes,0.5919832732182996,no,Yanlış,3–0,,18,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,HTFT,1/1,0.30143838185831234,,Veri eksik,3–0,,18,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,AH -0.5,away_plus_0_5,0.5018510420740401,home_minus_0_5,Yanlış,3–0,,18,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,OU 1.5,over,0.8042564936376163,over,Doğru,3–0,,18,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,OU 2.5,over,0.5819365720402551,over,Doğru,3–0,,18,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,OU 3.5,under,0.6420856336864682,under,Doğru,3–0,,18,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,CORNER 8.5,over,0.8704236304939043,over,Doğru,3–0,,18,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,CORNER 9.5,over,0.7921181152662375,over,Doğru,3–0,,18,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Beveren,Cercle Brugge,CORNER 10.5,over,0.6948887671918847,over,Doğru,3–0,,18,2026-12-12T07:36:58.785309+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Waregem,Standard,1X2,2,0.4953374174273114,1,Yanlış,4–2,,9,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Waregem,Standard,BTTS,yes,0.7119981610206184,yes,Doğru,4–2,,9,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Waregem,Standard,HTFT,2/2,0.30764057359273644,,Veri eksik,4–2,,9,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Waregem,Standard,AH -0.5,away_plus_0_5,0.7025662913282562,home_minus_0_5,Yanlış,4–2,,9,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Waregem,Standard,OU 1.5,over,0.8915438202124703,over,Doğru,4–2,,9,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Waregem,Standard,OU 2.5,over,0.7290614173455805,over,Doğru,4–2,,9,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Waregem,Standard,OU 3.5,over,0.5239330375669715,over,Doğru,4–2,,9,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Waregem,Standard,CORNER 8.5,over,0.6718523456345085,over,Doğru,4–2,,9,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Waregem,Standard,CORNER 9.5,over,0.5472722234597912,under,Yanlış,4–2,,9,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Belçika Pro League,Waregem,Standard,CORNER 10.5,under,0.5778269825573208,under,Doğru,4–2,,9,2026-12-12T07:36:58.785312+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,1X2,2,0.6216032628045032,1,Yanlış,1–0,,14,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,BTTS,yes,0.6012627106951612,no,Yanlış,1–0,,14,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,HTFT,2/2,0.3984878295063151,,Veri eksik,1–0,,14,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,AH -0.5,away_plus_0_5,0.8178876788777698,home_minus_0_5,Yanlış,1–0,,14,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,OU 1.5,over,0.8463366912105066,under,Yanlış,1–0,,14,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,OU 2.5,over,0.6487656346268931,under,Yanlış,1–0,,14,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,OU 3.5,under,0.5712708896177305,under,Doğru,1–0,,14,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,CORNER 8.5,over,0.5165983164827785,over,Doğru,1–0,,14,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,CORNER 9.5,under,0.6148350310679117,over,Yanlış,1–0,,14,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Angers,Strasbourg,CORNER 10.5,under,0.7303868491228935,over,Yanlış,1–0,,14,2026-12-12T07:36:58.785314+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,1X2,1,0.7053213945428358,2,Yanlış,0–1,,7,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,BTTS,no,0.5176195648115163,no,Doğru,0–1,,7,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,HTFT,1/1,0.46184062653061936,,Veri eksik,0–1,,7,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,AH -0.5,home_minus_0_5,0.7053213945428358,away_plus_0_5,Yanlış,0–1,,7,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,OU 1.5,over,0.8027066382351052,under,Yanlış,0–1,,7,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,OU 2.5,over,0.5795980614222905,under,Yanlış,0–1,,7,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,OU 3.5,under,0.6444379552508803,under,Doğru,0–1,,7,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,CORNER 8.5,over,0.5277673474510423,under,Yanlış,0–1,,7,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,CORNER 9.5,under,0.6038729017540926,under,Doğru,0–1,,7,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Brest,Troyes,CORNER 10.5,under,0.7207036229236499,under,Doğru,0–1,,7,2026-12-12T07:36:58.785317+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,1X2,2,0.5158537377316507,1,Yanlış,2–0,,14,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,BTTS,yes,0.5126673594599449,no,Yanlış,2–0,,14,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,HTFT,2/2,0.3087240925705949,,Veri eksik,2–0,,14,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,AH -0.5,away_plus_0_5,0.7632193972381723,home_minus_0_5,Yanlış,2–0,,14,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,OU 1.5,over,0.7407525377214127,over,Doğru,2–0,,14,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,OU 2.5,under,0.5077644535291167,under,Doğru,2–0,,14,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,OU 3.5,under,0.7266827725895171,under,Doğru,2–0,,14,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,CORNER 8.5,under,0.5925473414375915,over,Yanlış,2–0,,14,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,CORNER 9.5,under,0.716624258727011,over,Yanlış,2–0,,14,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Le Havre,Le Mans,CORNER 10.5,under,0.8158857925585465,over,Yanlış,2–0,,14,2026-12-12T07:36:58.785319+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,1X2,2,0.4665432952124605,2,Doğru,1–2,,10,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,BTTS,yes,0.6885751031954532,yes,Doğru,1–2,,10,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,HTFT,2/2,0.28503031374573745,,Veri eksik,1–2,,10,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,AH -0.5,away_plus_0_5,0.6829500219805045,away_plus_0_5,Doğru,1–2,,10,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,OU 1.5,over,0.8725774585376613,over,Doğru,1–2,,10,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,OU 2.5,over,0.6941406070129517,over,Doğru,1–2,,10,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,OU 3.5,under,0.5189420726172478,under,Doğru,1–2,,10,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,CORNER 8.5,over,0.7120951598250356,over,Doğru,1–2,,10,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,CORNER 9.5,over,0.5929997518154864,over,Doğru,1–2,,10,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,Fransa Ligue 1,Nice,Lens,CORNER 10.5,under,0.5310579648611274,under,Doğru,1–2,,10,2026-12-12T07:36:58.785322+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,İtalya Serie A,Como,Bologna,1X2,1,0.4940253803813081,1,Doğru,2–1,,10,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,İtalya Serie A,Como,Bologna,BTTS,no,0.5758075784239909,yes,Yanlış,2–1,,10,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,İtalya Serie A,Como,Bologna,HTFT,1/1,0.28659668978294656,,Veri eksik,2–1,,10,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,İtalya Serie A,Como,Bologna,AH -0.5,away_plus_0_5,0.5059746196186918,home_minus_0_5,Yanlış,2–1,,10,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,İtalya Serie A,Como,Bologna,OU 1.5,over,0.6486008467952573,over,Doğru,2–1,,10,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,İtalya Serie A,Como,Bologna,OU 2.5,under,0.619215364531194,over,Yanlış,2–1,,10,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,İtalya Serie A,Como,Bologna,OU 3.5,under,0.816779328919962,under,Doğru,2–1,,10,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,İtalya Serie A,Como,Bologna,CORNER 8.5,over,0.5109817932491453,over,Doğru,2–1,,10,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,İtalya Serie A,Como,Bologna,CORNER 9.5,under,0.620308533043718,over,Yanlış,2–1,,10,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
+2026-12-12,22:45,İtalya Serie A,Como,Bologna,CORNER 10.5,under,0.7351875685499736,under,Doğru,2–1,,10,2026-12-12T07:36:58.785325+03:00,poisson-baseline-v3.0
+2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,1X2,1,0.6488141836557452,1,Doğru,3–0,,3,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
+2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,BTTS,yes,0.5074873999210288,no,Yanlış,3–0,,3,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
+2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,HTFT,1/1,0.4135372369640158,,Veri eksik,3–0,,3,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
+2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,AH -0.5,home_minus_0_5,0.6488141836557452,home_minus_0_5,Doğru,3–0,,3,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
+2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,OU 1.5,over,0.7902259574828846,over,Doğru,3–0,,3,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
+2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,OU 2.5,over,0.5610573379923527,over,Doğru,3–0,,3,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
+2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,OU 3.5,under,0.6628012822534042,under,Doğru,3–0,,3,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
+2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,CORNER 8.5,over,0.827051750719176,under,Yanlış,3–0,,3,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
+2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,CORNER 9.5,over,0.7339783382970295,under,Yanlış,3–0,,3,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
+2026-12-12,22:30,Almanya Bundesliga 2,Dresden,Cottbus,CORNER 10.5,over,0.6247278803824623,under,Yanlış,3–0,,3,2026-12-12T07:36:58.785307+03:00,poisson-baseline-v3.0
+2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,1X2,2,0.4297887530806789,2,Doğru,1–2,,11,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
+2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,BTTS,yes,0.6167002719436413,yes,Doğru,1–2,,11,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
+2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,HTFT,2/2,0.25464247461816525,,Veri eksik,1–2,,11,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
+2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,AH -0.5,away_plus_0_5,0.6670386751141271,away_plus_0_5,Doğru,1–2,,11,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
+2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,OU 1.5,over,0.8143051835785754,over,Doğru,1–2,,11,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
+2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,OU 2.5,over,0.5972993311066843,over,Doğru,1–2,,11,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
+2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,OU 3.5,under,0.6264268990579804,under,Doğru,1–2,,11,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
+2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,CORNER 8.5,over,0.5821084844729895,over,Doğru,1–2,,11,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
+2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,CORNER 9.5,under,0.5490390100522511,over,Yanlış,1–2,,11,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
+2026-12-12,22:00,Fransa Ligue 2,Metz,Reims,CORNER 10.5,under,0.6708968903819539,over,Yanlış,1–2,,11,2026-12-12T07:36:58.785304+03:00,poisson-baseline-v3.0
 2026-12-12,21:30,İtalya Serie B,Sampdoria,Vicenza,1X2,1,0.4661962406132098,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785302+03:00,poisson-baseline-v3.0
 2026-12-12,21:30,İtalya Serie B,Sampdoria,Vicenza,BTTS,yes,0.5536452080783826,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785302+03:00,poisson-baseline-v3.0
 2026-12-12,21:30,İtalya Serie B,Sampdoria,Vicenza,HTFT,1/1,0.27595750895194043,,Bekleyen/eşleşmeyen,,,,2026-12-12T07:36:58.785302+03:00,poisson-baseline-v3.0
