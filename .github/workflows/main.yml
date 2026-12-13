@@ -105,6 +105,13 @@ jobs:
       - name: Olasilik dogrulugu
         run: python probability_quality.py
 
+      - name: Kronolojik model karsilastirmasi
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
+        run: |
+          python chronological.py
+          test -s docs/chronological.html
+          test -s docs/chronological.csv
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
