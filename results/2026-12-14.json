@@ -40,13 +40,20 @@
         "league_code": "I1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        3,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        5,
+        3
+      ],
       "match_id": "m_32GhsV",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "SP2|2026-12-14|Eldense|Andorra",
@@ -147,7 +154,7 @@
   ],
   "date": "2026-12-14",
   "date_errors": [],
-  "stats_calls": 0,
+  "stats_calls": 1,
   "alternate_error": "api_access",
-  "alternate_attempt": "2026-12-14T20:49:01.127467+03:00"
+  "alternate_attempt": "2026-12-14T23:33:15.042139+03:00"
 }
