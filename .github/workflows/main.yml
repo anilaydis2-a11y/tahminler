@@ -127,6 +127,16 @@ jobs:
           test -s docs/elo-model.csv
           test -s docs/elo-selection.json
 
+      - name: Hucum savunma gucu testi
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
+        run: |
+          python -m pip install numpy==2.2.6 scipy==1.15.3
+          python attack_defence.py
+          test -s docs/attack-defence.html
+          test -s docs/attack-defence.csv
+          test -s docs/attack-defence-selection.json
+          test -s docs/attack-defence-matches.csv
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
