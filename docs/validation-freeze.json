@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-12-14T14:32:51.375905+00:00",
+  "candidates": {
+    "1X2": "Dynamic",
+    "BTTS": "Selective calibration",
+    "OU1.5": "Dynamic",
+    "OU2.5": "Selective calibration",
+    "OU3.5": "Selective calibration",
+    "HTFT": "Base: Locked",
+    "CORNER8.5": "Base: Hybrid",
+    "CORNER9.5": "Base: Hybrid",
+    "CORNER10.5": "Base: Hybrid"
+  },
+  "minimum_days": 30,
+  "minimum_matches": 100,
+  "minimum_weeks": 8,
+  "bootstrap": 10000,
+  "primary": "log_loss",
+  "source_sha256": "33e5fea32cc010bbd5c287997adcb3e1ff82ca2a798dc69371420e4fd6f34715",
+  "status": "awaiting_pre_kickoff_candidate_generator",
+  "promotion": false
+}
