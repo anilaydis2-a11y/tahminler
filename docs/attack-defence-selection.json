@@ -1,0 +1,662 @@
+[
+  {
+    "league": "D2",
+    "market": "1X2",
+    "model": "Ridge H365 L20 ortak DC",
+    "selection_n": 288
+  },
+  {
+    "league": "D2",
+    "market": "BTTS",
+    "model": "Ridge H365 L20 saha DC",
+    "selection_n": 288
+  },
+  {
+    "league": "D2",
+    "market": "OU 1.5",
+    "model": "Ridge H365 L20 saha",
+    "selection_n": 288
+  },
+  {
+    "league": "D2",
+    "market": "OU 2.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 288
+  },
+  {
+    "league": "D2",
+    "market": "OU 3.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 288
+  },
+  {
+    "league": "E0",
+    "market": "1X2",
+    "model": "Ridge H180 L2 ortak DC + Elo",
+    "selection_n": 374
+  },
+  {
+    "league": "E0",
+    "market": "BTTS",
+    "model": "Ridge H365 L8 saha",
+    "selection_n": 374
+  },
+  {
+    "league": "E0",
+    "market": "OU 1.5",
+    "model": "Ridge H90 L20 saha DC",
+    "selection_n": 374
+  },
+  {
+    "league": "E0",
+    "market": "OU 2.5",
+    "model": "Ridge H365 L20 saha",
+    "selection_n": 374
+  },
+  {
+    "league": "E0",
+    "market": "OU 3.5",
+    "model": "Ridge H365 L20 saha",
+    "selection_n": 374
+  },
+  {
+    "league": "E1",
+    "market": "1X2",
+    "model": "Ridge H365 L2 ortak DC + Elo",
+    "selection_n": 534
+  },
+  {
+    "league": "E1",
+    "market": "BTTS",
+    "model": "Ridge H180 L8 saha DC",
+    "selection_n": 534
+  },
+  {
+    "league": "E1",
+    "market": "OU 1.5",
+    "model": "Ridge H90 L20 ortak DC",
+    "selection_n": 534
+  },
+  {
+    "league": "E1",
+    "market": "OU 2.5",
+    "model": "Ridge H180 L20 saha",
+    "selection_n": 534
+  },
+  {
+    "league": "E1",
+    "market": "OU 3.5",
+    "model": "Ridge H90 L20 saha",
+    "selection_n": 534
+  },
+  {
+    "league": "E2",
+    "market": "1X2",
+    "model": "Ridge H180 L2 ortak DC + Elo",
+    "selection_n": 514
+  },
+  {
+    "league": "E2",
+    "market": "BTTS",
+    "model": "Ridge H90 L8 ortak DC",
+    "selection_n": 514
+  },
+  {
+    "league": "E2",
+    "market": "OU 1.5",
+    "model": "Ridge H365 L8 ortak DC",
+    "selection_n": 514
+  },
+  {
+    "league": "E2",
+    "market": "OU 2.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 514
+  },
+  {
+    "league": "E2",
+    "market": "OU 3.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 514
+  },
+  {
+    "league": "EC",
+    "market": "1X2",
+    "model": "Ridge H180 L8 ortak DC + Elo",
+    "selection_n": 525
+  },
+  {
+    "league": "EC",
+    "market": "BTTS",
+    "model": "Ridge H365 L20 saha",
+    "selection_n": 525
+  },
+  {
+    "league": "EC",
+    "market": "OU 1.5",
+    "model": "Ridge H365 L20 saha",
+    "selection_n": 525
+  },
+  {
+    "league": "EC",
+    "market": "OU 2.5",
+    "model": "Ridge H365 L20 saha",
+    "selection_n": 525
+  },
+  {
+    "league": "EC",
+    "market": "OU 3.5",
+    "model": "Ridge H180 L20 saha",
+    "selection_n": 525
+  },
+  {
+    "league": "F2",
+    "market": "1X2",
+    "model": "Ridge H180 L20 ortak DC + Elo",
+    "selection_n": 284
+  },
+  {
+    "league": "F2",
+    "market": "BTTS",
+    "model": "Ridge H90 L20 ortak",
+    "selection_n": 284
+  },
+  {
+    "league": "F2",
+    "market": "OU 1.5",
+    "model": "Ridge H90 L20 ortak",
+    "selection_n": 284
+  },
+  {
+    "league": "F2",
+    "market": "OU 2.5",
+    "model": "Ridge H90 L20 ortak",
+    "selection_n": 284
+  },
+  {
+    "league": "F2",
+    "market": "OU 3.5",
+    "model": "Ridge H365 L20 saha",
+    "selection_n": 284
+  },
+  {
+    "league": "I2",
+    "market": "1X2",
+    "model": "Ridge H90 L8 ortak DC",
+    "selection_n": 349
+  },
+  {
+    "league": "I2",
+    "market": "BTTS",
+    "model": "Ridge H90 L20 saha DC",
+    "selection_n": 349
+  },
+  {
+    "league": "I2",
+    "market": "OU 1.5",
+    "model": "Ridge H90 L20 saha DC",
+    "selection_n": 349
+  },
+  {
+    "league": "I2",
+    "market": "OU 2.5",
+    "model": "Ridge H90 L20 saha",
+    "selection_n": 349
+  },
+  {
+    "league": "I2",
+    "market": "OU 3.5",
+    "model": "Ridge H90 L20 saha",
+    "selection_n": 349
+  },
+  {
+    "league": "SC0",
+    "market": "1X2",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 228
+  },
+  {
+    "league": "SC0",
+    "market": "BTTS",
+    "model": "Ridge H365 L2 ortak DC",
+    "selection_n": 228
+  },
+  {
+    "league": "SC0",
+    "market": "OU 1.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 228
+  },
+  {
+    "league": "SC0",
+    "market": "OU 2.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 228
+  },
+  {
+    "league": "SC0",
+    "market": "OU 3.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 228
+  },
+  {
+    "league": "SC1",
+    "market": "1X2",
+    "model": "Ridge H90 L2 ortak DC + Elo",
+    "selection_n": 168
+  },
+  {
+    "league": "SC1",
+    "market": "BTTS",
+    "model": "Ridge H365 L8 ortak",
+    "selection_n": 168
+  },
+  {
+    "league": "SC1",
+    "market": "OU 1.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 168
+  },
+  {
+    "league": "SC1",
+    "market": "OU 2.5",
+    "model": "Ridge H90 L20 ortak",
+    "selection_n": 168
+  },
+  {
+    "league": "SC1",
+    "market": "OU 3.5",
+    "model": "Ridge H90 L20 ortak",
+    "selection_n": 168
+  },
+  {
+    "league": "SC2",
+    "market": "1X2",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 159
+  },
+  {
+    "league": "SC2",
+    "market": "BTTS",
+    "model": "Ridge H90 L8 saha",
+    "selection_n": 159
+  },
+  {
+    "league": "SC2",
+    "market": "OU 1.5",
+    "model": "Ridge H90 L8 ortak",
+    "selection_n": 159
+  },
+  {
+    "league": "SC2",
+    "market": "OU 2.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 159
+  },
+  {
+    "league": "SC2",
+    "market": "OU 3.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 159
+  },
+  {
+    "league": "SC3",
+    "market": "1X2",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 174
+  },
+  {
+    "league": "SC3",
+    "market": "BTTS",
+    "model": "Ridge H180 L20 ortak",
+    "selection_n": 174
+  },
+  {
+    "league": "SC3",
+    "market": "OU 1.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 174
+  },
+  {
+    "league": "SC3",
+    "market": "OU 2.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 174
+  },
+  {
+    "league": "SC3",
+    "market": "OU 3.5",
+    "model": "Ridge H365 L8 ortak",
+    "selection_n": 174
+  },
+  {
+    "league": "SP2",
+    "market": "1X2",
+    "model": "Ridge H180 L8 ortak DC + Elo",
+    "selection_n": 435
+  },
+  {
+    "league": "SP2",
+    "market": "BTTS",
+    "model": "Ridge H90 L20 ortak DC",
+    "selection_n": 435
+  },
+  {
+    "league": "SP2",
+    "market": "OU 1.5",
+    "model": "Ridge H180 L8 ortak",
+    "selection_n": 435
+  },
+  {
+    "league": "SP2",
+    "market": "OU 2.5",
+    "model": "Ridge H90 L20 ortak",
+    "selection_n": 435
+  },
+  {
+    "league": "SP2",
+    "market": "OU 3.5",
+    "model": "Ridge H90 L20 ortak",
+    "selection_n": 435
+  },
+  {
+    "league": "E3",
+    "market": "1X2",
+    "model": "Ridge H180 L20 ortak DC + Elo",
+    "selection_n": 523
+  },
+  {
+    "league": "E3",
+    "market": "BTTS",
+    "model": "Ridge H90 L20 ortak",
+    "selection_n": 523
+  },
+  {
+    "league": "E3",
+    "market": "OU 1.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 523
+  },
+  {
+    "league": "E3",
+    "market": "OU 2.5",
+    "model": "Ridge H90 L20 ortak",
+    "selection_n": 523
+  },
+  {
+    "league": "E3",
+    "market": "OU 3.5",
+    "model": "Ridge H90 L20 ortak",
+    "selection_n": 523
+  },
+  {
+    "league": "T1",
+    "market": "1X2",
+    "model": "Ridge H90 L2 saha DC + Elo",
+    "selection_n": 325
+  },
+  {
+    "league": "T1",
+    "market": "BTTS",
+    "model": "Ridge H365 L8 ortak DC",
+    "selection_n": 325
+  },
+  {
+    "league": "T1",
+    "market": "OU 1.5",
+    "model": "Ridge H365 L2 ortak",
+    "selection_n": 325
+  },
+  {
+    "league": "T1",
+    "market": "OU 2.5",
+    "model": "Ridge H365 L2 ortak",
+    "selection_n": 325
+  },
+  {
+    "league": "T1",
+    "market": "OU 3.5",
+    "model": "Ridge H180 L8 ortak",
+    "selection_n": 325
+  },
+  {
+    "league": "D1",
+    "market": "1X2",
+    "model": "Ridge H365 L2 ortak",
+    "selection_n": 293
+  },
+  {
+    "league": "D1",
+    "market": "BTTS",
+    "model": "Ridge H365 L2 ortak",
+    "selection_n": 293
+  },
+  {
+    "league": "D1",
+    "market": "OU 1.5",
+    "model": "Ridge H365 L2 ortak",
+    "selection_n": 293
+  },
+  {
+    "league": "D1",
+    "market": "OU 2.5",
+    "model": "Ridge H365 L2 ortak",
+    "selection_n": 293
+  },
+  {
+    "league": "D1",
+    "market": "OU 3.5",
+    "model": "Ridge H365 L2 ortak",
+    "selection_n": 293
+  },
+  {
+    "league": "SP1",
+    "market": "1X2",
+    "model": "Ridge H365 L2 ortak",
+    "selection_n": 374
+  },
+  {
+    "league": "SP1",
+    "market": "BTTS",
+    "model": "Ridge H90 L20 ortak DC",
+    "selection_n": 374
+  },
+  {
+    "league": "SP1",
+    "market": "OU 1.5",
+    "model": "Ridge H365 L20 saha DC",
+    "selection_n": 374
+  },
+  {
+    "league": "SP1",
+    "market": "OU 2.5",
+    "model": "Ridge H365 L20 saha",
+    "selection_n": 374
+  },
+  {
+    "league": "SP1",
+    "market": "OU 3.5",
+    "model": "Dixon-Coles",
+    "selection_n": 374
+  },
+  {
+    "league": "I1",
+    "market": "1X2",
+    "model": "Ridge H365 L2 ortak DC + Elo",
+    "selection_n": 362
+  },
+  {
+    "league": "I1",
+    "market": "BTTS",
+    "model": "Ridge H180 L20 saha",
+    "selection_n": 362
+  },
+  {
+    "league": "I1",
+    "market": "OU 1.5",
+    "model": "Ridge H365 L20 saha",
+    "selection_n": 362
+  },
+  {
+    "league": "I1",
+    "market": "OU 2.5",
+    "model": "Ridge H365 L20 saha",
+    "selection_n": 362
+  },
+  {
+    "league": "I1",
+    "market": "OU 3.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 362
+  },
+  {
+    "league": "F1",
+    "market": "1X2",
+    "model": "Ridge H90 L2 saha DC + Elo",
+    "selection_n": 300
+  },
+  {
+    "league": "F1",
+    "market": "BTTS",
+    "model": "Ridge H90 L20 ortak",
+    "selection_n": 300
+  },
+  {
+    "league": "F1",
+    "market": "OU 1.5",
+    "model": "Ridge H90 L8 saha DC",
+    "selection_n": 300
+  },
+  {
+    "league": "F1",
+    "market": "OU 2.5",
+    "model": "Ridge H90 L8 saha",
+    "selection_n": 300
+  },
+  {
+    "league": "F1",
+    "market": "OU 3.5",
+    "model": "Ridge H180 L20 ortak",
+    "selection_n": 300
+  },
+  {
+    "league": "N1",
+    "market": "1X2",
+    "model": "Ridge H365 L8 saha DC + Elo",
+    "selection_n": 294
+  },
+  {
+    "league": "N1",
+    "market": "BTTS",
+    "model": "Ridge H365 L20 saha",
+    "selection_n": 294
+  },
+  {
+    "league": "N1",
+    "market": "OU 1.5",
+    "model": "Ridge H365 L20 saha",
+    "selection_n": 294
+  },
+  {
+    "league": "N1",
+    "market": "OU 2.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 294
+  },
+  {
+    "league": "N1",
+    "market": "OU 3.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 294
+  },
+  {
+    "league": "B1",
+    "market": "1X2",
+    "model": "Ridge H365 L8 ortak DC + Elo",
+    "selection_n": 300
+  },
+  {
+    "league": "B1",
+    "market": "BTTS",
+    "model": "Ridge H180 L20 ortak",
+    "selection_n": 300
+  },
+  {
+    "league": "B1",
+    "market": "OU 1.5",
+    "model": "Ridge H90 L8 ortak",
+    "selection_n": 300
+  },
+  {
+    "league": "B1",
+    "market": "OU 2.5",
+    "model": "Ridge H365 L2 ortak",
+    "selection_n": 300
+  },
+  {
+    "league": "B1",
+    "market": "OU 3.5",
+    "model": "Ridge H365 L2 ortak",
+    "selection_n": 300
+  },
+  {
+    "league": "P1",
+    "market": "1X2",
+    "model": "Ridge H180 L2 ortak",
+    "selection_n": 295
+  },
+  {
+    "league": "P1",
+    "market": "BTTS",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 295
+  },
+  {
+    "league": "P1",
+    "market": "OU 1.5",
+    "model": "Ridge H180 L8 ortak",
+    "selection_n": 295
+  },
+  {
+    "league": "P1",
+    "market": "OU 2.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 295
+  },
+  {
+    "league": "P1",
+    "market": "OU 3.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 295
+  },
+  {
+    "league": "G1",
+    "market": "1X2",
+    "model": "Ridge H365 L8 saha",
+    "selection_n": 227
+  },
+  {
+    "league": "G1",
+    "market": "BTTS",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 227
+  },
+  {
+    "league": "G1",
+    "market": "OU 1.5",
+    "model": "Ridge H90 L20 saha",
+    "selection_n": 227
+  },
+  {
+    "league": "G1",
+    "market": "OU 2.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 227
+  },
+  {
+    "league": "G1",
+    "market": "OU 3.5",
+    "model": "Ridge H365 L20 ortak",
+    "selection_n": 227
+  }
+]
