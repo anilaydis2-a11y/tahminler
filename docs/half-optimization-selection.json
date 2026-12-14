@@ -1,0 +1,402 @@
+{
+  "selection": [
+    {
+      "league": "D2",
+      "model": "Hybrid",
+      "selection_n": 306,
+      "temperature": 1.0,
+      "calibration_n": 306
+    },
+    {
+      "league": "E0",
+      "model": "Half Ridge 365",
+      "selection_n": 380,
+      "temperature": 1.0,
+      "calibration_n": 380
+    },
+    {
+      "league": "E1",
+      "model": "Half Ridge 365",
+      "selection_n": 552,
+      "temperature": 1.15,
+      "calibration_n": 552
+    },
+    {
+      "league": "E2",
+      "model": "Half Ridge 180",
+      "selection_n": 552,
+      "temperature": 1.15,
+      "calibration_n": 552
+    },
+    {
+      "league": "EC",
+      "model": "Conditional Ridge 365",
+      "selection_n": 552,
+      "temperature": 0.85,
+      "calibration_n": 552
+    },
+    {
+      "league": "F2",
+      "model": "Hybrid",
+      "selection_n": 306,
+      "temperature": 1.15,
+      "calibration_n": 305
+    },
+    {
+      "league": "I2",
+      "model": "Conditional Ridge 90",
+      "selection_n": 380,
+      "temperature": 1.0,
+      "calibration_n": 380
+    },
+    {
+      "league": "SC0",
+      "model": "Half Ridge 365",
+      "selection_n": 228,
+      "temperature": 1.0,
+      "calibration_n": 228
+    },
+    {
+      "league": "SC1",
+      "model": "Conditional Ridge 365",
+      "selection_n": 180,
+      "temperature": 1.3,
+      "calibration_n": 180
+    },
+    {
+      "league": "SC2",
+      "model": "Half Ridge 365",
+      "selection_n": 180,
+      "temperature": 1.15,
+      "calibration_n": 180
+    },
+    {
+      "league": "SC3",
+      "model": "Half Ridge 365",
+      "selection_n": 180,
+      "temperature": 1.15,
+      "calibration_n": 180
+    },
+    {
+      "league": "SP2",
+      "model": "Conditional Ridge 90",
+      "selection_n": 462,
+      "temperature": 1.0,
+      "calibration_n": 462
+    },
+    {
+      "league": "E3",
+      "model": "Hybrid",
+      "selection_n": 552,
+      "temperature": 1.15,
+      "calibration_n": 552
+    },
+    {
+      "league": "T1",
+      "model": "Conditional Half",
+      "selection_n": 341,
+      "temperature": 1.0,
+      "calibration_n": 306
+    },
+    {
+      "league": "D1",
+      "model": "Conditional Ridge 365",
+      "selection_n": 305,
+      "temperature": 1.0,
+      "calibration_n": 306
+    },
+    {
+      "league": "SP1",
+      "model": "Half Ridge 365",
+      "selection_n": 380,
+      "temperature": 1.15,
+      "calibration_n": 380
+    },
+    {
+      "league": "I1",
+      "model": "Conditional Ridge 365",
+      "selection_n": 380,
+      "temperature": 1.0,
+      "calibration_n": 380
+    },
+    {
+      "league": "F1",
+      "model": "Half Ridge 180",
+      "selection_n": 306,
+      "temperature": 1.0,
+      "calibration_n": 306
+    },
+    {
+      "league": "N1",
+      "model": "Half Rates",
+      "selection_n": 306,
+      "temperature": 1.0,
+      "calibration_n": 306
+    },
+    {
+      "league": "B1",
+      "model": "Half Ridge 365",
+      "selection_n": 311,
+      "temperature": 1.15,
+      "calibration_n": 311
+    },
+    {
+      "league": "P1",
+      "model": "Half Ridge 365",
+      "selection_n": 306,
+      "temperature": 1.0,
+      "calibration_n": 306
+    },
+    {
+      "league": "G1",
+      "model": "Half Ridge 365",
+      "selection_n": 233,
+      "temperature": 1.0,
+      "calibration_n": 236
+    }
+  ],
+  "coverage": [
+    {
+      "league": "D2",
+      "loaded": 1350,
+      "valid": 1350,
+      "conflicts": 0,
+      "tested": {
+        "2425": 306,
+        "2526": 306,
+        "2627": 126
+      }
+    },
+    {
+      "league": "E0",
+      "loaded": 1660,
+      "valid": 1660,
+      "conflicts": 0,
+      "tested": {
+        "2425": 380,
+        "2526": 380,
+        "2627": 140
+      }
+    },
+    {
+      "league": "E1",
+      "loaded": 2448,
+      "valid": 2448,
+      "conflicts": 0,
+      "tested": {
+        "2425": 552,
+        "2526": 552,
+        "2627": 240
+      }
+    },
+    {
+      "league": "E2",
+      "loaded": 2412,
+      "valid": 2412,
+      "conflicts": 0,
+      "tested": {
+        "2425": 552,
+        "2526": 552,
+        "2627": 204
+      }
+    },
+    {
+      "league": "EC",
+      "loaded": 2463,
+      "valid": 2463,
+      "conflicts": 0,
+      "tested": {
+        "2425": 552,
+        "2526": 552,
+        "2627": 255
+      }
+    },
+    {
+      "league": "F2",
+      "loaded": 1495,
+      "valid": 1495,
+      "conflicts": 0,
+      "tested": {
+        "2425": 306,
+        "2526": 305,
+        "2627": 126
+      }
+    },
+    {
+      "league": "I2",
+      "loaded": 1680,
+      "valid": 1680,
+      "conflicts": 0,
+      "tested": {
+        "2425": 380,
+        "2526": 380,
+        "2627": 160
+      }
+    },
+    {
+      "league": "SC0",
+      "loaded": 1013,
+      "valid": 1013,
+      "conflicts": 0,
+      "tested": {
+        "2425": 228,
+        "2526": 228,
+        "2627": 101
+      }
+    },
+    {
+      "league": "SC1",
+      "loaded": 803,
+      "valid": 803,
+      "conflicts": 0,
+      "tested": {
+        "2425": 180,
+        "2526": 180,
+        "2627": 83
+      }
+    },
+    {
+      "league": "SC2",
+      "loaded": 804,
+      "valid": 804,
+      "conflicts": 0,
+      "tested": {
+        "2425": 180,
+        "2526": 180,
+        "2627": 84
+      }
+    },
+    {
+      "league": "SC3",
+      "loaded": 799,
+      "valid": 799,
+      "conflicts": 0,
+      "tested": {
+        "2425": 180,
+        "2526": 180,
+        "2627": 79
+      }
+    },
+    {
+      "league": "SP2",
+      "loaded": 2035,
+      "valid": 2035,
+      "conflicts": 0,
+      "tested": {
+        "2425": 462,
+        "2526": 462,
+        "2627": 187
+      }
+    },
+    {
+      "league": "E3",
+      "loaded": 2421,
+      "valid": 2421,
+      "conflicts": 0,
+      "tested": {
+        "2425": 552,
+        "2526": 552,
+        "2627": 213
+      }
+    },
+    {
+      "league": "T1",
+      "loaded": 1465,
+      "valid": 1465,
+      "conflicts": 0,
+      "tested": {
+        "2425": 341,
+        "2526": 306,
+        "2627": 126
+      }
+    },
+    {
+      "league": "D1",
+      "loaded": 1331,
+      "valid": 1331,
+      "conflicts": 0,
+      "tested": {
+        "2425": 305,
+        "2526": 306,
+        "2627": 108
+      }
+    },
+    {
+      "league": "SP1",
+      "loaded": 1672,
+      "valid": 1672,
+      "conflicts": 0,
+      "tested": {
+        "2425": 380,
+        "2526": 380,
+        "2627": 152
+      }
+    },
+    {
+      "league": "I1",
+      "loaded": 1660,
+      "valid": 1660,
+      "conflicts": 0,
+      "tested": {
+        "2425": 380,
+        "2526": 380,
+        "2627": 140
+      }
+    },
+    {
+      "league": "F1",
+      "loaded": 1415,
+      "valid": 1415,
+      "conflicts": 0,
+      "tested": {
+        "2425": 306,
+        "2526": 306,
+        "2627": 117
+      }
+    },
+    {
+      "league": "N1",
+      "loaded": 1358,
+      "valid": 1358,
+      "conflicts": 0,
+      "tested": {
+        "2425": 306,
+        "2526": 306,
+        "2627": 134
+      }
+    },
+    {
+      "league": "B1",
+      "loaded": 1355,
+      "valid": 1355,
+      "conflicts": 0,
+      "tested": {
+        "2425": 311,
+        "2526": 311,
+        "2627": 117
+      }
+    },
+    {
+      "league": "P1",
+      "loaded": 1340,
+      "valid": 1340,
+      "conflicts": 0,
+      "tested": {
+        "2425": 306,
+        "2526": 306,
+        "2627": 116
+      }
+    },
+    {
+      "league": "G1",
+      "loaded": 1037,
+      "valid": 1037,
+      "conflicts": 0,
+      "tested": {
+        "2425": 233,
+        "2526": 236,
+        "2627": 89
+      }
+    }
+  ]
+}
