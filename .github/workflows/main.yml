@@ -166,6 +166,13 @@ jobs:
           test -s docs/dynamic-ensemble-weights.csv
           test -s docs/dynamic-ensemble-rare.csv
 
+      - name: Bagimsiz dogrulama hazirligi
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
+        run: |
+          python independent_validation.py
+          test -s docs/independent-validation.html
+          test -s docs/validation-freeze.json
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
