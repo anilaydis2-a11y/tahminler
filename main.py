@@ -107,4 +107,6 @@ if __name__ == "__main__":
         key='|'.join([f['league_code'],f['date'],f['home'],f['away']])
         live_saved.setdefault(key,dict(item,captured_at=now.isoformat(),model_version='selector-shadow-v3.3.1'))
     with open(live_path,'w',encoding='utf-8') as f: json.dump(live_saved,f,ensure_ascii=False,indent=2)
+    import prospective
+    prospective.capture(selected)
     print(f"Rapor yazildi: {out}; uygun mac: {total}; secilen: {len(selected)}")
