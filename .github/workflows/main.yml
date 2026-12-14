@@ -137,6 +137,16 @@ jobs:
           test -s docs/attack-defence-selection.json
           test -s docs/attack-defence-matches.csv
 
+      - name: Ilk yari optimizasyonu
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
+        run: |
+          python half_optimization.py
+          test -s docs/half-optimization.html
+          test -s docs/half-optimization.csv
+          test -s docs/half-optimization-matches.csv
+          test -s docs/half-optimization-classes.csv
+          test -s docs/half-optimization-selection.json
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
