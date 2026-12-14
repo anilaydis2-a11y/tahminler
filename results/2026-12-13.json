@@ -830,13 +830,20 @@
         "league_code": "B1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        4,
+        6
+      ],
       "match_id": "m_2Dag49",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "D1|2026-12-13|Werder Bremen|Leverkusen",
@@ -863,13 +870,20 @@
         "league_code": "I2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        2,
+        5
+      ],
       "match_id": "m_0ECStZ",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "N1|2026-12-13|Ajax|Cambuur",
@@ -881,13 +895,20 @@
         "league_code": "N1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        3,
+        4
+      ],
       "match_id": "m_0PM2ER",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E0|2026-12-13|Crystal Palace|Man United",
@@ -914,13 +935,20 @@
         "league_code": "F1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        11,
+        2
+      ],
       "match_id": "m_2idWzA",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I1|2026-12-13|Napoli|Milan",
@@ -932,13 +960,20 @@
         "league_code": "I1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        3,
+        5
+      ],
       "match_id": "m_07uFXC",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "SP1|2026-12-13|Real Madrid|Osasuna",
@@ -950,13 +985,20 @@
         "league_code": "SP1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        5,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        10,
+        0
+      ],
       "match_id": "m_0ZUVTx",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "SP2|2026-12-13|Valladolid|Tenerife",
@@ -991,7 +1033,7 @@
   ],
   "date": "2026-12-13",
   "date_errors": [],
-  "stats_calls": 7,
+  "stats_calls": 6,
   "alternate_error": "api_access",
-  "alternate_attempt": "2026-12-13T23:26:53.205736+03:00"
+  "alternate_attempt": "2026-12-14T09:01:23.386669+03:00"
 }

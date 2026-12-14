@@ -782,5 +782,85 @@
     "probability": 0.831792756159306,
     "captured_at": "2026-12-13T09:10:38.124437+03:00",
     "kickoff": "2026-12-13T23:00:00+03:00"
+  },
+  "[\"SP2\", \"2026-12-14\", \"Eldense\", \"Andorra\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-14",
+      "time": "22:30",
+      "home": "Eldense",
+      "away": "Andorra",
+      "league_code": "SP2",
+      "source": "Football-data.co.uk"
+    },
+    "league": "İspanya Segunda División",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8441188588075358,
+    "captured_at": "2026-12-14T09:01:18.105231+03:00",
+    "kickoff": "2026-12-14T22:30:00+03:00"
+  },
+  "[\"F2\", \"2026-12-14\", \"Sochaux\", \"Montpellier\", \"Toplam gol\", \"3,5 Alt\"]": {
+    "fixture": {
+      "date": "2026-12-14",
+      "time": "22:45",
+      "home": "Sochaux",
+      "away": "Montpellier",
+      "league_code": "F2",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "Fransa Ligue 2",
+    "market": "Toplam gol",
+    "option": "3,5 Alt",
+    "probability": 0.8396382759907273,
+    "captured_at": "2026-12-14T09:01:18.105231+03:00",
+    "kickoff": "2026-12-14T22:45:00+03:00"
+  },
+  "[\"I1\", \"2026-12-14\", \"Juventus\", \"Monza\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-14",
+      "time": "22:45",
+      "home": "Juventus",
+      "away": "Monza",
+      "league_code": "I1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "İtalya Serie A",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8278478943564238,
+    "captured_at": "2026-12-14T09:01:18.105231+03:00",
+    "kickoff": "2026-12-14T22:45:00+03:00"
+  },
+  "[\"E0\", \"2026-12-14\", \"Hull\", \"Tottenham\", \"Toplam gol\", \"3,5 Alt\"]": {
+    "fixture": {
+      "date": "2026-12-14",
+      "time": "23:00",
+      "home": "Hull",
+      "away": "Tottenham",
+      "league_code": "E0",
+      "source": "Football-data.co.uk"
+    },
+    "league": "İngiltere Premier League",
+    "market": "Toplam gol",
+    "option": "3,5 Alt",
+    "probability": 0.8815753766689512,
+    "captured_at": "2026-12-14T09:01:18.105231+03:00",
+    "kickoff": "2026-12-14T23:00:00+03:00"
+  },
+  "[\"SP1\", \"2026-12-14\", \"Espanol\", \"Celta\", \"Toplam gol\", \"3,5 Alt\"]": {
+    "fixture": {
+      "date": "2026-12-14",
+      "time": "23:00",
+      "home": "Espanol",
+      "away": "Celta",
+      "league_code": "SP1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "İspanya La Liga",
+    "market": "Toplam gol",
+    "option": "3,5 Alt",
+    "probability": 0.9095180313857059,
+    "captured_at": "2026-12-14T09:01:18.105231+03:00",
+    "kickoff": "2026-12-14T23:00:00+03:00"
   }
 }

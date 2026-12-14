@@ -1,0 +1,153 @@
+{
+  "rows": [
+    {
+      "key": "T1|2026-12-14|Gaziantep|Besiktas",
+      "fixture": {
+        "date": "2026-12-14",
+        "time": "20:00",
+        "home": "Gaziantep",
+        "away": "Besiktas",
+        "league_code": "T1",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
+    },
+    {
+      "key": "G1|2026-12-14|Kifisia|OFI Crete",
+      "fixture": {
+        "date": "2026-12-14",
+        "time": "20:00",
+        "home": "Kifisia",
+        "away": "OFI Crete",
+        "league_code": "G1",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
+    },
+    {
+      "key": "I1|2026-12-14|Atalanta|Genoa",
+      "fixture": {
+        "date": "2026-12-14",
+        "time": "20:30",
+        "home": "Atalanta",
+        "away": "Genoa",
+        "league_code": "I1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "not_finished",
+      "score": null,
+      "half": null,
+      "corners": null,
+      "match_id": "m_32GhsV",
+      "source": "PitchAPI",
+      "provider_status": "not_started"
+    },
+    {
+      "key": "SP2|2026-12-14|Eldense|Andorra",
+      "fixture": {
+        "date": "2026-12-14",
+        "time": "22:30",
+        "home": "Eldense",
+        "away": "Andorra",
+        "league_code": "SP2",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
+    },
+    {
+      "key": "F2|2026-12-14|Sochaux|Montpellier",
+      "fixture": {
+        "date": "2026-12-14",
+        "time": "22:45",
+        "home": "Sochaux",
+        "away": "Montpellier",
+        "league_code": "F2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "not_finished",
+      "score": null,
+      "half": null,
+      "corners": null,
+      "match_id": "m_0ZTtrP",
+      "source": "PitchAPI",
+      "provider_status": "not_started"
+    },
+    {
+      "key": "I1|2026-12-14|Juventus|Monza",
+      "fixture": {
+        "date": "2026-12-14",
+        "time": "22:45",
+        "home": "Juventus",
+        "away": "Monza",
+        "league_code": "I1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "not_finished",
+      "score": null,
+      "half": null,
+      "corners": null,
+      "match_id": "m_3cM3xk",
+      "source": "PitchAPI",
+      "provider_status": "not_started"
+    },
+    {
+      "key": "E0|2026-12-14|Hull|Tottenham",
+      "fixture": {
+        "date": "2026-12-14",
+        "time": "23:00",
+        "home": "Hull",
+        "away": "Tottenham",
+        "league_code": "E0",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
+    },
+    {
+      "key": "SP1|2026-12-14|Espanol|Celta",
+      "fixture": {
+        "date": "2026-12-14",
+        "time": "23:00",
+        "home": "Espanol",
+        "away": "Celta",
+        "league_code": "SP1",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
+    },
+    {
+      "key": "P1|2026-12-14|Benfica|Sp Braga",
+      "fixture": {
+        "date": "2026-12-14",
+        "time": "23:15",
+        "home": "Benfica",
+        "away": "Sp Braga",
+        "league_code": "P1",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
+    }
+  ],
+  "date": "2026-12-14",
+  "date_errors": [],
+  "stats_calls": 0,
+  "alternate_error": "api_access",
+  "alternate_attempt": "2026-12-14T09:01:22.993442+03:00"
+}

@@ -1,16 +1,16 @@
 ﻿league,market,cohort,model,n,span_days,log_loss_gain,ci_low,ci_high,status
-ALL,1X2,selector_predictions,Selector,121,3,0.020893660235090702,,,Yetersiz veri
-ALL,CORNER 10.5,shadow_predictions,Weighted NB,119,3,-0.0025219337220668803,,,Yetersiz veri
-ALL,CORNER 8.5,shadow_predictions,Weighted NB,119,3,-0.0021083736604328965,,,Yetersiz veri
-ALL,CORNER 9.5,shadow_predictions,Weighted NB,119,3,-0.008595761701697869,,,Yetersiz veri
+ALL,1X2,selector_predictions,Selector,127,3,0.01937078763783281,,,Yetersiz veri
+ALL,CORNER 10.5,shadow_predictions,Weighted NB,125,3,-0.0026926442006841383,,,Yetersiz veri
+ALL,CORNER 8.5,shadow_predictions,Weighted NB,125,3,-0.0007101724846033062,,,Yetersiz veri
+ALL,CORNER 9.5,shadow_predictions,Weighted NB,125,3,-0.0073722597677302664,,,Yetersiz veri
 ALL,HTFT,shadow_predictions,Half Rates,20,2,-0.01814962070149927,,,Yetersiz veri
-ALL,OU 2.5,selector_predictions,Selector,116,3,0.03722493129924142,,,Yetersiz veri
-B1,1X2,selector_predictions,Selector,6,3,0.15076414672271168,,,Yetersiz veri
-B1,CORNER 10.5,shadow_predictions,Weighted NB,6,3,0.0030077130363419893,,,Yetersiz veri
-B1,CORNER 8.5,shadow_predictions,Weighted NB,6,3,-0.0749732475855648,,,Yetersiz veri
-B1,CORNER 9.5,shadow_predictions,Weighted NB,6,3,-0.032842360298854914,,,Yetersiz veri
+ALL,OU 2.5,selector_predictions,Selector,121,3,0.037017020585503914,,,Yetersiz veri
+B1,1X2,selector_predictions,Selector,7,3,0.13441246231434062,,,Yetersiz veri
+B1,CORNER 10.5,shadow_predictions,Weighted NB,7,3,0.006851419195912383,,,Yetersiz veri
+B1,CORNER 8.5,shadow_predictions,Weighted NB,7,3,-0.07181689218292535,,,Yetersiz veri
+B1,CORNER 9.5,shadow_predictions,Weighted NB,7,3,-0.03568848069105737,,,Yetersiz veri
 B1,HTFT,shadow_predictions,Half Rates,1,1,-0.13234418009058935,,,Yetersiz veri
-B1,OU 2.5,selector_predictions,Selector,6,3,-0.02100821814328341,,,Yetersiz veri
+B1,OU 2.5,selector_predictions,Selector,7,3,0.017323741091448568,,,Yetersiz veri
 D1,1X2,selector_predictions,Selector,6,2,0.10474081556497224,,,Yetersiz veri
 D1,CORNER 10.5,shadow_predictions,Weighted NB,6,2,-0.039657385340540856,,,Yetersiz veri
 D1,CORNER 8.5,shadow_predictions,Weighted NB,6,2,-0.016743995336946305,,,Yetersiz veri
@@ -45,12 +45,12 @@ E3,CORNER 8.5,shadow_predictions,Weighted NB,12,1,-0.07054997390541923,,,Yetersi
 E3,CORNER 9.5,shadow_predictions,Weighted NB,12,1,-0.07489706405701084,,,Yetersiz veri
 E3,HTFT,shadow_predictions,Half Rates,2,1,-0.2159284774512552,,,Yetersiz veri
 E3,OU 2.5,selector_predictions,Selector,12,1,0.07909483762874296,,,Yetersiz veri
-F1,1X2,selector_predictions,Selector,8,3,0.13015029511776144,,,Yetersiz veri
-F1,CORNER 10.5,shadow_predictions,Weighted NB,8,3,0.026248168706704142,,,Yetersiz veri
-F1,CORNER 8.5,shadow_predictions,Weighted NB,8,3,-0.021378999641028157,,,Yetersiz veri
-F1,CORNER 9.5,shadow_predictions,Weighted NB,8,3,-0.0035546321851408144,,,Yetersiz veri
+F1,1X2,selector_predictions,Selector,9,3,0.11861178331489881,,,Yetersiz veri
+F1,CORNER 10.5,shadow_predictions,Weighted NB,9,3,0.016786621647068026,,,Yetersiz veri
+F1,CORNER 8.5,shadow_predictions,Weighted NB,9,3,-0.02659988041928952,,,Yetersiz veri
+F1,CORNER 9.5,shadow_predictions,Weighted NB,9,3,-0.010790275161110351,,,Yetersiz veri
 F1,HTFT,shadow_predictions,Half Rates,1,1,0.12561241273928636,,,Yetersiz veri
-F1,OU 2.5,selector_predictions,Selector,8,3,-0.024147699860293796,,,Yetersiz veri
+F1,OU 2.5,selector_predictions,Selector,9,3,-0.021818104719275803,,,Yetersiz veri
 F2,1X2,selector_predictions,Selector,8,2,-0.05322424540534386,,,Yetersiz veri
 F2,CORNER 10.5,shadow_predictions,Weighted NB,8,2,0.050711900832639725,,,Yetersiz veri
 F2,CORNER 8.5,shadow_predictions,Weighted NB,8,2,0.023331916799149324,,,Yetersiz veri
@@ -62,22 +62,22 @@ G1,CORNER 10.5,shadow_predictions,Weighted NB,2,1,0.011016078126279721,,,Yetersi
 G1,CORNER 8.5,shadow_predictions,Weighted NB,2,1,0.01884441172243101,,,Yetersiz veri
 G1,CORNER 9.5,shadow_predictions,Weighted NB,2,1,0.010688365022624463,,,Yetersiz veri
 G1,OU 2.5,selector_predictions,Selector,3,1,0.039144214804382016,,,Yetersiz veri
-I1,1X2,selector_predictions,Selector,7,3,0.05279466396140177,,,Yetersiz veri
-I1,CORNER 10.5,shadow_predictions,Weighted NB,7,3,0.05075161002896267,,,Yetersiz veri
-I1,CORNER 8.5,shadow_predictions,Weighted NB,7,3,-0.045983259623744464,,,Yetersiz veri
-I1,CORNER 9.5,shadow_predictions,Weighted NB,7,3,-0.037293497993370436,,,Yetersiz veri
+I1,1X2,selector_predictions,Selector,8,3,0.03098966833778835,,,Yetersiz veri
+I1,CORNER 10.5,shadow_predictions,Weighted NB,8,3,0.040275739373072494,,,Yetersiz veri
+I1,CORNER 8.5,shadow_predictions,Weighted NB,8,3,-0.040116915724531604,,,Yetersiz veri
+I1,CORNER 9.5,shadow_predictions,Weighted NB,8,3,-0.0353160652921711,,,Yetersiz veri
 I1,HTFT,shadow_predictions,Half Rates,1,1,-0.15511322236904745,,,Yetersiz veri
-I1,OU 2.5,selector_predictions,Selector,7,3,0.04101864191874318,,,Yetersiz veri
-I2,1X2,selector_predictions,Selector,7,2,0.06021454849341822,,,Yetersiz veri
-I2,CORNER 10.5,shadow_predictions,Weighted NB,7,2,0.014413280341272998,,,Yetersiz veri
-I2,CORNER 8.5,shadow_predictions,Weighted NB,7,2,0.038998552173611055,,,Yetersiz veri
-I2,CORNER 9.5,shadow_predictions,Weighted NB,7,2,0.0009758456453947684,,,Yetersiz veri
-I2,OU 2.5,selector_predictions,Selector,7,2,0.05468288895451058,,,Yetersiz veri
-N1,1X2,selector_predictions,Selector,4,2,-0.18243005740970425,,,Yetersiz veri
-N1,CORNER 10.5,shadow_predictions,Weighted NB,4,2,-0.009553803090015717,,,Yetersiz veri
-N1,CORNER 8.5,shadow_predictions,Weighted NB,4,2,0.10339498995759355,,,Yetersiz veri
-N1,CORNER 9.5,shadow_predictions,Weighted NB,4,2,0.004205824461390867,,,Yetersiz veri
-N1,OU 2.5,selector_predictions,Selector,4,2,0.06286704101866813,,,Yetersiz veri
+I1,OU 2.5,selector_predictions,Selector,8,3,0.019576242514535214,,,Yetersiz veri
+I2,1X2,selector_predictions,Selector,8,2,0.033884220870620825,,,Yetersiz veri
+I2,CORNER 10.5,shadow_predictions,Weighted NB,8,2,0.02012016184447457,,,Yetersiz veri
+I2,CORNER 8.5,shadow_predictions,Weighted NB,8,2,0.050652605687729085,,,Yetersiz veri
+I2,CORNER 9.5,shadow_predictions,Weighted NB,8,2,0.012262309782606416,,,Yetersiz veri
+I2,OU 2.5,selector_predictions,Selector,8,2,0.05833017945417242,,,Yetersiz veri
+N1,1X2,selector_predictions,Selector,5,2,-0.11652791201447613,,,Yetersiz veri
+N1,CORNER 10.5,shadow_predictions,Weighted NB,5,2,0.0036545405991567858,,,Yetersiz veri
+N1,CORNER 8.5,shadow_predictions,Weighted NB,5,2,0.10618373326324686,,,Yetersiz veri
+N1,CORNER 9.5,shadow_predictions,Weighted NB,5,2,0.020020653705009363,,,Yetersiz veri
+N1,OU 2.5,selector_predictions,Selector,5,2,0.042992162332609773,,,Yetersiz veri
 P1,1X2,selector_predictions,Selector,5,3,0.05931924912084814,,,Yetersiz veri
 P1,CORNER 10.5,shadow_predictions,Weighted NB,5,3,-0.05884417770971053,,,Yetersiz veri
 P1,CORNER 8.5,shadow_predictions,Weighted NB,5,3,-0.06222487988305292,,,Yetersiz veri
@@ -92,10 +92,10 @@ SC0,OU 2.5,selector_predictions,Selector,3,1,0.26470946713549487,,,Yetersiz veri
 SC1,1X2,selector_predictions,Selector,1,1,0.056410911948634124,,,Yetersiz veri
 SC1,HTFT,shadow_predictions,Half Rates,1,1,-0.21036936294737285,,,Yetersiz veri
 SC1,OU 2.5,selector_predictions,Selector,1,1,0.27471641012217796,,,Yetersiz veri
-SP1,1X2,selector_predictions,Selector,5,2,0.09462823453434568,,,Yetersiz veri
-SP1,CORNER 10.5,shadow_predictions,Weighted NB,5,2,-0.008799983409781553,,,Yetersiz veri
-SP1,CORNER 8.5,shadow_predictions,Weighted NB,5,2,-0.042224227587643486,,,Yetersiz veri
-SP1,CORNER 9.5,shadow_predictions,Weighted NB,5,2,0.013795021395056794,,,Yetersiz veri
+SP1,1X2,selector_predictions,Selector,6,3,0.07791416223740655,,,Yetersiz veri
+SP1,CORNER 10.5,shadow_predictions,Weighted NB,6,3,-0.022496520506058965,,,Yetersiz veri
+SP1,CORNER 8.5,shadow_predictions,Weighted NB,6,3,-0.029711287475336776,,,Yetersiz veri
+SP1,CORNER 9.5,shadow_predictions,Weighted NB,6,3,0.02311756791423168,,,Yetersiz veri
 SP1,HTFT,shadow_predictions,Half Rates,1,1,0.12342239093372465,,,Yetersiz veri
 SP2,1X2,selector_predictions,Selector,7,3,-0.005957624637043334,,,Yetersiz veri
 SP2,CORNER 10.5,shadow_predictions,Weighted NB,7,3,0.010403872748482586,,,Yetersiz veri
