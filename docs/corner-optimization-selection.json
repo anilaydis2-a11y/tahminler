@@ -1,0 +1,510 @@
+{
+  "selection": [
+    {
+      "league": "D2",
+      "model": "Empirical",
+      "selection_n": 277,
+      "calibration_n": 286,
+      "temperature": 1.3
+    },
+    {
+      "league": "E0",
+      "model": "Hybrid",
+      "selection_n": 370,
+      "calibration_n": 370,
+      "temperature": 1.15
+    },
+    {
+      "league": "E1",
+      "model": "Hybrid",
+      "selection_n": 523,
+      "calibration_n": 532,
+      "temperature": 1.0
+    },
+    {
+      "league": "E2",
+      "model": "Hybrid",
+      "selection_n": 490,
+      "calibration_n": 511,
+      "temperature": 1.15
+    },
+    {
+      "league": "EC",
+      "model": "Poisson reference",
+      "selection_n": 0,
+      "calibration_n": 0,
+      "temperature": 1.0
+    },
+    {
+      "league": "F2",
+      "model": "Hybrid",
+      "selection_n": 269,
+      "calibration_n": 260,
+      "temperature": 0.85
+    },
+    {
+      "league": "I2",
+      "model": "Hybrid",
+      "selection_n": 327,
+      "calibration_n": 329,
+      "temperature": 1.15
+    },
+    {
+      "league": "SC0",
+      "model": "Hybrid",
+      "selection_n": 228,
+      "calibration_n": 218,
+      "temperature": 1.0
+    },
+    {
+      "league": "SC1",
+      "model": "Ridge NB 90",
+      "selection_n": 161,
+      "calibration_n": 161,
+      "temperature": 1.5
+    },
+    {
+      "league": "SC2",
+      "model": "NB same mean",
+      "selection_n": 145,
+      "calibration_n": 170,
+      "temperature": 1.5
+    },
+    {
+      "league": "SC3",
+      "model": "Empirical",
+      "selection_n": 170,
+      "calibration_n": 170,
+      "temperature": 1.0
+    },
+    {
+      "league": "SP2",
+      "model": "Empirical",
+      "selection_n": 415,
+      "calibration_n": 432,
+      "temperature": 1.3
+    },
+    {
+      "league": "E3",
+      "model": "Hybrid",
+      "selection_n": 507,
+      "calibration_n": 507,
+      "temperature": 0.85
+    },
+    {
+      "league": "T1",
+      "model": "Ridge NB 365",
+      "selection_n": 314,
+      "calibration_n": 286,
+      "temperature": 1.5
+    },
+    {
+      "league": "D1",
+      "model": "Hybrid",
+      "selection_n": 285,
+      "calibration_n": 296,
+      "temperature": 1.0
+    },
+    {
+      "league": "SP1",
+      "model": "NB same mean",
+      "selection_n": 370,
+      "calibration_n": 361,
+      "temperature": 1.5
+    },
+    {
+      "league": "I1",
+      "model": "Hybrid",
+      "selection_n": 351,
+      "calibration_n": 370,
+      "temperature": 0.85
+    },
+    {
+      "league": "F1",
+      "model": "Empirical",
+      "selection_n": 296,
+      "calibration_n": 296,
+      "temperature": 1.15
+    },
+    {
+      "league": "N1",
+      "model": "Hybrid",
+      "selection_n": 286,
+      "calibration_n": 296,
+      "temperature": 1.0
+    },
+    {
+      "league": "B1",
+      "model": "Hybrid",
+      "selection_n": 292,
+      "calibration_n": 301,
+      "temperature": 1.15
+    },
+    {
+      "league": "P1",
+      "model": "Ridge NB 365",
+      "selection_n": 287,
+      "calibration_n": 287,
+      "temperature": 1.5
+    },
+    {
+      "league": "G1",
+      "model": "Hybrid",
+      "selection_n": 223,
+      "calibration_n": 226,
+      "temperature": 1.15
+    }
+  ],
+  "coverage": [
+    {
+      "league": "D2",
+      "loaded": 1350,
+      "valid_corners": 1350,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 306,
+        "2526": 306,
+        "2627": 126
+      },
+      "tested": {
+        "2425": 277,
+        "2526": 286,
+        "2627": 107
+      }
+    },
+    {
+      "league": "E0",
+      "loaded": 1660,
+      "valid_corners": 1660,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 380,
+        "2526": 380,
+        "2627": 140
+      },
+      "tested": {
+        "2425": 370,
+        "2526": 370,
+        "2627": 121
+      }
+    },
+    {
+      "league": "E1",
+      "loaded": 2448,
+      "valid_corners": 2448,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 552,
+        "2526": 552,
+        "2627": 240
+      },
+      "tested": {
+        "2425": 523,
+        "2526": 532,
+        "2627": 205
+      }
+    },
+    {
+      "league": "E2",
+      "loaded": 2412,
+      "valid_corners": 2412,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 552,
+        "2526": 552,
+        "2627": 204
+      },
+      "tested": {
+        "2425": 490,
+        "2526": 511,
+        "2627": 176
+      }
+    },
+    {
+      "league": "EC",
+      "loaded": 2463,
+      "valid_corners": 255,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 552,
+        "2526": 552,
+        "2627": 255
+      },
+      "tested": {
+        "2627": 127
+      }
+    },
+    {
+      "league": "F2",
+      "loaded": 1495,
+      "valid_corners": 1495,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 306,
+        "2526": 305,
+        "2627": 126
+      },
+      "tested": {
+        "2425": 269,
+        "2526": 260,
+        "2627": 116
+      }
+    },
+    {
+      "league": "I2",
+      "loaded": 1680,
+      "valid_corners": 1680,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 380,
+        "2526": 380,
+        "2627": 160
+      },
+      "tested": {
+        "2425": 327,
+        "2526": 329,
+        "2627": 132
+      }
+    },
+    {
+      "league": "SC0",
+      "loaded": 1013,
+      "valid_corners": 1013,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 228,
+        "2526": 228,
+        "2627": 101
+      },
+      "tested": {
+        "2425": 228,
+        "2526": 218,
+        "2627": 101
+      }
+    },
+    {
+      "league": "SC1",
+      "loaded": 803,
+      "valid_corners": 803,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 180,
+        "2526": 180,
+        "2627": 83
+      },
+      "tested": {
+        "2425": 161,
+        "2526": 161,
+        "2627": 73
+      }
+    },
+    {
+      "league": "SC2",
+      "loaded": 804,
+      "valid_corners": 803,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 180,
+        "2526": 180,
+        "2627": 84
+      },
+      "tested": {
+        "2425": 145,
+        "2526": 170,
+        "2627": 65
+      }
+    },
+    {
+      "league": "SC3",
+      "loaded": 799,
+      "valid_corners": 799,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 180,
+        "2526": 180,
+        "2627": 79
+      },
+      "tested": {
+        "2425": 170,
+        "2526": 170,
+        "2627": 69
+      }
+    },
+    {
+      "league": "SP2",
+      "loaded": 2035,
+      "valid_corners": 2035,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 462,
+        "2526": 462,
+        "2627": 187
+      },
+      "tested": {
+        "2425": 415,
+        "2526": 432,
+        "2627": 150
+      }
+    },
+    {
+      "league": "E3",
+      "loaded": 2421,
+      "valid_corners": 2421,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 552,
+        "2526": 552,
+        "2627": 213
+      },
+      "tested": {
+        "2425": 507,
+        "2526": 507,
+        "2627": 186
+      }
+    },
+    {
+      "league": "T1",
+      "loaded": 1465,
+      "valid_corners": 1465,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 341,
+        "2526": 306,
+        "2627": 126
+      },
+      "tested": {
+        "2425": 314,
+        "2526": 286,
+        "2627": 97
+      }
+    },
+    {
+      "league": "D1",
+      "loaded": 1331,
+      "valid_corners": 1331,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 305,
+        "2526": 306,
+        "2627": 108
+      },
+      "tested": {
+        "2425": 285,
+        "2526": 296,
+        "2627": 88
+      }
+    },
+    {
+      "league": "SP1",
+      "loaded": 1672,
+      "valid_corners": 1672,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 380,
+        "2526": 380,
+        "2627": 152
+      },
+      "tested": {
+        "2425": 370,
+        "2526": 361,
+        "2627": 123
+      }
+    },
+    {
+      "league": "I1",
+      "loaded": 1660,
+      "valid_corners": 1660,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 380,
+        "2526": 380,
+        "2627": 140
+      },
+      "tested": {
+        "2425": 351,
+        "2526": 370,
+        "2627": 140
+      }
+    },
+    {
+      "league": "F1",
+      "loaded": 1415,
+      "valid_corners": 1415,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 306,
+        "2526": 306,
+        "2627": 117
+      },
+      "tested": {
+        "2425": 296,
+        "2526": 296,
+        "2627": 107
+      }
+    },
+    {
+      "league": "N1",
+      "loaded": 1358,
+      "valid_corners": 1358,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 306,
+        "2526": 306,
+        "2627": 134
+      },
+      "tested": {
+        "2425": 286,
+        "2526": 296,
+        "2627": 124
+      }
+    },
+    {
+      "league": "B1",
+      "loaded": 1355,
+      "valid_corners": 1355,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 311,
+        "2526": 311,
+        "2627": 117
+      },
+      "tested": {
+        "2425": 292,
+        "2526": 301,
+        "2627": 98
+      }
+    },
+    {
+      "league": "P1",
+      "loaded": 1340,
+      "valid_corners": 1340,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 306,
+        "2526": 306,
+        "2627": 116
+      },
+      "tested": {
+        "2425": 287,
+        "2526": 287,
+        "2627": 106
+      }
+    },
+    {
+      "league": "G1",
+      "loaded": 1037,
+      "valid_corners": 1037,
+      "conflicts": 0,
+      "eligible": {
+        "2425": 233,
+        "2526": 236,
+        "2627": 89
+      },
+      "tested": {
+        "2425": 223,
+        "2526": 226,
+        "2627": 69
+      }
+    }
+  ]
+}
