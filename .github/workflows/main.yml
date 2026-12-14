@@ -147,6 +147,15 @@ jobs:
           test -s docs/half-optimization-classes.csv
           test -s docs/half-optimization-selection.json
 
+      - name: Korner optimizasyonu
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
+        run: |
+          python corner_optimization.py
+          test -s docs/corner-optimization.html
+          test -s docs/corner-optimization.csv
+          test -s docs/corner-optimization-matches.csv
+          test -s docs/corner-optimization-selection.json
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
