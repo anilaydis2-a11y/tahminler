@@ -158,46 +158,46 @@
   "coverage": [
     {
       "league": "D2",
-      "loaded": 1350,
-      "valid": 1350,
+      "loaded": 1359,
+      "valid": 1359,
       "conflicts": 0,
       "tested": {
         "2425": 306,
         "2526": 306,
-        "2627": 126
+        "2627": 135
       }
     },
     {
       "league": "E0",
-      "loaded": 1660,
-      "valid": 1660,
+      "loaded": 1670,
+      "valid": 1670,
       "conflicts": 0,
       "tested": {
         "2425": 380,
         "2526": 380,
-        "2627": 140
+        "2627": 150
       }
     },
     {
       "league": "E1",
-      "loaded": 2448,
-      "valid": 2448,
+      "loaded": 2460,
+      "valid": 2460,
       "conflicts": 0,
       "tested": {
         "2425": 552,
         "2526": 552,
-        "2627": 240
+        "2627": 252
       }
     },
     {
       "league": "E2",
-      "loaded": 2412,
-      "valid": 2412,
+      "loaded": 2424,
+      "valid": 2424,
       "conflicts": 0,
       "tested": {
         "2425": 552,
         "2526": 552,
-        "2627": 204
+        "2627": 216
       }
     },
     {
@@ -213,39 +213,61 @@
     },
     {
       "league": "F2",
-      "loaded": 1495,
-      "valid": 1495,
+      "loaded": 1504,
+      "valid": 1504,
       "conflicts": 0,
       "tested": {
         "2425": 306,
         "2526": 305,
-        "2627": 126
+        "2627": 135
       }
     },
     {
       "league": "I2",
-      "loaded": 1680,
-      "valid": 1680,
+      "loaded": 1690,
+      "valid": 1690,
       "conflicts": 0,
       "tested": {
         "2425": 380,
         "2526": 380,
-        "2627": 160
+        "2627": 170
       }
     },
     {
       "league": "SC0",
-      "loaded": 1013,
-      "valid": 1013,
+      "loaded": 1017,
+      "valid": 1017,
       "conflicts": 0,
       "tested": {
         "2425": 228,
         "2526": 228,
-        "2627": 101
+        "2627": 105
       }
     },
     {
       "league": "SC1",
+      "loaded": 808,
+      "valid": 808,
+      "conflicts": 0,
+      "tested": {
+        "2425": 180,
+        "2526": 180,
+        "2627": 88
+      }
+    },
+    {
+      "league": "SC2",
+      "loaded": 809,
+      "valid": 809,
+      "conflicts": 0,
+      "tested": {
+        "2425": 180,
+        "2526": 180,
+        "2627": 89
+      }
+    },
+    {
+      "league": "SC3",
       "loaded": 803,
       "valid": 803,
       "conflicts": 0,
@@ -256,146 +278,124 @@
       }
     },
     {
-      "league": "SC2",
-      "loaded": 804,
-      "valid": 804,
-      "conflicts": 0,
-      "tested": {
-        "2425": 180,
-        "2526": 180,
-        "2627": 84
-      }
-    },
-    {
-      "league": "SC3",
-      "loaded": 799,
-      "valid": 799,
-      "conflicts": 0,
-      "tested": {
-        "2425": 180,
-        "2526": 180,
-        "2627": 79
-      }
-    },
-    {
       "league": "SP2",
-      "loaded": 2035,
-      "valid": 2035,
+      "loaded": 2046,
+      "valid": 2046,
       "conflicts": 0,
       "tested": {
         "2425": 462,
         "2526": 462,
-        "2627": 187
+        "2627": 198
       }
     },
     {
       "league": "E3",
-      "loaded": 2421,
-      "valid": 2421,
+      "loaded": 2433,
+      "valid": 2433,
       "conflicts": 0,
       "tested": {
         "2425": 552,
         "2526": 552,
-        "2627": 213
+        "2627": 225
       }
     },
     {
       "league": "T1",
-      "loaded": 1465,
-      "valid": 1465,
+      "loaded": 1474,
+      "valid": 1474,
       "conflicts": 0,
       "tested": {
         "2425": 341,
+        "2526": 306,
+        "2627": 135
+      }
+    },
+    {
+      "league": "D1",
+      "loaded": 1340,
+      "valid": 1340,
+      "conflicts": 0,
+      "tested": {
+        "2425": 305,
+        "2526": 306,
+        "2627": 117
+      }
+    },
+    {
+      "league": "SP1",
+      "loaded": 1682,
+      "valid": 1682,
+      "conflicts": 0,
+      "tested": {
+        "2425": 380,
+        "2526": 380,
+        "2627": 162
+      }
+    },
+    {
+      "league": "I1",
+      "loaded": 1670,
+      "valid": 1670,
+      "conflicts": 0,
+      "tested": {
+        "2425": 380,
+        "2526": 380,
+        "2627": 150
+      }
+    },
+    {
+      "league": "F1",
+      "loaded": 1424,
+      "valid": 1424,
+      "conflicts": 0,
+      "tested": {
+        "2425": 306,
         "2526": 306,
         "2627": 126
       }
     },
     {
-      "league": "D1",
-      "loaded": 1331,
-      "valid": 1331,
-      "conflicts": 0,
-      "tested": {
-        "2425": 305,
-        "2526": 306,
-        "2627": 108
-      }
-    },
-    {
-      "league": "SP1",
-      "loaded": 1672,
-      "valid": 1672,
-      "conflicts": 0,
-      "tested": {
-        "2425": 380,
-        "2526": 380,
-        "2627": 152
-      }
-    },
-    {
-      "league": "I1",
-      "loaded": 1660,
-      "valid": 1660,
-      "conflicts": 0,
-      "tested": {
-        "2425": 380,
-        "2526": 380,
-        "2627": 140
-      }
-    },
-    {
-      "league": "F1",
-      "loaded": 1415,
-      "valid": 1415,
-      "conflicts": 0,
-      "tested": {
-        "2425": 306,
-        "2526": 306,
-        "2627": 117
-      }
-    },
-    {
       "league": "N1",
-      "loaded": 1358,
-      "valid": 1358,
+      "loaded": 1366,
+      "valid": 1366,
       "conflicts": 0,
       "tested": {
         "2425": 306,
         "2526": 306,
-        "2627": 134
+        "2627": 142
       }
     },
     {
       "league": "B1",
-      "loaded": 1355,
-      "valid": 1355,
+      "loaded": 1364,
+      "valid": 1364,
       "conflicts": 0,
       "tested": {
         "2425": 311,
         "2526": 311,
-        "2627": 117
+        "2627": 126
       }
     },
     {
       "league": "P1",
-      "loaded": 1340,
-      "valid": 1340,
+      "loaded": 1349,
+      "valid": 1349,
       "conflicts": 0,
       "tested": {
         "2425": 306,
         "2526": 306,
-        "2627": 116
+        "2627": 125
       }
     },
     {
       "league": "G1",
-      "loaded": 1037,
-      "valid": 1037,
+      "loaded": 1044,
+      "valid": 1044,
       "conflicts": 0,
       "tested": {
         "2425": 233,
         "2526": 236,
-        "2627": 89
+        "2627": 96
       }
     }
   ]
