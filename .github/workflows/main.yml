@@ -188,6 +188,8 @@ jobs:
         run: |
           python category_audit.py
           test -s docs/category-audit.html
+          python reconciliation.py
+          test -s docs/reconciliation.html
 
       - name: Rapor dosyalarini kontrol et
         run: |
