@@ -1,7 +1,7 @@
 ﻿season,league,model,check,n,violations,max_gap,mean_gap
 2627,ALL,Dynamic,BTTS <= OU1.5 over,3026,0,0,0.0
 2627,ALL,Dynamic,CORNER8.5 monotonic,2763,0,0,0.0
-2627,ALL,Dynamic,HTFT final marginal,3026,3026,0.19749246617165328,0.04183150727892586
+2627,ALL,Dynamic,HTFT final marginal,3026,3026,0.1974926588656734,0.04183150427293902
 2627,ALL,Dynamic,OU1.5 monotonic,3026,0,0,0.0
 2627,ALL,Dynamic,distribution,26699,0,0,0.0
 2627,ALL,Reference,BTTS <= OU1.5 over,3026,0,0,0.0
@@ -11,12 +11,12 @@
 2627,ALL,Reference,distribution,26699,0,0,0.0
 2627,ALL,Selective calibration,BTTS <= OU1.5 over,3026,0,0,0.0
 2627,ALL,Selective calibration,CORNER8.5 monotonic,2763,0,0,0.0
-2627,ALL,Selective calibration,HTFT final marginal,3026,3026,0.24504180682123444,0.04956873048388244
+2627,ALL,Selective calibration,HTFT final marginal,3026,3026,0.24504171720250156,0.04956872799217546
 2627,ALL,Selective calibration,OU1.5 monotonic,3026,0,0,0.0
 2627,ALL,Selective calibration,distribution,26699,0,0,0.0
 2627,B1,Dynamic,BTTS <= OU1.5 over,114,0,0,0.0
 2627,B1,Dynamic,CORNER8.5 monotonic,107,0,0,0.0
-2627,B1,Dynamic,HTFT final marginal,114,114,0.14486299168524586,0.041773417420226236
+2627,B1,Dynamic,HTFT final marginal,114,114,0.14486290282700964,0.041773384766920975
 2627,B1,Dynamic,OU1.5 monotonic,114,0,0,0.0
 2627,B1,Dynamic,distribution,1017,0,0,0.0
 2627,B1,Reference,BTTS <= OU1.5 over,114,0,0,0.0
@@ -26,12 +26,12 @@
 2627,B1,Reference,distribution,1017,0,0,0.0
 2627,B1,Selective calibration,BTTS <= OU1.5 over,114,0,0,0.0
 2627,B1,Selective calibration,CORNER8.5 monotonic,107,0,0,0.0
-2627,B1,Selective calibration,HTFT final marginal,114,114,0.24504180682123444,0.08240533153191111
+2627,B1,Selective calibration,HTFT final marginal,114,114,0.24504171720250156,0.0824053015076888
 2627,B1,Selective calibration,OU1.5 monotonic,114,0,0,0.0
 2627,B1,Selective calibration,distribution,1017,0,0,0.0
 2627,D1,Dynamic,BTTS <= OU1.5 over,105,0,0,0.0
 2627,D1,Dynamic,CORNER8.5 monotonic,97,0,0,0.0
-2627,D1,Dynamic,HTFT final marginal,105,105,0.12492588180583702,0.034788510913471085
+2627,D1,Dynamic,HTFT final marginal,105,105,0.1249258473637389,0.03478850099758587
 2627,D1,Dynamic,OU1.5 monotonic,105,0,0,0.0
 2627,D1,Dynamic,distribution,933,0,0,0.0
 2627,D1,Reference,BTTS <= OU1.5 over,105,0,0,0.0
@@ -41,12 +41,12 @@
 2627,D1,Reference,distribution,933,0,0,0.0
 2627,D1,Selective calibration,BTTS <= OU1.5 over,105,0,0,0.0
 2627,D1,Selective calibration,CORNER8.5 monotonic,97,0,0,0.0
-2627,D1,Selective calibration,HTFT final marginal,105,105,0.1552465675899798,0.056168997501084984
+2627,D1,Selective calibration,HTFT final marginal,105,105,0.1552465419718816,0.056168991530419245
 2627,D1,Selective calibration,OU1.5 monotonic,105,0,0,0.0
 2627,D1,Selective calibration,distribution,933,0,0,0.0
 2627,D2,Dynamic,BTTS <= OU1.5 over,124,0,0,0.0
 2627,D2,Dynamic,CORNER8.5 monotonic,116,0,0,0.0
-2627,D2,Dynamic,HTFT final marginal,124,124,0.1873180511717416,0.04454153193348822
+2627,D2,Dynamic,HTFT final marginal,124,124,0.18731817108283755,0.04454154614516646
 2627,D2,Dynamic,OU1.5 monotonic,124,0,0,0.0
 2627,D2,Dynamic,distribution,1103,0,0,0.0
 2627,D2,Reference,BTTS <= OU1.5 over,124,0,0,0.0
@@ -56,12 +56,12 @@
 2627,D2,Reference,distribution,1103,0,0,0.0
 2627,D2,Selective calibration,BTTS <= OU1.5 over,124,0,0,0.0
 2627,D2,Selective calibration,CORNER8.5 monotonic,116,0,0,0.0
-2627,D2,Selective calibration,HTFT final marginal,124,124,0.184994342439737,0.04401930968957992
+2627,D2,Selective calibration,HTFT final marginal,124,124,0.18499447048164075,0.044019320959636184
 2627,D2,Selective calibration,OU1.5 monotonic,124,0,0,0.0
 2627,D2,Selective calibration,distribution,1103,0,0,0.0
 2627,E0,Dynamic,BTTS <= OU1.5 over,139,0,0,0.0
 2627,E0,Dynamic,CORNER8.5 monotonic,131,0,0,0.0
-2627,E0,Dynamic,HTFT final marginal,139,139,0.12307571781633586,0.045637219137111044
+2627,E0,Dynamic,HTFT final marginal,139,139,0.12307570896645759,0.0456372178761781
 2627,E0,Dynamic,OU1.5 monotonic,139,0,0,0.0
 2627,E0,Dynamic,distribution,1238,0,0,0.0
 2627,E0,Reference,BTTS <= OU1.5 over,139,0,0,0.0
@@ -71,12 +71,12 @@
 2627,E0,Reference,distribution,1238,0,0,0.0
 2627,E0,Selective calibration,BTTS <= OU1.5 over,139,0,0,0.0
 2627,E0,Selective calibration,CORNER8.5 monotonic,131,0,0,0.0
-2627,E0,Selective calibration,HTFT final marginal,139,139,0.11547289130314714,0.040994733330009595
+2627,E0,Selective calibration,HTFT final marginal,139,139,0.1154728908217143,0.0409947334881115
 2627,E0,Selective calibration,OU1.5 monotonic,139,0,0,0.0
 2627,E0,Selective calibration,distribution,1238,0,0,0.0
 2627,E1,Dynamic,BTTS <= OU1.5 over,231,0,0,0.0
 2627,E1,Dynamic,CORNER8.5 monotonic,217,0,0,0.0
-2627,E1,Dynamic,HTFT final marginal,231,231,0.15384539491737925,0.045375900011669655
+2627,E1,Dynamic,HTFT final marginal,231,231,0.1538454782373147,0.04537590750341306
 2627,E1,Dynamic,OU1.5 monotonic,231,0,0,0.0
 2627,E1,Dynamic,distribution,2058,0,0,0.0
 2627,E1,Reference,BTTS <= OU1.5 over,231,0,0,0.0
@@ -86,12 +86,12 @@
 2627,E1,Reference,distribution,2058,0,0,0.0
 2627,E1,Selective calibration,BTTS <= OU1.5 over,231,0,0,0.0
 2627,E1,Selective calibration,CORNER8.5 monotonic,217,0,0,0.0
-2627,E1,Selective calibration,HTFT final marginal,231,231,0.14637468372324064,0.04606726774235016
+2627,E1,Selective calibration,HTFT final marginal,231,231,0.14637476670294153,0.04606727274753724
 2627,E1,Selective calibration,OU1.5 monotonic,231,0,0,0.0
 2627,E1,Selective calibration,distribution,2058,0,0,0.0
 2627,E2,Dynamic,BTTS <= OU1.5 over,199,0,0,0.0
 2627,E2,Dynamic,CORNER8.5 monotonic,188,0,0,0.0
-2627,E2,Dynamic,HTFT final marginal,199,199,0.13135007655323233,0.040589082876988196
+2627,E2,Dynamic,HTFT final marginal,199,199,0.13134991300018417,0.04058902853336933
 2627,E2,Dynamic,OU1.5 monotonic,199,0,0,0.0
 2627,E2,Dynamic,distribution,1775,0,0,0.0
 2627,E2,Reference,BTTS <= OU1.5 over,199,0,0,0.0
@@ -101,12 +101,12 @@
 2627,E2,Reference,distribution,1775,0,0,0.0
 2627,E2,Selective calibration,BTTS <= OU1.5 over,199,0,0,0.0
 2627,E2,Selective calibration,CORNER8.5 monotonic,188,0,0,0.0
-2627,E2,Selective calibration,HTFT final marginal,199,199,0.15826600118323297,0.049765428339085566
+2627,E2,Selective calibration,HTFT final marginal,199,199,0.15826605198899413,0.04976539465045458
 2627,E2,Selective calibration,OU1.5 monotonic,199,0,0,0.0
 2627,E2,Selective calibration,distribution,1775,0,0,0.0
 2627,E3,Dynamic,BTTS <= OU1.5 over,209,0,0,0.0
 2627,E3,Dynamic,CORNER8.5 monotonic,198,0,0,0.0
-2627,E3,Dynamic,HTFT final marginal,209,209,0.12690217699319017,0.04462935549033454
+2627,E3,Dynamic,HTFT final marginal,209,209,0.12690218478797055,0.0446293542766426
 2627,E3,Dynamic,OU1.5 monotonic,209,0,0,0.0
 2627,E3,Dynamic,distribution,1864,0,0,0.0
 2627,E3,Reference,BTTS <= OU1.5 over,209,0,0,0.0
@@ -116,12 +116,12 @@
 2627,E3,Reference,distribution,1864,0,0,0.0
 2627,E3,Selective calibration,BTTS <= OU1.5 over,209,0,0,0.0
 2627,E3,Selective calibration,CORNER8.5 monotonic,198,0,0,0.0
-2627,E3,Selective calibration,HTFT final marginal,209,209,0.15518761156623817,0.05111761499568286
+2627,E3,Selective calibration,HTFT final marginal,209,209,0.15518762246076567,0.051117612040434274
 2627,E3,Selective calibration,OU1.5 monotonic,209,0,0,0.0
 2627,E3,Selective calibration,distribution,1864,0,0,0.0
 2627,EC,Dynamic,BTTS <= OU1.5 over,233,0,0,0.0
 2627,EC,Dynamic,CORNER8.5 monotonic,127,0,0,0.0
-2627,EC,Dynamic,HTFT final marginal,233,233,0.15386399527741834,0.04049253598668226
+2627,EC,Dynamic,HTFT final marginal,233,233,0.15386399132926443,0.04049253877996772
 2627,EC,Dynamic,OU1.5 monotonic,233,0,0,0.0
 2627,EC,Dynamic,distribution,1801,0,0,0.0
 2627,EC,Reference,BTTS <= OU1.5 over,233,0,0,0.0
@@ -131,12 +131,12 @@
 2627,EC,Reference,distribution,1801,0,0,0.0
 2627,EC,Selective calibration,BTTS <= OU1.5 over,233,0,0,0.0
 2627,EC,Selective calibration,CORNER8.5 monotonic,127,0,0,0.0
-2627,EC,Selective calibration,HTFT final marginal,233,233,0.14226449510321226,0.04629561098269865
+2627,EC,Selective calibration,HTFT final marginal,233,233,0.14226449791718665,0.046295612691605356
 2627,EC,Selective calibration,OU1.5 monotonic,233,0,0,0.0
 2627,EC,Selective calibration,distribution,1801,0,0,0.0
 2627,F1,Dynamic,BTTS <= OU1.5 over,120,0,0,0.0
 2627,F1,Dynamic,CORNER8.5 monotonic,116,0,0,0.0
-2627,F1,Dynamic,HTFT final marginal,120,120,0.10305028056821508,0.03780150690570885
+2627,F1,Dynamic,HTFT final marginal,120,120,0.1030503158306951,0.03780149376498823
 2627,F1,Dynamic,OU1.5 monotonic,120,0,0,0.0
 2627,F1,Dynamic,distribution,1074,0,0,0.0
 2627,F1,Reference,BTTS <= OU1.5 over,120,0,0,0.0
@@ -146,12 +146,12 @@
 2627,F1,Reference,distribution,1074,0,0,0.0
 2627,F1,Selective calibration,BTTS <= OU1.5 over,120,0,0,0.0
 2627,F1,Selective calibration,CORNER8.5 monotonic,116,0,0,0.0
-2627,F1,Selective calibration,HTFT final marginal,120,120,0.10737424079153834,0.05332833799196944
+2627,F1,Selective calibration,HTFT final marginal,120,120,0.10737424292324493,0.05332831473267342
 2627,F1,Selective calibration,OU1.5 monotonic,120,0,0,0.0
 2627,F1,Selective calibration,distribution,1074,0,0,0.0
 2627,F2,Dynamic,BTTS <= OU1.5 over,129,0,0,0.0
 2627,F2,Dynamic,CORNER8.5 monotonic,125,0,0,0.0
-2627,F2,Dynamic,HTFT final marginal,129,129,0.1457862481109396,0.04561669887420661
+2627,F2,Dynamic,HTFT final marginal,129,129,0.14578620997351988,0.04561672224782393
 2627,F2,Dynamic,OU1.5 monotonic,129,0,0,0.0
 2627,F2,Dynamic,distribution,1155,0,0,0.0
 2627,F2,Reference,BTTS <= OU1.5 over,129,0,0,0.0
@@ -161,12 +161,12 @@
 2627,F2,Reference,distribution,1155,0,0,0.0
 2627,F2,Selective calibration,BTTS <= OU1.5 over,129,0,0,0.0
 2627,F2,Selective calibration,CORNER8.5 monotonic,125,0,0,0.0
-2627,F2,Selective calibration,HTFT final marginal,129,129,0.12851589044393852,0.039697592871123115
+2627,F2,Selective calibration,HTFT final marginal,129,129,0.12851586416679484,0.03969761235497159
 2627,F2,Selective calibration,OU1.5 monotonic,129,0,0,0.0
 2627,F2,Selective calibration,distribution,1155,0,0,0.0
 2627,G1,Dynamic,BTTS <= OU1.5 over,84,0,0,0.0
 2627,G1,Dynamic,CORNER8.5 monotonic,76,0,0,0.0
-2627,G1,Dynamic,HTFT final marginal,84,84,0.1208606154686454,0.040549182175307494
+2627,G1,Dynamic,HTFT final marginal,84,84,0.12086059242013036,0.040549172838909256
 2627,G1,Dynamic,OU1.5 monotonic,84,0,0,0.0
 2627,G1,Dynamic,distribution,744,0,0,0.0
 2627,G1,Reference,BTTS <= OU1.5 over,84,0,0,0.0
@@ -176,12 +176,12 @@
 2627,G1,Reference,distribution,744,0,0,0.0
 2627,G1,Selective calibration,BTTS <= OU1.5 over,84,0,0,0.0
 2627,G1,Selective calibration,CORNER8.5 monotonic,76,0,0,0.0
-2627,G1,Selective calibration,HTFT final marginal,84,84,0.15208669778065276,0.04570373683967398
+2627,G1,Selective calibration,HTFT final marginal,84,84,0.15208664544281109,0.04570372261459104
 2627,G1,Selective calibration,OU1.5 monotonic,84,0,0,0.0
 2627,G1,Selective calibration,distribution,744,0,0,0.0
 2627,I1,Dynamic,BTTS <= OU1.5 over,150,0,0,0.0
 2627,I1,Dynamic,CORNER8.5 monotonic,150,0,0,0.0
-2627,I1,Dynamic,HTFT final marginal,150,150,0.14019015952658243,0.03899308228019405
+2627,I1,Dynamic,HTFT final marginal,150,150,0.14019013927528534,0.03899307985351022
 2627,I1,Dynamic,OU1.5 monotonic,150,0,0,0.0
 2627,I1,Dynamic,distribution,1350,0,0,0.0
 2627,I1,Reference,BTTS <= OU1.5 over,150,0,0,0.0
@@ -191,12 +191,12 @@
 2627,I1,Reference,distribution,1350,0,0,0.0
 2627,I1,Selective calibration,BTTS <= OU1.5 over,150,0,0,0.0
 2627,I1,Selective calibration,CORNER8.5 monotonic,150,0,0,0.0
-2627,I1,Selective calibration,HTFT final marginal,150,150,0.18499698011716936,0.06619245022361239
+2627,I1,Selective calibration,HTFT final marginal,150,150,0.18499696517569486,0.06619244883455629
 2627,I1,Selective calibration,OU1.5 monotonic,150,0,0,0.0
 2627,I1,Selective calibration,distribution,1350,0,0,0.0
 2627,I2,Dynamic,BTTS <= OU1.5 over,154,0,0,0.0
 2627,I2,Dynamic,CORNER8.5 monotonic,142,0,0,0.0
-2627,I2,Dynamic,HTFT final marginal,154,154,0.11360256801111435,0.038554390997314135
+2627,I2,Dynamic,HTFT final marginal,154,154,0.11360260308482917,0.03855439116724509
 2627,I2,Dynamic,OU1.5 monotonic,154,0,0,0.0
 2627,I2,Dynamic,distribution,1366,0,0,0.0
 2627,I2,Reference,BTTS <= OU1.5 over,154,0,0,0.0
@@ -206,12 +206,12 @@
 2627,I2,Reference,distribution,1366,0,0,0.0
 2627,I2,Selective calibration,BTTS <= OU1.5 over,154,0,0,0.0
 2627,I2,Selective calibration,CORNER8.5 monotonic,142,0,0,0.0
-2627,I2,Selective calibration,HTFT final marginal,154,154,0.16507941971052698,0.05092645916443337
+2627,I2,Selective calibration,HTFT final marginal,154,154,0.16507946567475518,0.05092646678342541
 2627,I2,Selective calibration,OU1.5 monotonic,154,0,0,0.0
 2627,I2,Selective calibration,distribution,1366,0,0,0.0
 2627,N1,Dynamic,BTTS <= OU1.5 over,136,0,0,0.0
 2627,N1,Dynamic,CORNER8.5 monotonic,132,0,0,0.0
-2627,N1,Dynamic,HTFT final marginal,136,136,0.1344738874898634,0.046000435469097926
+2627,N1,Dynamic,HTFT final marginal,136,136,0.13447388326704984,0.04600043602645283
 2627,N1,Dynamic,OU1.5 monotonic,136,0,0,0.0
 2627,N1,Dynamic,distribution,1218,0,0,0.0
 2627,N1,Reference,BTTS <= OU1.5 over,136,0,0,0.0
@@ -221,12 +221,12 @@
 2627,N1,Reference,distribution,1218,0,0,0.0
 2627,N1,Selective calibration,BTTS <= OU1.5 over,136,0,0,0.0
 2627,N1,Selective calibration,CORNER8.5 monotonic,132,0,0,0.0
-2627,N1,Selective calibration,HTFT final marginal,136,136,0.12427620096642478,0.04172608721329325
+2627,N1,Selective calibration,HTFT final marginal,136,136,0.12427619540503654,0.04172608714279098
 2627,N1,Selective calibration,OU1.5 monotonic,136,0,0,0.0
 2627,N1,Selective calibration,distribution,1218,0,0,0.0
 2627,P1,Dynamic,BTTS <= OU1.5 over,119,0,0,0.0
 2627,P1,Dynamic,CORNER8.5 monotonic,115,0,0,0.0
-2627,P1,Dynamic,HTFT final marginal,119,119,0.1343645314016202,0.04135640937585122
+2627,P1,Dynamic,HTFT final marginal,119,119,0.13436446060688384,0.041356411589553534
 2627,P1,Dynamic,OU1.5 monotonic,119,0,0,0.0
 2627,P1,Dynamic,distribution,1065,0,0,0.0
 2627,P1,Reference,BTTS <= OU1.5 over,119,0,0,0.0
@@ -236,12 +236,12 @@
 2627,P1,Reference,distribution,1065,0,0,0.0
 2627,P1,Selective calibration,BTTS <= OU1.5 over,119,0,0,0.0
 2627,P1,Selective calibration,CORNER8.5 monotonic,115,0,0,0.0
-2627,P1,Selective calibration,HTFT final marginal,119,119,0.12223935275427888,0.038714711495078644
+2627,P1,Selective calibration,HTFT final marginal,119,119,0.12223929046291537,0.03871471419046969
 2627,P1,Selective calibration,OU1.5 monotonic,119,0,0,0.0
 2627,P1,Selective calibration,distribution,1065,0,0,0.0
 2627,SC0,Dynamic,BTTS <= OU1.5 over,105,0,0,0.0
 2627,SC0,Dynamic,CORNER8.5 monotonic,105,0,0,0.0
-2627,SC0,Dynamic,HTFT final marginal,105,105,0.04091506742164441,0.015259461402220117
+2627,SC0,Dynamic,HTFT final marginal,105,105,0.040915105202409596,0.015259466470300147
 2627,SC0,Dynamic,OU1.5 monotonic,105,0,0,0.0
 2627,SC0,Dynamic,distribution,945,0,0,0.0
 2627,SC0,Reference,BTTS <= OU1.5 over,105,0,0,0.0
@@ -251,12 +251,12 @@
 2627,SC0,Reference,distribution,945,0,0,0.0
 2627,SC0,Selective calibration,BTTS <= OU1.5 over,105,0,0,0.0
 2627,SC0,Selective calibration,CORNER8.5 monotonic,105,0,0,0.0
-2627,SC0,Selective calibration,HTFT final marginal,105,105,0.08488345442486966,0.03283146388306072
+2627,SC0,Selective calibration,HTFT final marginal,105,105,0.08488344581580132,0.0328314657757123
 2627,SC0,Selective calibration,OU1.5 monotonic,105,0,0,0.0
 2627,SC0,Selective calibration,distribution,945,0,0,0.0
 2627,SC1,Dynamic,BTTS <= OU1.5 over,82,0,0,0.0
 2627,SC1,Dynamic,CORNER8.5 monotonic,78,0,0,0.0
-2627,SC1,Dynamic,HTFT final marginal,82,82,0.14741624423711225,0.06773505078963492
+2627,SC1,Dynamic,HTFT final marginal,82,82,0.14741624447699173,0.06773504876604053
 2627,SC1,Dynamic,OU1.5 monotonic,82,0,0,0.0
 2627,SC1,Dynamic,distribution,732,0,0,0.0
 2627,SC1,Reference,BTTS <= OU1.5 over,82,0,0,0.0
@@ -266,12 +266,12 @@
 2627,SC1,Reference,distribution,732,0,0,0.0
 2627,SC1,Selective calibration,BTTS <= OU1.5 over,82,0,0,0.0
 2627,SC1,Selective calibration,CORNER8.5 monotonic,78,0,0,0.0
-2627,SC1,Selective calibration,HTFT final marginal,82,82,0.14690221394881314,0.06766516880355647
+2627,SC1,Selective calibration,HTFT final marginal,82,82,0.1469022142477501,0.06766516746361767
 2627,SC1,Selective calibration,OU1.5 monotonic,82,0,0,0.0
 2627,SC1,Selective calibration,distribution,732,0,0,0.0
 2627,SC2,Dynamic,BTTS <= OU1.5 over,78,0,0,0.0
 2627,SC2,Dynamic,CORNER8.5 monotonic,70,0,0,0.0
-2627,SC2,Dynamic,HTFT final marginal,78,78,0.19749246617165328,0.05240370925999949
+2627,SC2,Dynamic,HTFT final marginal,78,78,0.1974926588656734,0.0524037564557171
 2627,SC2,Dynamic,OU1.5 monotonic,78,0,0,0.0
 2627,SC2,Dynamic,distribution,689,0,0,0.0
 2627,SC2,Reference,BTTS <= OU1.5 over,78,0,0,0.0
@@ -281,12 +281,12 @@
 2627,SC2,Reference,distribution,689,0,0,0.0
 2627,SC2,Selective calibration,BTTS <= OU1.5 over,78,0,0,0.0
 2627,SC2,Selective calibration,CORNER8.5 monotonic,70,0,0,0.0
-2627,SC2,Selective calibration,HTFT final marginal,78,78,0.15182591863858264,0.04113276844733314
+2627,SC2,Selective calibration,HTFT final marginal,78,78,0.15182604033662422,0.04113279445674156
 2627,SC2,Selective calibration,OU1.5 monotonic,78,0,0,0.0
 2627,SC2,Selective calibration,distribution,689,0,0,0.0
 2627,SC3,Dynamic,BTTS <= OU1.5 over,77,0,0,0.0
 2627,SC3,Dynamic,CORNER8.5 monotonic,73,0,0,0.0
-2627,SC3,Dynamic,HTFT final marginal,77,77,0.09571115009263942,0.03251845652587938
+2627,SC3,Dynamic,HTFT final marginal,77,77,0.09571116200240981,0.03251845932847981
 2627,SC3,Dynamic,OU1.5 monotonic,77,0,0,0.0
 2627,SC3,Dynamic,distribution,687,0,0,0.0
 2627,SC3,Reference,BTTS <= OU1.5 over,77,0,0,0.0
@@ -296,12 +296,12 @@
 2627,SC3,Reference,distribution,687,0,0,0.0
 2627,SC3,Selective calibration,BTTS <= OU1.5 over,77,0,0,0.0
 2627,SC3,Selective calibration,CORNER8.5 monotonic,73,0,0,0.0
-2627,SC3,Selective calibration,HTFT final marginal,77,77,0.14682195259383202,0.049974558933956706
+2627,SC3,Selective calibration,HTFT final marginal,77,77,0.14682196779595075,0.049974564976220465
 2627,SC3,Selective calibration,OU1.5 monotonic,77,0,0,0.0
 2627,SC3,Selective calibration,distribution,687,0,0,0.0
 2627,SP1,Dynamic,BTTS <= OU1.5 over,145,0,0,0.0
 2627,SP1,Dynamic,CORNER8.5 monotonic,133,0,0,0.0
-2627,SP1,Dynamic,HTFT final marginal,145,145,0.10098707491837589,0.035362840034088655
+2627,SP1,Dynamic,HTFT final marginal,145,145,0.10098711789034331,0.03536282909866864
 2627,SP1,Dynamic,OU1.5 monotonic,145,0,0,0.0
 2627,SP1,Dynamic,distribution,1286,0,0,0.0
 2627,SP1,Reference,BTTS <= OU1.5 over,145,0,0,0.0
@@ -311,12 +311,12 @@
 2627,SP1,Reference,distribution,1286,0,0,0.0
 2627,SP1,Selective calibration,BTTS <= OU1.5 over,145,0,0,0.0
 2627,SP1,Selective calibration,CORNER8.5 monotonic,133,0,0,0.0
-2627,SP1,Selective calibration,HTFT final marginal,145,145,0.1354907294470994,0.05480904375908725
+2627,SP1,Selective calibration,HTFT final marginal,145,145,0.13549074152002416,0.05480903533826711
 2627,SP1,Selective calibration,OU1.5 monotonic,145,0,0,0.0
 2627,SP1,Selective calibration,distribution,1286,0,0,0.0
 2627,SP2,Dynamic,BTTS <= OU1.5 over,175,0,0,0.0
 2627,SP2,Dynamic,CORNER8.5 monotonic,161,0,0,0.0
-2627,SP2,Dynamic,HTFT final marginal,175,175,0.14299938867487533,0.03772105350966128
+2627,SP2,Dynamic,HTFT final marginal,175,175,0.14299935820262683,0.03772105093606548
 2627,SP2,Dynamic,OU1.5 monotonic,175,0,0,0.0
 2627,SP2,Dynamic,distribution,1556,0,0,0.0
 2627,SP2,Reference,BTTS <= OU1.5 over,175,0,0,0.0
@@ -326,12 +326,12 @@
 2627,SP2,Reference,distribution,1556,0,0,0.0
 2627,SP2,Selective calibration,BTTS <= OU1.5 over,175,0,0,0.0
 2627,SP2,Selective calibration,CORNER8.5 monotonic,161,0,0,0.0
-2627,SP2,Selective calibration,HTFT final marginal,175,175,0.16385386847840971,0.04233417419062458
+2627,SP2,Selective calibration,HTFT final marginal,175,175,0.16385383874469467,0.042334172893344346
 2627,SP2,Selective calibration,OU1.5 monotonic,175,0,0,0.0
 2627,SP2,Selective calibration,distribution,1556,0,0,0.0
 2627,T1,Dynamic,BTTS <= OU1.5 over,118,0,0,0.0
 2627,T1,Dynamic,CORNER8.5 monotonic,106,0,0,0.0
-2627,T1,Dynamic,HTFT final marginal,118,118,0.18414999683562921,0.056878786098246786
+2627,T1,Dynamic,HTFT final marginal,118,118,0.18415005108225851,0.05687878511899785
 2627,T1,Dynamic,OU1.5 monotonic,118,0,0,0.0
 2627,T1,Dynamic,distribution,1043,0,0,0.0
 2627,T1,Reference,BTTS <= OU1.5 over,118,0,0,0.0
@@ -341,7 +341,7 @@
 2627,T1,Reference,distribution,1043,0,0,0.0
 2627,T1,Selective calibration,BTTS <= OU1.5 over,118,0,0,0.0
 2627,T1,Selective calibration,CORNER8.5 monotonic,106,0,0,0.0
-2627,T1,Selective calibration,HTFT final marginal,118,118,0.18420924257136284,0.05686580113552985
+2627,T1,Selective calibration,HTFT final marginal,118,118,0.184209296943164,0.05686580045164541
 2627,T1,Selective calibration,OU1.5 monotonic,118,0,0,0.0
 2627,T1,Selective calibration,distribution,1043,0,0,0.0
 prospective,ALL,challenger,BTTS <= OU1.5 over,16,0,0,0.0
