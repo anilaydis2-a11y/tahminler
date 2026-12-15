@@ -194,6 +194,11 @@ jobs:
           python reconciliation.py
           test -s docs/reconciliation.html
 
+      - name: Interaktif performans paneli
+        run: |
+          python performance_explorer.py
+          test -s docs/performance-explorer.html
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
