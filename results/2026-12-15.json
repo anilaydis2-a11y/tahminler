@@ -1,0 +1,81 @@
+{
+  "rows": [
+    {
+      "key": "E2|2026-12-15|Doncaster|Oxford",
+      "fixture": {
+        "date": "2026-12-15",
+        "time": "22:45",
+        "home": "Doncaster",
+        "away": "Oxford",
+        "league_code": "E2",
+        "source": "PitchAPI"
+      },
+      "status": "not_finished",
+      "score": null,
+      "half": null,
+      "corners": null,
+      "match_id": "m_0M4ONO",
+      "source": "PitchAPI",
+      "provider_status": "not_started"
+    },
+    {
+      "key": "E2|2026-12-15|Peterboro|Notts County",
+      "fixture": {
+        "date": "2026-12-15",
+        "time": "22:45",
+        "home": "Peterboro",
+        "away": "Notts County",
+        "league_code": "E2",
+        "source": "PitchAPI"
+      },
+      "status": "not_finished",
+      "score": null,
+      "half": null,
+      "corners": null,
+      "match_id": "m_01Nofm",
+      "source": "PitchAPI",
+      "provider_status": "not_started"
+    },
+    {
+      "key": "E2|2026-12-15|Barnsley|Milton Keynes Dons",
+      "fixture": {
+        "date": "2026-12-15",
+        "time": "22:45",
+        "home": "Barnsley",
+        "away": "Milton Keynes Dons",
+        "league_code": "E2",
+        "source": "PitchAPI"
+      },
+      "status": "not_finished",
+      "score": null,
+      "half": null,
+      "corners": null,
+      "match_id": "m_13bokz",
+      "source": "PitchAPI",
+      "provider_status": "not_started"
+    },
+    {
+      "key": "E3|2026-12-15|Colchester|Port Vale",
+      "fixture": {
+        "date": "2026-12-15",
+        "time": "22:45",
+        "home": "Colchester",
+        "away": "Port Vale",
+        "league_code": "E3",
+        "source": "PitchAPI"
+      },
+      "status": "not_finished",
+      "score": null,
+      "half": null,
+      "corners": null,
+      "match_id": "m_4CFhvO",
+      "source": "PitchAPI",
+      "provider_status": "not_started"
+    }
+  ],
+  "date": "2026-12-15",
+  "date_errors": [],
+  "stats_calls": 0,
+  "alternate_error": "api_access",
+  "alternate_attempt": "2026-12-15T08:54:23.717254+03:00"
+}

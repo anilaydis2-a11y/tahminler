@@ -80,13 +80,20 @@
         "league_code": "F2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        1,
+        7
+      ],
       "match_id": "m_0ZTtrP",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I1|2026-12-14|Juventus|Monza",
@@ -98,13 +105,20 @@
         "league_code": "I1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        3,
+        2
+      ],
       "match_id": "m_3cM3xk",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E0|2026-12-14|Hull|Tottenham",
@@ -154,7 +168,7 @@
   ],
   "date": "2026-12-14",
   "date_errors": [],
-  "stats_calls": 1,
+  "stats_calls": 2,
   "alternate_error": "api_access",
-  "alternate_attempt": "2026-12-14T23:33:15.042139+03:00"
+  "alternate_attempt": "2026-12-15T08:54:23.852352+03:00"
 }
