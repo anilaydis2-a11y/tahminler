@@ -82,6 +82,9 @@ jobs:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
         run: python refresh_alternate.py
 
+      - name: Sonuc kapsami ve yerel CSV tamamlama
+        run: python result_coverage.py
+
       - name: Arsivlenen tahminleri degerlendir
         run: python audit.py
       - name: Paralel model performansi
