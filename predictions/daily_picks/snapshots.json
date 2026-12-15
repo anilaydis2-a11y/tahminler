@@ -910,5 +910,53 @@
     "probability": 0.8257717233205463,
     "captured_at": "2026-12-15T08:54:20.225423+03:00",
     "kickoff": "2026-12-15T22:45:00+03:00"
+  },
+  "[\"SC1\", \"2026-12-15\", \"Dunfermline\", \"Morton\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-15",
+      "time": "22:45",
+      "home": "Dunfermline",
+      "away": "Morton",
+      "league_code": "SC1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "İskoçya Championship",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.800091455556316,
+    "captured_at": "2026-12-15T14:49:55.150842+03:00",
+    "kickoff": "2026-12-15T22:45:00+03:00"
+  },
+  "[\"SC2\", \"2026-12-15\", \"Cove Rangers\", \"East Kilbride\", \"Toplam gol\", \"3,5 Alt\"]": {
+    "fixture": {
+      "date": "2026-12-15",
+      "time": "22:45",
+      "home": "Cove Rangers",
+      "away": "East Kilbride",
+      "league_code": "SC2",
+      "source": "Football-data.co.uk"
+    },
+    "league": "İskoçya League One",
+    "market": "Toplam gol",
+    "option": "3,5 Alt",
+    "probability": 0.8244407417525021,
+    "captured_at": "2026-12-15T14:49:55.150842+03:00",
+    "kickoff": "2026-12-15T22:45:00+03:00"
+  },
+  "[\"SC3\", \"2026-12-15\", \"Spartans\", \"Dumbarton\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-15",
+      "time": "22:45",
+      "home": "Spartans",
+      "away": "Dumbarton",
+      "league_code": "SC3",
+      "source": "Football-data.co.uk"
+    },
+    "league": "İskoçya League Two",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8547817746898487,
+    "captured_at": "2026-12-15T14:49:55.150842+03:00",
+    "kickoff": "2026-12-15T22:45:00+03:00"
   }
 }

@@ -71,11 +71,56 @@
       "match_id": "m_4CFhvO",
       "source": "PitchAPI",
       "provider_status": "not_started"
+    },
+    {
+      "key": "SC1|2026-12-15|Dunfermline|Morton",
+      "fixture": {
+        "date": "2026-12-15",
+        "time": "22:45",
+        "home": "Dunfermline",
+        "away": "Morton",
+        "league_code": "SC1",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
+    },
+    {
+      "key": "SC2|2026-12-15|Cove Rangers|East Kilbride",
+      "fixture": {
+        "date": "2026-12-15",
+        "time": "22:45",
+        "home": "Cove Rangers",
+        "away": "East Kilbride",
+        "league_code": "SC2",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
+    },
+    {
+      "key": "SC3|2026-12-15|Spartans|Dumbarton",
+      "fixture": {
+        "date": "2026-12-15",
+        "time": "22:45",
+        "home": "Spartans",
+        "away": "Dumbarton",
+        "league_code": "SC3",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
     }
   ],
   "date": "2026-12-15",
   "date_errors": [],
   "stats_calls": 0,
   "alternate_error": "api_access",
-  "alternate_attempt": "2026-12-15T13:57:15.948742+03:00"
+  "alternate_attempt": "2026-12-15T14:49:58.193652+03:00"
 }
