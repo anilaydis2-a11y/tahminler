@@ -184,6 +184,11 @@ jobs:
           test -s docs/prospective-daily.csv
           test -s docs/prospective-rare.csv
 
+      - name: Kategori verimliligi denetimi
+        run: |
+          python category_audit.py
+          test -s docs/category-audit.html
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
