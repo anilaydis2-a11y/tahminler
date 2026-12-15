@@ -177,7 +177,12 @@ jobs:
           test -s docs/validation-freeze.json
 
       - name: Champion Challenger report
-        run: python prospective.py
+        run: |
+          python prospective.py
+          python prospective_dashboard.py
+          test -s docs/prospective-summary.csv
+          test -s docs/prospective-daily.csv
+          test -s docs/prospective-rare.csv
 
       - name: Rapor dosyalarini kontrol et
         run: |
