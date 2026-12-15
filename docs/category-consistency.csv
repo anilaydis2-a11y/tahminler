@@ -1,0 +1,486 @@
+﻿season,league,model,check,n,violations,max_gap,mean_gap
+2627,ALL,Dynamic,BTTS <= OU1.5 over,3026,0,0,0.0
+2627,ALL,Dynamic,CORNER8.5 monotonic,2763,0,0,0.0
+2627,ALL,Dynamic,HTFT final marginal,3026,3026,0.19749246617165328,0.04183150727892586
+2627,ALL,Dynamic,OU1.5 monotonic,3026,0,0,0.0
+2627,ALL,Dynamic,distribution,26699,0,0,0.0
+2627,ALL,Reference,BTTS <= OU1.5 over,3026,0,0,0.0
+2627,ALL,Reference,CORNER8.5 monotonic,2763,0,0,0.0
+2627,ALL,Reference,HTFT final marginal,3026,3026,0.32980908053285407,0.07742277734056793
+2627,ALL,Reference,OU1.5 monotonic,3026,0,0,0.0
+2627,ALL,Reference,distribution,26699,0,0,0.0
+2627,ALL,Selective calibration,BTTS <= OU1.5 over,3026,0,0,0.0
+2627,ALL,Selective calibration,CORNER8.5 monotonic,2763,0,0,0.0
+2627,ALL,Selective calibration,HTFT final marginal,3026,3026,0.24504180682123444,0.04956873048388244
+2627,ALL,Selective calibration,OU1.5 monotonic,3026,0,0,0.0
+2627,ALL,Selective calibration,distribution,26699,0,0,0.0
+2627,B1,Dynamic,BTTS <= OU1.5 over,114,0,0,0.0
+2627,B1,Dynamic,CORNER8.5 monotonic,107,0,0,0.0
+2627,B1,Dynamic,HTFT final marginal,114,114,0.14486299168524586,0.041773417420226236
+2627,B1,Dynamic,OU1.5 monotonic,114,0,0,0.0
+2627,B1,Dynamic,distribution,1017,0,0,0.0
+2627,B1,Reference,BTTS <= OU1.5 over,114,0,0,0.0
+2627,B1,Reference,CORNER8.5 monotonic,107,0,0,0.0
+2627,B1,Reference,HTFT final marginal,114,114,0.30957337863074996,0.08733174515074697
+2627,B1,Reference,OU1.5 monotonic,114,0,0,0.0
+2627,B1,Reference,distribution,1017,0,0,0.0
+2627,B1,Selective calibration,BTTS <= OU1.5 over,114,0,0,0.0
+2627,B1,Selective calibration,CORNER8.5 monotonic,107,0,0,0.0
+2627,B1,Selective calibration,HTFT final marginal,114,114,0.24504180682123444,0.08240533153191111
+2627,B1,Selective calibration,OU1.5 monotonic,114,0,0,0.0
+2627,B1,Selective calibration,distribution,1017,0,0,0.0
+2627,D1,Dynamic,BTTS <= OU1.5 over,105,0,0,0.0
+2627,D1,Dynamic,CORNER8.5 monotonic,97,0,0,0.0
+2627,D1,Dynamic,HTFT final marginal,105,105,0.12492588180583702,0.034788510913471085
+2627,D1,Dynamic,OU1.5 monotonic,105,0,0,0.0
+2627,D1,Dynamic,distribution,933,0,0,0.0
+2627,D1,Reference,BTTS <= OU1.5 over,105,0,0,0.0
+2627,D1,Reference,CORNER8.5 monotonic,97,0,0,0.0
+2627,D1,Reference,HTFT final marginal,105,105,0.22460523467991,0.07203794575342351
+2627,D1,Reference,OU1.5 monotonic,105,0,0,0.0
+2627,D1,Reference,distribution,933,0,0,0.0
+2627,D1,Selective calibration,BTTS <= OU1.5 over,105,0,0,0.0
+2627,D1,Selective calibration,CORNER8.5 monotonic,97,0,0,0.0
+2627,D1,Selective calibration,HTFT final marginal,105,105,0.1552465675899798,0.056168997501084984
+2627,D1,Selective calibration,OU1.5 monotonic,105,0,0,0.0
+2627,D1,Selective calibration,distribution,933,0,0,0.0
+2627,D2,Dynamic,BTTS <= OU1.5 over,124,0,0,0.0
+2627,D2,Dynamic,CORNER8.5 monotonic,116,0,0,0.0
+2627,D2,Dynamic,HTFT final marginal,124,124,0.1873180511717416,0.04454153193348822
+2627,D2,Dynamic,OU1.5 monotonic,124,0,0,0.0
+2627,D2,Dynamic,distribution,1103,0,0,0.0
+2627,D2,Reference,BTTS <= OU1.5 over,124,0,0,0.0
+2627,D2,Reference,CORNER8.5 monotonic,116,0,0,0.0
+2627,D2,Reference,HTFT final marginal,124,124,0.2289102470640514,0.07581054024684945
+2627,D2,Reference,OU1.5 monotonic,124,0,0,0.0
+2627,D2,Reference,distribution,1103,0,0,0.0
+2627,D2,Selective calibration,BTTS <= OU1.5 over,124,0,0,0.0
+2627,D2,Selective calibration,CORNER8.5 monotonic,116,0,0,0.0
+2627,D2,Selective calibration,HTFT final marginal,124,124,0.184994342439737,0.04401930968957992
+2627,D2,Selective calibration,OU1.5 monotonic,124,0,0,0.0
+2627,D2,Selective calibration,distribution,1103,0,0,0.0
+2627,E0,Dynamic,BTTS <= OU1.5 over,139,0,0,0.0
+2627,E0,Dynamic,CORNER8.5 monotonic,131,0,0,0.0
+2627,E0,Dynamic,HTFT final marginal,139,139,0.12307571781633586,0.045637219137111044
+2627,E0,Dynamic,OU1.5 monotonic,139,0,0,0.0
+2627,E0,Dynamic,distribution,1238,0,0,0.0
+2627,E0,Reference,BTTS <= OU1.5 over,139,0,0,0.0
+2627,E0,Reference,CORNER8.5 monotonic,131,0,0,0.0
+2627,E0,Reference,HTFT final marginal,139,139,0.2802642463852316,0.07688595671219672
+2627,E0,Reference,OU1.5 monotonic,139,0,0,0.0
+2627,E0,Reference,distribution,1238,0,0,0.0
+2627,E0,Selective calibration,BTTS <= OU1.5 over,139,0,0,0.0
+2627,E0,Selective calibration,CORNER8.5 monotonic,131,0,0,0.0
+2627,E0,Selective calibration,HTFT final marginal,139,139,0.11547289130314714,0.040994733330009595
+2627,E0,Selective calibration,OU1.5 monotonic,139,0,0,0.0
+2627,E0,Selective calibration,distribution,1238,0,0,0.0
+2627,E1,Dynamic,BTTS <= OU1.5 over,231,0,0,0.0
+2627,E1,Dynamic,CORNER8.5 monotonic,217,0,0,0.0
+2627,E1,Dynamic,HTFT final marginal,231,231,0.15384539491737925,0.045375900011669655
+2627,E1,Dynamic,OU1.5 monotonic,231,0,0,0.0
+2627,E1,Dynamic,distribution,2058,0,0,0.0
+2627,E1,Reference,BTTS <= OU1.5 over,231,0,0,0.0
+2627,E1,Reference,CORNER8.5 monotonic,217,0,0,0.0
+2627,E1,Reference,HTFT final marginal,231,231,0.3006667895798773,0.09040612252625568
+2627,E1,Reference,OU1.5 monotonic,231,0,0,0.0
+2627,E1,Reference,distribution,2058,0,0,0.0
+2627,E1,Selective calibration,BTTS <= OU1.5 over,231,0,0,0.0
+2627,E1,Selective calibration,CORNER8.5 monotonic,217,0,0,0.0
+2627,E1,Selective calibration,HTFT final marginal,231,231,0.14637468372324064,0.04606726774235016
+2627,E1,Selective calibration,OU1.5 monotonic,231,0,0,0.0
+2627,E1,Selective calibration,distribution,2058,0,0,0.0
+2627,E2,Dynamic,BTTS <= OU1.5 over,199,0,0,0.0
+2627,E2,Dynamic,CORNER8.5 monotonic,188,0,0,0.0
+2627,E2,Dynamic,HTFT final marginal,199,199,0.13135007655323233,0.040589082876988196
+2627,E2,Dynamic,OU1.5 monotonic,199,0,0,0.0
+2627,E2,Dynamic,distribution,1775,0,0,0.0
+2627,E2,Reference,BTTS <= OU1.5 over,199,0,0,0.0
+2627,E2,Reference,CORNER8.5 monotonic,188,0,0,0.0
+2627,E2,Reference,HTFT final marginal,199,199,0.3024826038463491,0.07955599327180711
+2627,E2,Reference,OU1.5 monotonic,199,0,0,0.0
+2627,E2,Reference,distribution,1775,0,0,0.0
+2627,E2,Selective calibration,BTTS <= OU1.5 over,199,0,0,0.0
+2627,E2,Selective calibration,CORNER8.5 monotonic,188,0,0,0.0
+2627,E2,Selective calibration,HTFT final marginal,199,199,0.15826600118323297,0.049765428339085566
+2627,E2,Selective calibration,OU1.5 monotonic,199,0,0,0.0
+2627,E2,Selective calibration,distribution,1775,0,0,0.0
+2627,E3,Dynamic,BTTS <= OU1.5 over,209,0,0,0.0
+2627,E3,Dynamic,CORNER8.5 monotonic,198,0,0,0.0
+2627,E3,Dynamic,HTFT final marginal,209,209,0.12690217699319017,0.04462935549033454
+2627,E3,Dynamic,OU1.5 monotonic,209,0,0,0.0
+2627,E3,Dynamic,distribution,1864,0,0,0.0
+2627,E3,Reference,BTTS <= OU1.5 over,209,0,0,0.0
+2627,E3,Reference,CORNER8.5 monotonic,198,0,0,0.0
+2627,E3,Reference,HTFT final marginal,209,209,0.2454666443065377,0.081746662229056
+2627,E3,Reference,OU1.5 monotonic,209,0,0,0.0
+2627,E3,Reference,distribution,1864,0,0,0.0
+2627,E3,Selective calibration,BTTS <= OU1.5 over,209,0,0,0.0
+2627,E3,Selective calibration,CORNER8.5 monotonic,198,0,0,0.0
+2627,E3,Selective calibration,HTFT final marginal,209,209,0.15518761156623817,0.05111761499568286
+2627,E3,Selective calibration,OU1.5 monotonic,209,0,0,0.0
+2627,E3,Selective calibration,distribution,1864,0,0,0.0
+2627,EC,Dynamic,BTTS <= OU1.5 over,233,0,0,0.0
+2627,EC,Dynamic,CORNER8.5 monotonic,127,0,0,0.0
+2627,EC,Dynamic,HTFT final marginal,233,233,0.15386399527741834,0.04049253598668226
+2627,EC,Dynamic,OU1.5 monotonic,233,0,0,0.0
+2627,EC,Dynamic,distribution,1801,0,0,0.0
+2627,EC,Reference,BTTS <= OU1.5 over,233,0,0,0.0
+2627,EC,Reference,CORNER8.5 monotonic,127,0,0,0.0
+2627,EC,Reference,HTFT final marginal,233,233,0.25966050105885385,0.07251330407674524
+2627,EC,Reference,OU1.5 monotonic,233,0,0,0.0
+2627,EC,Reference,distribution,1801,0,0,0.0
+2627,EC,Selective calibration,BTTS <= OU1.5 over,233,0,0,0.0
+2627,EC,Selective calibration,CORNER8.5 monotonic,127,0,0,0.0
+2627,EC,Selective calibration,HTFT final marginal,233,233,0.14226449510321226,0.04629561098269865
+2627,EC,Selective calibration,OU1.5 monotonic,233,0,0,0.0
+2627,EC,Selective calibration,distribution,1801,0,0,0.0
+2627,F1,Dynamic,BTTS <= OU1.5 over,120,0,0,0.0
+2627,F1,Dynamic,CORNER8.5 monotonic,116,0,0,0.0
+2627,F1,Dynamic,HTFT final marginal,120,120,0.10305028056821508,0.03780150690570885
+2627,F1,Dynamic,OU1.5 monotonic,120,0,0,0.0
+2627,F1,Dynamic,distribution,1074,0,0,0.0
+2627,F1,Reference,BTTS <= OU1.5 over,120,0,0,0.0
+2627,F1,Reference,CORNER8.5 monotonic,116,0,0,0.0
+2627,F1,Reference,HTFT final marginal,120,120,0.2657226003409734,0.07800971690072199
+2627,F1,Reference,OU1.5 monotonic,120,0,0,0.0
+2627,F1,Reference,distribution,1074,0,0,0.0
+2627,F1,Selective calibration,BTTS <= OU1.5 over,120,0,0,0.0
+2627,F1,Selective calibration,CORNER8.5 monotonic,116,0,0,0.0
+2627,F1,Selective calibration,HTFT final marginal,120,120,0.10737424079153834,0.05332833799196944
+2627,F1,Selective calibration,OU1.5 monotonic,120,0,0,0.0
+2627,F1,Selective calibration,distribution,1074,0,0,0.0
+2627,F2,Dynamic,BTTS <= OU1.5 over,129,0,0,0.0
+2627,F2,Dynamic,CORNER8.5 monotonic,125,0,0,0.0
+2627,F2,Dynamic,HTFT final marginal,129,129,0.1457862481109396,0.04561669887420661
+2627,F2,Dynamic,OU1.5 monotonic,129,0,0,0.0
+2627,F2,Dynamic,distribution,1155,0,0,0.0
+2627,F2,Reference,BTTS <= OU1.5 over,129,0,0,0.0
+2627,F2,Reference,CORNER8.5 monotonic,125,0,0,0.0
+2627,F2,Reference,HTFT final marginal,129,129,0.1881861507826763,0.061626711796739
+2627,F2,Reference,OU1.5 monotonic,129,0,0,0.0
+2627,F2,Reference,distribution,1155,0,0,0.0
+2627,F2,Selective calibration,BTTS <= OU1.5 over,129,0,0,0.0
+2627,F2,Selective calibration,CORNER8.5 monotonic,125,0,0,0.0
+2627,F2,Selective calibration,HTFT final marginal,129,129,0.12851589044393852,0.039697592871123115
+2627,F2,Selective calibration,OU1.5 monotonic,129,0,0,0.0
+2627,F2,Selective calibration,distribution,1155,0,0,0.0
+2627,G1,Dynamic,BTTS <= OU1.5 over,84,0,0,0.0
+2627,G1,Dynamic,CORNER8.5 monotonic,76,0,0,0.0
+2627,G1,Dynamic,HTFT final marginal,84,84,0.1208606154686454,0.040549182175307494
+2627,G1,Dynamic,OU1.5 monotonic,84,0,0,0.0
+2627,G1,Dynamic,distribution,744,0,0,0.0
+2627,G1,Reference,BTTS <= OU1.5 over,84,0,0,0.0
+2627,G1,Reference,CORNER8.5 monotonic,76,0,0,0.0
+2627,G1,Reference,HTFT final marginal,84,84,0.2379339033059168,0.08161402267233482
+2627,G1,Reference,OU1.5 monotonic,84,0,0,0.0
+2627,G1,Reference,distribution,744,0,0,0.0
+2627,G1,Selective calibration,BTTS <= OU1.5 over,84,0,0,0.0
+2627,G1,Selective calibration,CORNER8.5 monotonic,76,0,0,0.0
+2627,G1,Selective calibration,HTFT final marginal,84,84,0.15208669778065276,0.04570373683967398
+2627,G1,Selective calibration,OU1.5 monotonic,84,0,0,0.0
+2627,G1,Selective calibration,distribution,744,0,0,0.0
+2627,I1,Dynamic,BTTS <= OU1.5 over,150,0,0,0.0
+2627,I1,Dynamic,CORNER8.5 monotonic,150,0,0,0.0
+2627,I1,Dynamic,HTFT final marginal,150,150,0.14019015952658243,0.03899308228019405
+2627,I1,Dynamic,OU1.5 monotonic,150,0,0,0.0
+2627,I1,Dynamic,distribution,1350,0,0,0.0
+2627,I1,Reference,BTTS <= OU1.5 over,150,0,0,0.0
+2627,I1,Reference,CORNER8.5 monotonic,150,0,0,0.0
+2627,I1,Reference,HTFT final marginal,150,150,0.23929183475201043,0.07617545007467894
+2627,I1,Reference,OU1.5 monotonic,150,0,0,0.0
+2627,I1,Reference,distribution,1350,0,0,0.0
+2627,I1,Selective calibration,BTTS <= OU1.5 over,150,0,0,0.0
+2627,I1,Selective calibration,CORNER8.5 monotonic,150,0,0,0.0
+2627,I1,Selective calibration,HTFT final marginal,150,150,0.18499698011716936,0.06619245022361239
+2627,I1,Selective calibration,OU1.5 monotonic,150,0,0,0.0
+2627,I1,Selective calibration,distribution,1350,0,0,0.0
+2627,I2,Dynamic,BTTS <= OU1.5 over,154,0,0,0.0
+2627,I2,Dynamic,CORNER8.5 monotonic,142,0,0,0.0
+2627,I2,Dynamic,HTFT final marginal,154,154,0.11360256801111435,0.038554390997314135
+2627,I2,Dynamic,OU1.5 monotonic,154,0,0,0.0
+2627,I2,Dynamic,distribution,1366,0,0,0.0
+2627,I2,Reference,BTTS <= OU1.5 over,154,0,0,0.0
+2627,I2,Reference,CORNER8.5 monotonic,142,0,0,0.0
+2627,I2,Reference,HTFT final marginal,154,154,0.22387145221482663,0.06393736804898249
+2627,I2,Reference,OU1.5 monotonic,154,0,0,0.0
+2627,I2,Reference,distribution,1366,0,0,0.0
+2627,I2,Selective calibration,BTTS <= OU1.5 over,154,0,0,0.0
+2627,I2,Selective calibration,CORNER8.5 monotonic,142,0,0,0.0
+2627,I2,Selective calibration,HTFT final marginal,154,154,0.16507941971052698,0.05092645916443337
+2627,I2,Selective calibration,OU1.5 monotonic,154,0,0,0.0
+2627,I2,Selective calibration,distribution,1366,0,0,0.0
+2627,N1,Dynamic,BTTS <= OU1.5 over,136,0,0,0.0
+2627,N1,Dynamic,CORNER8.5 monotonic,132,0,0,0.0
+2627,N1,Dynamic,HTFT final marginal,136,136,0.1344738874898634,0.046000435469097926
+2627,N1,Dynamic,OU1.5 monotonic,136,0,0,0.0
+2627,N1,Dynamic,distribution,1218,0,0,0.0
+2627,N1,Reference,BTTS <= OU1.5 over,136,0,0,0.0
+2627,N1,Reference,CORNER8.5 monotonic,132,0,0,0.0
+2627,N1,Reference,HTFT final marginal,136,136,0.32980908053285407,0.09169720772658485
+2627,N1,Reference,OU1.5 monotonic,136,0,0,0.0
+2627,N1,Reference,distribution,1218,0,0,0.0
+2627,N1,Selective calibration,BTTS <= OU1.5 over,136,0,0,0.0
+2627,N1,Selective calibration,CORNER8.5 monotonic,132,0,0,0.0
+2627,N1,Selective calibration,HTFT final marginal,136,136,0.12427620096642478,0.04172608721329325
+2627,N1,Selective calibration,OU1.5 monotonic,136,0,0,0.0
+2627,N1,Selective calibration,distribution,1218,0,0,0.0
+2627,P1,Dynamic,BTTS <= OU1.5 over,119,0,0,0.0
+2627,P1,Dynamic,CORNER8.5 monotonic,115,0,0,0.0
+2627,P1,Dynamic,HTFT final marginal,119,119,0.1343645314016202,0.04135640937585122
+2627,P1,Dynamic,OU1.5 monotonic,119,0,0,0.0
+2627,P1,Dynamic,distribution,1065,0,0,0.0
+2627,P1,Reference,BTTS <= OU1.5 over,119,0,0,0.0
+2627,P1,Reference,CORNER8.5 monotonic,115,0,0,0.0
+2627,P1,Reference,HTFT final marginal,119,119,0.22807599761005776,0.06725539167273442
+2627,P1,Reference,OU1.5 monotonic,119,0,0,0.0
+2627,P1,Reference,distribution,1065,0,0,0.0
+2627,P1,Selective calibration,BTTS <= OU1.5 over,119,0,0,0.0
+2627,P1,Selective calibration,CORNER8.5 monotonic,115,0,0,0.0
+2627,P1,Selective calibration,HTFT final marginal,119,119,0.12223935275427888,0.038714711495078644
+2627,P1,Selective calibration,OU1.5 monotonic,119,0,0,0.0
+2627,P1,Selective calibration,distribution,1065,0,0,0.0
+2627,SC0,Dynamic,BTTS <= OU1.5 over,105,0,0,0.0
+2627,SC0,Dynamic,CORNER8.5 monotonic,105,0,0,0.0
+2627,SC0,Dynamic,HTFT final marginal,105,105,0.04091506742164441,0.015259461402220117
+2627,SC0,Dynamic,OU1.5 monotonic,105,0,0,0.0
+2627,SC0,Dynamic,distribution,945,0,0,0.0
+2627,SC0,Reference,BTTS <= OU1.5 over,105,0,0,0.0
+2627,SC0,Reference,CORNER8.5 monotonic,105,0,0,0.0
+2627,SC0,Reference,HTFT final marginal,105,105,0.23568761636174673,0.07506421386476297
+2627,SC0,Reference,OU1.5 monotonic,105,0,0,0.0
+2627,SC0,Reference,distribution,945,0,0,0.0
+2627,SC0,Selective calibration,BTTS <= OU1.5 over,105,0,0,0.0
+2627,SC0,Selective calibration,CORNER8.5 monotonic,105,0,0,0.0
+2627,SC0,Selective calibration,HTFT final marginal,105,105,0.08488345442486966,0.03283146388306072
+2627,SC0,Selective calibration,OU1.5 monotonic,105,0,0,0.0
+2627,SC0,Selective calibration,distribution,945,0,0,0.0
+2627,SC1,Dynamic,BTTS <= OU1.5 over,82,0,0,0.0
+2627,SC1,Dynamic,CORNER8.5 monotonic,78,0,0,0.0
+2627,SC1,Dynamic,HTFT final marginal,82,82,0.14741624423711225,0.06773505078963492
+2627,SC1,Dynamic,OU1.5 monotonic,82,0,0,0.0
+2627,SC1,Dynamic,distribution,732,0,0,0.0
+2627,SC1,Reference,BTTS <= OU1.5 over,82,0,0,0.0
+2627,SC1,Reference,CORNER8.5 monotonic,78,0,0,0.0
+2627,SC1,Reference,HTFT final marginal,82,82,0.23079706809888176,0.07511241718259011
+2627,SC1,Reference,OU1.5 monotonic,82,0,0,0.0
+2627,SC1,Reference,distribution,732,0,0,0.0
+2627,SC1,Selective calibration,BTTS <= OU1.5 over,82,0,0,0.0
+2627,SC1,Selective calibration,CORNER8.5 monotonic,78,0,0,0.0
+2627,SC1,Selective calibration,HTFT final marginal,82,82,0.14690221394881314,0.06766516880355647
+2627,SC1,Selective calibration,OU1.5 monotonic,82,0,0,0.0
+2627,SC1,Selective calibration,distribution,732,0,0,0.0
+2627,SC2,Dynamic,BTTS <= OU1.5 over,78,0,0,0.0
+2627,SC2,Dynamic,CORNER8.5 monotonic,70,0,0,0.0
+2627,SC2,Dynamic,HTFT final marginal,78,78,0.19749246617165328,0.05240370925999949
+2627,SC2,Dynamic,OU1.5 monotonic,78,0,0,0.0
+2627,SC2,Dynamic,distribution,689,0,0,0.0
+2627,SC2,Reference,BTTS <= OU1.5 over,78,0,0,0.0
+2627,SC2,Reference,CORNER8.5 monotonic,70,0,0,0.0
+2627,SC2,Reference,HTFT final marginal,78,78,0.3019351427409003,0.09841196898033894
+2627,SC2,Reference,OU1.5 monotonic,78,0,0,0.0
+2627,SC2,Reference,distribution,689,0,0,0.0
+2627,SC2,Selective calibration,BTTS <= OU1.5 over,78,0,0,0.0
+2627,SC2,Selective calibration,CORNER8.5 monotonic,70,0,0,0.0
+2627,SC2,Selective calibration,HTFT final marginal,78,78,0.15182591863858264,0.04113276844733314
+2627,SC2,Selective calibration,OU1.5 monotonic,78,0,0,0.0
+2627,SC2,Selective calibration,distribution,689,0,0,0.0
+2627,SC3,Dynamic,BTTS <= OU1.5 over,77,0,0,0.0
+2627,SC3,Dynamic,CORNER8.5 monotonic,73,0,0,0.0
+2627,SC3,Dynamic,HTFT final marginal,77,77,0.09571115009263942,0.03251845652587938
+2627,SC3,Dynamic,OU1.5 monotonic,77,0,0,0.0
+2627,SC3,Dynamic,distribution,687,0,0,0.0
+2627,SC3,Reference,BTTS <= OU1.5 over,77,0,0,0.0
+2627,SC3,Reference,CORNER8.5 monotonic,73,0,0,0.0
+2627,SC3,Reference,HTFT final marginal,77,77,0.290520083824743,0.10156463405610264
+2627,SC3,Reference,OU1.5 monotonic,77,0,0,0.0
+2627,SC3,Reference,distribution,687,0,0,0.0
+2627,SC3,Selective calibration,BTTS <= OU1.5 over,77,0,0,0.0
+2627,SC3,Selective calibration,CORNER8.5 monotonic,73,0,0,0.0
+2627,SC3,Selective calibration,HTFT final marginal,77,77,0.14682195259383202,0.049974558933956706
+2627,SC3,Selective calibration,OU1.5 monotonic,77,0,0,0.0
+2627,SC3,Selective calibration,distribution,687,0,0,0.0
+2627,SP1,Dynamic,BTTS <= OU1.5 over,145,0,0,0.0
+2627,SP1,Dynamic,CORNER8.5 monotonic,133,0,0,0.0
+2627,SP1,Dynamic,HTFT final marginal,145,145,0.10098707491837589,0.035362840034088655
+2627,SP1,Dynamic,OU1.5 monotonic,145,0,0,0.0
+2627,SP1,Dynamic,distribution,1286,0,0,0.0
+2627,SP1,Reference,BTTS <= OU1.5 over,145,0,0,0.0
+2627,SP1,Reference,CORNER8.5 monotonic,133,0,0,0.0
+2627,SP1,Reference,HTFT final marginal,145,145,0.2900735991825151,0.06663786415364274
+2627,SP1,Reference,OU1.5 monotonic,145,0,0,0.0
+2627,SP1,Reference,distribution,1286,0,0,0.0
+2627,SP1,Selective calibration,BTTS <= OU1.5 over,145,0,0,0.0
+2627,SP1,Selective calibration,CORNER8.5 monotonic,133,0,0,0.0
+2627,SP1,Selective calibration,HTFT final marginal,145,145,0.1354907294470994,0.05480904375908725
+2627,SP1,Selective calibration,OU1.5 monotonic,145,0,0,0.0
+2627,SP1,Selective calibration,distribution,1286,0,0,0.0
+2627,SP2,Dynamic,BTTS <= OU1.5 over,175,0,0,0.0
+2627,SP2,Dynamic,CORNER8.5 monotonic,161,0,0,0.0
+2627,SP2,Dynamic,HTFT final marginal,175,175,0.14299938867487533,0.03772105350966128
+2627,SP2,Dynamic,OU1.5 monotonic,175,0,0,0.0
+2627,SP2,Dynamic,distribution,1556,0,0,0.0
+2627,SP2,Reference,BTTS <= OU1.5 over,175,0,0,0.0
+2627,SP2,Reference,CORNER8.5 monotonic,161,0,0,0.0
+2627,SP2,Reference,HTFT final marginal,175,175,0.28954259579156,0.07103107403853806
+2627,SP2,Reference,OU1.5 monotonic,175,0,0,0.0
+2627,SP2,Reference,distribution,1556,0,0,0.0
+2627,SP2,Selective calibration,BTTS <= OU1.5 over,175,0,0,0.0
+2627,SP2,Selective calibration,CORNER8.5 monotonic,161,0,0,0.0
+2627,SP2,Selective calibration,HTFT final marginal,175,175,0.16385386847840971,0.04233417419062458
+2627,SP2,Selective calibration,OU1.5 monotonic,175,0,0,0.0
+2627,SP2,Selective calibration,distribution,1556,0,0,0.0
+2627,T1,Dynamic,BTTS <= OU1.5 over,118,0,0,0.0
+2627,T1,Dynamic,CORNER8.5 monotonic,106,0,0,0.0
+2627,T1,Dynamic,HTFT final marginal,118,118,0.18414999683562921,0.056878786098246786
+2627,T1,Dynamic,OU1.5 monotonic,118,0,0,0.0
+2627,T1,Dynamic,distribution,1043,0,0,0.0
+2627,T1,Reference,BTTS <= OU1.5 over,118,0,0,0.0
+2627,T1,Reference,CORNER8.5 monotonic,106,0,0,0.0
+2627,T1,Reference,HTFT final marginal,118,118,0.2717711977607303,0.07147274284500736
+2627,T1,Reference,OU1.5 monotonic,118,0,0,0.0
+2627,T1,Reference,distribution,1043,0,0,0.0
+2627,T1,Selective calibration,BTTS <= OU1.5 over,118,0,0,0.0
+2627,T1,Selective calibration,CORNER8.5 monotonic,106,0,0,0.0
+2627,T1,Selective calibration,HTFT final marginal,118,118,0.18420924257136284,0.05686580113552985
+2627,T1,Selective calibration,OU1.5 monotonic,118,0,0,0.0
+2627,T1,Selective calibration,distribution,1043,0,0,0.0
+prospective,ALL,challenger,BTTS <= OU1.5 over,16,0,0,0.0
+prospective,ALL,challenger,CORNER8.5 monotonic,16,0,0,0.0
+prospective,ALL,challenger,HTFT final marginal,16,16,0.13828894105790474,0.05690850034309628
+prospective,ALL,challenger,OU1.5 monotonic,16,0,0,0.0
+prospective,ALL,challenger,distribution,144,0,0,0.0
+prospective,ALL,champion,BTTS <= OU1.5 over,16,0,0,0.0
+prospective,ALL,champion,CORNER8.5 monotonic,16,0,0,0.0
+prospective,ALL,champion,HTFT final marginal,16,0,1.7902290760929418e-10,1.9836791931293618e-11
+prospective,ALL,champion,OU1.5 monotonic,16,0,0,0.0
+prospective,ALL,champion,distribution,144,0,0,0.0
+prospective,E0,challenger,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,E0,challenger,CORNER8.5 monotonic,1,0,0,0.0
+prospective,E0,challenger,HTFT final marginal,1,1,0.04794313243854492,0.04794313243854492
+prospective,E0,challenger,OU1.5 monotonic,1,0,0,0.0
+prospective,E0,challenger,distribution,9,0,0,0.0
+prospective,E0,champion,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,E0,champion,CORNER8.5 monotonic,1,0,0,0.0
+prospective,E0,champion,HTFT final marginal,1,0,3.502753642692369e-14,3.502753642692369e-14
+prospective,E0,champion,OU1.5 monotonic,1,0,0,0.0
+prospective,E0,champion,distribution,9,0,0,0.0
+prospective,E2,challenger,BTTS <= OU1.5 over,3,0,0,0.0
+prospective,E2,challenger,CORNER8.5 monotonic,3,0,0,0.0
+prospective,E2,challenger,HTFT final marginal,3,3,0.057971637466407766,0.05184689890729794
+prospective,E2,challenger,OU1.5 monotonic,3,0,0,0.0
+prospective,E2,challenger,distribution,27,0,0,0.0
+prospective,E2,champion,BTTS <= OU1.5 over,3,0,0,0.0
+prospective,E2,champion,CORNER8.5 monotonic,3,0,0,0.0
+prospective,E2,champion,HTFT final marginal,3,0,5.567823979646391e-12,2.5354810843462397e-12
+prospective,E2,champion,OU1.5 monotonic,3,0,0,0.0
+prospective,E2,champion,distribution,27,0,0,0.0
+prospective,E3,challenger,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,E3,challenger,CORNER8.5 monotonic,1,0,0,0.0
+prospective,E3,challenger,HTFT final marginal,1,1,0.048518752436689405,0.048518752436689405
+prospective,E3,challenger,OU1.5 monotonic,1,0,0,0.0
+prospective,E3,challenger,distribution,9,0,0,0.0
+prospective,E3,champion,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,E3,champion,CORNER8.5 monotonic,1,0,0,0.0
+prospective,E3,champion,HTFT final marginal,1,0,7.772227306190871e-12,7.772227306190871e-12
+prospective,E3,champion,OU1.5 monotonic,1,0,0,0.0
+prospective,E3,champion,distribution,9,0,0,0.0
+prospective,F2,challenger,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,F2,challenger,CORNER8.5 monotonic,1,0,0,0.0
+prospective,F2,challenger,HTFT final marginal,1,1,0.13828894105790474,0.13828894105790474
+prospective,F2,challenger,OU1.5 monotonic,1,0,0,0.0
+prospective,F2,challenger,distribution,9,0,0,0.0
+prospective,F2,champion,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,F2,champion,CORNER8.5 monotonic,1,0,0,0.0
+prospective,F2,champion,HTFT final marginal,1,0,2.195466031196247e-14,2.195466031196247e-14
+prospective,F2,champion,OU1.5 monotonic,1,0,0,0.0
+prospective,F2,champion,distribution,9,0,0,0.0
+prospective,G1,challenger,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,G1,challenger,CORNER8.5 monotonic,1,0,0,0.0
+prospective,G1,challenger,HTFT final marginal,1,1,0.009197936452089939,0.009197936452089939
+prospective,G1,challenger,OU1.5 monotonic,1,0,0,0.0
+prospective,G1,challenger,distribution,9,0,0,0.0
+prospective,G1,champion,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,G1,champion,CORNER8.5 monotonic,1,0,0,0.0
+prospective,G1,champion,HTFT final marginal,1,0,1.4394430092323773e-11,1.4394430092323773e-11
+prospective,G1,champion,OU1.5 monotonic,1,0,0,0.0
+prospective,G1,champion,distribution,9,0,0,0.0
+prospective,I1,challenger,BTTS <= OU1.5 over,2,0,0,0.0
+prospective,I1,challenger,CORNER8.5 monotonic,2,0,0,0.0
+prospective,I1,challenger,HTFT final marginal,2,2,0.02163241490059642,0.015291096601992335
+prospective,I1,challenger,OU1.5 monotonic,2,0,0,0.0
+prospective,I1,challenger,distribution,18,0,0,0.0
+prospective,I1,champion,BTTS <= OU1.5 over,2,0,0,0.0
+prospective,I1,champion,CORNER8.5 monotonic,2,0,0,0.0
+prospective,I1,champion,HTFT final marginal,2,0,2.8030633369979796e-12,2.1172646968992126e-12
+prospective,I1,champion,OU1.5 monotonic,2,0,0,0.0
+prospective,I1,champion,distribution,18,0,0,0.0
+prospective,P1,challenger,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,P1,challenger,CORNER8.5 monotonic,1,0,0,0.0
+prospective,P1,challenger,HTFT final marginal,1,1,0.05427130179172335,0.05427130179172335
+prospective,P1,challenger,OU1.5 monotonic,1,0,0,0.0
+prospective,P1,challenger,distribution,9,0,0,0.0
+prospective,P1,champion,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,P1,champion,CORNER8.5 monotonic,1,0,0,0.0
+prospective,P1,champion,HTFT final marginal,1,0,1.8318679906315083e-12,1.8318679906315083e-12
+prospective,P1,champion,OU1.5 monotonic,1,0,0,0.0
+prospective,P1,champion,distribution,9,0,0,0.0
+prospective,SC1,challenger,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,SC1,challenger,CORNER8.5 monotonic,1,0,0,0.0
+prospective,SC1,challenger,HTFT final marginal,1,1,0.13286884527471654,0.13286884527471654
+prospective,SC1,challenger,OU1.5 monotonic,1,0,0,0.0
+prospective,SC1,challenger,distribution,9,0,0,0.0
+prospective,SC1,champion,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,SC1,champion,CORNER8.5 monotonic,1,0,0,0.0
+prospective,SC1,champion,HTFT final marginal,1,0,2.515154751137061e-12,2.515154751137061e-12
+prospective,SC1,champion,OU1.5 monotonic,1,0,0,0.0
+prospective,SC1,champion,distribution,9,0,0,0.0
+prospective,SC2,challenger,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,SC2,challenger,CORNER8.5 monotonic,1,0,0,0.0
+prospective,SC2,challenger,HTFT final marginal,1,1,0.09297670320652018,0.09297670320652018
+prospective,SC2,challenger,OU1.5 monotonic,1,0,0,0.0
+prospective,SC2,challenger,distribution,9,0,0,0.0
+prospective,SC2,champion,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,SC2,champion,CORNER8.5 monotonic,1,0,0,0.0
+prospective,SC2,champion,HTFT final marginal,1,0,1.939004512507836e-13,1.939004512507836e-13
+prospective,SC2,champion,OU1.5 monotonic,1,0,0,0.0
+prospective,SC2,champion,distribution,9,0,0,0.0
+prospective,SC3,challenger,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,SC3,challenger,CORNER8.5 monotonic,1,0,0,0.0
+prospective,SC3,challenger,HTFT final marginal,1,1,0.01777906977351107,0.01777906977351107
+prospective,SC3,challenger,OU1.5 monotonic,1,0,0,0.0
+prospective,SC3,challenger,distribution,9,0,0,0.0
+prospective,SC3,champion,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,SC3,champion,CORNER8.5 monotonic,1,0,0,0.0
+prospective,SC3,champion,HTFT final marginal,1,0,9.691783486864836e-11,9.691783486864836e-11
+prospective,SC3,champion,OU1.5 monotonic,1,0,0,0.0
+prospective,SC3,champion,distribution,9,0,0,0.0
+prospective,SP1,challenger,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,SP1,challenger,CORNER8.5 monotonic,1,0,0,0.0
+prospective,SP1,challenger,HTFT final marginal,1,1,0.027731467218449546,0.027731467218449546
+prospective,SP1,challenger,OU1.5 monotonic,1,0,0,0.0
+prospective,SP1,challenger,distribution,9,0,0,0.0
+prospective,SP1,champion,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,SP1,champion,CORNER8.5 monotonic,1,0,0,0.0
+prospective,SP1,champion,HTFT final marginal,1,0,8.604228440844963e-15,8.604228440844963e-15
+prospective,SP1,champion,OU1.5 monotonic,1,0,0,0.0
+prospective,SP1,champion,distribution,9,0,0,0.0
+prospective,SP2,challenger,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,SP2,challenger,CORNER8.5 monotonic,1,0,0,0.0
+prospective,SP2,challenger,HTFT final marginal,1,1,0.03738760854627246,0.03738760854627246
+prospective,SP2,challenger,OU1.5 monotonic,1,0,0,0.0
+prospective,SP2,challenger,distribution,9,0,0,0.0
+prospective,SP2,champion,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,SP2,champion,CORNER8.5 monotonic,1,0,0,0.0
+prospective,SP2,champion,HTFT final marginal,1,0,1.7902290760929418e-10,1.7902290760929418e-10
+prospective,SP2,champion,OU1.5 monotonic,1,0,0,0.0
+prospective,SP2,champion,distribution,9,0,0,0.0
+prospective,T1,challenger,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,T1,challenger,CORNER8.5 monotonic,1,0,0,0.0
+prospective,T1,challenger,HTFT final marginal,1,1,0.11744935736723983,0.11744935736723983
+prospective,T1,challenger,OU1.5 monotonic,1,0,0,0.0
+prospective,T1,challenger,distribution,9,0,0,0.0
+prospective,T1,champion,BTTS <= OU1.5 over,1,0,0,0.0
+prospective,T1,champion,CORNER8.5 monotonic,1,0,0,0.0
+prospective,T1,champion,HTFT final marginal,1,0,2.833788759204481e-12,2.833788759204481e-12
+prospective,T1,champion,OU1.5 monotonic,1,0,0,0.0
+prospective,T1,champion,distribution,9,0,0,0.0
