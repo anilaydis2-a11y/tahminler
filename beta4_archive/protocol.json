@@ -1,0 +1,14 @@
+{
+  "created": "2026-12-16T14:13:25.906895+00:00",
+  "training_rows": 15480,
+  "training_sha": "78cc5eedf891a22bef040b640e67ce04bdb919f6214050cbc4e05c0d1ed9ba7d",
+  "training_end": "2025-06-01",
+  "model_sha": "15ddedd434e7241b15b077e4a02d04894e9d23f4ad6e03656fbe1d204a5a0f9b",
+  "sources": {
+    "beta4.py": "f21e1b6df30b520141fb6af00d76b12c779f61460b81582b4f0a9e99fa30a688",
+    "feature_engineering.py": "1a323dc127c95d35ce0f638d750921ce045a624ba44c607499e345661f9480b1",
+    "goal_research.py": "50fae160c4f9a1eb73b2b6afbfbed83626e3e27aab0e2d57fb29178572db06f4",
+    ".github/workflows/beta4.yml": "0ebfe1dfb1f2ed117d6f8d500b4eb4c3b3527f56f7ab6d16f1df9f1b4bc8753d"
+  },
+  "policy": "BTTS 0.2 score grid; CatBoost HTFT M1; CatBoost count Poisson; raw CatBoost comparator; exploratory architecture; no promotion"
+}
