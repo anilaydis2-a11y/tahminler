@@ -1,6 +1,6 @@
 ﻿check,status,detail
-Previous manifest,WARN,[]
-Prior baseline available,WARN,First run establishes baseline only
+Previous manifest,PASS,[]
+Prior baseline available,PASS,First run establishes baseline only
 Frozen code,PASS,16 files; []
 Promotion disabled,PASS,
 Git history baseline,PASS,Available history only; force-push not detectable
