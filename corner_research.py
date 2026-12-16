@@ -23,10 +23,19 @@ def main():
     tr=d[d.season.isin(['2324','2425'])]; va=d[d.season.eq('2526')]; te=d[d.season.eq('2627')]; assert tr.date.max()<va.date.min() and va.date.max()<te.date.min()
     if args.pilot: tr=tr.tail(1000); va=va.head(200); te=te.head(200)
     z=pd.concat([va,te],ignore_index=True); valid=z.season.eq('2526').to_numpy(); y=z.total.to_numpy()[:,None]>T
-    basic=[c for c in d if c.startswith('f_') and ('corner' in c or c in ['f_league_n','f_elo_diff','f_h_rest','f_a_rest'])]; shots=basic+[c for c in d if c.startswith('f_') and ('shots' in c or 'sot' in c)]; allf=[c for c in d if c.startswith('f_')]; candidates={}; means={}
+    basic=[c for c in d if c.startswith('f_') and ('corner' in c or c in ['f_league_n','f_elo_diff','f_h_rest','f_a_rest'])]; shots=basic+[c for c in d if c.startswith('f_') and ('shots' in c or 'sot' in c)]; allf=[c for c in d if c.startswith('f_')]; candidates={}; means={}; diagnostics=[]
     for name,cols in [('Corner Poisson',basic),('Shot Poisson',shots),('CatBoost count',allf)]:
         model=CatBoostRegressor(loss_function='Poisson',iterations=10 if args.pilot else 250,depth=5,learning_rate=.05,thread_count=2,verbose=False,random_seed=42,allow_writing_files=False) if name=='CatBoost count' else make_pipeline(SimpleImputer(strategy='median',keep_empty_features=True),StandardScaler(),PoissonRegressor(alpha=2,max_iter=300))
-        model.fit(tr[cols],tr.total); mu=model.predict(z[cols]); mu=np.exp(np.clip(mu,-5,5)) if name=='CatBoost count' else mu; mu=np.clip(mu,.1,40); means[name]=mu; candidates[name]=poisson.sf(T,mu[:,None]);
+        model.fit(tr[cols],tr.total)
+        if name=='CatBoost count':
+            mu=model.predict(z[cols],prediction_type='Exponent')
+            raw=model.predict(z[cols],prediction_type='RawFormulaVal')
+            assert np.allclose(mu,np.exp(raw),rtol=1e-10), 'Poisson link mismatch'
+        else: mu=model.predict(z[cols])
+        assert np.isfinite(mu).all() and (mu>0).all(), 'Invalid expected count'
+        for season,mask in [('2526',valid),('2627',~valid)]:
+            v=mu[mask]; diagnostics.append(dict(model=name,season=season,n=len(v),actual_mean=z.total.to_numpy()[mask].mean(),raw_mean=v.mean(),raw_min=v.min(),raw_max=v.max(),clipped_low=int((v<.1).sum()),clipped_high=int((v>40).sum()),clipped_mean=np.clip(v,.1,40).mean()))
+        mu=np.clip(mu,.1,40); means[name]=mu; candidates[name]=poisson.sf(T,mu[:,None]);
         for alpha in [.025,.05,.10,.20]: candidates[f'{name} NB {alpha}']=nbinom.sf(T,1/alpha,1/(1+alpha*mu[:,None]))
     freq=np.array([(tr.total>t).mean() for t in T]); candidates['Training frequency']=np.tile(freq,(len(z),1))
     names=list(candidates); a=np.stack([candidates[n] for n in names]); actual=np.where(y[None,:,:],a,1-a); loss=lambda w: -np.log(np.maximum(np.einsum('k,kij->ij',w,actual[:,valid]),1e-15)).mean()+.002*np.sum(w*w)
@@ -51,6 +60,6 @@ def main():
                 if len(q):
                     yy=q.actual_new.to_numpy(int); p1=np.array(q.probabilities_new.map(json.loads).tolist())[:,1]; p2=np.array(q.probabilities_ref.map(json.loads).tolist())[:,1]; pairs.append(dict(market=m,model=name,reference=rn,**{'new_'+k:v for k,v in metric(yy,p1).items()},**{'ref_'+k:v for k,v in metric(yy,p2).items()}))
     out=Path('research/corners'); out.mkdir(parents=True,exist_ok=True)
-    for name,data in [('summary',rows),('paired',pairs),('consistency',checks)]: pd.DataFrame(data).to_csv(out/(name+'.csv'),index=False)
-    pred.to_csv(out/'predictions.csv',index=False); (out/'selection.json').write_text(json.dumps(dict(pilot=args.pilot,train=len(tr),validation=len(va),test=len(te),selected=winner,validation_scores=scores,weights=dict(zip(names,w.tolist())),dataset_sha256=meta['dataset_sha256'],test_type='exploratory'),indent=2)); print('Corner research:',len(z),'matches;',len(candidates),'models; selected',winner,flush=True)
+    for name,data in [('summary',rows),('paired',pairs),('consistency',checks),('count-diagnostics',diagnostics)]: pd.DataFrame(data).to_csv(out/(name+'.csv'),index=False)
+    pred.to_csv(out/'predictions.csv',index=False); (out/'selection.json').write_text(json.dumps(dict(pilot=args.pilot,train=len(tr),validation=len(va),test=len(te),selected=winner,validation_scores=scores,weights=dict(zip(names,w.tolist())),dataset_sha256=meta['dataset_sha256'],version='3.9.4-A',test_type='exploratory'),indent=2)); print('Corner research:',len(z),'matches;',len(candidates),'models; selected',winner,flush=True)
 if __name__=='__main__': main()
