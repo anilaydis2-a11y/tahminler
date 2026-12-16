@@ -20,6 +20,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -199,6 +201,11 @@ jobs:
           python performance_explorer.py
           test -s docs/performance-explorer.html
 
+      - name: Arsiv ve istatistik denetimi
+        run: |
+          python integrity_audit.py
+          test -s docs/integrity-audit.html
+
       - name: Rapor dosyalarini kontrol et
         run: |
           ls -la docs
@@ -228,6 +235,6 @@ jobs:
         run: |
           git config user.name "rapor-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add docs data predictions selector_predictions shadow_predictions results prospective_archive
+          git add docs data predictions selector_predictions shadow_predictions results prospective_archive audit_manifest.json
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
