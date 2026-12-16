@@ -1,0 +1,45 @@
+name: V3.9.8 Matematiksel dogrulama
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 scikit-learn==1.6.1 catboost==1.2.8 lightgbm==4.6.0 xgboost==3.0.2
+      - run: python feature_engineering.py
+      - run: python ml_research.py
+        env:
+          OMP_NUM_THREADS: '2'
+          OPENBLAS_NUM_THREADS: '2'
+      - run: python corner_research.py
+        env:
+          OPENBLAS_NUM_THREADS: "2"
+          OMP_NUM_THREADS: "2"
+      - run: python goal_research.py
+      - run: python htft_research.py
+      - run: python selective_research.py
+        env:
+          OPENBLAS_NUM_THREADS: "2"
+          OMP_NUM_THREADS: "2"
+      - run: python stacking_research.py
+      - run: python calibration_research.py
+      - run: python validation_research.py
+      - uses: actions/upload-artifact@v4
+        id: artifact
+        with:
+          name: v398-research
+          path: research/validation/
+          if-no-files-found: error
+      - name: Download link
+        env:
+          URL: ${{ steps.artifact.outputs.artifact-url }}
+        run: |
+          echo "Download: $URL"
+          echo "[v398-research ZIP]($URL)" >> "$GITHUB_STEP_SUMMARY"
