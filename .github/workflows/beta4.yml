@@ -1,0 +1,41 @@
+name: V4.0 Beta Paralel deney
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: beta4-shadow
+  cancel-in-progress: false
+jobs:
+  beta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 scikit-learn==1.6.1 catboost==1.2.8 joblib==1.4.2
+      - run: python beta4.py
+        env:
+          OPENBLAS_NUM_THREADS: '2'
+          OMP_NUM_THREADS: '2'
+      - uses: actions/upload-artifact@v4
+        id: artifact
+        with:
+          name: v40-beta
+          path: |
+            docs/beta4*
+            beta4_archive/protocol.json
+      - name: Save separate archive
+        run: |
+          git config user.name beta4-bot
+          git config user.email beta4-bot@users.noreply.github.com
+          git add beta4_archive docs/beta4*
+          git diff --cached --quiet || git commit -m 'V4.0 Beta shadow archive'
+          git pull --rebase
+          git push
+      - name: Download link
+        env:
+          URL: ${{ steps.artifact.outputs.artifact-url }}
+        run: echo "[v40-beta ZIP]($URL)" >> "$GITHUB_STEP_SUMMARY"
