@@ -1,4 +1,4 @@
-name: V3.9.4 Korner modelleri
+name: V3.9.4-A Korner modelleri
 on:
   workflow_dispatch: {}
 permissions:
@@ -25,7 +25,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         id: artifact
         with:
-          name: v394-research
+          name: v394a-research
           path: research/corners/
           if-no-files-found: error
       - name: Download link
@@ -33,4 +33,4 @@ jobs:
           URL: ${{ steps.artifact.outputs.artifact-url }}
         run: |
           echo "Download: $URL"
-          echo "[v394-research ZIP]($URL)" >> "$GITHUB_STEP_SUMMARY"
+          echo "[v394a-research ZIP]($URL)" >> "$GITHUB_STEP_SUMMARY"
