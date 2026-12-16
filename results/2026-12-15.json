@@ -10,13 +10,20 @@
         "league_code": "E2",
         "source": "PitchAPI"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        5,
+        6
+      ],
       "match_id": "m_0M4ONO",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E2|2026-12-15|Peterboro|Notts County",
@@ -28,13 +35,20 @@
         "league_code": "E2",
         "source": "PitchAPI"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        4
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        3,
+        6
+      ],
       "match_id": "m_01Nofm",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E2|2026-12-15|Barnsley|Milton Keynes Dons",
@@ -46,13 +60,20 @@
         "league_code": "E2",
         "source": "PitchAPI"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        7,
+        6
+      ],
       "match_id": "m_13bokz",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E3|2026-12-15|Colchester|Port Vale",
@@ -64,13 +85,20 @@
         "league_code": "E3",
         "source": "PitchAPI"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        2,
+        8
+      ],
       "match_id": "m_4CFhvO",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "SC1|2026-12-15|Dunfermline|Morton",
@@ -120,7 +148,7 @@
   ],
   "date": "2026-12-15",
   "date_errors": [],
-  "stats_calls": 0,
+  "stats_calls": 4,
   "alternate_error": "api_access",
-  "alternate_attempt": "2026-12-15T23:29:40.710045+03:00"
+  "alternate_attempt": "2026-12-16T08:14:01.478526+03:00"
 }
