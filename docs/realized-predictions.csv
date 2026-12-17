@@ -1,84 +1,94 @@
 ﻿date,time,league,home,away,market,prediction,probability,actual,status,score,half,corners,captured_at,version
-2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,1X2,2,0.4542554883683087,,Bekleyen/eşleşmeyen,,,,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
-2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,BTTS,yes,0.5293048518625743,,Bekleyen/eşleşmeyen,,,,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
-2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,HTFT,2/2,0.26603879710478223,,Bekleyen/eşleşmeyen,,,,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
-2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,AH -0.5,away_plus_0_5,0.7107484831500318,,Bekleyen/eşleşmeyen,,,,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
-2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,OU 1.5,over,0.7409325224075166,,Bekleyen/eşleşmeyen,,,,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
-2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,OU 2.5,under,0.5075265880200736,,Bekleyen/eşleşmeyen,,,,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
-2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,OU 3.5,under,0.7264731992003007,,Bekleyen/eşleşmeyen,,,,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
-2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,CORNER 8.5,over,0.5053451762574439,,Bekleyen/eşleşmeyen,,,,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
-2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,CORNER 9.5,under,0.6257755220480424,,Bekleyen/eşleşmeyen,,,,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
-2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,CORNER 10.5,under,0.7399597968224034,,Bekleyen/eşleşmeyen,,,,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,1X2,2,0.6124662283751936,1,Yanlış,1–0,,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,BTTS,no,0.5357050063241857,no,Doğru,1–0,,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,HTFT,2/2,0.37934423108021004,,Veri eksik,1–0,,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,AH -0.5,away_plus_0_5,0.8375312291829158,home_minus_0_5,Yanlış,1–0,,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,OU 1.5,over,0.7371708532247039,under,Yanlış,1–0,,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,OU 2.5,under,0.5124801206802997,under,Doğru,1–0,,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,OU 3.5,under,0.7308219073999271,under,Doğru,1–0,,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,CORNER 8.5,over,0.7034376086137842,over,Doğru,1–0,,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,CORNER 9.5,over,0.5830196465985439,over,Doğru,1–0,,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,CORNER 10.5,under,0.5414122474838712,over,Yanlış,1–0,,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,1X2,2,0.4137312687491522,2,Doğru,1–4,,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,BTTS,no,0.6373343941472003,yes,Yanlış,1–4,,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,HTFT,X/X,0.23255445343641662,,Veri eksik,1–4,,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,AH -0.5,away_plus_0_5,0.7305262318976291,away_plus_0_5,Doğru,1–4,,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,OU 1.5,over,0.5586593781432838,over,Doğru,1–4,,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,OU 2.5,under,0.7108819090514742,over,Yanlış,1–4,,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,OU 3.5,under,0.8792061868773984,over,Yanlış,1–4,,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,CORNER 8.5,over,0.6836844413022425,over,Doğru,1–4,,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,CORNER 9.5,over,0.5605439427766639,under,Yanlış,1–4,,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,CORNER 10.5,under,0.5644290036436407,under,Doğru,1–4,,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,1X2,2,0.4997938370855622,X,Yanlış,1–1,,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,BTTS,yes,0.5181793407046759,yes,Doğru,1–1,,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,HTFT,2/2,0.2974444045337285,,Veri eksik,1–1,,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,AH -0.5,away_plus_0_5,0.7498875815431046,away_plus_0_5,Doğru,1–1,,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,OU 1.5,over,0.7411069118264467,over,Doğru,1–1,,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,OU 2.5,under,0.5072960349523066,under,Doğru,1–1,,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,OU 3.5,under,0.7262699960551844,under,Doğru,1–1,,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,CORNER 8.5,over,0.8943869736372555,over,Doğru,1–1,,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,CORNER 9.5,over,0.8257717233205463,over,Doğru,1–1,,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,CORNER 10.5,over,0.7374295885377832,over,Doğru,1–1,,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,1X2,1,0.4602720525016342,1,Doğru,2–1,,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,BTTS,yes,0.5340360443269183,yes,Doğru,2–1,,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,HTFT,1/1,0.2705226151377772,,Veri eksik,2–1,,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,AH -0.5,away_plus_0_5,0.5397279474983658,home_minus_0_5,Yanlış,2–1,,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,OU 1.5,over,0.7464227088165469,over,Doğru,2–1,,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,OU 2.5,under,0.5002291772439025,over,Yanlış,2–1,,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,OU 3.5,under,0.7200067824943392,under,Doğru,2–1,,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,CORNER 8.5,over,0.5873859922766017,over,Doğru,2–1,,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,CORNER 9.5,under,0.5435782674065783,over,Yanlış,2–1,,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,CORNER 10.5,under,0.665811576444213,under,Doğru,2–1,,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,1X2,1,0.7482475267464005,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,BTTS,no,0.5619585918954173,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,HTFT,1/1,0.4991078757627986,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,AH -0.5,home_minus_0_5,0.7482475267464005,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,OU 1.5,over,0.800091455556316,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,OU 2.5,over,0.5756704787959118,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,OU 3.5,under,0.6483703635699527,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,CORNER 8.5,over,0.5978464078522008,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,CORNER 9.5,under,0.5326820998267281,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,CORNER 10.5,under,0.6555964445577195,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,1X2,1,0.5336027518394473,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,BTTS,no,0.6005068612450402,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,HTFT,1/1,0.31314921106460103,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,AH -0.5,home_minus_0_5,0.5336027518394473,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,OU 1.5,over,0.6390467395696435,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,OU 2.5,under,0.6296936296049835,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,OU 3.5,under,0.8244407417525021,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,CORNER 8.5,under,0.55769539843659,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,CORNER 9.5,under,0.6851610083466185,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,CORNER 10.5,under,0.7903201365223921,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,1X2,1,0.649032888393418,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,BTTS,yes,0.5990166393058145,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,HTFT,1/1,0.42169396299470746,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,AH -0.5,home_minus_0_5,0.649032888393418,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,OU 1.5,over,0.8547817746898487,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,OU 2.5,over,0.6630270197045791,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,OU 3.5,under,0.5552145985261383,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,CORNER 8.5,over,0.6284273148605933,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,CORNER 9.5,under,0.5002635335430874,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
-2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,CORNER 10.5,under,0.6246646869999788,,Bekleyen/eşleşmeyen,,,,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
+2026-12-17,23:00,İngiltere League Two,Crewe,Salford,1X2,2,0.444203597578742,,Bekleyen/eşleşmeyen,,,,2026-12-17T07:55:56.312572+03:00,poisson-baseline-v3.0
+2026-12-17,23:00,İngiltere League Two,Crewe,Salford,BTTS,yes,0.6166531161694782,,Bekleyen/eşleşmeyen,,,,2026-12-17T07:55:56.312572+03:00,poisson-baseline-v3.0
+2026-12-17,23:00,İngiltere League Two,Crewe,Salford,HTFT,2/2,0.26461978440589046,,Bekleyen/eşleşmeyen,,,,2026-12-17T07:55:56.312572+03:00,poisson-baseline-v3.0
+2026-12-17,23:00,İngiltere League Two,Crewe,Salford,AH -0.5,away_plus_0_5,0.6800014142698324,,Bekleyen/eşleşmeyen,,,,2026-12-17T07:55:56.312572+03:00,poisson-baseline-v3.0
+2026-12-17,23:00,İngiltere League Two,Crewe,Salford,OU 1.5,over,0.8157074897760419,,Bekleyen/eşleşmeyen,,,,2026-12-17T07:55:56.312572+03:00,poisson-baseline-v3.0
+2026-12-17,23:00,İngiltere League Two,Crewe,Salford,OU 2.5,over,0.5994714430288249,,Bekleyen/eşleşmeyen,,,,2026-12-17T07:55:56.312572+03:00,poisson-baseline-v3.0
+2026-12-17,23:00,İngiltere League Two,Crewe,Salford,OU 3.5,under,0.6241838918697902,,Bekleyen/eşleşmeyen,,,,2026-12-17T07:55:56.312572+03:00,poisson-baseline-v3.0
+2026-12-17,23:00,İngiltere League Two,Crewe,Salford,CORNER 8.5,over,0.752879161557434,,Bekleyen/eşleşmeyen,,,,2026-12-17T07:55:56.312572+03:00,poisson-baseline-v3.0
+2026-12-17,23:00,İngiltere League Two,Crewe,Salford,CORNER 9.5,over,0.6411313475804007,,Bekleyen/eşleşmeyen,,,,2026-12-17T07:55:56.312572+03:00,poisson-baseline-v3.0
+2026-12-17,23:00,İngiltere League Two,Crewe,Salford,CORNER 10.5,over,0.520071215771948,,Bekleyen/eşleşmeyen,,,,2026-12-17T07:55:56.312572+03:00,poisson-baseline-v3.0
+2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,1X2,2,0.4542554883683087,2,Doğru,0–3,0–0,2,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
+2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,BTTS,yes,0.5293048518625743,no,Yanlış,0–3,0–0,2,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
+2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,HTFT,2/2,0.26603879710478223,X/2,Yanlış,0–3,0–0,2,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
+2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,AH -0.5,away_plus_0_5,0.7107484831500318,away_plus_0_5,Doğru,0–3,0–0,2,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
+2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,OU 1.5,over,0.7409325224075166,over,Doğru,0–3,0–0,2,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
+2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,OU 2.5,under,0.5075265880200736,over,Yanlış,0–3,0–0,2,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
+2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,OU 3.5,under,0.7264731992003007,under,Doğru,0–3,0–0,2,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
+2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,CORNER 8.5,over,0.5053451762574439,under,Yanlış,0–3,0–0,2,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
+2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,CORNER 9.5,under,0.6257755220480424,under,Doğru,0–3,0–0,2,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
+2026-12-16,20:00,Yunanistan Super League,Atromitos,AEK,CORNER 10.5,under,0.7399597968224034,under,Doğru,0–3,0–0,2,2026-12-16T07:57:34.419641+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,1X2,2,0.6124662283751936,1,Yanlış,1–0,0–0,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,BTTS,no,0.5357050063241857,no,Doğru,1–0,0–0,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,HTFT,2/2,0.37934423108021004,X/1,Yanlış,1–0,0–0,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,AH -0.5,away_plus_0_5,0.8375312291829158,home_minus_0_5,Yanlış,1–0,0–0,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,OU 1.5,over,0.7371708532247039,under,Yanlış,1–0,0–0,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,OU 2.5,under,0.5124801206802997,under,Doğru,1–0,0–0,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,OU 3.5,under,0.7308219073999271,under,Doğru,1–0,0–0,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,CORNER 8.5,over,0.7034376086137842,over,Doğru,1–0,0–0,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,CORNER 9.5,over,0.5830196465985439,over,Doğru,1–0,0–0,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Doncaster,Oxford,CORNER 10.5,under,0.5414122474838712,over,Yanlış,1–0,0–0,11,2026-12-15T08:54:20.229140+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,1X2,2,0.4137312687491522,2,Doğru,1–4,0–2,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,BTTS,no,0.6373343941472003,yes,Yanlış,1–4,0–2,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,HTFT,X/X,0.23255445343641662,2/2,Yanlış,1–4,0–2,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,AH -0.5,away_plus_0_5,0.7305262318976291,away_plus_0_5,Doğru,1–4,0–2,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,OU 1.5,over,0.5586593781432838,over,Doğru,1–4,0–2,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,OU 2.5,under,0.7108819090514742,over,Yanlış,1–4,0–2,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,OU 3.5,under,0.8792061868773984,over,Yanlış,1–4,0–2,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,CORNER 8.5,over,0.6836844413022425,over,Doğru,1–4,0–2,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,CORNER 9.5,over,0.5605439427766639,under,Yanlış,1–4,0–2,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Peterboro,Notts County,CORNER 10.5,under,0.5644290036436407,under,Doğru,1–4,0–2,9,2026-12-15T08:54:20.229149+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,1X2,2,0.4997938370855622,X,Yanlış,1–1,1–1,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,BTTS,yes,0.5181793407046759,yes,Doğru,1–1,1–1,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,HTFT,2/2,0.2974444045337285,X/X,Yanlış,1–1,1–1,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,AH -0.5,away_plus_0_5,0.7498875815431046,away_plus_0_5,Doğru,1–1,1–1,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,OU 1.5,over,0.7411069118264467,over,Doğru,1–1,1–1,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,OU 2.5,under,0.5072960349523066,under,Doğru,1–1,1–1,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,OU 3.5,under,0.7262699960551844,under,Doğru,1–1,1–1,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,CORNER 8.5,over,0.8943869736372555,over,Doğru,1–1,1–1,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,CORNER 9.5,over,0.8257717233205463,over,Doğru,1–1,1–1,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League One,Barnsley,Milton Keynes Dons,CORNER 10.5,over,0.7374295885377832,over,Doğru,1–1,1–1,13,2026-12-15T08:54:20.229152+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,1X2,1,0.4602720525016342,1,Doğru,2–1,2–0,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,BTTS,yes,0.5340360443269183,yes,Doğru,2–1,2–0,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,HTFT,1/1,0.2705226151377772,1/1,Doğru,2–1,2–0,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,AH -0.5,away_plus_0_5,0.5397279474983658,home_minus_0_5,Yanlış,2–1,2–0,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,OU 1.5,over,0.7464227088165469,over,Doğru,2–1,2–0,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,OU 2.5,under,0.5002291772439025,over,Yanlış,2–1,2–0,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,OU 3.5,under,0.7200067824943392,under,Doğru,2–1,2–0,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,CORNER 8.5,over,0.5873859922766017,over,Doğru,2–1,2–0,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,CORNER 9.5,under,0.5435782674065783,over,Yanlış,2–1,2–0,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İngiltere League Two,Colchester,Port Vale,CORNER 10.5,under,0.665811576444213,under,Doğru,2–1,2–0,10,2026-12-15T08:54:20.229154+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,1X2,1,0.7482475267464005,1,Doğru,1–0,0–0,12,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,BTTS,no,0.5619585918954173,no,Doğru,1–0,0–0,12,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,HTFT,1/1,0.4991078757627986,X/1,Yanlış,1–0,0–0,12,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,AH -0.5,home_minus_0_5,0.7482475267464005,home_minus_0_5,Doğru,1–0,0–0,12,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,OU 1.5,over,0.800091455556316,under,Yanlış,1–0,0–0,12,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,OU 2.5,over,0.5756704787959118,under,Yanlış,1–0,0–0,12,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,OU 3.5,under,0.6483703635699527,under,Doğru,1–0,0–0,12,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,CORNER 8.5,over,0.5978464078522008,over,Doğru,1–0,0–0,12,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,CORNER 9.5,under,0.5326820998267281,over,Yanlış,1–0,0–0,12,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya Championship,Dunfermline,Morton,CORNER 10.5,under,0.6555964445577195,over,Yanlış,1–0,0–0,12,2026-12-15T14:49:55.153516+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,1X2,1,0.5336027518394473,2,Yanlış,1–2,1–0,17,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,BTTS,no,0.6005068612450402,yes,Yanlış,1–2,1–0,17,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,HTFT,1/1,0.31314921106460103,1/2,Yanlış,1–2,1–0,17,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,AH -0.5,home_minus_0_5,0.5336027518394473,away_plus_0_5,Yanlış,1–2,1–0,17,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,OU 1.5,over,0.6390467395696435,over,Doğru,1–2,1–0,17,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,OU 2.5,under,0.6296936296049835,over,Yanlış,1–2,1–0,17,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,OU 3.5,under,0.8244407417525021,under,Doğru,1–2,1–0,17,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,CORNER 8.5,under,0.55769539843659,over,Yanlış,1–2,1–0,17,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,CORNER 9.5,under,0.6851610083466185,over,Yanlış,1–2,1–0,17,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League One,Cove Rangers,East Kilbride,CORNER 10.5,under,0.7903201365223921,over,Yanlış,1–2,1–0,17,2026-12-15T14:49:55.153519+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,1X2,1,0.649032888393418,1,Doğru,3–2,0–2,12,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,BTTS,yes,0.5990166393058145,yes,Doğru,3–2,0–2,12,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,HTFT,1/1,0.42169396299470746,2/1,Yanlış,3–2,0–2,12,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,AH -0.5,home_minus_0_5,0.649032888393418,home_minus_0_5,Doğru,3–2,0–2,12,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,OU 1.5,over,0.8547817746898487,over,Doğru,3–2,0–2,12,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,OU 2.5,over,0.6630270197045791,over,Doğru,3–2,0–2,12,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,OU 3.5,under,0.5552145985261383,over,Yanlış,3–2,0–2,12,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,CORNER 8.5,over,0.6284273148605933,over,Doğru,3–2,0–2,12,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,CORNER 9.5,under,0.5002635335430874,over,Yanlış,3–2,0–2,12,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
+2026-12-15,22:45,İskoçya League Two,Spartans,Dumbarton,CORNER 10.5,under,0.6246646869999788,over,Yanlış,3–2,0–2,12,2026-12-15T14:49:55.153520+03:00,poisson-baseline-v3.0
 2026-12-14,23:15,Portekiz Primeira Liga,Benfica,Sp Braga,1X2,1,0.5783145278778989,1,Doğru,3–2,1–0,12,2026-12-14T09:01:18.108707+03:00,poisson-baseline-v3.0
 2026-12-14,23:15,Portekiz Primeira Liga,Benfica,Sp Braga,BTTS,no,0.5324463359614628,yes,Yanlış,3–2,1–0,12,2026-12-14T09:01:18.108707+03:00,poisson-baseline-v3.0
 2026-12-14,23:15,Portekiz Primeira Liga,Benfica,Sp Braga,HTFT,1/1,0.35241061795913636,1/1,Doğru,3–2,1–0,12,2026-12-14T09:01:18.108707+03:00,poisson-baseline-v3.0

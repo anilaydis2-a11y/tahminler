@@ -15,7 +15,10 @@
         1,
         0
       ],
-      "half": null,
+      "half": [
+        0,
+        0
+      ],
       "corners": [
         5,
         6
@@ -23,7 +26,9 @@
       "match_id": "m_0M4ONO",
       "source": "PitchAPI",
       "provider_status": "finished",
-      "stats_status": "ok"
+      "stats_status": "ok",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "E2_2627.csv"
     },
     {
       "key": "E2|2026-12-15|Peterboro|Notts County",
@@ -40,7 +45,10 @@
         1,
         4
       ],
-      "half": null,
+      "half": [
+        0,
+        2
+      ],
       "corners": [
         3,
         6
@@ -48,7 +56,9 @@
       "match_id": "m_01Nofm",
       "source": "PitchAPI",
       "provider_status": "finished",
-      "stats_status": "ok"
+      "stats_status": "ok",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "E2_2627.csv"
     },
     {
       "key": "E2|2026-12-15|Barnsley|Milton Keynes Dons",
@@ -65,7 +75,10 @@
         1,
         1
       ],
-      "half": null,
+      "half": [
+        1,
+        1
+      ],
       "corners": [
         7,
         6
@@ -73,7 +86,9 @@
       "match_id": "m_13bokz",
       "source": "PitchAPI",
       "provider_status": "finished",
-      "stats_status": "ok"
+      "stats_status": "ok",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "E2_2627.csv"
     },
     {
       "key": "E3|2026-12-15|Colchester|Port Vale",
@@ -90,7 +105,10 @@
         2,
         1
       ],
-      "half": null,
+      "half": [
+        2,
+        0
+      ],
       "corners": [
         2,
         8
@@ -98,7 +116,9 @@
       "match_id": "m_4CFhvO",
       "source": "PitchAPI",
       "provider_status": "finished",
-      "stats_status": "ok"
+      "stats_status": "ok",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "E3_2627.csv"
     },
     {
       "key": "SC1|2026-12-15|Dunfermline|Morton",
@@ -110,10 +130,24 @@
         "league_code": "SC1",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        9,
+        3
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "SC1_2627.csv"
     },
     {
       "key": "SC2|2026-12-15|Cove Rangers|East Kilbride",
@@ -125,10 +159,24 @@
         "league_code": "SC2",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        1,
+        2
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        7,
+        10
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "SC2_2627.csv"
     },
     {
       "key": "SC3|2026-12-15|Spartans|Dumbarton",
@@ -140,15 +188,29 @@
         "league_code": "SC3",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        3,
+        2
+      ],
+      "half": [
+        0,
+        2
+      ],
+      "corners": [
+        7,
+        5
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "SC3_2627.csv"
     }
   ],
   "date": "2026-12-15",
   "date_errors": [],
   "stats_calls": 0,
-  "alternate_error": "api_access",
-  "alternate_attempt": "2026-12-16T22:48:19.107766+03:00"
+  "alternate_error": "api_plan",
+  "alternate_attempt": "2026-12-17T07:56:01.614529+03:00"
 }

@@ -344,16 +344,16 @@
 2627,T1,Selective calibration,HTFT final marginal,118,118,0.18420924257136284,0.05686580113552985
 2627,T1,Selective calibration,OU1.5 monotonic,118,0,0,0.0
 2627,T1,Selective calibration,distribution,1043,0,0,0.0
-prospective,ALL,challenger,BTTS <= OU1.5 over,17,0,0,0.0
-prospective,ALL,challenger,CORNER8.5 monotonic,17,0,0,0.0
-prospective,ALL,challenger,HTFT final marginal,17,17,0.13828894105790474,0.05561413483541964
-prospective,ALL,challenger,OU1.5 monotonic,17,0,0,0.0
-prospective,ALL,challenger,distribution,153,0,0,0.0
-prospective,ALL,champion,BTTS <= OU1.5 over,17,0,0,0.0
-prospective,ALL,champion,CORNER8.5 monotonic,17,0,0,0.0
-prospective,ALL,champion,HTFT final marginal,17,0,1.7902290760929418e-10,1.9065677141624934e-11
-prospective,ALL,champion,OU1.5 monotonic,17,0,0,0.0
-prospective,ALL,champion,distribution,153,0,0,0.0
+prospective,ALL,challenger,BTTS <= OU1.5 over,18,0,0,0.0
+prospective,ALL,challenger,CORNER8.5 monotonic,18,0,0,0.0
+prospective,ALL,challenger,HTFT final marginal,18,18,0.13828894105790474,0.055467092364230565
+prospective,ALL,challenger,OU1.5 monotonic,18,0,0,0.0
+prospective,ALL,challenger,distribution,162,0,0,0.0
+prospective,ALL,champion,BTTS <= OU1.5 over,18,0,0,0.0
+prospective,ALL,champion,CORNER8.5 monotonic,18,0,0,0.0
+prospective,ALL,champion,HTFT final marginal,18,0,1.7902290760929418e-10,2.196855660348736e-11
+prospective,ALL,champion,OU1.5 monotonic,18,0,0,0.0
+prospective,ALL,champion,distribution,162,0,0,0.0
 prospective,E0,challenger,BTTS <= OU1.5 over,1,0,0,0.0
 prospective,E0,challenger,CORNER8.5 monotonic,1,0,0,0.0
 prospective,E0,challenger,HTFT final marginal,1,1,0.04794313243854492,0.04794313243854492
@@ -374,16 +374,16 @@ prospective,E2,champion,CORNER8.5 monotonic,3,0,0,0.0
 prospective,E2,champion,HTFT final marginal,3,0,5.567823979646391e-12,2.5354810843462397e-12
 prospective,E2,champion,OU1.5 monotonic,3,0,0,0.0
 prospective,E2,champion,distribution,27,0,0,0.0
-prospective,E3,challenger,BTTS <= OU1.5 over,1,0,0,0.0
-prospective,E3,challenger,CORNER8.5 monotonic,1,0,0,0.0
-prospective,E3,challenger,HTFT final marginal,1,1,0.048518752436689405,0.048518752436689405
-prospective,E3,challenger,OU1.5 monotonic,1,0,0,0.0
-prospective,E3,challenger,distribution,9,0,0,0.0
-prospective,E3,champion,BTTS <= OU1.5 over,1,0,0,0.0
-prospective,E3,champion,CORNER8.5 monotonic,1,0,0,0.0
-prospective,E3,champion,HTFT final marginal,1,0,7.772227306190871e-12,7.772227306190871e-12
-prospective,E3,champion,OU1.5 monotonic,1,0,0,0.0
-prospective,E3,champion,distribution,9,0,0,0.0
+prospective,E3,challenger,BTTS <= OU1.5 over,2,0,0,0.0
+prospective,E3,challenger,CORNER8.5 monotonic,2,0,0,0.0
+prospective,E3,challenger,HTFT final marginal,2,2,0.052967370354016385,0.050743061395352895
+prospective,E3,challenger,OU1.5 monotonic,2,0,0,0.0
+prospective,E3,challenger,distribution,18,0,0,0.0
+prospective,E3,champion,BTTS <= OU1.5 over,2,0,0,0.0
+prospective,E3,champion,CORNER8.5 monotonic,2,0,0,0.0
+prospective,E3,champion,HTFT final marginal,2,0,7.131750745514864e-11,3.954486738066976e-11
+prospective,E3,champion,OU1.5 monotonic,2,0,0,0.0
+prospective,E3,champion,distribution,18,0,0,0.0
 prospective,F2,challenger,BTTS <= OU1.5 over,1,0,0,0.0
 prospective,F2,challenger,CORNER8.5 monotonic,1,0,0,0.0
 prospective,F2,challenger,HTFT final marginal,1,1,0.13828894105790474,0.13828894105790474

@@ -8,11 +8,12 @@ E0|2026-12-14|Hull|Tottenham,2026-12-14,E0,complete,unique_csv_match,,True,True,
 P1|2026-12-14|Benfica|Sp Braga,2026-12-14,P1,complete,unique_csv_match,,True,True,True,Football-data.co.uk,Football-data.co.uk,Football-data.co.uk,api_access
 I1|2026-12-14|Juventus|Monza,2026-12-14,I1,complete,unique_csv_match,,True,True,True,PitchAPI,Football-data.co.uk,PitchAPI,api_access
 SP1|2026-12-14|Espanol|Celta,2026-12-14,SP1,complete,unique_csv_match,,True,True,True,Football-data.co.uk,Football-data.co.uk,Football-data.co.uk,api_access
-E2|2026-12-15|Barnsley|Milton Keynes Dons,2026-12-15,E2,partial,no_csv_match,,True,False,True,PitchAPI,,PitchAPI,api_access
-E2|2026-12-15|Doncaster|Oxford,2026-12-15,E2,partial,no_csv_match,,True,False,True,PitchAPI,,PitchAPI,api_access
-E2|2026-12-15|Peterboro|Notts County,2026-12-15,E2,partial,no_csv_match,,True,False,True,PitchAPI,,PitchAPI,api_access
-SC2|2026-12-15|Cove Rangers|East Kilbride,2026-12-15,SC2,awaiting_result,no_csv_match,,False,False,False,,,,api_access
-SC1|2026-12-15|Dunfermline|Morton,2026-12-15,SC1,awaiting_result,no_csv_match,,False,False,False,,,,api_access
-E3|2026-12-15|Colchester|Port Vale,2026-12-15,E3,partial,no_csv_match,,True,False,True,PitchAPI,,PitchAPI,api_access
-SC3|2026-12-15|Spartans|Dumbarton,2026-12-15,SC3,awaiting_result,no_csv_match,,False,False,False,,,,api_access
-G1|2026-12-16|Atromitos|AEK,2026-12-16,G1,not_due,not_due,,False,False,False,,,,api_access
+E2|2026-12-15|Barnsley|Milton Keynes Dons,2026-12-15,E2,complete,unique_csv_match,half,True,True,True,PitchAPI,Football-data.co.uk,PitchAPI,api_plan
+E2|2026-12-15|Doncaster|Oxford,2026-12-15,E2,complete,unique_csv_match,half,True,True,True,PitchAPI,Football-data.co.uk,PitchAPI,api_plan
+E2|2026-12-15|Peterboro|Notts County,2026-12-15,E2,complete,unique_csv_match,half,True,True,True,PitchAPI,Football-data.co.uk,PitchAPI,api_plan
+SC2|2026-12-15|Cove Rangers|East Kilbride,2026-12-15,SC2,complete,unique_csv_match,score|half|corners,True,True,True,Football-data.co.uk,Football-data.co.uk,Football-data.co.uk,api_plan
+SC1|2026-12-15|Dunfermline|Morton,2026-12-15,SC1,complete,unique_csv_match,score|half|corners,True,True,True,Football-data.co.uk,Football-data.co.uk,Football-data.co.uk,api_plan
+E3|2026-12-15|Colchester|Port Vale,2026-12-15,E3,complete,unique_csv_match,half,True,True,True,PitchAPI,Football-data.co.uk,PitchAPI,api_plan
+SC3|2026-12-15|Spartans|Dumbarton,2026-12-15,SC3,complete,unique_csv_match,score|half|corners,True,True,True,Football-data.co.uk,Football-data.co.uk,Football-data.co.uk,api_plan
+G1|2026-12-16|Atromitos|AEK,2026-12-16,G1,complete,unique_csv_match,score|half|corners,True,True,True,Football-data.co.uk,Football-data.co.uk,Football-data.co.uk,api_access
+E3|2026-12-17|Crewe|Salford,2026-12-17,E3,not_due,not_due,,False,False,False,,,,api_access

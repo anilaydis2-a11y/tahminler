@@ -958,5 +958,21 @@
     "probability": 0.8547817746898487,
     "captured_at": "2026-12-15T14:49:55.150842+03:00",
     "kickoff": "2026-12-15T22:45:00+03:00"
+  },
+  "[\"E3\", \"2026-12-17\", \"Crewe\", \"Salford\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-17",
+      "time": "23:00",
+      "home": "Crewe",
+      "away": "Salford",
+      "league_code": "E3",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "İngiltere League Two",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8157074897760419,
+    "captured_at": "2026-12-17T07:55:56.309933+03:00",
+    "kickoff": "2026-12-17T23:00:00+03:00"
   }
 }

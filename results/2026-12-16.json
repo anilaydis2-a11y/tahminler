@@ -10,15 +10,29 @@
         "league_code": "G1",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        0,
+        3
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        1,
+        1
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "G1_2627.csv"
     }
   ],
   "date": "2026-12-16",
   "date_errors": [],
   "stats_calls": 0,
   "alternate_error": "api_access",
-  "alternate_attempt": "2026-12-16T22:48:18.693738+03:00"
+  "alternate_attempt": "2026-12-17T07:56:01.214888+03:00"
 }
