@@ -1,0 +1,28 @@
+name: V4.0 Paket 5 Piyasa arastirmasi
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 scikit-learn==1.6.1 catboost==1.2.8
+      - run: python package2.py
+      - run: python rc4_source.py
+      - run: python package5.py
+      - uses: actions/upload-artifact@v6
+        id: artifact
+        with:
+          name: v40-package5
+          path: research/package5/
+          if-no-files-found: error
+      - run: echo '[v40-package5 ZIP](${{ steps.artifact.outputs.artifact-url }})' >> "$GITHUB_STEP_SUMMARY"
