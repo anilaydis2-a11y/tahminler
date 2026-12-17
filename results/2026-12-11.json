@@ -18,7 +18,10 @@
         0,
         4
       ],
-      "half": null,
+      "half": [
+        0,
+        2
+      ],
       "corners": [
         7,
         3
@@ -26,7 +29,9 @@
       "match_id": "m_1Wekof",
       "source": "PitchAPI",
       "provider_status": "finished",
-      "stats_status": "ok"
+      "stats_status": "ok",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "T1_2627.csv"
     },
     {
       "key": "D2|2026-12-11|Magdeburg|Nurnberg",
@@ -497,12 +502,17 @@
         1,
         3
       ],
-      "corners": null,
+      "corners": [
+        2,
+        7
+      ],
       "source": "API-Football",
       "match_id": "1556911",
       "provider_status": "FT",
       "api_football_id": 1556911,
-      "half_source": "API-Football"
+      "half_source": "API-Football",
+      "corners_source": "Football-data.co.uk",
+      "coverage_csv_file": "SC1_2627.csv"
     }
   ],
   "alternate_error": "api_plan",

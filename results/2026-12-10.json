@@ -17,7 +17,10 @@
         2,
         0
       ],
-      "half": null,
+      "half": [
+        0,
+        0
+      ],
       "corners": [
         3,
         3
@@ -25,7 +28,9 @@
       "match_id": "m_0hcd9x",
       "source": "PitchAPI",
       "provider_status": "finished",
-      "stats_status": "ok"
+      "stats_status": "ok",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "E2_2627.csv"
     }
   ],
   "alternate_error": "api_plan",
