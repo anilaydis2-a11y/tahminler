@@ -19,11 +19,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -36,7 +36,7 @@ jobs:
       - name: Gunluk analiz raporu
         env:
           PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
-        run: python main.py --download
+        run: python rc1.py
 
       - name: Gecmis performans analizi
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 7 * * *'
@@ -238,3 +238,14 @@ jobs:
           git add docs data predictions selector_predictions shadow_predictions results prospective_archive audit_manifest.json
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
+
+      - name: RC1 status artifact
+        uses: actions/upload-artifact@v6
+        with:
+          name: v40-rc1
+          path: |
+            docs/rc1-status.json
+            docs/rc1.html
+            docs/index.html
+            rc1-rare-research.csv
+          if-no-files-found: error
