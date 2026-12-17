@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-17T10:42:24.773075+00:00",
+  "training_end": "2026-05-31",
+  "training_rows": 23126,
+  "training_sha": "6e75872aa1b287f703643fec2ee35aaefa0c1c8c7cc51996108cbfdf787b5dc0",
+  "model_sha": "ccc294714908414198baa1133ccfdaf4804eb257f44c53aa068de6b501a7b27f",
+  "sources": {
+    "package3.py": "dbe5dc33bad06c2ecca3dcf9e5a8b2bef2dd37ba8829bae657b3d1b246b33cd9",
+    "feature_engineering.py": "1a323dc127c95d35ce0f638d750921ce045a624ba44c607499e345661f9480b1",
+    "batch14.py": "3100cb3cb16b53f1d0ed6eec401a48a9e6a3e0b23c3607bd0b748616a3934c29",
+    "goal_research.py": "50fae160c4f9a1eb73b2b6afbfbed83626e3e27aab0e2d57fb29178572db06f4",
+    "beta4.py": "f21e1b6df30b520141fb6af00d76b12c779f61460b81582b4f0a9e99fa30a688",
+    "evaluation.py": "f35a2a21db5fe268b3fddaa80fbf15e8a5073fe1b46cf5cf503506a7e8939f43",
+    "result_lookup.py": "4e17ac3dac1bf53d13708839e09f2a178e565649c71c2c6cf91b59e4db6f7eed",
+    ".github/workflows/package3.yml": "328b06115503ea0c8a03867a2bc80dfbb21ace42be6557ab83afab028da11bd3"
+  },
+  "scope": [
+    "D1",
+    "D2",
+    "E0",
+    "E1",
+    "E2",
+    "F1",
+    "F2",
+    "I1",
+    "I2",
+    "N1",
+    "P1",
+    "SP1",
+    "SP2",
+    "T1"
+  ],
+  "policy": "Package2 fixed BTTS 0.2, NB 0.025, HTFT M1 weight 0.9999940391390134; optimized 1X2 separate; no promotion"
+}
