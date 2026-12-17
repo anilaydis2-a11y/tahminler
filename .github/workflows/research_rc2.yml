@@ -1,0 +1,117 @@
+name: RC2 Manuel matematiksel arastirma
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: daily-football
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 scipy==1.15.3
+
+      - name: Gecmis performans analizi
+        run: python evaluation.py
+
+      - name: Deneysel model karsilastirmasi
+        run: python compare.py
+ 
+      - name: Hibrit model testi
+        run: python ensemble.py
+
+      - name: Adaptif model testi
+        run: python adaptive.py
+
+      - name: Dinamik agirlikli model testi
+        run: python dynamic.py
+
+      - name: Akilli model secimi testi
+        run: python selector.py
+
+      - name: Olasilik kalibrasyonu testi
+        run: python calibration.py
+
+      - name: HTFT model testi
+        run: python htft.py
+
+      - name: Korner model testi
+        run: python corners.py
+
+      - name: Kronolojik model karsilastirmasi
+        run: |
+          python chronological.py
+          test -s docs/chronological.html
+          test -s docs/chronological.csv
+
+      - name: Dinamik takim formu testi
+        run: |
+          python dynamic_form.py
+          test -s docs/dynamic-form.html
+          test -s docs/dynamic-form.csv
+
+      - name: Elo takim gucu testi
+        run: |
+          python elo_model.py
+          test -s docs/elo-model.html
+          test -s docs/elo-model.csv
+          test -s docs/elo-selection.json
+
+      - name: Hucum savunma gucu testi
+        run: |
+          python -m pip install numpy==2.2.6 scipy==1.15.3
+          python attack_defence.py
+          test -s docs/attack-defence.html
+          test -s docs/attack-defence.csv
+          test -s docs/attack-defence-selection.json
+          test -s docs/attack-defence-matches.csv
+
+      - name: Ilk yari optimizasyonu
+        run: |
+          python half_optimization.py
+          test -s docs/half-optimization.html
+          test -s docs/half-optimization.csv
+          test -s docs/half-optimization-matches.csv
+          test -s docs/half-optimization-classes.csv
+          test -s docs/half-optimization-selection.json
+
+      - name: Korner optimizasyonu
+        run: |
+          python corner_optimization.py
+          test -s docs/corner-optimization.html
+          test -s docs/corner-optimization.csv
+          test -s docs/corner-optimization-matches.csv
+          test -s docs/corner-optimization-selection.json
+
+      - name: Dinamik hibrit model testi
+        run: |
+          python dynamic_ensemble.py
+          test -s docs/dynamic-ensemble.html
+          test -s docs/dynamic-ensemble.csv
+          test -s docs/dynamic-ensemble-matches.csv
+          test -s docs/dynamic-ensemble-weights.csv
+          test -s docs/dynamic-ensemble-rare.csv
+
+      - name: Bagimsiz dogrulama hazirligi
+        run: |
+          python independent_validation.py
+          test -s docs/independent-validation.html
+          test -s docs/validation-freeze.json
+
+      - name: Kategori verimliligi denetimi
+        run: |
+          python category_audit.py
+          test -s docs/category-audit.html
+          python reconciliation.py
+          test -s docs/reconciliation.html
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: rc2-research
+          path: docs/
