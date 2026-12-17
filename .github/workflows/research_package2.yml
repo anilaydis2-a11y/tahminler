@@ -1,0 +1,29 @@
+name: V4.0 Paket 2 Matematiksel motor
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 scikit-learn==1.6.1 catboost==1.2.8
+      - run: python package2.py
+      - uses: actions/upload-artifact@v4
+        id: artifact
+        with:
+          name: v40-package2
+          path: research/package2/
+          if-no-files-found: error
+      - name: Download link
+        env:
+          URL: ${{ steps.artifact.outputs.artifact-url }}
+        run: echo "[v40-package2 ZIP]($URL)" >> "$GITHUB_STEP_SUMMARY"
