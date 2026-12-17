@@ -453,181 +453,181 @@
     "league": "E2",
     "market": "1X2",
     "source": "Dixon-Coles experimental",
-    "n": 1756,
-    "accuracy": 0.4920273348519362,
-    "log_loss": 1.0393342198613005,
-    "brier": 0.6240570001072477
+    "n": 1759,
+    "accuracy": 0.4917566799317794,
+    "log_loss": 1.03986041572922,
+    "brier": 0.6244295553203117
   },
   {
     "league": "E2",
     "market": "1X2",
     "source": "Dixon-Coles paired",
-    "n": 1756,
-    "accuracy": 0.4920273348519362,
-    "log_loss": 1.0393342198613005,
-    "brier": 0.6240570001072477
+    "n": 1759,
+    "accuracy": 0.4917566799317794,
+    "log_loss": 1.03986041572922,
+    "brier": 0.6244295553203117
   },
   {
     "league": "E2",
     "market": "1X2",
     "source": "Market paired",
-    "n": 1756,
-    "accuracy": 0.4960136674259681,
-    "log_loss": 1.022617558730415,
-    "brier": 0.6130153652594703
+    "n": 1759,
+    "accuracy": 0.49516770892552586,
+    "log_loss": 1.0229805370412746,
+    "brier": 0.6132732486730638
   },
   {
     "league": "E2",
     "market": "1X2",
     "source": "Poisson",
-    "n": 1756,
-    "accuracy": 0.45671981776765375,
-    "log_loss": 1.067050192336805,
-    "brier": 0.6426005050501865
+    "n": 1759,
+    "accuracy": 0.4565093803297328,
+    "log_loss": 1.0675530786227945,
+    "brier": 0.642936390132259
   },
   {
     "league": "E2",
     "market": "1X2",
     "source": "Poisson paired",
-    "n": 1756,
-    "accuracy": 0.45671981776765375,
-    "log_loss": 1.067050192336805,
-    "brier": 0.6426005050501865
+    "n": 1759,
+    "accuracy": 0.4565093803297328,
+    "log_loss": 1.0675530786227945,
+    "brier": 0.642936390132259
   },
   {
     "league": "E2",
     "market": "OU 2.5",
     "source": "Dixon-Coles experimental",
-    "n": 1756,
-    "accuracy": 0.5392938496583144,
-    "log_loss": 0.7007999402606578,
-    "brier": 0.5067294198990434
+    "n": 1759,
+    "accuracy": 0.5383740761796475,
+    "log_loss": 0.7013237448109195,
+    "brier": 0.5072390740832
   },
   {
     "league": "E2",
     "market": "OU 2.5",
     "source": "Dixon-Coles paired",
-    "n": 1756,
-    "accuracy": 0.5392938496583144,
-    "log_loss": 0.7007999402606578,
-    "brier": 0.5067294198990434
+    "n": 1759,
+    "accuracy": 0.5383740761796475,
+    "log_loss": 0.7013237448109195,
+    "brier": 0.5072390740832
   },
   {
     "league": "E2",
     "market": "OU 2.5",
     "source": "Market paired",
-    "n": 1756,
-    "accuracy": 0.5597949886104784,
-    "log_loss": 0.6825605168492934,
-    "brier": 0.4894708374003547
+    "n": 1759,
+    "accuracy": 0.5594087549744173,
+    "log_loss": 0.6828431409621263,
+    "brier": 0.4897473968000227
   },
   {
     "league": "E2",
     "market": "OU 2.5",
     "source": "Poisson",
-    "n": 1756,
-    "accuracy": 0.5335990888382688,
-    "log_loss": 0.7107661853558027,
-    "brier": 0.5149448428884528
+    "n": 1759,
+    "accuracy": 0.533826037521319,
+    "log_loss": 0.7110252958771933,
+    "brier": 0.5151874451103853
   },
   {
     "league": "E2",
     "market": "OU 2.5",
     "source": "Poisson paired",
-    "n": 1756,
-    "accuracy": 0.5335990888382688,
-    "log_loss": 0.7107661853558027,
-    "brier": 0.5149448428884528
+    "n": 1759,
+    "accuracy": 0.533826037521319,
+    "log_loss": 0.7110252958771933,
+    "brier": 0.5151874451103853
   },
   {
     "league": "E3",
     "market": "1X2",
     "source": "Dixon-Coles experimental",
-    "n": 1775,
-    "accuracy": 0.443943661971831,
-    "log_loss": 1.0686035483957506,
-    "brier": 0.6459561938627186
+    "n": 1776,
+    "accuracy": 0.44425675675675674,
+    "log_loss": 1.0685233838885673,
+    "brier": 0.6459005604273166
   },
   {
     "league": "E3",
     "market": "1X2",
     "source": "Dixon-Coles paired",
-    "n": 1775,
-    "accuracy": 0.443943661971831,
-    "log_loss": 1.0686035483957506,
-    "brier": 0.6459561938627186
+    "n": 1776,
+    "accuracy": 0.44425675675675674,
+    "log_loss": 1.0685233838885673,
+    "brier": 0.6459005604273166
   },
   {
     "league": "E3",
     "market": "1X2",
     "source": "Market paired",
-    "n": 1775,
-    "accuracy": 0.46816901408450706,
-    "log_loss": 1.0461031890159669,
-    "brier": 0.6303220920303918
+    "n": 1776,
+    "accuracy": 0.46790540540540543,
+    "log_loss": 1.0462172680664446,
+    "brier": 0.6304037540821124
   },
   {
     "league": "E3",
     "market": "1X2",
     "source": "Poisson",
-    "n": 1775,
-    "accuracy": 0.4236619718309859,
-    "log_loss": 1.0841316252779762,
-    "brier": 0.6569609915878718
+    "n": 1776,
+    "accuracy": 0.4239864864864865,
+    "log_loss": 1.0839580925755878,
+    "brier": 0.6568373917763477
   },
   {
     "league": "E3",
     "market": "1X2",
     "source": "Poisson paired",
-    "n": 1775,
-    "accuracy": 0.4236619718309859,
-    "log_loss": 1.0841316252779762,
-    "brier": 0.6569609915878718
+    "n": 1776,
+    "accuracy": 0.4239864864864865,
+    "log_loss": 1.0839580925755878,
+    "brier": 0.6568373917763477
   },
   {
     "league": "E3",
     "market": "OU 2.5",
     "source": "Dixon-Coles experimental",
-    "n": 1775,
-    "accuracy": 0.523943661971831,
-    "log_loss": 0.6973096045047088,
-    "brier": 0.5035033641356869
+    "n": 1776,
+    "accuracy": 0.5236486486486487,
+    "log_loss": 0.6973882524814213,
+    "brier": 0.5035818810383711
   },
   {
     "league": "E3",
     "market": "OU 2.5",
     "source": "Dixon-Coles paired",
-    "n": 1775,
-    "accuracy": 0.523943661971831,
-    "log_loss": 0.6973096045047088,
-    "brier": 0.5035033641356869
+    "n": 1776,
+    "accuracy": 0.5236486486486487,
+    "log_loss": 0.6973882524814213,
+    "brier": 0.5035818810383711
   },
   {
     "league": "E3",
     "market": "OU 2.5",
     "source": "Market paired",
-    "n": 1775,
-    "accuracy": 0.5532394366197183,
-    "log_loss": 0.6856628982930948,
-    "brier": 0.49257017936043
+    "n": 1776,
+    "accuracy": 0.5529279279279279,
+    "log_loss": 0.6856982287891206,
+    "brier": 0.49260544879471285
   },
   {
     "league": "E3",
     "market": "OU 2.5",
     "source": "Poisson",
-    "n": 1775,
-    "accuracy": 0.5171830985915493,
-    "log_loss": 0.7179992279803995,
-    "brier": 0.5214542909734887
+    "n": 1776,
+    "accuracy": 0.5168918918918919,
+    "log_loss": 0.7179854928521022,
+    "brier": 0.5214424689963258
   },
   {
     "league": "E3",
     "market": "OU 2.5",
     "source": "Poisson paired",
-    "n": 1775,
-    "accuracy": 0.5171830985915493,
-    "log_loss": 0.7179992279803995,
-    "brier": 0.5214542909734887
+    "n": 1776,
+    "accuracy": 0.5168918918918919,
+    "log_loss": 0.7179854928521022,
+    "brier": 0.5214424689963258
   },
   {
     "league": "EC",
@@ -903,91 +903,91 @@
     "league": "G1",
     "market": "1X2",
     "source": "Dixon-Coles experimental",
-    "n": 769,
-    "accuracy": 0.5500650195058517,
-    "log_loss": 0.9507825549269523,
-    "brier": 0.5634961014249414
+    "n": 770,
+    "accuracy": 0.5506493506493506,
+    "log_loss": 0.9503460734759517,
+    "brier": 0.5631801800437283
   },
   {
     "league": "G1",
     "market": "1X2",
     "source": "Dixon-Coles paired",
-    "n": 769,
-    "accuracy": 0.5500650195058517,
-    "log_loss": 0.9507825549269523,
-    "brier": 0.5634961014249414
+    "n": 770,
+    "accuracy": 0.5506493506493506,
+    "log_loss": 0.9503460734759517,
+    "brier": 0.5631801800437283
   },
   {
     "league": "G1",
     "market": "1X2",
     "source": "Market paired",
-    "n": 769,
-    "accuracy": 0.552665799739922,
-    "log_loss": 0.9238328174895776,
-    "brier": 0.5451676651994163
+    "n": 770,
+    "accuracy": 0.551948051948052,
+    "log_loss": 0.9246775247069617,
+    "brier": 0.5458547843203428
   },
   {
     "league": "G1",
     "market": "1X2",
     "source": "Poisson",
-    "n": 769,
-    "accuracy": 0.5630689206762028,
-    "log_loss": 0.9587096261474007,
-    "brier": 0.5704496714252728
+    "n": 770,
+    "accuracy": 0.5636363636363636,
+    "log_loss": 0.9584893480478783,
+    "brier": 0.5702897266160818
   },
   {
     "league": "G1",
     "market": "1X2",
     "source": "Poisson paired",
-    "n": 769,
-    "accuracy": 0.5630689206762028,
-    "log_loss": 0.9587096261474007,
-    "brier": 0.5704496714252728
+    "n": 770,
+    "accuracy": 0.5636363636363636,
+    "log_loss": 0.9584893480478783,
+    "brier": 0.5702897266160818
   },
   {
     "league": "G1",
     "market": "OU 2.5",
     "source": "Dixon-Coles experimental",
-    "n": 769,
-    "accuracy": 0.5370611183355006,
-    "log_loss": 0.6960462724876699,
-    "brier": 0.5019757937567856
+    "n": 770,
+    "accuracy": 0.5363636363636364,
+    "log_loss": 0.6960804819101424,
+    "brier": 0.5020111916792319
   },
   {
     "league": "G1",
     "market": "OU 2.5",
     "source": "Dixon-Coles paired",
-    "n": 769,
-    "accuracy": 0.5370611183355006,
-    "log_loss": 0.6960462724876699,
-    "brier": 0.5019757937567856
+    "n": 770,
+    "accuracy": 0.5363636363636364,
+    "log_loss": 0.6960804819101424,
+    "brier": 0.5020111916792319
   },
   {
     "league": "G1",
     "market": "OU 2.5",
     "source": "Market paired",
-    "n": 769,
-    "accuracy": 0.5396618985695709,
-    "log_loss": 0.6866658720082421,
-    "brier": 0.4936473077088716
+    "n": 770,
+    "accuracy": 0.5402597402597402,
+    "log_loss": 0.6865257044204162,
+    "brier": 0.4935076801247721
   },
   {
     "league": "G1",
     "market": "OU 2.5",
     "source": "Poisson",
-    "n": 769,
-    "accuracy": 0.5318595578673602,
-    "log_loss": 0.7088793657057352,
-    "brier": 0.5134937775537022
+    "n": 770,
+    "accuracy": 0.5311688311688312,
+    "log_loss": 0.7088786325108638,
+    "brier": 0.5134959498881708
   },
   {
     "league": "G1",
     "market": "OU 2.5",
     "source": "Poisson paired",
-    "n": 769,
-    "accuracy": 0.5318595578673602,
-    "log_loss": 0.7088793657057352,
-    "brier": 0.5134937775537022
+    "n": 770,
+    "accuracy": 0.5311688311688312,
+    "log_loss": 0.7088786325108638,
+    "brier": 0.5134959498881708
   },
   {
     "league": "I1",
@@ -1443,271 +1443,271 @@
     "league": "SC1",
     "market": "1X2",
     "source": "Dixon-Coles experimental",
-    "n": 584,
-    "accuracy": 0.4777397260273973,
-    "log_loss": 1.0454966754987731,
-    "brier": 0.628469260492908
+    "n": 585,
+    "accuracy": 0.47863247863247865,
+    "log_loss": 1.044566983737967,
+    "brier": 0.6278063224778182
   },
   {
     "league": "SC1",
     "market": "1X2",
     "source": "Dixon-Coles paired",
-    "n": 584,
-    "accuracy": 0.4777397260273973,
-    "log_loss": 1.0454966754987731,
-    "brier": 0.628469260492908
+    "n": 585,
+    "accuracy": 0.47863247863247865,
+    "log_loss": 1.044566983737967,
+    "brier": 0.6278063224778182
   },
   {
     "league": "SC1",
     "market": "1X2",
     "source": "Market paired",
-    "n": 584,
-    "accuracy": 0.4794520547945205,
-    "log_loss": 1.0230602380350087,
-    "brier": 0.6133484300647847
+    "n": 585,
+    "accuracy": 0.48034188034188036,
+    "log_loss": 1.0218558033042093,
+    "brier": 0.6124950851598322
   },
   {
     "league": "SC1",
     "market": "1X2",
     "source": "Poisson",
-    "n": 584,
-    "accuracy": 0.4503424657534247,
-    "log_loss": 1.0754403612108219,
-    "brier": 0.6494879468042163
+    "n": 585,
+    "accuracy": 0.4512820512820513,
+    "log_loss": 1.0740977647602716,
+    "brier": 0.6485449694303707
   },
   {
     "league": "SC1",
     "market": "1X2",
     "source": "Poisson paired",
-    "n": 584,
-    "accuracy": 0.4503424657534247,
-    "log_loss": 1.0754403612108219,
-    "brier": 0.6494879468042163
+    "n": 585,
+    "accuracy": 0.4512820512820513,
+    "log_loss": 1.0740977647602716,
+    "brier": 0.6485449694303707
   },
   {
     "league": "SC1",
     "market": "OU 2.5",
     "source": "Dixon-Coles experimental",
-    "n": 584,
-    "accuracy": 0.5273972602739726,
-    "log_loss": 0.70238703430815,
-    "brier": 0.508466636115728
+    "n": 585,
+    "accuracy": 0.5282051282051282,
+    "log_loss": 0.702268986923356,
+    "brier": 0.5083500380575529
   },
   {
     "league": "SC1",
     "market": "OU 2.5",
     "source": "Dixon-Coles paired",
-    "n": 584,
-    "accuracy": 0.5273972602739726,
-    "log_loss": 0.70238703430815,
-    "brier": 0.508466636115728
+    "n": 585,
+    "accuracy": 0.5282051282051282,
+    "log_loss": 0.702268986923356,
+    "brier": 0.5083500380575529
   },
   {
     "league": "SC1",
     "market": "OU 2.5",
     "source": "Market paired",
-    "n": 584,
-    "accuracy": 0.5308219178082192,
-    "log_loss": 0.6864080584606327,
-    "brier": 0.4933498824680695
+    "n": 585,
+    "accuracy": 0.5299145299145299,
+    "log_loss": 0.6867438149001522,
+    "brier": 0.4936821056549752
   },
   {
     "league": "SC1",
     "market": "OU 2.5",
     "source": "Poisson",
-    "n": 584,
-    "accuracy": 0.4914383561643836,
-    "log_loss": 0.7340077423951552,
-    "brier": 0.5365438754429883
+    "n": 585,
+    "accuracy": 0.4905982905982906,
+    "log_loss": 0.7342184042935247,
+    "brier": 0.5367596859128537
   },
   {
     "league": "SC1",
     "market": "OU 2.5",
     "source": "Poisson paired",
-    "n": 584,
-    "accuracy": 0.4914383561643836,
-    "log_loss": 0.7340077423951552,
-    "brier": 0.5365438754429883
+    "n": 585,
+    "accuracy": 0.4905982905982906,
+    "log_loss": 0.7342184042935247,
+    "brier": 0.5367596859128537
   },
   {
     "league": "SC2",
     "market": "1X2",
     "source": "Dixon-Coles experimental",
-    "n": 567,
-    "accuracy": 0.48500881834215165,
-    "log_loss": 1.0308011122601604,
-    "brier": 0.6206773636752916
+    "n": 568,
+    "accuracy": 0.4859154929577465,
+    "log_loss": 1.0306969725356367,
+    "brier": 0.6206149451446773
   },
   {
     "league": "SC2",
     "market": "1X2",
     "source": "Dixon-Coles paired",
-    "n": 567,
-    "accuracy": 0.48500881834215165,
-    "log_loss": 1.0308011122601604,
-    "brier": 0.6206773636752916
+    "n": 568,
+    "accuracy": 0.4859154929577465,
+    "log_loss": 1.0306969725356367,
+    "brier": 0.6206149451446773
   },
   {
     "league": "SC2",
     "market": "1X2",
     "source": "Market paired",
-    "n": 567,
-    "accuracy": 0.5185185185185185,
-    "log_loss": 0.9966866388614002,
-    "brier": 0.5969077733155747
+    "n": 568,
+    "accuracy": 0.5193661971830986,
+    "log_loss": 0.996176906067103,
+    "brier": 0.596535618725067
   },
   {
     "league": "SC2",
     "market": "1X2",
     "source": "Poisson",
-    "n": 567,
-    "accuracy": 0.47266313932980597,
-    "log_loss": 1.044076022294412,
-    "brier": 0.6308500406290819
+    "n": 568,
+    "accuracy": 0.47183098591549294,
+    "log_loss": 1.0451134405586773,
+    "brier": 0.6315101891688993
   },
   {
     "league": "SC2",
     "market": "1X2",
     "source": "Poisson paired",
-    "n": 567,
-    "accuracy": 0.47266313932980597,
-    "log_loss": 1.044076022294412,
-    "brier": 0.6308500406290819
+    "n": 568,
+    "accuracy": 0.47183098591549294,
+    "log_loss": 1.0451134405586773,
+    "brier": 0.6315101891688993
   },
   {
     "league": "SC2",
     "market": "OU 2.5",
     "source": "Dixon-Coles experimental",
-    "n": 567,
-    "accuracy": 0.544973544973545,
-    "log_loss": 0.6850175270384689,
-    "brier": 0.4916136428697623
+    "n": 568,
+    "accuracy": 0.545774647887324,
+    "log_loss": 0.6849215703596622,
+    "brier": 0.49151828930175967
   },
   {
     "league": "SC2",
     "market": "OU 2.5",
     "source": "Dixon-Coles paired",
-    "n": 567,
-    "accuracy": 0.544973544973545,
-    "log_loss": 0.6850175270384689,
-    "brier": 0.4916136428697623
+    "n": 568,
+    "accuracy": 0.545774647887324,
+    "log_loss": 0.6849215703596622,
+    "brier": 0.49151828930175967
   },
   {
     "league": "SC2",
     "market": "OU 2.5",
     "source": "Market paired",
-    "n": 567,
-    "accuracy": 0.5502645502645502,
-    "log_loss": 0.6786709246916535,
-    "brier": 0.4859150238370806
+    "n": 568,
+    "accuracy": 0.551056338028169,
+    "log_loss": 0.6784303219214264,
+    "brier": 0.4856760050531608
   },
   {
     "league": "SC2",
     "market": "OU 2.5",
     "source": "Poisson",
-    "n": 567,
-    "accuracy": 0.5432098765432098,
-    "log_loss": 0.7070763717623967,
-    "brier": 0.5105762267801637
+    "n": 568,
+    "accuracy": 0.5422535211267606,
+    "log_loss": 0.7075805059456941,
+    "brier": 0.5110735012652871
   },
   {
     "league": "SC2",
     "market": "OU 2.5",
     "source": "Poisson paired",
-    "n": 567,
-    "accuracy": 0.5432098765432098,
-    "log_loss": 0.7070763717623967,
-    "brier": 0.5105762267801637
+    "n": 568,
+    "accuracy": 0.5422535211267606,
+    "log_loss": 0.7075805059456941,
+    "brier": 0.5110735012652871
   },
   {
     "league": "SC3",
     "market": "1X2",
     "source": "Dixon-Coles experimental",
-    "n": 590,
-    "accuracy": 0.43728813559322033,
-    "log_loss": 1.066876803311203,
-    "brier": 0.6442359041889292
+    "n": 591,
+    "accuracy": 0.43824027072758037,
+    "log_loss": 1.0659471504693079,
+    "brier": 0.6435605750140134
   },
   {
     "league": "SC3",
     "market": "1X2",
     "source": "Dixon-Coles paired",
-    "n": 590,
-    "accuracy": 0.43728813559322033,
-    "log_loss": 1.066876803311203,
-    "brier": 0.6442359041889292
+    "n": 591,
+    "accuracy": 0.43824027072758037,
+    "log_loss": 1.0659471504693079,
+    "brier": 0.6435605750140134
   },
   {
     "league": "SC3",
     "market": "1X2",
     "source": "Market paired",
-    "n": 590,
-    "accuracy": 0.44745762711864406,
-    "log_loss": 1.0558430270845083,
-    "brier": 0.6365622370660736
+    "n": 591,
+    "accuracy": 0.44839255499153974,
+    "log_loss": 1.0551622096025746,
+    "brier": 0.6360694262431504
   },
   {
     "league": "SC3",
     "market": "1X2",
     "source": "Poisson",
-    "n": 590,
-    "accuracy": 0.4186440677966102,
-    "log_loss": 1.0976770457076708,
-    "brier": 0.6648564675029649
+    "n": 591,
+    "accuracy": 0.4196277495769882,
+    "log_loss": 1.0965511486558328,
+    "brier": 0.6640445509187952
   },
   {
     "league": "SC3",
     "market": "1X2",
     "source": "Poisson paired",
-    "n": 590,
-    "accuracy": 0.4186440677966102,
-    "log_loss": 1.0976770457076708,
-    "brier": 0.6648564675029649
+    "n": 591,
+    "accuracy": 0.4196277495769882,
+    "log_loss": 1.0965511486558328,
+    "brier": 0.6640445509187952
   },
   {
     "league": "SC3",
     "market": "OU 2.5",
     "source": "Dixon-Coles experimental",
-    "n": 590,
-    "accuracy": 0.5491525423728814,
-    "log_loss": 0.6960838731506981,
-    "brier": 0.502187798037009
+    "n": 591,
+    "accuracy": 0.5499153976311336,
+    "log_loss": 0.6957329607942806,
+    "brier": 0.5018437882161786
   },
   {
     "league": "SC3",
     "market": "OU 2.5",
     "source": "Dixon-Coles paired",
-    "n": 590,
-    "accuracy": 0.5491525423728814,
-    "log_loss": 0.6960838731506981,
-    "brier": 0.502187798037009
+    "n": 591,
+    "accuracy": 0.5499153976311336,
+    "log_loss": 0.6957329607942806,
+    "brier": 0.5018437882161786
   },
   {
     "league": "SC3",
     "market": "OU 2.5",
     "source": "Market paired",
-    "n": 590,
-    "accuracy": 0.5305084745762711,
-    "log_loss": 0.6883123076297722,
-    "brier": 0.49527163484437864
+    "n": 591,
+    "accuracy": 0.5313028764805414,
+    "log_loss": 0.6879420624870368,
+    "brier": 0.4949086972503003
   },
   {
     "league": "SC3",
     "market": "OU 2.5",
     "source": "Poisson",
-    "n": 590,
-    "accuracy": 0.5101694915254237,
-    "log_loss": 0.724762863068766,
-    "brier": 0.5286366028855868
+    "n": 591,
+    "accuracy": 0.5109983079526227,
+    "log_loss": 0.7242318591311276,
+    "brier": 0.5281263913390771
   },
   {
     "league": "SC3",
     "market": "OU 2.5",
     "source": "Poisson paired",
-    "n": 590,
-    "accuracy": 0.5101694915254237,
-    "log_loss": 0.724762863068766,
-    "brier": 0.5286366028855868
+    "n": 591,
+    "accuracy": 0.5109983079526227,
+    "log_loss": 0.7242318591311276,
+    "brier": 0.5281263913390771
   },
   {
     "league": "SP1",

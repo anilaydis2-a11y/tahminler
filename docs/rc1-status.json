@@ -1,0 +1,56 @@
+{
+  "utc": "2026-12-17T11:12:21.955589+00:00",
+  "scope": [
+    "D1",
+    "D2",
+    "E0",
+    "E1",
+    "E2",
+    "F1",
+    "F2",
+    "I1",
+    "I2",
+    "N1",
+    "P1",
+    "SP1",
+    "SP2",
+    "T1"
+  ],
+  "checks": [
+    {
+      "protocol": "prospective_archive/protocol.json",
+      "verified": 16
+    },
+    {
+      "protocol": "beta4_archive/protocol.json",
+      "verified": 5
+    },
+    {
+      "protocol": "package3_archive/protocol.json",
+      "verified": 9
+    },
+    {
+      "protocol": "package4_archive/protocol.json",
+      "verified": 3
+    }
+  ],
+  "downloads": {
+    "D1": "updated",
+    "D2": "updated",
+    "E0": "updated",
+    "E1": "updated",
+    "E2": "updated",
+    "F1": "updated",
+    "F2": "updated",
+    "I1": "updated",
+    "I2": "updated",
+    "N1": "updated",
+    "P1": "updated",
+    "SP1": "updated",
+    "SP2": "updated",
+    "T1": "updated",
+    "fixtures": "updated"
+  },
+  "audit_only": false,
+  "promotion": false
+}
