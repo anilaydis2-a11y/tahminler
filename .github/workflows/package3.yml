@@ -1,0 +1,47 @@
+name: V4.0 Paket 3 Paralel test
+on:
+  workflow_dispatch: {}
+  workflow_run:
+    workflows: ['Gunluk futbol analizi']
+    types: [completed]
+permissions:
+  contents: write
+concurrency:
+  group: package3-shadow
+  cancel-in-progress: false
+jobs:
+  shadow:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 scikit-learn==1.6.1 catboost==1.2.8 joblib==1.4.2
+      - run: python package3.py
+        env:
+          OMP_NUM_THREADS: '2'
+          OPENBLAS_NUM_THREADS: '2'
+      - uses: actions/upload-artifact@v4
+        id: artifact
+        with:
+          name: v40-package3
+          path: |
+            docs/package3*
+            package3_archive/
+          if-no-files-found: error
+      - run: |
+          git config user.name package3-bot
+          git config user.email package3-bot@users.noreply.github.com
+          git add package3_archive docs/package3*
+          git diff --cached --quiet || git commit -m 'Package 3 prospective archive'
+          git pull --rebase
+          git push
+      - name: Download link
+        env:
+          URL: ${{ steps.artifact.outputs.artifact-url }}
+        run: echo "[v40-package3 ZIP]($URL)" >> "$GITHUB_STEP_SUMMARY"
