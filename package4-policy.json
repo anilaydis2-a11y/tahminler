@@ -1,0 +1,17 @@
+{
+  "policy": {
+    "temperature": {},
+    "weights": {},
+    "weight": 0.0,
+    "opt_temperature": 1.0
+  },
+  "winner": "raw",
+  "tune_scores": {
+    "raw": 0.8219588117534972,
+    "global": 0.822417506658278,
+    "league": 0.8225423236119683
+  },
+  "cut": "2026-01-06",
+  "source_sha": "ca043bd344343e9ffa968c2af43fcd9882d30b63e0b8dd3df54e75fb4ac7f66f",
+  "note": "2526 predictions already used for Package2 selection; 2627 exploratory; no independent claim"
+}
