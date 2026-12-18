@@ -3,6 +3,7 @@ import copy,json,html,csv,math
 from pathlib import Path
 from datetime import datetime,timedelta
 from unittest.mock import patch
+import player_absence
 import report, picks_performance as picks, audit, final4, rc1
 D=Path('docs'); A=Path('production4_archive'); VERSION='v4-package3-integrated-production'; TR=final4.TR
 
@@ -30,11 +31,11 @@ def publish():
                 skipped.append([key,'fixture_changed_preserved_archive']); continue
             x=saved[k]
         else: saved[k]=x
-        selected.append(x)
+        selected.append(player_absence.attach(copy.deepcopy(x),datetime.now(TR),kick))
     selected.sort(key=lambda x:x['fixture']['time']); final4.atomic(path,json.dumps(saved,ensure_ascii=False,allow_nan=False,indent=2))
     # Expectations remain separately labelled historical estimates, not outputs of the probability model.
     def card(x,i,detailed=False):
-        f=x['fixture']; p=x['prediction']; h=html.escape; return f'<article id="match-{i}" class="card fixture" data-league="{h(x["league"],quote=True)}" data-time="{h(f["time"])}"><div class="match">{i}. {h(f["home"])} – {h(f["away"])}</div><div class="meta">{h(f["date"])} · {h(f["time"])} · {h(x["league"])}</div><p>Aktif motor: V4 Package3 · Beklenen değerler: geçmiş veri referansı</p><div class="grid">{report.expectation_panel(p)}</div><div class="grid">{report.simple_markets(p)}</div>'+('' if detailed else f'<p><a href="reports.html#match-{i}">Detaylı maç analizi</a></p>')+'</article>'
+        f=x['fixture']; p=x['prediction']; h=html.escape; return f'<article id="match-{i}" class="card fixture" data-league="{h(x["league"],quote=True)}" data-time="{h(f["time"])}"><div class="match">{i}. {h(f["home"])} – {h(f["away"])}</div><div class="meta">{h(f["date"])} · {h(f["time"])} · {h(x["league"])}</div><p>Aktif motor: V4 Package3 · Beklenen değerler: geçmiş veri referansı</p><div class="grid">{report.expectation_panel(p)}</div><div class="grid">{report.simple_markets(p)}</div>{player_absence.panel(x)}'+('' if detailed else f'<p><a href="reports.html#match-{i}">Detaylı maç analizi</a></p>')+'</article>'
     with patch.object(report,'fixture_card',card),patch.object(report,'PANEL',report.HOME_PANEL),patch.object(report,'SCRIPT',report.HOME_SCRIPT):
         for name,detail in [('index.html',False),('reports.html',True)]: report._render(selected,pub['diagnostics'],D/name,None,len(pub['matches']),detail)
     for name in ('index.html','reports.html'):
