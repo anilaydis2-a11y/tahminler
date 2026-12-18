@@ -29,12 +29,12 @@ def sources():
 def main():
  OUT.mkdir(parents=True,exist_ok=True);o=odds();oc=['o1','ox','o2','ou0','ou1'];o.groupby(['league','season'])[oc].count().to_csv(OUT/'coverage.csv');k,p,ys=sources();k=k.merge(o,on=KEY,how='left',validate='one_to_one');records,_=fe.load();f=pd.DataFrame(fe.build(records));f.season=f.season.astype(int);f=f.merge(o,on=KEY,how='inner',validate='one_to_one');cols=[c for c in f if c.startswith('f_')];train=f.season.isin([2324,2425]);v=k.season.eq(2526).to_numpy();test=k.season.eq(2627).to_numpy();days=sorted(k.loc[v,'date'].unique());cut=days[len(days)//2];fit=v&(k.date<cut).to_numpy();tune=v&~fit;rows=[];pred=[];rare=[];paired=[];policy={};rng=np.random.default_rng(42);weeks=pd.to_datetime(k.date).dt.to_period('W').astype(str).to_numpy();league=k.league.to_numpy()
  for m in M[:6]:
-  y=ys[m]; direct={'1X2':oc[:3],'OU2.5':oc[3:]}.get(m);needed=direct or oc;ok=k[needed].notna().all(1).to_numpy();models={'RC4':p[m]};
+  y=ys[m]; direct={'1X2':oc[:3],'OU2.5':oc[3:]}.get(m);needed=direct or oc;ok=k[needed].notna().all(axis=1).to_numpy();models={'RC4':p[m]};
   if direct:
    q=k[direct].to_numpy();models['Market']=q;models['Equal']=(p[m]+q)/2
    def opt(mask):return float(minimize_scalar(lambda w:loss((1-w)*p[m][mask]+w*q[mask],y[mask]).mean(),bounds=(0,1),method='bounded').x)
    w=opt(fit&ok);local={l:(lambda n,mask:(n*opt(mask)+200*w)/(n+200) if n>=100 else w)(int((fit&ok&(league==l)).sum()),fit&ok&(league==l)) for l in sorted(set(league))};ww=np.array([local[l] for l in league])[:,None];models['Global']=(1-w)*p[m]+w*q;models['League']=(1-ww)*p[m]+ww*q;policy[m]={'weight':w,'league':local}
-  target=f['y_'+m]; labels=LABELS.get(m,[0,1]); yy=target.map({x:i for i,x in enumerate(labels)}); tr=train&yy.notna()&f[needed].notna().all(1);xx=k[KEY].merge(f[KEY+cols+oc],on=KEY,how='left',validate='one_to_one');assert xx[cols].notna().any(1).all()
+  target=f['y_'+m]; labels=LABELS.get(m,[0,1]); yy=target.map({x:i for i,x in enumerate(labels)}); tr=train&yy.notna()&f[needed].notna().all(axis=1);xx=k[KEY].merge(f[KEY+cols+oc],on=KEY,how='left',validate='one_to_one');assert xx[cols].notna().any(axis=1).all()
   for name,features in [('Feature CatBoost',cols),('Market CatBoost',cols+needed)]:
    model=CatBoostClassifier(iterations=250,depth=5,learning_rate=.05,random_seed=42,thread_count=2,verbose=False,allow_writing_files=False);model.fit(f.loc[tr,features].astype('float32'),yy[tr].astype(int));assert list(model.classes_)==list(range(len(labels)));models[name]=model.predict_proba(xx[features].astype('float32'))
   scores={n:float(loss(a[tune&ok],y[tune&ok]).mean()) for n,a in models.items()};winner=min(scores,key=scores.get);policy.setdefault(m,{}).update(winner=winner,tune_scores=scores);models['Locked']=models[winner]
