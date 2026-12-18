@@ -974,5 +974,53 @@
     "probability": 0.8157074897760419,
     "captured_at": "2026-12-17T07:55:56.309933+03:00",
     "kickoff": "2026-12-17T23:00:00+03:00"
+  },
+  "[\"I1\", \"2026-12-18\", \"Frosinone\", \"Lazio\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-18",
+      "time": "20:30",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "league_code": "I1",
+      "source": "PitchAPI"
+    },
+    "league": "İtalya Serie A",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8259763964934033,
+    "captured_at": "2026-12-18T07:53:54.629680+03:00",
+    "kickoff": "2026-12-18T20:30:00+03:00"
+  },
+  "[\"N1\", \"2026-12-18\", \"Telstar\", \"Willem II\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-18",
+      "time": "22:00",
+      "home": "Telstar",
+      "away": "Willem II",
+      "league_code": "N1",
+      "source": "PitchAPI"
+    },
+    "league": "Hollanda Eredivisie",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.9155399574583376,
+    "captured_at": "2026-12-18T07:53:54.629680+03:00",
+    "kickoff": "2026-12-18T22:00:00+03:00"
+  },
+  "[\"I1\", \"2026-12-18\", \"Lecce\", \"Inter\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-18",
+      "time": "22:45",
+      "home": "Lecce",
+      "away": "Inter",
+      "league_code": "I1",
+      "source": "PitchAPI"
+    },
+    "league": "İtalya Serie A",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.9208540937448595,
+    "captured_at": "2026-12-18T07:53:54.629680+03:00",
+    "kickoff": "2026-12-18T22:45:00+03:00"
   }
 }

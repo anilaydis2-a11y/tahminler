@@ -10,18 +10,25 @@
         "league_code": "E3",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        8,
+        4
+      ],
       "match_id": "m_3rEsg8",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     }
   ],
   "date": "2026-12-17",
   "date_errors": [],
-  "stats_calls": 0,
+  "stats_calls": 1,
   "alternate_error": "api_access",
   "alternate_attempt": "2026-12-17T14:32:23.384534+03:00"
 }
