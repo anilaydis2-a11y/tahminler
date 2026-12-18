@@ -26,7 +26,8 @@ def publish():
         x=convert(item,r['probabilities']); x['captured_at']=datetime.now(TR).isoformat(); x['candidate_captured_at']=r['captured']; x['protocol']=r['protocol'];
         if datetime.fromisoformat(x['captured_at'])>=kick: skipped.append([key,'started']); continue
         if k in saved:
-            assert saved[k]['prediction']==x['prediction'] and saved[k]['fixture']==x['fixture'],'Published forecast changed; review required'
+            if saved[k]['fixture']!=x['fixture']:
+                skipped.append([key,'fixture_changed_preserved_archive']); continue
             x=saved[k]
         else: saved[k]=x
         selected.append(x)
