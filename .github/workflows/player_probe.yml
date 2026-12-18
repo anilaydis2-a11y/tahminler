@@ -1,0 +1,23 @@
+name: V4.1 Oyuncu veri testi
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Probe
+        env:
+          SPORTAPI_KEY: ${{ secrets.SPORTAPI_KEY }}
+        run: python player_probe.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: v41-player-probe
+          path: player_probe_output/
