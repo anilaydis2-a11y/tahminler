@@ -131,6 +131,9 @@ jobs:
         run: |
           python final4.py
           python production4.py
+          cp docs/probability-quality.html docs/research-probability-quality.html
+          python production401.py
+          python -m unittest test_production401
 
       - name: Raporlari depoya kaydet
         run: |
@@ -147,6 +150,9 @@ jobs:
           path: |
             docs/final4.html
             docs/final4.json
+            docs/production4-calibration.csv
+            docs/probability-quality.html
+            docs/performance-matrix.html
             docs/production4-status.json
             docs/daily-picks.html
             docs/live-audit.html
