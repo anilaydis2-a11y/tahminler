@@ -135,11 +135,18 @@ jobs:
           python production401.py
           python -m unittest test_production401 test_player_absence
 
+      - name: V4.2 cok gunlu bulten
+        env:
+          PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
+        run: |
+          python -m unittest test_bulletin42
+          python bulletin42.py
+
       - name: Raporlari depoya kaydet
         run: |
           git config user.name "rapor-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add docs data predictions selector_predictions shadow_predictions results prospective_archive audit_manifest.json final4_archive production4_archive
+          git add docs bulletin42_archive data predictions selector_predictions shadow_predictions results prospective_archive audit_manifest.json final4_archive production4_archive
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
 
@@ -148,6 +155,8 @@ jobs:
         with:
           name: v40-rc2
           path: |
+            docs/bulletin*.html
+            docs/bulletin-status.json
             docs/final4.html
             docs/final4.json
             docs/production4-calibration.csv
