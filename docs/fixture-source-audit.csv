@@ -1,12 +1,23 @@
 ﻿league,home,away,canonical_home,canonical_away,time,source,status
 D1,Bayern München,Werder Bremen,Bayern Munich,Werder Bremen,22:30,PitchAPI,candidate
+D1,Bayern Munich,Werder Bremen,Bayern Munich,Werder Bremen,22:30,Football-data,candidate
 D2,1. FC Nürnberg,VfL Osnabrück,Nurnberg,Osnabruck,20:30,PitchAPI,candidate
 D2,Energie Cottbus,Holstein Kiel,Cottbus,Holstein Kiel,20:30,PitchAPI,candidate
+D2,Cottbus,Holstein Kiel,Cottbus,Holstein Kiel,20:30,Football-data,candidate
+D2,Nurnberg,Osnabruck,Nurnberg,Osnabruck,20:30,Football-data,candidate
 E1,West Bromwich Albion,Sheffield United,West Brom,Sheffield United,23:00,PitchAPI,candidate
+E1,West Brom,Sheffield United,West Brom,Sheffield United,23:00,Football-data,candidate
 E2,Cambridge United,Stevenage,Cambridge,Stevenage,22:45,PitchAPI,candidate
+E2,Cambridge,Stevenage,Cambridge,Stevenage,22:45,Football-data,candidate
 I1,Frosinone,Lazio,Frosinone,Lazio,20:30,PitchAPI,candidate
 I1,Lecce,Inter,Lecce,Inter,22:45,PitchAPI,candidate
+I1,Frosinone,Lazio,Frosinone,Lazio,20:30,Football-data,candidate
+I1,Lecce,Inter,Lecce,Inter,22:45,Football-data,candidate
 I2,Hellas Verona,Cremonese,Verona,Cremonese,22:30,PitchAPI,candidate
+I2,Verona,Cremonese,Verona,Cremonese,22:30,Football-data,candidate
 N1,Telstar,Willem II,Telstar,Willem II,22:00,PitchAPI,candidate
+N1,Telstar,Willem II,Telstar,Willem II,22:00,Football-data,candidate
 T1,Kasımpaşa,Fenerbahçe,Kasimpasa,Fenerbahce,20:00,PitchAPI,candidate
 T1,Amed Sportif,Göztepe,Amedspor,Goztep,20:00,PitchAPI,candidate
+T1,Amedspor,Goztep,Amedspor,Goztep,20:00,Football-data,candidate
+T1,Kasimpasa,Fenerbahce,Kasimpasa,Fenerbahce,20:00,Football-data,candidate
