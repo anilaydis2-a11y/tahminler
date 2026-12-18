@@ -36,7 +36,7 @@ jobs:
       - name: Gunluk analiz raporu
         env:
           PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
-        run: python rc2.py daily
+        run: python fixture_daily.py
 
       - name: Yerel CSV oncelikli sonuc
         run: python rc2.py local
@@ -143,6 +143,9 @@ jobs:
             docs/rc2-status.json
             docs/rc2.html
             docs/rc2-fixtures.csv
+            docs/fixture-*.csv
+            docs/fixture-*.json
+            docs/fixture-reliability.html
             docs/rc1-status.json
             docs/rc1.html
             docs/index.html
