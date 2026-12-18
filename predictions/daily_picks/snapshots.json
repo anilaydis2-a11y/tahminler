@@ -1022,5 +1022,53 @@
     "probability": 0.9208540937448595,
     "captured_at": "2026-12-18T07:53:54.629680+03:00",
     "kickoff": "2026-12-18T22:45:00+03:00"
+  },
+  "[\"T1\", \"2026-12-18\", \"Amedspor\", \"Goztep\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-18",
+      "time": "20:00",
+      "home": "Amedspor",
+      "away": "Goztep",
+      "league_code": "T1",
+      "source": "PitchAPI"
+    },
+    "league": "Türkiye Süper Lig",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8306593205979256,
+    "captured_at": "2026-12-18T11:00:35.343495+03:00",
+    "kickoff": "2026-12-18T20:00:00+03:00"
+  },
+  "[\"D2\", \"2026-12-18\", \"Nurnberg\", \"Osnabruck\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-18",
+      "time": "20:30",
+      "home": "Nurnberg",
+      "away": "Osnabruck",
+      "league_code": "D2",
+      "source": "PitchAPI"
+    },
+    "league": "Almanya Bundesliga 2",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8074472232052928,
+    "captured_at": "2026-12-18T11:00:35.343495+03:00",
+    "kickoff": "2026-12-18T20:30:00+03:00"
+  },
+  "[\"D1\", \"2026-12-18\", \"Bayern Munich\", \"Werder Bremen\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-18",
+      "time": "22:30",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "league_code": "D1",
+      "source": "PitchAPI"
+    },
+    "league": "Almanya Bundesliga",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.9256060442831584,
+    "captured_at": "2026-12-18T11:00:35.343495+03:00",
+    "kickoff": "2026-12-18T22:30:00+03:00"
   }
 }
