@@ -3,171 +3,6 @@
   "matches": [
     [
       "I1",
-      "Sassuolo",
-      "Parma"
-    ],
-    [
-      "I2",
-      "Benevento",
-      "Pisa"
-    ],
-    [
-      "I2",
-      "Carrarese",
-      "Avellino"
-    ],
-    [
-      "I2",
-      "Juve Stabia",
-      "Mantova"
-    ],
-    [
-      "I2",
-      "Padova",
-      "Cesena"
-    ],
-    [
-      "I2",
-      "Vicenza",
-      "Sudtirol"
-    ],
-    [
-      "D1",
-      "Augsburg",
-      "Paderborn"
-    ],
-    [
-      "D1",
-      "Elversberg",
-      "Hamburg"
-    ],
-    [
-      "D1",
-      "Leverkusen",
-      "Ein Frankfurt"
-    ],
-    [
-      "D1",
-      "Mainz",
-      "FC Koln"
-    ],
-    [
-      "E1",
-      "Burnley",
-      "Stoke"
-    ],
-    [
-      "E1",
-      "Derby",
-      "Lincoln"
-    ],
-    [
-      "E1",
-      "Middlesbrough",
-      "Portsmouth"
-    ],
-    [
-      "E1",
-      "Norwich",
-      "Wolves"
-    ],
-    [
-      "E1",
-      "Southampton",
-      "Blackburn"
-    ],
-    [
-      "E1",
-      "Wrexham",
-      "QPR"
-    ],
-    [
-      "E2",
-      "AFC Wimbledon",
-      "Oxford"
-    ],
-    [
-      "E2",
-      "Blackpool",
-      "Burton"
-    ],
-    [
-      "E2",
-      "Bromley",
-      "Bradford"
-    ],
-    [
-      "E2",
-      "Leyton Orient",
-      "Notts County"
-    ],
-    [
-      "E2",
-      "Plymouth",
-      "Mansfield"
-    ],
-    [
-      "E2",
-      "Reading",
-      "Leicester"
-    ],
-    [
-      "E2",
-      "Stockport",
-      "Milton Keynes Dons"
-    ],
-    [
-      "E2",
-      "Wigan",
-      "Peterboro"
-    ],
-    [
-      "E2",
-      "Wycombe",
-      "Doncaster"
-    ],
-    [
-      "E0",
-      "Bournemouth",
-      "Coventry"
-    ],
-    [
-      "E0",
-      "Leeds",
-      "Fulham"
-    ],
-    [
-      "E0",
-      "Man City",
-      "Hull"
-    ],
-    [
-      "SP1",
-      "Valencia",
-      "Espanol"
-    ],
-    [
-      "SP2",
-      "Ceuta",
-      "Eibar"
-    ],
-    [
-      "N1",
-      "Excelsior",
-      "AZ Alkmaar"
-    ],
-    [
-      "T1",
-      "Galatasaray",
-      "Alanyaspor"
-    ],
-    [
-      "I2",
-      "Empoli",
-      "Sampdoria"
-    ],
-    [
-      "I1",
       "Milan",
       "Como"
     ],
@@ -248,22 +83,22 @@
       "league": "Türkiye Süper Lig",
       "history": 1474,
       "fixtures": 2,
-      "usable": 1,
+      "usable": 0,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi; Eslesmedi: Başakşehir - Erzurumspor FK",
-      "status": "ok"
+      "status": "baslamis veya gecmis veri yetersiz"
     },
     {
       "league": "Almanya Bundesliga",
       "history": 1340,
-      "fixtures": 5,
-      "usable": 5,
+      "fixtures": 3,
+      "usable": 1,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi; Eslesmedi: Bayer Leverkusen - Eintracht Frankfurt; Eslesmedi: Mainz 05 - 1. FC Köln",
       "status": "ok"
     },
     {
       "league": "Almanya Bundesliga 2",
       "history": 1359,
-      "fixtures": 4,
+      "fixtures": 1,
       "usable": 1,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi",
       "status": "ok"
@@ -271,56 +106,56 @@
     {
       "league": "İtalya Serie A",
       "history": 1670,
-      "fixtures": 3,
-      "usable": 3,
+      "fixtures": 2,
+      "usable": 2,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi",
       "status": "ok"
     },
     {
       "league": "İtalya Serie B",
       "history": 1690,
-      "fixtures": 7,
-      "usable": 7,
+      "fixtures": 2,
+      "usable": 1,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi",
       "status": "ok"
     },
     {
       "league": "İngiltere Premier League",
       "history": 1670,
-      "fixtures": 5,
-      "usable": 4,
+      "fixtures": 4,
+      "usable": 1,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi; Eslesmedi: AFC Bournemouth - Coventry City; Eslesmedi: Manchester City - Hull City; Eslesmedi: Liverpool - Tottenham Hotspur",
       "status": "ok"
     },
     {
       "league": "İngiltere Championship",
       "history": 2460,
-      "fixtures": 11,
-      "usable": 6,
-      "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi; Eslesmedi: Derby County - Lincoln City; Eslesmedi: Norwich City - Wolverhampton Wanderers",
-      "status": "ok"
+      "fixtures": 6,
+      "usable": 0,
+      "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi; Eslesmedi: Norwich City - Wolverhampton Wanderers; Eslesmedi: Derby County - Lincoln City",
+      "status": "baslamis veya gecmis veri yetersiz"
     },
     {
       "league": "İngiltere League One",
       "history": 2427,
-      "fixtures": 11,
-      "usable": 9,
+      "fixtures": 9,
+      "usable": 0,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi",
-      "status": "ok"
+      "status": "baslamis veya gecmis veri yetersiz"
     },
     {
       "league": "İspanya La Liga",
       "history": 1682,
-      "fixtures": 4,
-      "usable": 3,
+      "fixtures": 3,
+      "usable": 2,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi; Eslesmedi: Valencia - Espanyol; Eslesmedi: Barcelona - Real Sociedad",
       "status": "ok"
     },
     {
       "league": "İspanya Segunda División",
       "history": 2046,
-      "fixtures": 5,
-      "usable": 4,
+      "fixtures": 4,
+      "usable": 3,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi; Eslesmedi: Burgos CF - Girona; Eslesmedi: Almería - Real Valladolid",
       "status": "ok"
     },
@@ -352,7 +187,7 @@
       "league": "Hollanda Eredivisie",
       "history": 1366,
       "fixtures": 3,
-      "usable": 3,
+      "usable": 2,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi",
       "status": "ok"
     }
