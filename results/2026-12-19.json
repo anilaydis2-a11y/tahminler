@@ -10,13 +10,20 @@
         "league_code": "T1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        4,
+        1
+      ],
       "match_id": "m_0sT8gu",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "D2|2026-12-19|Karlsruhe|Dresden",
@@ -1095,5 +1102,5 @@
   ],
   "date": "2026-12-19",
   "date_errors": [],
-  "stats_calls": 0
+  "stats_calls": 1
 }

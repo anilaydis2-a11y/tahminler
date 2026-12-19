@@ -4,12 +4,12 @@
 7,ALL,1X2,predictions,Poisson,1,3,16,0.34838367393149233,0.3125
 7,ALL,1X2,predictions,Poisson,1,4,18,0.44811069541708576,0.5
 7,ALL,1X2,predictions,Poisson,1,5,10,0.546769227327609,0.7
-7,ALL,1X2,predictions,Poisson,1,6,7,0.6434215381421027,0.8571428571428571
+7,ALL,1X2,predictions,Poisson,1,6,8,0.6400498571546125,0.875
 7,ALL,1X2,predictions,Poisson,1,7,9,0.7485586903589591,0.7777777777777778
 7,ALL,1X2,predictions,Poisson,1,8,1,0.8398496259306903,1.0
 7,ALL,1X2,predictions,Poisson,1,9,1,0.9329537922494308,1.0
 7,ALL,1X2,predictions,Poisson,2,0,7,0.07054395563617724,0.14285714285714285
-7,ALL,1X2,predictions,Poisson,2,1,17,0.1601722321264849,0.11764705882352941
+7,ALL,1X2,predictions,Poisson,2,1,18,0.15984110207699725,0.1111111111111111
 7,ALL,1X2,predictions,Poisson,2,2,12,0.26386693389561827,0.0
 7,ALL,1X2,predictions,Poisson,2,3,20,0.3411383339002438,0.4
 7,ALL,1X2,predictions,Poisson,2,4,13,0.45142080735537693,0.3076923076923077
@@ -18,19 +18,19 @@
 7,ALL,1X2,predictions,Poisson,2,7,2,0.7238264158796053,1.0
 7,ALL,1X2,predictions,Poisson,X,0,2,0.07388064014137319,0.0
 7,ALL,1X2,predictions,Poisson,X,1,19,0.16517440824164256,0.10526315789473684
-7,ALL,1X2,predictions,Poisson,X,2,57,0.2465973965635612,0.3157894736842105
+7,ALL,1X2,predictions,Poisson,X,2,58,0.24629985556284656,0.3103448275862069
 7,ALL,1X2,predictions,Poisson,X,3,5,0.31787917419252393,0.2
 7,ALL,1X2,selector_predictions,Poisson,1,1,10,0.1593246562549207,0.4
 7,ALL,1X2,selector_predictions,Poisson,1,2,11,0.259071735058138,0.18181818181818182
 7,ALL,1X2,selector_predictions,Poisson,1,3,16,0.34838367393149233,0.3125
 7,ALL,1X2,selector_predictions,Poisson,1,4,18,0.44811069541708576,0.5
 7,ALL,1X2,selector_predictions,Poisson,1,5,10,0.546769227327609,0.7
-7,ALL,1X2,selector_predictions,Poisson,1,6,7,0.6434215381421027,0.8571428571428571
+7,ALL,1X2,selector_predictions,Poisson,1,6,8,0.6400498571546125,0.875
 7,ALL,1X2,selector_predictions,Poisson,1,7,9,0.7485586903589591,0.7777777777777778
 7,ALL,1X2,selector_predictions,Poisson,1,8,1,0.8398496259306903,1.0
 7,ALL,1X2,selector_predictions,Poisson,1,9,1,0.9329537922494308,1.0
 7,ALL,1X2,selector_predictions,Poisson,2,0,7,0.07054395563617724,0.14285714285714285
-7,ALL,1X2,selector_predictions,Poisson,2,1,17,0.1601722321264849,0.11764705882352941
+7,ALL,1X2,selector_predictions,Poisson,2,1,18,0.15984110207699725,0.1111111111111111
 7,ALL,1X2,selector_predictions,Poisson,2,2,12,0.26386693389561827,0.0
 7,ALL,1X2,selector_predictions,Poisson,2,3,20,0.3411383339002438,0.4
 7,ALL,1X2,selector_predictions,Poisson,2,4,13,0.45142080735537693,0.3076923076923077
@@ -39,19 +39,19 @@
 7,ALL,1X2,selector_predictions,Poisson,2,7,2,0.7238264158796053,1.0
 7,ALL,1X2,selector_predictions,Poisson,X,0,2,0.07388064014137319,0.0
 7,ALL,1X2,selector_predictions,Poisson,X,1,19,0.16517440824164256,0.10526315789473684
-7,ALL,1X2,selector_predictions,Poisson,X,2,57,0.2465973965635612,0.3157894736842105
+7,ALL,1X2,selector_predictions,Poisson,X,2,58,0.24629985556284656,0.3103448275862069
 7,ALL,1X2,selector_predictions,Poisson,X,3,5,0.31787917419252393,0.2
 7,ALL,1X2,selector_predictions,Selector,1,1,6,0.15832535330532962,0.16666666666666666
 7,ALL,1X2,selector_predictions,Selector,1,2,8,0.2535702826516594,0.375
 7,ALL,1X2,selector_predictions,Selector,1,3,26,0.34807789377595666,0.34615384615384615
 7,ALL,1X2,selector_predictions,Selector,1,4,17,0.4516810320062494,0.47058823529411764
-7,ALL,1X2,selector_predictions,Selector,1,5,13,0.5523578500432565,0.8461538461538461
+7,ALL,1X2,selector_predictions,Selector,1,5,14,0.5557293244220964,0.8571428571428571
 7,ALL,1X2,selector_predictions,Selector,1,6,4,0.622487778753752,0.75
 7,ALL,1X2,selector_predictions,Selector,1,7,5,0.7478622074633868,0.6
 7,ALL,1X2,selector_predictions,Selector,1,8,3,0.8305262539436497,1.0
 7,ALL,1X2,selector_predictions,Selector,1,9,1,0.9188496894274535,1.0
 7,ALL,1X2,selector_predictions,Selector,2,0,4,0.0574887966761273,0.0
-7,ALL,1X2,selector_predictions,Selector,2,1,13,0.15066963138398923,0.07692307692307693
+7,ALL,1X2,selector_predictions,Selector,2,1,14,0.1533690461126607,0.07142857142857142
 7,ALL,1X2,selector_predictions,Selector,2,2,21,0.25209522311737004,0.14285714285714285
 7,ALL,1X2,selector_predictions,Selector,2,3,24,0.3556720424960815,0.2916666666666667
 7,ALL,1X2,selector_predictions,Selector,2,4,13,0.45057829762222895,0.3076923076923077
@@ -60,12 +60,12 @@
 7,ALL,1X2,selector_predictions,Selector,2,7,1,0.7377497378749219,1.0
 7,ALL,1X2,selector_predictions,Selector,X,0,2,0.07801294281098983,0.0
 7,ALL,1X2,selector_predictions,Selector,X,1,12,0.15051876943522144,0.16666666666666666
-7,ALL,1X2,selector_predictions,Selector,X,2,64,0.2522491107473334,0.265625
+7,ALL,1X2,selector_predictions,Selector,X,2,65,0.25162958705995286,0.26153846153846155
 7,ALL,1X2,selector_predictions,Selector,X,3,5,0.3107856816769838,0.4
 7,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,0,1,0.06704620775056924,0.0
 7,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,1,1,0.16015037406930965,0.0
 7,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,2,9,0.25144130964104094,0.2222222222222222
-7,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,3,7,0.3565784618578972,0.14285714285714285
+7,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,3,8,0.3599501428453875,0.125
 7,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,4,10,0.453230772672391,0.3
 7,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,5,18,0.5518893045829142,0.5
 7,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,6,16,0.6516163260685076,0.6875
@@ -76,95 +76,95 @@
 7,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,3,16,0.34838367393149233,0.3125
 7,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,4,18,0.44811069541708576,0.5
 7,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,5,10,0.546769227327609,0.7
-7,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,6,7,0.6434215381421027,0.8571428571428571
+7,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,6,8,0.6400498571546125,0.875
 7,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,7,9,0.7485586903589591,0.7777777777777778
 7,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,8,1,0.8398496259306903,1.0
 7,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,9,1,0.9329537922494308,1.0
 7,ALL,BTTS,predictions,Poisson,no,2,4,0.2836403468817981,0.5
 7,ALL,BTTS,predictions,Poisson,no,3,20,0.35441936624575743,0.4
 7,ALL,BTTS,predictions,Poisson,no,4,27,0.4521099215143433,0.4074074074074074
-7,ALL,BTTS,predictions,Poisson,no,5,23,0.5487163803873025,0.43478260869565216
+7,ALL,BTTS,predictions,Poisson,no,5,24,0.5493820788828494,0.4583333333333333
 7,ALL,BTTS,predictions,Poisson,no,6,8,0.6435197725687727,0.5
 7,ALL,BTTS,predictions,Poisson,no,7,1,0.7342918458980283,0.0
 7,ALL,BTTS,predictions,Poisson,yes,2,1,0.26570815410197174,1.0
 7,ALL,BTTS,predictions,Poisson,yes,3,8,0.3564802274312273,0.5
-7,ALL,BTTS,predictions,Poisson,yes,4,23,0.4512836196126975,0.5652173913043478
+7,ALL,BTTS,predictions,Poisson,yes,4,24,0.4506179211171506,0.5416666666666666
 7,ALL,BTTS,predictions,Poisson,yes,5,27,0.5478900784856567,0.5925925925925926
 7,ALL,BTTS,predictions,Poisson,yes,6,20,0.6455806337542426,0.6
 7,ALL,BTTS,predictions,Poisson,yes,7,4,0.7163596531182019,0.5
 7,ALL,CORNER 10.5,predictions,Poisson,over,1,3,0.1809002851324261,0.3333333333333333
 7,ALL,CORNER 10.5,predictions,Poisson,over,2,15,0.25753678958210935,0.4
-7,ALL,CORNER 10.5,predictions,Poisson,over,3,29,0.34065793570136943,0.3793103448275862
+7,ALL,CORNER 10.5,predictions,Poisson,over,3,30,0.3416411983176529,0.36666666666666664
 7,ALL,CORNER 10.5,predictions,Poisson,over,4,23,0.44584527619009057,0.391304347826087
 7,ALL,CORNER 10.5,predictions,Poisson,over,5,12,0.5371764195608485,0.3333333333333333
 7,ALL,CORNER 10.5,predictions,Poisson,over,7,1,0.7374295885377832,1.0
 7,ALL,CORNER 10.5,predictions,Poisson,under,2,1,0.26257041146221677,0.0
 7,ALL,CORNER 10.5,predictions,Poisson,under,4,12,0.46282358043915156,0.6666666666666666
 7,ALL,CORNER 10.5,predictions,Poisson,under,5,23,0.5541547238099094,0.6086956521739131
-7,ALL,CORNER 10.5,predictions,Poisson,under,6,29,0.6593420642986306,0.6206896551724138
+7,ALL,CORNER 10.5,predictions,Poisson,under,6,30,0.6583588016823472,0.6333333333333333
 7,ALL,CORNER 10.5,predictions,Poisson,under,7,15,0.7424632104178905,0.6
 7,ALL,CORNER 10.5,predictions,Poisson,under,8,3,0.8190997148675739,0.6666666666666666
 7,ALL,CORNER 10.5,shadow_predictions,Poisson,over,1,3,0.1809002851324261,0.3333333333333333
 7,ALL,CORNER 10.5,shadow_predictions,Poisson,over,2,15,0.25753678958210935,0.4
-7,ALL,CORNER 10.5,shadow_predictions,Poisson,over,3,29,0.34065793570136943,0.3793103448275862
+7,ALL,CORNER 10.5,shadow_predictions,Poisson,over,3,30,0.3416411983176529,0.36666666666666664
 7,ALL,CORNER 10.5,shadow_predictions,Poisson,over,4,23,0.44584527619009057,0.391304347826087
 7,ALL,CORNER 10.5,shadow_predictions,Poisson,over,5,12,0.5371764195608485,0.3333333333333333
 7,ALL,CORNER 10.5,shadow_predictions,Poisson,over,7,1,0.7374295885377832,1.0
 7,ALL,CORNER 10.5,shadow_predictions,Poisson,under,2,1,0.2625704114622168,0.0
 7,ALL,CORNER 10.5,shadow_predictions,Poisson,under,4,12,0.46282358043915156,0.6666666666666666
 7,ALL,CORNER 10.5,shadow_predictions,Poisson,under,5,23,0.5541547238099094,0.6086956521739131
-7,ALL,CORNER 10.5,shadow_predictions,Poisson,under,6,29,0.6593420642986306,0.6206896551724138
+7,ALL,CORNER 10.5,shadow_predictions,Poisson,under,6,30,0.6583588016823472,0.6333333333333333
 7,ALL,CORNER 10.5,shadow_predictions,Poisson,under,7,15,0.7424632104178905,0.6
 7,ALL,CORNER 10.5,shadow_predictions,Poisson,under,8,3,0.8190997148675739,0.6666666666666666
 7,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,1,1,0.19428745847479112,1.0
 7,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,2,13,0.2459015280993064,0.38461538461538464
-7,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,3,36,0.35308486694522123,0.4166666666666667
+7,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,3,37,0.3532625284392602,0.40540540540540543
 7,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,4,26,0.4481830602399976,0.34615384615384615
 7,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,5,6,0.5312764977879171,0.3333333333333333
 7,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,6,1,0.6517500633578838,0.0
 7,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,3,1,0.34824993664211623,1.0
 7,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,4,6,0.46872350221208287,0.6666666666666666
 7,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,5,26,0.5518169397600023,0.6538461538461539
-7,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,6,36,0.6469151330547788,0.5833333333333334
+7,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,6,37,0.6467374715607398,0.5945945945945946
 7,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,7,13,0.7540984719006936,0.6153846153846154
 7,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,8,1,0.8057125415252089,0.0
 7,ALL,CORNER 8.5,predictions,Poisson,over,3,1,0.3726021323686527,1.0
 7,ALL,CORNER 8.5,predictions,Poisson,over,4,9,0.4553332335497957,0.7777777777777778
 7,ALL,CORNER 8.5,predictions,Poisson,over,5,29,0.5671464752504168,0.6551724137931034
-7,ALL,CORNER 8.5,predictions,Poisson,over,6,21,0.654231793077105,0.6190476190476191
+7,ALL,CORNER 8.5,predictions,Poisson,over,6,22,0.6528311273407457,0.5909090909090909
 7,ALL,CORNER 8.5,predictions,Poisson,over,7,21,0.7417615087243368,0.7142857142857143
 7,ALL,CORNER 8.5,predictions,Poisson,over,8,2,0.8484206068834956,0.5
 7,ALL,CORNER 8.5,predictions,Poisson,under,1,2,0.15157939311650437,0.5
 7,ALL,CORNER 8.5,predictions,Poisson,under,2,21,0.25823849127566334,0.2857142857142857
-7,ALL,CORNER 8.5,predictions,Poisson,under,3,21,0.345768206922895,0.38095238095238093
+7,ALL,CORNER 8.5,predictions,Poisson,under,3,22,0.3471688726592544,0.4090909090909091
 7,ALL,CORNER 8.5,predictions,Poisson,under,4,29,0.4328535247495832,0.3448275862068966
 7,ALL,CORNER 8.5,predictions,Poisson,under,5,9,0.5446667664502043,0.2222222222222222
 7,ALL,CORNER 8.5,predictions,Poisson,under,6,1,0.6273978676313473,0.0
 7,ALL,CORNER 8.5,shadow_predictions,Poisson,over,3,1,0.3726021323686527,1.0
 7,ALL,CORNER 8.5,shadow_predictions,Poisson,over,4,9,0.4553332335497957,0.7777777777777778
 7,ALL,CORNER 8.5,shadow_predictions,Poisson,over,5,29,0.5671464752504168,0.6551724137931034
-7,ALL,CORNER 8.5,shadow_predictions,Poisson,over,6,21,0.654231793077105,0.6190476190476191
+7,ALL,CORNER 8.5,shadow_predictions,Poisson,over,6,22,0.6528311273407457,0.5909090909090909
 7,ALL,CORNER 8.5,shadow_predictions,Poisson,over,7,21,0.7417615087243368,0.7142857142857143
 7,ALL,CORNER 8.5,shadow_predictions,Poisson,over,8,2,0.8484206068834956,0.5
 7,ALL,CORNER 8.5,shadow_predictions,Poisson,under,1,2,0.15157939311650437,0.5
 7,ALL,CORNER 8.5,shadow_predictions,Poisson,under,2,21,0.25823849127566334,0.2857142857142857
-7,ALL,CORNER 8.5,shadow_predictions,Poisson,under,3,21,0.345768206922895,0.38095238095238093
+7,ALL,CORNER 8.5,shadow_predictions,Poisson,under,3,22,0.3471688726592544,0.4090909090909091
 7,ALL,CORNER 8.5,shadow_predictions,Poisson,under,4,29,0.43285352474958316,0.3448275862068966
 7,ALL,CORNER 8.5,shadow_predictions,Poisson,under,5,9,0.5446667664502043,0.2222222222222222
 7,ALL,CORNER 8.5,shadow_predictions,Poisson,under,6,1,0.6273978676313473,0.0
 7,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,4,12,0.4547964847521097,0.6666666666666666
-7,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,5,21,0.5559643195498041,0.7619047619047619
+7,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,5,22,0.5576379936988829,0.7272727272727273
 7,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,6,37,0.6447910069274311,0.6216216216216216
 7,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,7,12,0.7302790546483807,0.6666666666666666
 7,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,8,1,0.837378256215096,1.0
 7,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,1,1,0.16262174378490402,0.0
 7,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,2,12,0.26972094535161933,0.3333333333333333
 7,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,3,37,0.35520899307256887,0.3783783783783784
-7,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,4,21,0.4440356804501959,0.23809523809523808
+7,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,4,22,0.4423620063011171,0.2727272727272727
 7,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,5,12,0.5452035152478903,0.3333333333333333
 7,ALL,CORNER 9.5,predictions,Poisson,over,2,3,0.27915884212150993,0.3333333333333333
 7,ALL,CORNER 9.5,predictions,Poisson,over,3,10,0.34986637369215395,0.4
-7,ALL,CORNER 9.5,predictions,Poisson,over,4,30,0.4487482560320372,0.5666666666666667
+7,ALL,CORNER 9.5,predictions,Poisson,over,4,31,0.4502198215236551,0.5483870967741935
 7,ALL,CORNER 9.5,predictions,Poisson,over,5,23,0.5508553540968958,0.5217391304347826
 7,ALL,CORNER 9.5,predictions,Poisson,over,6,15,0.6434555779967688,0.4666666666666667
 7,ALL,CORNER 9.5,predictions,Poisson,over,7,1,0.702352368277602,0.0
@@ -173,12 +173,12 @@
 7,ALL,CORNER 9.5,predictions,Poisson,under,2,1,0.2976476317223981,1.0
 7,ALL,CORNER 9.5,predictions,Poisson,under,3,15,0.3565444220032311,0.5333333333333333
 7,ALL,CORNER 9.5,predictions,Poisson,under,4,23,0.4491446459031042,0.4782608695652174
-7,ALL,CORNER 9.5,predictions,Poisson,under,5,30,0.5512517439679628,0.43333333333333335
+7,ALL,CORNER 9.5,predictions,Poisson,under,5,31,0.5497801784763449,0.45161290322580644
 7,ALL,CORNER 9.5,predictions,Poisson,under,6,10,0.6501336263078461,0.6
 7,ALL,CORNER 9.5,predictions,Poisson,under,7,3,0.72084115787849,0.6666666666666666
 7,ALL,CORNER 9.5,shadow_predictions,Poisson,over,2,3,0.27915884212150993,0.3333333333333333
 7,ALL,CORNER 9.5,shadow_predictions,Poisson,over,3,10,0.34986637369215395,0.4
-7,ALL,CORNER 9.5,shadow_predictions,Poisson,over,4,30,0.4487482560320372,0.5666666666666667
+7,ALL,CORNER 9.5,shadow_predictions,Poisson,over,4,31,0.4502198215236551,0.5483870967741935
 7,ALL,CORNER 9.5,shadow_predictions,Poisson,over,5,23,0.5508553540968958,0.5217391304347826
 7,ALL,CORNER 9.5,shadow_predictions,Poisson,over,6,15,0.6434555779967688,0.4666666666666667
 7,ALL,CORNER 9.5,shadow_predictions,Poisson,over,7,1,0.702352368277602,0.0
@@ -187,19 +187,19 @@
 7,ALL,CORNER 9.5,shadow_predictions,Poisson,under,2,1,0.29764763172239805,1.0
 7,ALL,CORNER 9.5,shadow_predictions,Poisson,under,3,15,0.3565444220032311,0.5333333333333333
 7,ALL,CORNER 9.5,shadow_predictions,Poisson,under,4,23,0.4491446459031042,0.4782608695652174
-7,ALL,CORNER 9.5,shadow_predictions,Poisson,under,5,30,0.5512517439679628,0.43333333333333335
+7,ALL,CORNER 9.5,shadow_predictions,Poisson,under,5,31,0.5497801784763449,0.45161290322580644
 7,ALL,CORNER 9.5,shadow_predictions,Poisson,under,6,10,0.6501336263078461,0.6
 7,ALL,CORNER 9.5,shadow_predictions,Poisson,under,7,3,0.72084115787849,0.6666666666666666
 7,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,2,2,0.2945865935237107,0.5
 7,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,3,12,0.352397859889457,0.5
-7,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,4,29,0.45622226779625874,0.5172413793103449
+7,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,4,30,0.45677346699195553,0.5
 7,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,5,30,0.5459966009051181,0.5333333333333333
 7,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,6,8,0.6243256254574165,0.375
 7,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,7,2,0.7272404290087982,0.5
 7,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,2,2,0.27275957099120185,0.5
 7,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,3,8,0.3756743745425835,0.625
 7,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,4,30,0.45400339909488185,0.4666666666666667
-7,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,5,29,0.5437777322037413,0.4827586206896552
+7,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,5,30,0.5432265330080445,0.5
 7,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,6,12,0.6476021401105431,0.5
 7,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,7,2,0.7054134064762894,0.5
 7,ALL,HTFT,predictions,Poisson,1/1,0,6,0.0773623203292313,0.0
@@ -279,17 +279,17 @@
 7,ALL,HTFT,shadow_predictions,Poisson,X/X,2,7,0.22743574177766815,0.14285714285714285
 7,ALL,OU 1.5,predictions,Poisson,over,5,5,0.54409833312447,0.8
 7,ALL,OU 1.5,predictions,Poisson,over,6,13,0.6541435852676715,0.7692307692307693
-7,ALL,OU 1.5,predictions,Poisson,over,7,32,0.7501837087563863,0.71875
+7,ALL,OU 1.5,predictions,Poisson,over,7,33,0.7490900871513397,0.696969696969697
 7,ALL,OU 1.5,predictions,Poisson,over,8,25,0.8506896424540799,0.84
 7,ALL,OU 1.5,predictions,Poisson,over,9,8,0.9190974467277537,1.0
 7,ALL,OU 1.5,predictions,Poisson,under,0,8,0.0809025532722463,0.0
 7,ALL,OU 1.5,predictions,Poisson,under,1,25,0.14931035754592023,0.16
-7,ALL,OU 1.5,predictions,Poisson,under,2,32,0.24981629124361374,0.28125
+7,ALL,OU 1.5,predictions,Poisson,under,2,33,0.25090991284866015,0.30303030303030304
 7,ALL,OU 1.5,predictions,Poisson,under,3,13,0.3458564147323286,0.23076923076923078
 7,ALL,OU 1.5,predictions,Poisson,under,4,5,0.45590166687552997,0.2
 7,ALL,OU 2.5,predictions,Poisson,over,2,5,0.27607337068691007,0.4
 7,ALL,OU 2.5,predictions,Poisson,over,3,8,0.36675570466396873,0.5
-7,ALL,OU 2.5,predictions,Poisson,over,4,22,0.4634460871492864,0.6363636363636364
+7,ALL,OU 2.5,predictions,Poisson,over,4,23,0.4632062077320063,0.6086956521739131
 7,ALL,OU 2.5,predictions,Poisson,over,5,18,0.5480146854623537,0.5555555555555556
 7,ALL,OU 2.5,predictions,Poisson,over,6,16,0.6442861850112809,0.6875
 7,ALL,OU 2.5,predictions,Poisson,over,7,13,0.7552354689578947,0.8461538461538461
@@ -298,23 +298,23 @@
 7,ALL,OU 2.5,predictions,Poisson,under,2,13,0.24476453104210533,0.15384615384615385
 7,ALL,OU 2.5,predictions,Poisson,under,3,16,0.3557138149887192,0.3125
 7,ALL,OU 2.5,predictions,Poisson,under,4,18,0.45198531453764634,0.4444444444444444
-7,ALL,OU 2.5,predictions,Poisson,under,5,22,0.5365539128507136,0.36363636363636365
+7,ALL,OU 2.5,predictions,Poisson,under,5,23,0.5367937922679937,0.391304347826087
 7,ALL,OU 2.5,predictions,Poisson,under,6,8,0.6332442953360313,0.5
 7,ALL,OU 2.5,predictions,Poisson,under,7,5,0.7239266293130899,0.6
 7,ALL,OU 2.5,selector_predictions,Poisson,over,2,4,0.2855984194635354,0.5
 7,ALL,OU 2.5,selector_predictions,Poisson,over,3,7,0.36526855671106156,0.5714285714285714
-7,ALL,OU 2.5,selector_predictions,Poisson,over,4,22,0.4634460871492864,0.6363636363636364
+7,ALL,OU 2.5,selector_predictions,Poisson,over,4,23,0.4632062077320063,0.6086956521739131
 7,ALL,OU 2.5,selector_predictions,Poisson,over,5,17,0.5491690803801648,0.5294117647058824
 7,ALL,OU 2.5,selector_predictions,Poisson,over,6,15,0.6412440875122399,0.7333333333333333
 7,ALL,OU 2.5,selector_predictions,Poisson,over,7,13,0.7552354689578947,0.8461538461538461
 7,ALL,OU 2.5,selector_predictions,Poisson,under,2,13,0.24476453104210533,0.15384615384615385
 7,ALL,OU 2.5,selector_predictions,Poisson,under,3,15,0.35875591248776,0.26666666666666666
 7,ALL,OU 2.5,selector_predictions,Poisson,under,4,17,0.45083091961983524,0.47058823529411764
-7,ALL,OU 2.5,selector_predictions,Poisson,under,5,22,0.5365539128507136,0.36363636363636365
+7,ALL,OU 2.5,selector_predictions,Poisson,under,5,23,0.5367937922679937,0.391304347826087
 7,ALL,OU 2.5,selector_predictions,Poisson,under,6,7,0.6347314432889384,0.42857142857142855
 7,ALL,OU 2.5,selector_predictions,Poisson,under,7,4,0.7144015805364646,0.5
 7,ALL,OU 2.5,selector_predictions,Selector,over,3,8,0.3592633551836039,0.375
-7,ALL,OU 2.5,selector_predictions,Selector,over,4,20,0.45670011884856654,0.6
+7,ALL,OU 2.5,selector_predictions,Selector,over,4,21,0.4562493895415303,0.5714285714285714
 7,ALL,OU 2.5,selector_predictions,Selector,over,5,26,0.5422862745718884,0.6538461538461539
 7,ALL,OU 2.5,selector_predictions,Selector,over,6,18,0.6409816687404031,0.7777777777777778
 7,ALL,OU 2.5,selector_predictions,Selector,over,7,5,0.733466617385323,0.8
@@ -323,11 +323,11 @@
 7,ALL,OU 2.5,selector_predictions,Selector,under,2,5,0.2665333826146769,0.2
 7,ALL,OU 2.5,selector_predictions,Selector,under,3,18,0.359018331259597,0.2222222222222222
 7,ALL,OU 2.5,selector_predictions,Selector,under,4,26,0.4577137254281117,0.34615384615384615
-7,ALL,OU 2.5,selector_predictions,Selector,under,5,20,0.5432998811514335,0.4
+7,ALL,OU 2.5,selector_predictions,Selector,under,5,21,0.5437506104584696,0.42857142857142855
 7,ALL,OU 2.5,selector_predictions,Selector,under,6,8,0.6407366448163961,0.625
 7,ALL,OU 3.5,predictions,Poisson,over,0,1,0.09048196861429418,0.0
 7,ALL,OU 3.5,predictions,Poisson,over,1,12,0.15503118938998942,0.16666666666666666
-7,ALL,OU 3.5,predictions,Poisson,over,2,27,0.25626276691339406,0.2962962962962963
+7,ALL,OU 3.5,predictions,Poisson,over,2,28,0.25582043546630645,0.2857142857142857
 7,ALL,OU 3.5,predictions,Poisson,over,3,17,0.3518653496379693,0.47058823529411764
 7,ALL,OU 3.5,predictions,Poisson,over,4,12,0.4350254412891559,0.5
 7,ALL,OU 3.5,predictions,Poisson,over,5,10,0.5432396015694261,0.5
@@ -336,7 +336,7 @@
 7,ALL,OU 3.5,predictions,Poisson,under,4,10,0.4567603984305739,0.5
 7,ALL,OU 3.5,predictions,Poisson,under,5,12,0.5649745587108441,0.5
 7,ALL,OU 3.5,predictions,Poisson,under,6,17,0.6481346503620307,0.5294117647058824
-7,ALL,OU 3.5,predictions,Poisson,under,7,27,0.743737233086606,0.7037037037037037
+7,ALL,OU 3.5,predictions,Poisson,under,7,28,0.7441795645336935,0.7142857142857143
 7,ALL,OU 3.5,predictions,Poisson,under,8,12,0.8449688106100105,0.8333333333333334
 7,ALL,OU 3.5,predictions,Poisson,under,9,1,0.9095180313857059,1.0
 7,B1,1X2,predictions,Poisson,1,1,1,0.11723102203857291,0.0
@@ -3108,35 +3108,35 @@
 7,T1,1X2,predictions,Poisson,1,3,2,0.3647484026221489,0.5
 7,T1,1X2,predictions,Poisson,1,4,2,0.4673998470825874,1.0
 7,T1,1X2,predictions,Poisson,1,5,1,0.521648895632445,1.0
-7,T1,1X2,predictions,Poisson,1,6,1,0.6101269846969525,1.0
-7,T1,1X2,predictions,Poisson,2,1,1,0.11543234883763814,0.0
+7,T1,1X2,predictions,Poisson,1,6,2,0.6132875374695664,1.0
+7,T1,1X2,predictions,Poisson,2,1,2,0.13482212003667265,0.0
 7,T1,1X2,predictions,Poisson,2,2,2,0.2777762576235081,0.0
 7,T1,1X2,predictions,Poisson,2,3,3,0.3509908299849145,0.0
 7,T1,1X2,predictions,Poisson,2,5,1,0.566375433398207,1.0
-7,T1,1X2,predictions,Poisson,X,2,7,0.2454623425455851,0.14285714285714285
+7,T1,1X2,predictions,Poisson,X,2,8,0.24344705204265105,0.125
 7,T1,1X2,selector_predictions,Poisson,1,1,1,0.19535843500442937,0.0
 7,T1,1X2,selector_predictions,Poisson,1,3,2,0.3647484026221489,0.5
 7,T1,1X2,selector_predictions,Poisson,1,4,2,0.4673998470825874,1.0
 7,T1,1X2,selector_predictions,Poisson,1,5,1,0.521648895632445,1.0
-7,T1,1X2,selector_predictions,Poisson,1,6,1,0.6101269846969525,1.0
-7,T1,1X2,selector_predictions,Poisson,2,1,1,0.11543234883763814,0.0
+7,T1,1X2,selector_predictions,Poisson,1,6,2,0.6132875374695664,1.0
+7,T1,1X2,selector_predictions,Poisson,2,1,2,0.13482212003667265,0.0
 7,T1,1X2,selector_predictions,Poisson,2,2,2,0.2777762576235081,0.0
 7,T1,1X2,selector_predictions,Poisson,2,3,3,0.3509908299849145,0.0
 7,T1,1X2,selector_predictions,Poisson,2,5,1,0.566375433398207,1.0
-7,T1,1X2,selector_predictions,Poisson,X,2,7,0.2454623425455851,0.14285714285714285
+7,T1,1X2,selector_predictions,Poisson,X,2,8,0.24344705204265105,0.125
 7,T1,1X2,selector_predictions,Selector,1,1,1,0.1777613768564343,0.0
 7,T1,1X2,selector_predictions,Selector,1,2,1,0.26144996510783475,0.0
 7,T1,1X2,selector_predictions,Selector,1,3,1,0.3825395948227018,1.0
 7,T1,1X2,selector_predictions,Selector,1,4,1,0.46650658790169275,1.0
-7,T1,1X2,selector_predictions,Selector,1,5,3,0.5472546980190574,1.0
-7,T1,1X2,selector_predictions,Selector,2,1,1,0.18518907248308056,0.0
+7,T1,1X2,selector_predictions,Selector,1,5,4,0.5603306463510468,1.0
+7,T1,1X2,selector_predictions,Selector,2,1,2,0.18682525503423522,0.0
 7,T1,1X2,selector_predictions,Selector,2,2,3,0.26336626933385393,0.0
 7,T1,1X2,selector_predictions,Selector,2,3,1,0.3666457329492172,0.0
 7,T1,1X2,selector_predictions,Selector,2,4,1,0.49945190280296503,0.0
 7,T1,1X2,selector_predictions,Selector,2,6,1,0.6246170043988724,1.0
 7,T1,1X2,selector_predictions,Selector,X,1,1,0.19762161874469333,0.0
-7,T1,1X2,selector_predictions,Selector,X,2,6,0.234392373645629,0.16666666666666666
-7,T1,AH -0.5,predictions,Poisson,away_plus_0_5,3,1,0.3898730153030475,0.0
+7,T1,1X2,selector_predictions,Selector,X,2,7,0.2311906161344813,0.14285714285714285
+7,T1,AH -0.5,predictions,Poisson,away_plus_0_5,3,2,0.38671246253043357,0.0
 7,T1,AH -0.5,predictions,Poisson,away_plus_0_5,4,1,0.478351104367555,0.0
 7,T1,AH -0.5,predictions,Poisson,away_plus_0_5,5,2,0.5326001529174126,0.0
 7,T1,AH -0.5,predictions,Poisson,away_plus_0_5,6,2,0.6352515973778511,0.5
@@ -3145,80 +3145,80 @@
 7,T1,AH -0.5,predictions,Poisson,home_minus_0_5,3,2,0.3647484026221489,0.5
 7,T1,AH -0.5,predictions,Poisson,home_minus_0_5,4,2,0.4673998470825874,1.0
 7,T1,AH -0.5,predictions,Poisson,home_minus_0_5,5,1,0.521648895632445,1.0
-7,T1,AH -0.5,predictions,Poisson,home_minus_0_5,6,1,0.6101269846969525,1.0
+7,T1,AH -0.5,predictions,Poisson,home_minus_0_5,6,2,0.6132875374695664,1.0
 7,T1,BTTS,predictions,Poisson,no,3,3,0.35848896686161574,0.6666666666666666
 7,T1,BTTS,predictions,Poisson,no,4,1,0.4453032606800953,0.0
-7,T1,BTTS,predictions,Poisson,no,5,2,0.5167147716773817,0.5
+7,T1,BTTS,predictions,Poisson,no,5,3,0.5327075625450636,0.6666666666666666
 7,T1,BTTS,predictions,Poisson,no,7,1,0.7342918458980283,0.0
 7,T1,BTTS,predictions,Poisson,yes,2,1,0.26570815410197174,1.0
-7,T1,BTTS,predictions,Poisson,yes,4,2,0.48328522832261833,0.5
+7,T1,BTTS,predictions,Poisson,yes,4,3,0.4672924374549365,0.3333333333333333
 7,T1,BTTS,predictions,Poisson,yes,5,1,0.5546967393199047,1.0
 7,T1,BTTS,predictions,Poisson,yes,6,3,0.6415110331383843,0.3333333333333333
 7,T1,CORNER 10.5,predictions,Poisson,over,2,2,0.25652226073780815,0.0
-7,T1,CORNER 10.5,predictions,Poisson,over,3,3,0.34967950751712573,0.3333333333333333
+7,T1,CORNER 10.5,predictions,Poisson,over,3,4,0.3547985841853129,0.25
 7,T1,CORNER 10.5,predictions,Poisson,over,4,1,0.40132559261264633,1.0
 7,T1,CORNER 10.5,predictions,Poisson,over,5,1,0.5301263083743037,0.0
 7,T1,CORNER 10.5,predictions,Poisson,under,4,1,0.4698736916256962,1.0
 7,T1,CORNER 10.5,predictions,Poisson,under,5,1,0.5986744073873537,0.0
-7,T1,CORNER 10.5,predictions,Poisson,under,6,3,0.6503204924828743,0.6666666666666666
+7,T1,CORNER 10.5,predictions,Poisson,under,6,4,0.6452014158146872,0.75
 7,T1,CORNER 10.5,predictions,Poisson,under,7,2,0.7434777392621919,1.0
 7,T1,CORNER 10.5,shadow_predictions,Poisson,over,2,2,0.25652226073780815,0.0
-7,T1,CORNER 10.5,shadow_predictions,Poisson,over,3,3,0.34967950751712573,0.3333333333333333
+7,T1,CORNER 10.5,shadow_predictions,Poisson,over,3,4,0.3547985841853129,0.25
 7,T1,CORNER 10.5,shadow_predictions,Poisson,over,4,1,0.40132559261264633,1.0
 7,T1,CORNER 10.5,shadow_predictions,Poisson,over,5,1,0.5301263083743037,0.0
 7,T1,CORNER 10.5,shadow_predictions,Poisson,under,4,1,0.46987369162569625,1.0
 7,T1,CORNER 10.5,shadow_predictions,Poisson,under,5,1,0.5986744073873537,0.0
-7,T1,CORNER 10.5,shadow_predictions,Poisson,under,6,3,0.6503204924828743,0.6666666666666666
+7,T1,CORNER 10.5,shadow_predictions,Poisson,under,6,4,0.6452014158146872,0.75
 7,T1,CORNER 10.5,shadow_predictions,Poisson,under,7,2,0.7434777392621919,1.0
 7,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,2,1,0.21896580192965198,0.0
-7,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,3,3,0.345826545081906,0.3333333333333333
+7,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,3,4,0.3492844943675949,0.25
 7,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,4,3,0.4490920869103845,0.3333333333333333
 7,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,5,3,0.5509079130896155,0.6666666666666666
-7,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,6,3,0.654173454918094,0.6666666666666666
+7,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,6,4,0.6507155056324051,0.75
 7,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,7,1,0.781034198070348,1.0
 7,T1,CORNER 8.5,predictions,Poisson,over,4,1,0.44809464033930646,0.0
 7,T1,CORNER 8.5,predictions,Poisson,over,5,3,0.5730856236301746,0.6666666666666666
-7,T1,CORNER 8.5,predictions,Poisson,over,6,2,0.6456353128696435,0.5
+7,T1,CORNER 8.5,predictions,Poisson,over,6,3,0.6382292575388285,0.3333333333333333
 7,T1,CORNER 8.5,predictions,Poisson,over,7,1,0.7605312529220355,0.0
 7,T1,CORNER 8.5,predictions,Poisson,under,2,1,0.23946874707796445,1.0
-7,T1,CORNER 8.5,predictions,Poisson,under,3,2,0.3543646871303565,0.5
+7,T1,CORNER 8.5,predictions,Poisson,under,3,3,0.3617707424611714,0.6666666666666666
 7,T1,CORNER 8.5,predictions,Poisson,under,4,3,0.42691437636982554,0.3333333333333333
 7,T1,CORNER 8.5,predictions,Poisson,under,5,1,0.5519053596606934,1.0
 7,T1,CORNER 8.5,shadow_predictions,Poisson,over,4,1,0.44809464033930646,0.0
 7,T1,CORNER 8.5,shadow_predictions,Poisson,over,5,3,0.5730856236301746,0.6666666666666666
-7,T1,CORNER 8.5,shadow_predictions,Poisson,over,6,2,0.6456353128696435,0.5
+7,T1,CORNER 8.5,shadow_predictions,Poisson,over,6,3,0.6382292575388285,0.3333333333333333
 7,T1,CORNER 8.5,shadow_predictions,Poisson,over,7,1,0.7605312529220355,0.0
 7,T1,CORNER 8.5,shadow_predictions,Poisson,under,2,1,0.2394687470779645,1.0
-7,T1,CORNER 8.5,shadow_predictions,Poisson,under,3,2,0.35436468713035646,0.5
+7,T1,CORNER 8.5,shadow_predictions,Poisson,under,3,3,0.3617707424611714,0.6666666666666666
 7,T1,CORNER 8.5,shadow_predictions,Poisson,under,4,3,0.4269143763698255,0.3333333333333333
 7,T1,CORNER 8.5,shadow_predictions,Poisson,under,5,1,0.5519053596606935,1.0
 7,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,4,1,0.4344878379937197,0.0
-7,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,5,2,0.561665134776173,0.5
+7,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,5,3,0.5720384734606277,0.3333333333333333
 7,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,6,4,0.6598512086477986,0.5
 7,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,3,4,0.3401487913522014,0.5
-7,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,4,2,0.4383348652238271,0.5
+7,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,4,3,0.4279615265393722,0.6666666666666666
 7,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,5,1,0.5655121620062803,1.0
 7,T1,CORNER 9.5,predictions,Poisson,over,3,1,0.32015992701781354,0.0
-7,T1,CORNER 9.5,predictions,Poisson,over,4,3,0.4418162850638237,0.3333333333333333
+7,T1,CORNER 9.5,predictions,Poisson,over,4,4,0.454953910365916,0.25
 7,T1,CORNER 9.5,predictions,Poisson,over,5,2,0.5183829317935396,0.5
 7,T1,CORNER 9.5,predictions,Poisson,over,6,1,0.6503774945725224,0.0
 7,T1,CORNER 9.5,predictions,Poisson,under,3,1,0.34962250542747764,1.0
 7,T1,CORNER 9.5,predictions,Poisson,under,4,2,0.48161706820646044,0.5
-7,T1,CORNER 9.5,predictions,Poisson,under,5,3,0.5581837149361762,0.6666666666666666
+7,T1,CORNER 9.5,predictions,Poisson,under,5,4,0.5450460896340841,0.75
 7,T1,CORNER 9.5,predictions,Poisson,under,6,1,0.6798400729821864,1.0
 7,T1,CORNER 9.5,shadow_predictions,Poisson,over,3,1,0.32015992701781354,0.0
-7,T1,CORNER 9.5,shadow_predictions,Poisson,over,4,3,0.4418162850638237,0.3333333333333333
+7,T1,CORNER 9.5,shadow_predictions,Poisson,over,4,4,0.454953910365916,0.25
 7,T1,CORNER 9.5,shadow_predictions,Poisson,over,5,2,0.5183829317935396,0.5
 7,T1,CORNER 9.5,shadow_predictions,Poisson,over,6,1,0.6503774945725224,0.0
 7,T1,CORNER 9.5,shadow_predictions,Poisson,under,3,1,0.34962250542747764,1.0
 7,T1,CORNER 9.5,shadow_predictions,Poisson,under,4,2,0.48161706820646044,0.5
-7,T1,CORNER 9.5,shadow_predictions,Poisson,under,5,3,0.5581837149361762,0.6666666666666666
+7,T1,CORNER 9.5,shadow_predictions,Poisson,under,5,4,0.5450460896340841,0.75
 7,T1,CORNER 9.5,shadow_predictions,Poisson,under,6,1,0.6798400729821865,1.0
 7,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,3,1,0.3168494302795558,0.0
-7,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,4,3,0.45785013013131276,0.3333333333333333
+7,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,4,4,0.46157715851527514,0.25
 7,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,5,3,0.5630111467934434,0.3333333333333333
 7,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,4,3,0.4369888532065566,0.6666666666666666
-7,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,5,3,0.5421498698686872,0.6666666666666666
+7,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,5,4,0.5384228414847249,0.75
 7,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,6,1,0.6831505697204442,1.0
 7,T1,HTFT,predictions,Poisson,1/1,1,1,0.10346304275663867,0.0
 7,T1,HTFT,predictions,Poisson,1/1,2,3,0.26223485923938966,0.6666666666666666
@@ -3275,41 +3275,41 @@
 7,T1,HTFT,shadow_predictions,Poisson,X/X,2,1,0.21665555294199004,0.0
 7,T1,OU 1.5,predictions,Poisson,over,5,1,0.5451446353248542,1.0
 7,T1,OU 1.5,predictions,Poisson,over,6,1,0.6849722911969238,0.0
-7,T1,OU 1.5,predictions,Poisson,over,7,2,0.7455544840897703,1.0
+7,T1,OU 1.5,predictions,Poisson,over,7,3,0.7350677213231315,0.6666666666666666
 7,T1,OU 1.5,predictions,Poisson,over,8,3,0.8412595939891315,1.0
 7,T1,OU 1.5,predictions,Poisson,under,1,3,0.15874040601086856,0.0
-7,T1,OU 1.5,predictions,Poisson,under,2,2,0.2544455159102296,0.0
+7,T1,OU 1.5,predictions,Poisson,under,2,3,0.26493227867686847,0.3333333333333333
 7,T1,OU 1.5,predictions,Poisson,under,3,1,0.3150277088030762,1.0
 7,T1,OU 1.5,predictions,Poisson,under,4,1,0.45485536467514576,0.0
 7,T1,OU 2.5,predictions,Poisson,over,2,1,0.27661602569383403,1.0
-7,T1,OU 2.5,predictions,Poisson,over,4,2,0.4529024012984568,0.5
+7,T1,OU 2.5,predictions,Poisson,over,4,3,0.45457788771625274,0.3333333333333333
 7,T1,OU 2.5,predictions,Poisson,over,5,1,0.5142158040496076,1.0
 7,T1,OU 2.5,predictions,Poisson,over,6,3,0.640669202343276,0.6666666666666666
 7,T1,OU 2.5,predictions,Poisson,under,3,3,0.359330797656724,0.3333333333333333
 7,T1,OU 2.5,predictions,Poisson,under,4,1,0.48578419595039235,0.0
-7,T1,OU 2.5,predictions,Poisson,under,5,2,0.5470975987015432,0.5
+7,T1,OU 2.5,predictions,Poisson,under,5,3,0.5454221122837473,0.6666666666666666
 7,T1,OU 2.5,predictions,Poisson,under,7,1,0.723383974306166,0.0
 7,T1,OU 2.5,selector_predictions,Poisson,over,2,1,0.27661602569383403,1.0
-7,T1,OU 2.5,selector_predictions,Poisson,over,4,2,0.4529024012984568,0.5
+7,T1,OU 2.5,selector_predictions,Poisson,over,4,3,0.45457788771625274,0.3333333333333333
 7,T1,OU 2.5,selector_predictions,Poisson,over,5,1,0.5142158040496076,1.0
 7,T1,OU 2.5,selector_predictions,Poisson,over,6,3,0.640669202343276,0.6666666666666666
 7,T1,OU 2.5,selector_predictions,Poisson,under,3,3,0.359330797656724,0.3333333333333333
 7,T1,OU 2.5,selector_predictions,Poisson,under,4,1,0.48578419595039235,0.0
-7,T1,OU 2.5,selector_predictions,Poisson,under,5,2,0.5470975987015432,0.5
+7,T1,OU 2.5,selector_predictions,Poisson,under,5,3,0.5454221122837473,0.6666666666666666
 7,T1,OU 2.5,selector_predictions,Poisson,under,7,1,0.723383974306166,0.0
 7,T1,OU 2.5,selector_predictions,Selector,over,3,1,0.3339063331530068,1.0
-7,T1,OU 2.5,selector_predictions,Selector,over,4,1,0.47031739678097023,1.0
+7,T1,OU 2.5,selector_predictions,Selector,over,4,2,0.45877610009088854,0.5
 7,T1,OU 2.5,selector_predictions,Selector,over,5,2,0.5546727694234825,1.0
 7,T1,OU 2.5,selector_predictions,Selector,over,6,3,0.6488348610895537,0.3333333333333333
 7,T1,OU 2.5,selector_predictions,Selector,under,3,3,0.35116513891044626,0.6666666666666666
 7,T1,OU 2.5,selector_predictions,Selector,under,4,2,0.4453272305765174,0.0
-7,T1,OU 2.5,selector_predictions,Selector,under,5,1,0.5296826032190298,0.0
+7,T1,OU 2.5,selector_predictions,Selector,under,5,2,0.5412238999091115,0.5
 7,T1,OU 2.5,selector_predictions,Selector,under,6,1,0.6660936668469932,0.0
 7,T1,OU 3.5,predictions,Poisson,over,1,1,0.11308322857552663,0.0
-7,T1,OU 3.5,predictions,Poisson,over,2,3,0.25786575040171794,0.6666666666666666
+7,T1,OU 3.5,predictions,Poisson,over,2,4,0.2543686844000238,0.5
 7,T1,OU 3.5,predictions,Poisson,over,4,3,0.42013680271061754,0.3333333333333333
 7,T1,OU 3.5,predictions,Poisson,under,5,3,0.5798631972893825,0.6666666666666666
-7,T1,OU 3.5,predictions,Poisson,under,7,3,0.742134249598282,0.3333333333333333
+7,T1,OU 3.5,predictions,Poisson,under,7,4,0.7456313155999762,0.5
 7,T1,OU 3.5,predictions,Poisson,under,8,1,0.8869167714244733,1.0
 30,ALL,1X2,predictions,Poisson,1,0,2,0.07411162396604887,0.0
 30,ALL,1X2,predictions,Poisson,1,1,15,0.16388693505792024,0.4666666666666667
@@ -3317,12 +3317,12 @@
 30,ALL,1X2,predictions,Poisson,1,3,39,0.3496723460747804,0.3333333333333333
 30,ALL,1X2,predictions,Poisson,1,4,45,0.4503963274054877,0.4888888888888889
 30,ALL,1X2,predictions,Poisson,1,5,32,0.5526487946879484,0.5625
-30,ALL,1X2,predictions,Poisson,1,6,24,0.6426363458165457,0.5833333333333334
+30,ALL,1X2,predictions,Poisson,1,6,25,0.641588815593571,0.6
 30,ALL,1X2,predictions,Poisson,1,7,15,0.7448038441354045,0.6666666666666666
 30,ALL,1X2,predictions,Poisson,1,8,1,0.8398496259306903,1.0
 30,ALL,1X2,predictions,Poisson,1,9,1,0.9329537922494308,1.0
 30,ALL,1X2,predictions,Poisson,2,0,9,0.0735563829914847,0.1111111111111111
-30,ALL,1X2,predictions,Poisson,2,1,46,0.15478945155955817,0.17391304347826086
+30,ALL,1X2,predictions,Poisson,2,1,47,0.15477716304202943,0.1702127659574468
 30,ALL,1X2,predictions,Poisson,2,2,38,0.2525496373756835,0.13157894736842105
 30,ALL,1X2,predictions,Poisson,2,3,47,0.34607319255055247,0.3617021276595745
 30,ALL,1X2,predictions,Poisson,2,4,36,0.45026442433452707,0.3611111111111111
@@ -3332,7 +3332,7 @@
 30,ALL,1X2,predictions,Poisson,2,8,2,0.8105717998977939,1.0
 30,ALL,1X2,predictions,Poisson,X,0,2,0.07388064014137319,0.0
 30,ALL,1X2,predictions,Poisson,X,1,40,0.16873956622476868,0.275
-30,ALL,1X2,predictions,Poisson,X,2,153,0.24398267414971467,0.2679738562091503
+30,ALL,1X2,predictions,Poisson,X,2,154,0.24388759197031468,0.2662337662337662
 30,ALL,1X2,predictions,Poisson,X,3,8,0.3156068788947761,0.5
 30,ALL,1X2,selector_predictions,Poisson,1,0,2,0.07411162396604887,0.0
 30,ALL,1X2,selector_predictions,Poisson,1,1,15,0.16388693505792024,0.4666666666666667
@@ -3340,12 +3340,12 @@
 30,ALL,1X2,selector_predictions,Poisson,1,3,38,0.3504297716100709,0.3157894736842105
 30,ALL,1X2,selector_predictions,Poisson,1,4,45,0.4503963274054877,0.4888888888888889
 30,ALL,1X2,selector_predictions,Poisson,1,5,32,0.5526487946879484,0.5625
-30,ALL,1X2,selector_predictions,Poisson,1,6,24,0.6426363458165457,0.5833333333333334
+30,ALL,1X2,selector_predictions,Poisson,1,6,25,0.641588815593571,0.6
 30,ALL,1X2,selector_predictions,Poisson,1,7,15,0.7448038441354045,0.6666666666666666
 30,ALL,1X2,selector_predictions,Poisson,1,8,1,0.8398496259306903,1.0
 30,ALL,1X2,selector_predictions,Poisson,1,9,1,0.9329537922494308,1.0
 30,ALL,1X2,selector_predictions,Poisson,2,0,9,0.0735563829914847,0.1111111111111111
-30,ALL,1X2,selector_predictions,Poisson,2,1,46,0.15478945155955817,0.17391304347826086
+30,ALL,1X2,selector_predictions,Poisson,2,1,47,0.15477716304202943,0.1702127659574468
 30,ALL,1X2,selector_predictions,Poisson,2,2,38,0.2525496373756835,0.13157894736842105
 30,ALL,1X2,selector_predictions,Poisson,2,3,47,0.34607319255055247,0.3617021276595745
 30,ALL,1X2,selector_predictions,Poisson,2,4,35,0.4504926160499128,0.37142857142857144
@@ -3355,20 +3355,20 @@
 30,ALL,1X2,selector_predictions,Poisson,2,8,2,0.8105717998977939,1.0
 30,ALL,1X2,selector_predictions,Poisson,X,0,2,0.07388064014137319,0.0
 30,ALL,1X2,selector_predictions,Poisson,X,1,40,0.16873956622476868,0.275
-30,ALL,1X2,selector_predictions,Poisson,X,2,152,0.24402971733510606,0.26973684210526316
+30,ALL,1X2,selector_predictions,Poisson,X,2,153,0.24393370623175314,0.2679738562091503
 30,ALL,1X2,selector_predictions,Poisson,X,3,8,0.3156068788947761,0.5
 30,ALL,1X2,selector_predictions,Selector,1,0,3,0.07820816326785596,0.0
 30,ALL,1X2,selector_predictions,Selector,1,1,7,0.16299279456652468,0.14285714285714285
 30,ALL,1X2,selector_predictions,Selector,1,2,19,0.25156724034466454,0.47368421052631576
 30,ALL,1X2,selector_predictions,Selector,1,3,61,0.3531571399933033,0.26229508196721313
 30,ALL,1X2,selector_predictions,Selector,1,4,44,0.4480837429592444,0.4772727272727273
-30,ALL,1X2,selector_predictions,Selector,1,5,41,0.5523998731638303,0.5853658536585366
+30,ALL,1X2,selector_predictions,Selector,1,5,42,0.5535226974062871,0.5952380952380952
 30,ALL,1X2,selector_predictions,Selector,1,6,18,0.6289282206203052,0.6111111111111112
 30,ALL,1X2,selector_predictions,Selector,1,7,5,0.7478622074633868,0.6
 30,ALL,1X2,selector_predictions,Selector,1,8,3,0.8305262539436497,1.0
 30,ALL,1X2,selector_predictions,Selector,1,9,1,0.9188496894274535,1.0
 30,ALL,1X2,selector_predictions,Selector,2,0,4,0.0574887966761273,0.0
-30,ALL,1X2,selector_predictions,Selector,2,1,36,0.162935391968231,0.1388888888888889
+30,ALL,1X2,selector_predictions,Selector,2,1,37,0.16362528509301907,0.13513513513513514
 30,ALL,1X2,selector_predictions,Selector,2,2,58,0.24972628426827212,0.1896551724137931
 30,ALL,1X2,selector_predictions,Selector,2,3,61,0.3514172481163972,0.32786885245901637
 30,ALL,1X2,selector_predictions,Selector,2,4,25,0.44631677137902026,0.4
@@ -3378,12 +3378,12 @@
 30,ALL,1X2,selector_predictions,Selector,2,8,2,0.8356255875128948,1.0
 30,ALL,1X2,selector_predictions,Selector,X,0,3,0.07774740898779402,0.0
 30,ALL,1X2,selector_predictions,Selector,X,1,17,0.15235857443825374,0.23529411764705882
-30,ALL,1X2,selector_predictions,Selector,X,2,170,0.2510896894691034,0.2823529411764706
+30,ALL,1X2,selector_predictions,Selector,X,2,171,0.2508609782503811,0.2807017543859649
 30,ALL,1X2,selector_predictions,Selector,X,3,12,0.31037097934242214,0.3333333333333333
 30,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,0,1,0.06704620775056924,0.0
 30,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,1,1,0.16015037406930965,0.0
 30,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,2,15,0.2551961558645956,0.3333333333333333
-30,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,3,24,0.35736365418345434,0.4166666666666667
+30,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,3,25,0.35841118440642894,0.4
 30,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,4,32,0.4473512053120516,0.4375
 30,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,5,45,0.5496036725945123,0.5111111111111111
 30,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,6,39,0.6503276539252195,0.6666666666666666
@@ -3396,26 +3396,26 @@
 30,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,3,39,0.3496723460747804,0.3333333333333333
 30,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,4,45,0.4503963274054877,0.4888888888888889
 30,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,5,32,0.5526487946879484,0.5625
-30,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,6,24,0.6426363458165457,0.5833333333333334
+30,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,6,25,0.641588815593571,0.6
 30,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,7,15,0.7448038441354045,0.6666666666666666
 30,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,8,1,0.8398496259306903,1.0
 30,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,9,1,0.9329537922494308,1.0
 30,ALL,BTTS,predictions,Poisson,no,2,17,0.2739060321376193,0.4117647058823529
 30,ALL,BTTS,predictions,Poisson,no,3,47,0.3579436176359178,0.425531914893617
 30,ALL,BTTS,predictions,Poisson,no,4,73,0.4579165997379564,0.4246575342465753
-30,ALL,BTTS,predictions,Poisson,no,5,44,0.5493592561954561,0.4090909090909091
+30,ALL,BTTS,predictions,Poisson,no,5,45,0.549700009264011,0.4222222222222222
 30,ALL,BTTS,predictions,Poisson,no,6,19,0.6409265715961104,0.5263157894736842
 30,ALL,BTTS,predictions,Poisson,no,7,3,0.7332213364639756,0.3333333333333333
 30,ALL,BTTS,predictions,Poisson,yes,2,3,0.2667786635360245,0.6666666666666666
 30,ALL,BTTS,predictions,Poisson,yes,3,19,0.3590734284038895,0.47368421052631576
-30,ALL,BTTS,predictions,Poisson,yes,4,44,0.45064074380454394,0.5909090909090909
+30,ALL,BTTS,predictions,Poisson,yes,4,45,0.450299990735989,0.5777777777777777
 30,ALL,BTTS,predictions,Poisson,yes,5,73,0.5420834002620436,0.5753424657534246
 30,ALL,BTTS,predictions,Poisson,yes,6,47,0.6420563823640822,0.574468085106383
 30,ALL,BTTS,predictions,Poisson,yes,7,17,0.7260939678623807,0.5882352941176471
 30,ALL,CORNER 10.5,predictions,Poisson,over,0,1,0.04296607278033296,0.0
 30,ALL,CORNER 10.5,predictions,Poisson,over,1,6,0.18519250766907028,0.5
 30,ALL,CORNER 10.5,predictions,Poisson,over,2,32,0.26067393257804666,0.3125
-30,ALL,CORNER 10.5,predictions,Poisson,over,3,63,0.3428228543596225,0.3492063492063492
+30,ALL,CORNER 10.5,predictions,Poisson,over,3,64,0.3432499318569702,0.34375
 30,ALL,CORNER 10.5,predictions,Poisson,over,4,58,0.4464872176005873,0.4827586206896552
 30,ALL,CORNER 10.5,predictions,Poisson,over,5,35,0.5431940523192503,0.34285714285714286
 30,ALL,CORNER 10.5,predictions,Poisson,over,6,5,0.6303357811217092,0.8
@@ -3424,13 +3424,13 @@
 30,ALL,CORNER 10.5,predictions,Poisson,under,3,5,0.3696642188782908,0.2
 30,ALL,CORNER 10.5,predictions,Poisson,under,4,35,0.4568059476807498,0.6571428571428571
 30,ALL,CORNER 10.5,predictions,Poisson,under,5,58,0.5535127823994126,0.5172413793103449
-30,ALL,CORNER 10.5,predictions,Poisson,under,6,63,0.6571771456403774,0.6507936507936508
+30,ALL,CORNER 10.5,predictions,Poisson,under,6,64,0.6567500681430298,0.65625
 30,ALL,CORNER 10.5,predictions,Poisson,under,7,32,0.7393260674219534,0.6875
 30,ALL,CORNER 10.5,predictions,Poisson,under,8,6,0.8148074923309298,0.5
 30,ALL,CORNER 10.5,predictions,Poisson,under,9,1,0.9570339272196671,1.0
 30,ALL,CORNER 10.5,shadow_predictions,Poisson,over,1,6,0.18519250766907028,0.5
 30,ALL,CORNER 10.5,shadow_predictions,Poisson,over,2,32,0.26067393257804666,0.3125
-30,ALL,CORNER 10.5,shadow_predictions,Poisson,over,3,63,0.3428228543596225,0.3492063492063492
+30,ALL,CORNER 10.5,shadow_predictions,Poisson,over,3,64,0.3432499318569702,0.34375
 30,ALL,CORNER 10.5,shadow_predictions,Poisson,over,4,58,0.4464872176005873,0.4827586206896552
 30,ALL,CORNER 10.5,shadow_predictions,Poisson,over,5,34,0.5424175753827377,0.35294117647058826
 30,ALL,CORNER 10.5,shadow_predictions,Poisson,over,6,5,0.6303357811217092,0.8
@@ -3439,31 +3439,31 @@
 30,ALL,CORNER 10.5,shadow_predictions,Poisson,under,3,5,0.3696642188782908,0.2
 30,ALL,CORNER 10.5,shadow_predictions,Poisson,under,4,34,0.45758242461726223,0.6470588235294118
 30,ALL,CORNER 10.5,shadow_predictions,Poisson,under,5,58,0.5535127823994127,0.5172413793103449
-30,ALL,CORNER 10.5,shadow_predictions,Poisson,under,6,63,0.6571771456403774,0.6507936507936508
+30,ALL,CORNER 10.5,shadow_predictions,Poisson,under,6,64,0.6567500681430298,0.65625
 30,ALL,CORNER 10.5,shadow_predictions,Poisson,under,7,32,0.7393260674219534,0.6875
 30,ALL,CORNER 10.5,shadow_predictions,Poisson,under,8,6,0.8148074923309298,0.5
 30,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,1,2,0.18598068571467213,0.5
 30,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,2,24,0.25024006570331997,0.4166666666666667
-30,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,3,87,0.35379457904173606,0.3563218390804598
+30,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,3,88,0.3538612127142693,0.3522727272727273
 30,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,4,59,0.4471100773981165,0.4067796610169492
 30,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,5,24,0.5368357319695009,0.5
 30,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,6,4,0.6198112271377284,0.5
 30,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,3,4,0.3801887728622716,0.5
 30,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,4,24,0.4631642680304991,0.5
 30,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,5,59,0.5528899226018835,0.5932203389830508
-30,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,6,87,0.6462054209582639,0.6436781609195402
+30,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,6,88,0.6461387872857307,0.6477272727272727
 30,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,7,24,0.7497599342966801,0.5833333333333334
 30,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,8,2,0.8140193142853278,0.5
 30,ALL,CORNER 8.5,predictions,Poisson,over,1,1,0.15362418113196372,1.0
 30,ALL,CORNER 8.5,predictions,Poisson,over,3,1,0.3726021323686527,1.0
 30,ALL,CORNER 8.5,predictions,Poisson,over,4,17,0.4495070187128302,0.5882352941176471
 30,ALL,CORNER 8.5,predictions,Poisson,over,5,60,0.562680854685968,0.5833333333333334
-30,ALL,CORNER 8.5,predictions,Poisson,over,6,57,0.6543221886436893,0.6666666666666666
+30,ALL,CORNER 8.5,predictions,Poisson,over,6,58,0.6537893430959912,0.6551724137931034
 30,ALL,CORNER 8.5,predictions,Poisson,over,7,57,0.7469860482647577,0.7368421052631579
 30,ALL,CORNER 8.5,predictions,Poisson,over,8,9,0.8367287299847916,0.6666666666666666
 30,ALL,CORNER 8.5,predictions,Poisson,under,1,9,0.1632712700152084,0.3333333333333333
 30,ALL,CORNER 8.5,predictions,Poisson,under,2,57,0.2530139517352424,0.2631578947368421
-30,ALL,CORNER 8.5,predictions,Poisson,under,3,57,0.34567781135631076,0.3333333333333333
+30,ALL,CORNER 8.5,predictions,Poisson,under,3,58,0.3462106569040089,0.3448275862068966
 30,ALL,CORNER 8.5,predictions,Poisson,under,4,60,0.43731914531403215,0.4166666666666667
 30,ALL,CORNER 8.5,predictions,Poisson,under,5,17,0.5504929812871698,0.4117647058823529
 30,ALL,CORNER 8.5,predictions,Poisson,under,6,1,0.6273978676313473,0.0
@@ -3471,31 +3471,31 @@
 30,ALL,CORNER 8.5,shadow_predictions,Poisson,over,3,1,0.3726021323686527,1.0
 30,ALL,CORNER 8.5,shadow_predictions,Poisson,over,4,17,0.4495070187128302,0.5882352941176471
 30,ALL,CORNER 8.5,shadow_predictions,Poisson,over,5,60,0.562680854685968,0.5833333333333334
-30,ALL,CORNER 8.5,shadow_predictions,Poisson,over,6,57,0.6543221886436893,0.6666666666666666
+30,ALL,CORNER 8.5,shadow_predictions,Poisson,over,6,58,0.6537893430959912,0.6551724137931034
 30,ALL,CORNER 8.5,shadow_predictions,Poisson,over,7,56,0.7462276016884246,0.75
 30,ALL,CORNER 8.5,shadow_predictions,Poisson,over,8,9,0.8367287299847916,0.6666666666666666
 30,ALL,CORNER 8.5,shadow_predictions,Poisson,under,1,9,0.16327127001520836,0.3333333333333333
 30,ALL,CORNER 8.5,shadow_predictions,Poisson,under,2,56,0.2537723983115754,0.25
-30,ALL,CORNER 8.5,shadow_predictions,Poisson,under,3,57,0.34567781135631076,0.3333333333333333
+30,ALL,CORNER 8.5,shadow_predictions,Poisson,under,3,58,0.3462106569040089,0.3448275862068966
 30,ALL,CORNER 8.5,shadow_predictions,Poisson,under,4,60,0.43731914531403215,0.4166666666666667
 30,ALL,CORNER 8.5,shadow_predictions,Poisson,under,5,17,0.5504929812871698,0.4117647058823529
 30,ALL,CORNER 8.5,shadow_predictions,Poisson,under,6,1,0.6273978676313473,0.0
 30,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,3,1,0.3740830854283912,1.0
 30,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,4,21,0.4612100574744978,0.5714285714285714
-30,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,5,52,0.5630229730177971,0.6923076923076923
+30,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,5,53,0.563584523542547,0.6792452830188679
 30,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,6,84,0.6425339161695952,0.6190476190476191
 30,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,7,39,0.7386029916469404,0.717948717948718
 30,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,8,3,0.8159654265522033,1.0
 30,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,1,3,0.18403457344779675,0.0
 30,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,2,39,0.2613970083530596,0.28205128205128205
 30,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,3,84,0.3574660838304048,0.38095238095238093
-30,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,4,52,0.43697702698220287,0.3076923076923077
+30,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,4,53,0.43641547645745304,0.32075471698113206
 30,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,5,21,0.5387899425255023,0.42857142857142855
 30,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,6,1,0.6259169145716088,0.0
 30,ALL,CORNER 9.5,predictions,Poisson,over,0,1,0.08449886618039844,1.0
 30,ALL,CORNER 9.5,predictions,Poisson,over,2,6,0.2846070450692964,0.5
 30,ALL,CORNER 9.5,predictions,Poisson,over,3,21,0.3554782247805733,0.38095238095238093
-30,ALL,CORNER 9.5,predictions,Poisson,over,4,65,0.4496878302575277,0.49230769230769234
+30,ALL,CORNER 9.5,predictions,Poisson,over,4,66,0.45036478413653774,0.48484848484848486
 30,ALL,CORNER 9.5,predictions,Poisson,over,5,56,0.5536296439371281,0.5714285714285714
 30,ALL,CORNER 9.5,predictions,Poisson,over,6,44,0.6472702287575385,0.5227272727272727
 30,ALL,CORNER 9.5,predictions,Poisson,over,7,7,0.7282548093786867,0.5714285714285714
@@ -3504,13 +3504,13 @@
 30,ALL,CORNER 9.5,predictions,Poisson,under,2,7,0.27174519062131325,0.42857142857142855
 30,ALL,CORNER 9.5,predictions,Poisson,under,3,44,0.3527297712424616,0.4772727272727273
 30,ALL,CORNER 9.5,predictions,Poisson,under,4,56,0.44637035606287195,0.42857142857142855
-30,ALL,CORNER 9.5,predictions,Poisson,under,5,65,0.5503121697424724,0.5076923076923077
+30,ALL,CORNER 9.5,predictions,Poisson,under,5,66,0.5496352158634623,0.5151515151515151
 30,ALL,CORNER 9.5,predictions,Poisson,under,6,21,0.6445217752194267,0.6190476190476191
 30,ALL,CORNER 9.5,predictions,Poisson,under,7,6,0.7153929549307035,0.5
 30,ALL,CORNER 9.5,predictions,Poisson,under,9,1,0.9155011338196016,0.0
 30,ALL,CORNER 9.5,shadow_predictions,Poisson,over,2,6,0.2846070450692964,0.5
 30,ALL,CORNER 9.5,shadow_predictions,Poisson,over,3,21,0.3554782247805733,0.38095238095238093
-30,ALL,CORNER 9.5,shadow_predictions,Poisson,over,4,65,0.4496878302575277,0.49230769230769234
+30,ALL,CORNER 9.5,shadow_predictions,Poisson,over,4,66,0.45036478413653774,0.48484848484848486
 30,ALL,CORNER 9.5,shadow_predictions,Poisson,over,5,56,0.5536296439371281,0.5714285714285714
 30,ALL,CORNER 9.5,shadow_predictions,Poisson,over,6,43,0.6463696928269477,0.5348837209302325
 30,ALL,CORNER 9.5,shadow_predictions,Poisson,over,7,7,0.7282548093786867,0.5714285714285714
@@ -3519,19 +3519,19 @@
 30,ALL,CORNER 9.5,shadow_predictions,Poisson,under,2,7,0.2717451906213132,0.42857142857142855
 30,ALL,CORNER 9.5,shadow_predictions,Poisson,under,3,43,0.3536303071730524,0.46511627906976744
 30,ALL,CORNER 9.5,shadow_predictions,Poisson,under,4,56,0.44637035606287195,0.42857142857142855
-30,ALL,CORNER 9.5,shadow_predictions,Poisson,under,5,65,0.5503121697424724,0.5076923076923077
+30,ALL,CORNER 9.5,shadow_predictions,Poisson,under,5,66,0.5496352158634623,0.5151515151515151
 30,ALL,CORNER 9.5,shadow_predictions,Poisson,under,6,21,0.6445217752194268,0.6190476190476191
 30,ALL,CORNER 9.5,shadow_predictions,Poisson,under,7,6,0.7153929549307035,0.5
 30,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,2,3,0.284615928327801,0.6666666666666666
 30,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,3,23,0.3554799641633054,0.4782608695652174
-30,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,4,76,0.46130373923391876,0.4605263157894737
+30,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,4,77,0.46145249903175317,0.45454545454545453
 30,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,5,63,0.5480490538491339,0.5555555555555556
 30,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,6,29,0.6351819893835329,0.5862068965517241
 30,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,7,6,0.7157819026368197,0.5
 30,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,2,6,0.2842180973631803,0.5
 30,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,3,29,0.364818010616467,0.41379310344827586
 30,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,4,63,0.451950946150866,0.4444444444444444
-30,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,5,76,0.5386962607660812,0.5394736842105263
+30,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,5,77,0.5385475009682469,0.5454545454545454
 30,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,6,23,0.6445200358366946,0.5217391304347826
 30,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,7,3,0.715384071672199,0.3333333333333333
 30,ALL,HTFT,predictions,Poisson,1/1,0,13,0.07690713150151972,0.23076923076923078
@@ -3615,17 +3615,17 @@
 30,ALL,HTFT,shadow_predictions,Poisson,X/X,2,16,0.2236990769450718,0.1875
 30,ALL,OU 1.5,predictions,Poisson,over,5,12,0.5507874571048091,0.8333333333333334
 30,ALL,OU 1.5,predictions,Poisson,over,6,31,0.6530793117769341,0.7419354838709677
-30,ALL,OU 1.5,predictions,Poisson,over,7,76,0.7531624081379487,0.7631578947368421
+30,ALL,OU 1.5,predictions,Poisson,over,7,77,0.7526550287568045,0.7532467532467533
 30,ALL,OU 1.5,predictions,Poisson,over,8,67,0.849232926778143,0.8208955223880597
 30,ALL,OU 1.5,predictions,Poisson,over,9,17,0.9193424980317177,0.8823529411764706
 30,ALL,OU 1.5,predictions,Poisson,under,0,17,0.0806575019682823,0.11764705882352941
 30,ALL,OU 1.5,predictions,Poisson,under,1,67,0.15076707322185703,0.1791044776119403
-30,ALL,OU 1.5,predictions,Poisson,under,2,76,0.2468375918620514,0.23684210526315788
+30,ALL,OU 1.5,predictions,Poisson,under,2,77,0.2473449712431955,0.24675324675324675
 30,ALL,OU 1.5,predictions,Poisson,under,3,31,0.34692068822306593,0.25806451612903225
 30,ALL,OU 1.5,predictions,Poisson,under,4,12,0.4492125428951909,0.16666666666666666
 30,ALL,OU 2.5,predictions,Poisson,over,2,8,0.2672794073328173,0.625
 30,ALL,OU 2.5,predictions,Poisson,over,3,24,0.3602087343012834,0.4166666666666667
-30,ALL,OU 2.5,predictions,Poisson,over,4,45,0.4599318548789504,0.5777777777777777
+30,ALL,OU 2.5,predictions,Poisson,over,4,46,0.45988831152401327,0.5652173913043478
 30,ALL,OU 2.5,predictions,Poisson,over,5,53,0.5494126532815374,0.5660377358490566
 30,ALL,OU 2.5,predictions,Poisson,over,6,43,0.6524767375474813,0.5581395348837209
 30,ALL,OU 2.5,predictions,Poisson,over,7,26,0.7462877585383001,0.7692307692307693
@@ -3634,12 +3634,12 @@
 30,ALL,OU 2.5,predictions,Poisson,under,2,26,0.25371224146169996,0.23076923076923078
 30,ALL,OU 2.5,predictions,Poisson,under,3,43,0.34752326245251874,0.4418604651162791
 30,ALL,OU 2.5,predictions,Poisson,under,4,53,0.45058734671846257,0.4339622641509434
-30,ALL,OU 2.5,predictions,Poisson,under,5,45,0.5400681451210496,0.4222222222222222
+30,ALL,OU 2.5,predictions,Poisson,under,5,46,0.5401116884759868,0.43478260869565216
 30,ALL,OU 2.5,predictions,Poisson,under,6,24,0.6397912656987166,0.5833333333333334
 30,ALL,OU 2.5,predictions,Poisson,under,7,8,0.7327205926671827,0.375
 30,ALL,OU 2.5,selector_predictions,Poisson,over,2,7,0.27146601186887565,0.7142857142857143
 30,ALL,OU 2.5,selector_predictions,Poisson,over,3,23,0.35947147316941225,0.43478260869565216
-30,ALL,OU 2.5,selector_predictions,Poisson,over,4,45,0.4599318548789504,0.5777777777777777
+30,ALL,OU 2.5,selector_predictions,Poisson,over,4,46,0.45988831152401327,0.5652173913043478
 30,ALL,OU 2.5,selector_predictions,Poisson,over,5,51,0.5489331657495282,0.5686274509803921
 30,ALL,OU 2.5,selector_predictions,Poisson,over,6,40,0.6510547325125724,0.6
 30,ALL,OU 2.5,selector_predictions,Poisson,over,7,24,0.7469476288830642,0.7916666666666666
@@ -3648,11 +3648,11 @@
 30,ALL,OU 2.5,selector_predictions,Poisson,under,2,24,0.25305237111693585,0.20833333333333334
 30,ALL,OU 2.5,selector_predictions,Poisson,under,3,40,0.3489452674874276,0.4
 30,ALL,OU 2.5,selector_predictions,Poisson,under,4,51,0.4510668342504717,0.43137254901960786
-30,ALL,OU 2.5,selector_predictions,Poisson,under,5,45,0.5400681451210496,0.4222222222222222
+30,ALL,OU 2.5,selector_predictions,Poisson,under,5,46,0.5401116884759868,0.43478260869565216
 30,ALL,OU 2.5,selector_predictions,Poisson,under,6,23,0.6405285268305877,0.5652173913043478
 30,ALL,OU 2.5,selector_predictions,Poisson,under,7,7,0.7285339881311244,0.2857142857142857
 30,ALL,OU 2.5,selector_predictions,Selector,over,3,14,0.3624100391804768,0.35714285714285715
-30,ALL,OU 2.5,selector_predictions,Selector,over,4,59,0.4561448570999199,0.5084745762711864
+30,ALL,OU 2.5,selector_predictions,Selector,over,4,60,0.4559963562049347,0.5
 30,ALL,OU 2.5,selector_predictions,Selector,over,5,70,0.5451306274453259,0.5857142857142857
 30,ALL,OU 2.5,selector_predictions,Selector,over,6,40,0.6398600317993015,0.75
 30,ALL,OU 2.5,selector_predictions,Selector,over,7,8,0.7377251062549532,0.875
@@ -3661,11 +3661,11 @@
 30,ALL,OU 2.5,selector_predictions,Selector,under,2,8,0.26227489374504664,0.125
 30,ALL,OU 2.5,selector_predictions,Selector,under,3,40,0.3601399682006985,0.25
 30,ALL,OU 2.5,selector_predictions,Selector,under,4,70,0.4548693725546741,0.4142857142857143
-30,ALL,OU 2.5,selector_predictions,Selector,under,5,59,0.5438551429000801,0.4915254237288136
+30,ALL,OU 2.5,selector_predictions,Selector,under,5,60,0.5440036437950653,0.5
 30,ALL,OU 2.5,selector_predictions,Selector,under,6,14,0.6375899608195231,0.6428571428571429
 30,ALL,OU 3.5,predictions,Poisson,over,0,3,0.0949296106830866,0.3333333333333333
 30,ALL,OU 3.5,predictions,Poisson,over,1,29,0.15952726545516477,0.2413793103448276
-30,ALL,OU 3.5,predictions,Poisson,over,2,58,0.25603852065748484,0.29310344827586204
+30,ALL,OU 3.5,predictions,Poisson,over,2,59,0.255832401432696,0.288135593220339
 30,ALL,OU 3.5,predictions,Poisson,over,3,48,0.34741649337487934,0.4375
 30,ALL,OU 3.5,predictions,Poisson,over,4,38,0.4468685175441679,0.3684210526315789
 30,ALL,OU 3.5,predictions,Poisson,over,5,19,0.541433097609405,0.631578947368421
@@ -3674,7 +3674,7 @@
 30,ALL,OU 3.5,predictions,Poisson,under,4,19,0.4585669023905951,0.3684210526315789
 30,ALL,OU 3.5,predictions,Poisson,under,5,38,0.5531314824558321,0.631578947368421
 30,ALL,OU 3.5,predictions,Poisson,under,6,48,0.6525835066251207,0.5625
-30,ALL,OU 3.5,predictions,Poisson,under,7,58,0.7439614793425152,0.7068965517241379
+30,ALL,OU 3.5,predictions,Poisson,under,7,59,0.7441675985673041,0.711864406779661
 30,ALL,OU 3.5,predictions,Poisson,under,8,29,0.8404727345448353,0.7586206896551724
 30,ALL,OU 3.5,predictions,Poisson,under,9,3,0.9050703893169135,0.6666666666666666
 30,B1,1X2,predictions,Poisson,1,1,1,0.11723102203857291,0.0
@@ -7885,42 +7885,42 @@
 30,T1,1X2,predictions,Poisson,1,3,3,0.3536231997270534,0.3333333333333333
 30,T1,1X2,predictions,Poisson,1,4,2,0.4673998470825874,1.0
 30,T1,1X2,predictions,Poisson,1,5,2,0.548665533579269,0.5
-30,T1,1X2,predictions,Poisson,1,6,1,0.6101269846969525,1.0
-30,T1,1X2,predictions,Poisson,2,1,1,0.11543234883763814,0.0
+30,T1,1X2,predictions,Poisson,1,6,2,0.6132875374695664,1.0
+30,T1,1X2,predictions,Poisson,2,1,2,0.13482212003667265,0.0
 30,T1,1X2,predictions,Poisson,2,2,3,0.25906147433371834,0.3333333333333333
 30,T1,1X2,predictions,Poisson,2,3,3,0.3509908299849145,0.0
 30,T1,1X2,predictions,Poisson,2,4,2,0.4532569090880121,1.0
 30,T1,1X2,predictions,Poisson,2,5,1,0.566375433398207,1.0
 30,T1,1X2,predictions,Poisson,2,6,1,0.6205517809227816,1.0
-30,T1,1X2,predictions,Poisson,X,2,11,0.23672140484370585,0.09090909090909091
+30,T1,1X2,predictions,Poisson,X,2,12,0.23610628931690644,0.08333333333333333
 30,T1,1X2,selector_predictions,Poisson,1,1,2,0.18293595305072263,0.0
 30,T1,1X2,selector_predictions,Poisson,1,2,1,0.28803500112541564,0.0
 30,T1,1X2,selector_predictions,Poisson,1,3,3,0.3536231997270534,0.3333333333333333
 30,T1,1X2,selector_predictions,Poisson,1,4,2,0.4673998470825874,1.0
 30,T1,1X2,selector_predictions,Poisson,1,5,2,0.548665533579269,0.5
-30,T1,1X2,selector_predictions,Poisson,1,6,1,0.6101269846969525,1.0
-30,T1,1X2,selector_predictions,Poisson,2,1,1,0.11543234883763814,0.0
+30,T1,1X2,selector_predictions,Poisson,1,6,2,0.6132875374695664,1.0
+30,T1,1X2,selector_predictions,Poisson,2,1,2,0.13482212003667265,0.0
 30,T1,1X2,selector_predictions,Poisson,2,2,3,0.25906147433371834,0.3333333333333333
 30,T1,1X2,selector_predictions,Poisson,2,3,3,0.3509908299849145,0.0
 30,T1,1X2,selector_predictions,Poisson,2,4,2,0.4532569090880121,1.0
 30,T1,1X2,selector_predictions,Poisson,2,5,1,0.566375433398207,1.0
 30,T1,1X2,selector_predictions,Poisson,2,6,1,0.6205517809227816,1.0
-30,T1,1X2,selector_predictions,Poisson,X,2,11,0.23672140484370585,0.09090909090909091
+30,T1,1X2,selector_predictions,Poisson,X,2,12,0.23610628931690644,0.08333333333333333
 30,T1,1X2,selector_predictions,Selector,1,0,1,0.08993579519942942,0.0
 30,T1,1X2,selector_predictions,Selector,1,1,1,0.1777613768564343,0.0
 30,T1,1X2,selector_predictions,Selector,1,2,1,0.26144996510783475,0.0
 30,T1,1X2,selector_predictions,Selector,1,3,3,0.36984256856849385,0.3333333333333333
 30,T1,1X2,selector_predictions,Selector,1,4,2,0.4608363397153679,0.5
-30,T1,1X2,selector_predictions,Selector,1,5,3,0.5472546980190574,1.0
-30,T1,1X2,selector_predictions,Selector,2,1,1,0.18518907248308056,0.0
+30,T1,1X2,selector_predictions,Selector,1,5,4,0.5603306463510468,1.0
+30,T1,1X2,selector_predictions,Selector,2,1,2,0.18682525503423522,0.0
 30,T1,1X2,selector_predictions,Selector,2,2,3,0.26336626933385393,0.0
 30,T1,1X2,selector_predictions,Selector,2,3,4,0.3584227267551887,0.75
 30,T1,1X2,selector_predictions,Selector,2,4,1,0.49945190280296503,0.0
 30,T1,1X2,selector_predictions,Selector,2,6,1,0.6246170043988724,1.0
 30,T1,1X2,selector_predictions,Selector,2,8,1,0.8026041018887362,1.0
 30,T1,1X2,selector_predictions,Selector,X,1,2,0.15254086082826387,0.0
-30,T1,1X2,selector_predictions,Selector,X,2,9,0.23968387393226814,0.1111111111111111
-30,T1,AH -0.5,predictions,Poisson,away_plus_0_5,3,1,0.3898730153030475,0.0
+30,T1,1X2,selector_predictions,Selector,X,2,10,0.2369134936458009,0.1
+30,T1,AH -0.5,predictions,Poisson,away_plus_0_5,3,2,0.38671246253043357,0.0
 30,T1,AH -0.5,predictions,Poisson,away_plus_0_5,4,2,0.4513344664207311,0.5
 30,T1,AH -0.5,predictions,Poisson,away_plus_0_5,5,2,0.5326001529174126,0.0
 30,T1,AH -0.5,predictions,Poisson,away_plus_0_5,6,3,0.6463768002729465,0.6666666666666666
@@ -7931,88 +7931,88 @@
 30,T1,AH -0.5,predictions,Poisson,home_minus_0_5,3,3,0.3536231997270534,0.3333333333333333
 30,T1,AH -0.5,predictions,Poisson,home_minus_0_5,4,2,0.4673998470825874,1.0
 30,T1,AH -0.5,predictions,Poisson,home_minus_0_5,5,2,0.548665533579269,0.5
-30,T1,AH -0.5,predictions,Poisson,home_minus_0_5,6,1,0.6101269846969525,1.0
+30,T1,AH -0.5,predictions,Poisson,home_minus_0_5,6,2,0.6132875374695664,1.0
 30,T1,BTTS,predictions,Poisson,no,3,5,0.35630235374376185,0.6
 30,T1,BTTS,predictions,Poisson,no,4,3,0.4498417091326575,0.6666666666666666
-30,T1,BTTS,predictions,Poisson,no,5,2,0.5167147716773817,0.5
+30,T1,BTTS,predictions,Poisson,no,5,3,0.5327075625450636,0.6666666666666666
 30,T1,BTTS,predictions,Poisson,no,7,1,0.7342918458980283,0.0
 30,T1,BTTS,predictions,Poisson,yes,2,1,0.26570815410197174,1.0
-30,T1,BTTS,predictions,Poisson,yes,4,2,0.48328522832261833,0.5
+30,T1,BTTS,predictions,Poisson,yes,4,3,0.4672924374549365,0.3333333333333333
 30,T1,BTTS,predictions,Poisson,yes,5,3,0.5501582908673425,0.3333333333333333
 30,T1,BTTS,predictions,Poisson,yes,6,5,0.6436976462562382,0.4
 30,T1,CORNER 10.5,predictions,Poisson,over,1,1,0.19186872659169033,0.0
 30,T1,CORNER 10.5,predictions,Poisson,over,2,3,0.2576949082177376,0.0
-30,T1,CORNER 10.5,predictions,Poisson,over,3,4,0.3407465834466138,0.25
+30,T1,CORNER 10.5,predictions,Poisson,over,3,5,0.3466284295952659,0.2
 30,T1,CORNER 10.5,predictions,Poisson,over,4,1,0.40132559261264633,1.0
 30,T1,CORNER 10.5,predictions,Poisson,over,5,2,0.525098762073126,0.0
 30,T1,CORNER 10.5,predictions,Poisson,under,4,2,0.4749012379268739,1.0
 30,T1,CORNER 10.5,predictions,Poisson,under,5,1,0.5986744073873537,0.0
-30,T1,CORNER 10.5,predictions,Poisson,under,6,4,0.6592534165533862,0.75
+30,T1,CORNER 10.5,predictions,Poisson,under,6,5,0.6533715704047341,0.8
 30,T1,CORNER 10.5,predictions,Poisson,under,7,3,0.7423050917822623,1.0
 30,T1,CORNER 10.5,predictions,Poisson,under,8,1,0.8081312734083096,1.0
 30,T1,CORNER 10.5,shadow_predictions,Poisson,over,1,1,0.19186872659169033,0.0
 30,T1,CORNER 10.5,shadow_predictions,Poisson,over,2,3,0.2576949082177376,0.0
-30,T1,CORNER 10.5,shadow_predictions,Poisson,over,3,4,0.3407465834466138,0.25
+30,T1,CORNER 10.5,shadow_predictions,Poisson,over,3,5,0.3466284295952659,0.2
 30,T1,CORNER 10.5,shadow_predictions,Poisson,over,4,1,0.40132559261264633,1.0
 30,T1,CORNER 10.5,shadow_predictions,Poisson,over,5,2,0.525098762073126,0.0
 30,T1,CORNER 10.5,shadow_predictions,Poisson,under,4,2,0.47490123792687394,1.0
 30,T1,CORNER 10.5,shadow_predictions,Poisson,under,5,1,0.5986744073873537,0.0
-30,T1,CORNER 10.5,shadow_predictions,Poisson,under,6,4,0.6592534165533862,0.75
+30,T1,CORNER 10.5,shadow_predictions,Poisson,under,6,5,0.6533715704047341,0.8
 30,T1,CORNER 10.5,shadow_predictions,Poisson,under,7,3,0.7423050917822623,1.0
 30,T1,CORNER 10.5,shadow_predictions,Poisson,under,8,1,0.8081312734083097,1.0
 30,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,2,2,0.22468932375996337,0.0
-30,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,3,6,0.33892942232948736,0.16666666666666666
+30,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,3,7,0.34189069660022653,0.14285714285714285
 30,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,4,3,0.4490920869103845,0.3333333333333333
 30,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,5,3,0.5509079130896155,0.6666666666666666
-30,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,6,6,0.6610705776705127,0.8333333333333334
+30,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,6,7,0.6581093033997735,0.8571428571428571
 30,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,7,2,0.7753106762400366,1.0
 30,T1,CORNER 8.5,predictions,Poisson,over,4,2,0.433173648443792,0.0
 30,T1,CORNER 8.5,predictions,Poisson,over,5,5,0.5581393662122254,0.6
-30,T1,CORNER 8.5,predictions,Poisson,over,6,2,0.6456353128696435,0.5
+30,T1,CORNER 8.5,predictions,Poisson,over,6,3,0.6382292575388285,0.3333333333333333
 30,T1,CORNER 8.5,predictions,Poisson,over,7,2,0.7567052072397349,0.5
 30,T1,CORNER 8.5,predictions,Poisson,under,2,2,0.2432947927602651,0.5
-30,T1,CORNER 8.5,predictions,Poisson,under,3,2,0.3543646871303565,0.5
+30,T1,CORNER 8.5,predictions,Poisson,under,3,3,0.3617707424611714,0.6666666666666666
 30,T1,CORNER 8.5,predictions,Poisson,under,4,5,0.4418606337877747,0.4
 30,T1,CORNER 8.5,predictions,Poisson,under,5,2,0.566826351556208,1.0
 30,T1,CORNER 8.5,shadow_predictions,Poisson,over,4,2,0.433173648443792,0.0
 30,T1,CORNER 8.5,shadow_predictions,Poisson,over,5,5,0.5581393662122254,0.6
-30,T1,CORNER 8.5,shadow_predictions,Poisson,over,6,2,0.6456353128696435,0.5
+30,T1,CORNER 8.5,shadow_predictions,Poisson,over,6,3,0.6382292575388285,0.3333333333333333
 30,T1,CORNER 8.5,shadow_predictions,Poisson,over,7,2,0.7567052072397349,0.5
 30,T1,CORNER 8.5,shadow_predictions,Poisson,under,2,2,0.2432947927602651,0.5
-30,T1,CORNER 8.5,shadow_predictions,Poisson,under,3,2,0.35436468713035646,0.5
+30,T1,CORNER 8.5,shadow_predictions,Poisson,under,3,3,0.3617707424611714,0.6666666666666666
 30,T1,CORNER 8.5,shadow_predictions,Poisson,under,4,5,0.4418606337877747,0.4
 30,T1,CORNER 8.5,shadow_predictions,Poisson,under,5,2,0.566826351556208,1.0
 30,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,4,2,0.44172020396992145,0.0
-30,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,5,4,0.5538864077130836,0.5
+30,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,5,5,0.5616661563363744,0.4
 30,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,6,5,0.6479112735402212,0.6
 30,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,3,5,0.35208872645977884,0.4
-30,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,4,4,0.4461135922869163,0.5
+30,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,4,5,0.4383338436636256,0.6
 30,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,5,2,0.5582797960300785,1.0
 30,T1,CORNER 9.5,predictions,Poisson,over,2,1,0.29302216516629975,0.0
 30,T1,CORNER 9.5,predictions,Poisson,over,3,2,0.3471922024848856,0.0
-30,T1,CORNER 9.5,predictions,Poisson,over,4,4,0.4399971742094514,0.5
+30,T1,CORNER 9.5,predictions,Poisson,over,4,5,0.45087109662199965,0.4
 30,T1,CORNER 9.5,predictions,Poisson,over,5,2,0.5183829317935396,0.5
 30,T1,CORNER 9.5,predictions,Poisson,over,6,2,0.6457544210764616,0.0
 30,T1,CORNER 9.5,predictions,Poisson,under,3,2,0.3542455789235383,1.0
 30,T1,CORNER 9.5,predictions,Poisson,under,4,2,0.48161706820646044,0.5
-30,T1,CORNER 9.5,predictions,Poisson,under,5,4,0.5600028257905487,0.5
+30,T1,CORNER 9.5,predictions,Poisson,under,5,5,0.5491289033780005,0.6
 30,T1,CORNER 9.5,predictions,Poisson,under,6,2,0.6528077975151144,1.0
 30,T1,CORNER 9.5,predictions,Poisson,under,7,1,0.7069778348337002,1.0
 30,T1,CORNER 9.5,shadow_predictions,Poisson,over,2,1,0.29302216516629975,0.0
 30,T1,CORNER 9.5,shadow_predictions,Poisson,over,3,2,0.3471922024848856,0.0
-30,T1,CORNER 9.5,shadow_predictions,Poisson,over,4,4,0.4399971742094514,0.5
+30,T1,CORNER 9.5,shadow_predictions,Poisson,over,4,5,0.45087109662199965,0.4
 30,T1,CORNER 9.5,shadow_predictions,Poisson,over,5,2,0.5183829317935396,0.5
 30,T1,CORNER 9.5,shadow_predictions,Poisson,over,6,2,0.6457544210764616,0.0
 30,T1,CORNER 9.5,shadow_predictions,Poisson,under,3,2,0.3542455789235383,1.0
 30,T1,CORNER 9.5,shadow_predictions,Poisson,under,4,2,0.48161706820646044,0.5
-30,T1,CORNER 9.5,shadow_predictions,Poisson,under,5,4,0.5600028257905487,0.5
+30,T1,CORNER 9.5,shadow_predictions,Poisson,under,5,5,0.5491289033780005,0.6
 30,T1,CORNER 9.5,shadow_predictions,Poisson,under,6,2,0.6528077975151145,1.0
 30,T1,CORNER 9.5,shadow_predictions,Poisson,under,7,1,0.7069778348337002,1.0
 30,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,3,2,0.3235752599934274,0.0
-30,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,4,6,0.450596370484229,0.3333333333333333
+30,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,4,7,0.4537623523675052,0.2857142857142857
 30,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,5,3,0.5630111467934434,0.3333333333333333
 30,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,4,3,0.4369888532065566,0.6666666666666666
-30,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,5,6,0.549403629515771,0.6666666666666666
+30,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,5,7,0.5462376476324948,0.7142857142857143
 30,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,6,2,0.6764247400065726,1.0
 30,T1,HTFT,predictions,Poisson,1/1,0,1,0.09081236951865207,0.0
 30,T1,HTFT,predictions,Poisson,1/1,1,3,0.15144591833285534,0.0
@@ -8073,45 +8073,45 @@
 30,T1,HTFT,shadow_predictions,Poisson,X/X,2,1,0.21665555294199004,0.0
 30,T1,OU 1.5,predictions,Poisson,over,5,1,0.5451446353248542,1.0
 30,T1,OU 1.5,predictions,Poisson,over,6,1,0.6849722911969238,0.0
-30,T1,OU 1.5,predictions,Poisson,over,7,4,0.7636028656415654,0.75
+30,T1,OU 1.5,predictions,Poisson,over,7,5,0.7537011316712231,0.6
 30,T1,OU 1.5,predictions,Poisson,over,8,5,0.8465697245838208,1.0
 30,T1,OU 1.5,predictions,Poisson,under,1,5,0.15343027541617915,0.0
-30,T1,OU 1.5,predictions,Poisson,under,2,4,0.2363971343584345,0.25
+30,T1,OU 1.5,predictions,Poisson,under,2,5,0.24629886832877687,0.4
 30,T1,OU 1.5,predictions,Poisson,under,3,1,0.3150277088030762,1.0
 30,T1,OU 1.5,predictions,Poisson,under,4,1,0.45485536467514576,0.0
 30,T1,OU 2.5,predictions,Poisson,over,2,1,0.27661602569383403,1.0
-30,T1,OU 2.5,predictions,Poisson,over,4,2,0.4529024012984568,0.5
+30,T1,OU 2.5,predictions,Poisson,over,4,3,0.45457788771625274,0.3333333333333333
 30,T1,OU 2.5,predictions,Poisson,over,5,3,0.5373422977074768,0.6666666666666666
 30,T1,OU 2.5,predictions,Poisson,over,6,5,0.6495128609243597,0.8
 30,T1,OU 2.5,predictions,Poisson,under,3,5,0.3504871390756404,0.2
 30,T1,OU 2.5,predictions,Poisson,under,4,3,0.4626577022925233,0.3333333333333333
-30,T1,OU 2.5,predictions,Poisson,under,5,2,0.5470975987015432,0.5
+30,T1,OU 2.5,predictions,Poisson,under,5,3,0.5454221122837473,0.6666666666666666
 30,T1,OU 2.5,predictions,Poisson,under,7,1,0.723383974306166,0.0
 30,T1,OU 2.5,selector_predictions,Poisson,over,2,1,0.27661602569383403,1.0
-30,T1,OU 2.5,selector_predictions,Poisson,over,4,2,0.4529024012984568,0.5
+30,T1,OU 2.5,selector_predictions,Poisson,over,4,3,0.45457788771625274,0.3333333333333333
 30,T1,OU 2.5,selector_predictions,Poisson,over,5,3,0.5373422977074768,0.6666666666666666
 30,T1,OU 2.5,selector_predictions,Poisson,over,6,5,0.6495128609243597,0.8
 30,T1,OU 2.5,selector_predictions,Poisson,under,3,5,0.3504871390756404,0.2
 30,T1,OU 2.5,selector_predictions,Poisson,under,4,3,0.4626577022925233,0.3333333333333333
-30,T1,OU 2.5,selector_predictions,Poisson,under,5,2,0.5470975987015432,0.5
+30,T1,OU 2.5,selector_predictions,Poisson,under,5,3,0.5454221122837473,0.6666666666666666
 30,T1,OU 2.5,selector_predictions,Poisson,under,7,1,0.723383974306166,0.0
 30,T1,OU 2.5,selector_predictions,Selector,over,3,1,0.3339063331530068,1.0
-30,T1,OU 2.5,selector_predictions,Selector,over,4,2,0.43656763843959634,0.5
+30,T1,OU 2.5,selector_predictions,Selector,over,4,3,0.4401233600933332,0.3333333333333333
 30,T1,OU 2.5,selector_predictions,Selector,over,5,3,0.5491718634094788,1.0
 30,T1,OU 2.5,selector_predictions,Selector,over,6,4,0.6556815154647518,0.5
 30,T1,OU 2.5,selector_predictions,Selector,over,7,1,0.7927532046096067,1.0
 30,T1,OU 2.5,selector_predictions,Selector,under,2,1,0.20724679539039326,0.0
 30,T1,OU 2.5,selector_predictions,Selector,under,3,4,0.34431848453524816,0.5
 30,T1,OU 2.5,selector_predictions,Selector,under,4,3,0.4508281365905213,0.0
-30,T1,OU 2.5,selector_predictions,Selector,under,5,2,0.5634323615604038,0.5
+30,T1,OU 2.5,selector_predictions,Selector,under,5,3,0.5598766399066668,0.6666666666666666
 30,T1,OU 2.5,selector_predictions,Selector,under,6,1,0.6660936668469932,0.0
 30,T1,OU 3.5,predictions,Poisson,over,1,1,0.11308322857552663,0.0
-30,T1,OU 3.5,predictions,Poisson,over,2,3,0.25786575040171794,0.6666666666666666
+30,T1,OU 3.5,predictions,Poisson,over,2,4,0.2543686844000238,0.5
 30,T1,OU 3.5,predictions,Poisson,over,3,2,0.32571939565715746,0.5
 30,T1,OU 3.5,predictions,Poisson,over,4,5,0.4299616311274875,0.4
 30,T1,OU 3.5,predictions,Poisson,under,5,5,0.5700383688725126,0.6
 30,T1,OU 3.5,predictions,Poisson,under,6,2,0.6742806043428425,0.5
-30,T1,OU 3.5,predictions,Poisson,under,7,3,0.742134249598282,0.3333333333333333
+30,T1,OU 3.5,predictions,Poisson,under,7,4,0.7456313155999762,0.5
 30,T1,OU 3.5,predictions,Poisson,under,8,1,0.8869167714244733,1.0
 90,ALL,1X2,predictions,Poisson,1,0,2,0.07411162396604887,0.0
 90,ALL,1X2,predictions,Poisson,1,1,15,0.16388693505792024,0.4666666666666667
@@ -8119,12 +8119,12 @@
 90,ALL,1X2,predictions,Poisson,1,3,39,0.3496723460747804,0.3333333333333333
 90,ALL,1X2,predictions,Poisson,1,4,45,0.4503963274054877,0.4888888888888889
 90,ALL,1X2,predictions,Poisson,1,5,32,0.5526487946879484,0.5625
-90,ALL,1X2,predictions,Poisson,1,6,24,0.6426363458165457,0.5833333333333334
+90,ALL,1X2,predictions,Poisson,1,6,25,0.641588815593571,0.6
 90,ALL,1X2,predictions,Poisson,1,7,15,0.7448038441354045,0.6666666666666666
 90,ALL,1X2,predictions,Poisson,1,8,1,0.8398496259306903,1.0
 90,ALL,1X2,predictions,Poisson,1,9,1,0.9329537922494308,1.0
 90,ALL,1X2,predictions,Poisson,2,0,9,0.0735563829914847,0.1111111111111111
-90,ALL,1X2,predictions,Poisson,2,1,46,0.15478945155955817,0.17391304347826086
+90,ALL,1X2,predictions,Poisson,2,1,47,0.15477716304202943,0.1702127659574468
 90,ALL,1X2,predictions,Poisson,2,2,38,0.2525496373756835,0.13157894736842105
 90,ALL,1X2,predictions,Poisson,2,3,47,0.34607319255055247,0.3617021276595745
 90,ALL,1X2,predictions,Poisson,2,4,36,0.45026442433452707,0.3611111111111111
@@ -8134,7 +8134,7 @@
 90,ALL,1X2,predictions,Poisson,2,8,2,0.8105717998977939,1.0
 90,ALL,1X2,predictions,Poisson,X,0,2,0.07388064014137319,0.0
 90,ALL,1X2,predictions,Poisson,X,1,40,0.16873956622476868,0.275
-90,ALL,1X2,predictions,Poisson,X,2,153,0.24398267414971467,0.2679738562091503
+90,ALL,1X2,predictions,Poisson,X,2,154,0.24388759197031468,0.2662337662337662
 90,ALL,1X2,predictions,Poisson,X,3,8,0.3156068788947761,0.5
 90,ALL,1X2,selector_predictions,Poisson,1,0,2,0.07411162396604887,0.0
 90,ALL,1X2,selector_predictions,Poisson,1,1,15,0.16388693505792024,0.4666666666666667
@@ -8142,12 +8142,12 @@
 90,ALL,1X2,selector_predictions,Poisson,1,3,38,0.3504297716100709,0.3157894736842105
 90,ALL,1X2,selector_predictions,Poisson,1,4,45,0.4503963274054877,0.4888888888888889
 90,ALL,1X2,selector_predictions,Poisson,1,5,32,0.5526487946879484,0.5625
-90,ALL,1X2,selector_predictions,Poisson,1,6,24,0.6426363458165457,0.5833333333333334
+90,ALL,1X2,selector_predictions,Poisson,1,6,25,0.641588815593571,0.6
 90,ALL,1X2,selector_predictions,Poisson,1,7,15,0.7448038441354045,0.6666666666666666
 90,ALL,1X2,selector_predictions,Poisson,1,8,1,0.8398496259306903,1.0
 90,ALL,1X2,selector_predictions,Poisson,1,9,1,0.9329537922494308,1.0
 90,ALL,1X2,selector_predictions,Poisson,2,0,9,0.0735563829914847,0.1111111111111111
-90,ALL,1X2,selector_predictions,Poisson,2,1,46,0.15478945155955817,0.17391304347826086
+90,ALL,1X2,selector_predictions,Poisson,2,1,47,0.15477716304202943,0.1702127659574468
 90,ALL,1X2,selector_predictions,Poisson,2,2,38,0.2525496373756835,0.13157894736842105
 90,ALL,1X2,selector_predictions,Poisson,2,3,47,0.34607319255055247,0.3617021276595745
 90,ALL,1X2,selector_predictions,Poisson,2,4,35,0.4504926160499128,0.37142857142857144
@@ -8157,20 +8157,20 @@
 90,ALL,1X2,selector_predictions,Poisson,2,8,2,0.8105717998977939,1.0
 90,ALL,1X2,selector_predictions,Poisson,X,0,2,0.07388064014137319,0.0
 90,ALL,1X2,selector_predictions,Poisson,X,1,40,0.16873956622476868,0.275
-90,ALL,1X2,selector_predictions,Poisson,X,2,152,0.24402971733510606,0.26973684210526316
+90,ALL,1X2,selector_predictions,Poisson,X,2,153,0.24393370623175314,0.2679738562091503
 90,ALL,1X2,selector_predictions,Poisson,X,3,8,0.3156068788947761,0.5
 90,ALL,1X2,selector_predictions,Selector,1,0,3,0.07820816326785596,0.0
 90,ALL,1X2,selector_predictions,Selector,1,1,7,0.16299279456652468,0.14285714285714285
 90,ALL,1X2,selector_predictions,Selector,1,2,19,0.25156724034466454,0.47368421052631576
 90,ALL,1X2,selector_predictions,Selector,1,3,61,0.3531571399933033,0.26229508196721313
 90,ALL,1X2,selector_predictions,Selector,1,4,44,0.4480837429592444,0.4772727272727273
-90,ALL,1X2,selector_predictions,Selector,1,5,41,0.5523998731638303,0.5853658536585366
+90,ALL,1X2,selector_predictions,Selector,1,5,42,0.5535226974062871,0.5952380952380952
 90,ALL,1X2,selector_predictions,Selector,1,6,18,0.6289282206203052,0.6111111111111112
 90,ALL,1X2,selector_predictions,Selector,1,7,5,0.7478622074633868,0.6
 90,ALL,1X2,selector_predictions,Selector,1,8,3,0.8305262539436497,1.0
 90,ALL,1X2,selector_predictions,Selector,1,9,1,0.9188496894274535,1.0
 90,ALL,1X2,selector_predictions,Selector,2,0,4,0.0574887966761273,0.0
-90,ALL,1X2,selector_predictions,Selector,2,1,36,0.162935391968231,0.1388888888888889
+90,ALL,1X2,selector_predictions,Selector,2,1,37,0.16362528509301907,0.13513513513513514
 90,ALL,1X2,selector_predictions,Selector,2,2,58,0.24972628426827212,0.1896551724137931
 90,ALL,1X2,selector_predictions,Selector,2,3,61,0.3514172481163972,0.32786885245901637
 90,ALL,1X2,selector_predictions,Selector,2,4,25,0.44631677137902026,0.4
@@ -8180,12 +8180,12 @@
 90,ALL,1X2,selector_predictions,Selector,2,8,2,0.8356255875128948,1.0
 90,ALL,1X2,selector_predictions,Selector,X,0,3,0.07774740898779402,0.0
 90,ALL,1X2,selector_predictions,Selector,X,1,17,0.15235857443825374,0.23529411764705882
-90,ALL,1X2,selector_predictions,Selector,X,2,170,0.2510896894691034,0.2823529411764706
+90,ALL,1X2,selector_predictions,Selector,X,2,171,0.2508609782503811,0.2807017543859649
 90,ALL,1X2,selector_predictions,Selector,X,3,12,0.31037097934242214,0.3333333333333333
 90,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,0,1,0.06704620775056924,0.0
 90,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,1,1,0.16015037406930965,0.0
 90,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,2,15,0.2551961558645956,0.3333333333333333
-90,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,3,24,0.35736365418345434,0.4166666666666667
+90,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,3,25,0.35841118440642894,0.4
 90,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,4,32,0.4473512053120516,0.4375
 90,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,5,45,0.5496036725945123,0.5111111111111111
 90,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,6,39,0.6503276539252195,0.6666666666666666
@@ -8198,26 +8198,26 @@
 90,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,3,39,0.3496723460747804,0.3333333333333333
 90,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,4,45,0.4503963274054877,0.4888888888888889
 90,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,5,32,0.5526487946879484,0.5625
-90,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,6,24,0.6426363458165457,0.5833333333333334
+90,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,6,25,0.641588815593571,0.6
 90,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,7,15,0.7448038441354045,0.6666666666666666
 90,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,8,1,0.8398496259306903,1.0
 90,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,9,1,0.9329537922494308,1.0
 90,ALL,BTTS,predictions,Poisson,no,2,17,0.2739060321376193,0.4117647058823529
 90,ALL,BTTS,predictions,Poisson,no,3,47,0.3579436176359178,0.425531914893617
 90,ALL,BTTS,predictions,Poisson,no,4,73,0.4579165997379564,0.4246575342465753
-90,ALL,BTTS,predictions,Poisson,no,5,44,0.5493592561954561,0.4090909090909091
+90,ALL,BTTS,predictions,Poisson,no,5,45,0.549700009264011,0.4222222222222222
 90,ALL,BTTS,predictions,Poisson,no,6,19,0.6409265715961104,0.5263157894736842
 90,ALL,BTTS,predictions,Poisson,no,7,3,0.7332213364639756,0.3333333333333333
 90,ALL,BTTS,predictions,Poisson,yes,2,3,0.2667786635360245,0.6666666666666666
 90,ALL,BTTS,predictions,Poisson,yes,3,19,0.3590734284038895,0.47368421052631576
-90,ALL,BTTS,predictions,Poisson,yes,4,44,0.45064074380454394,0.5909090909090909
+90,ALL,BTTS,predictions,Poisson,yes,4,45,0.450299990735989,0.5777777777777777
 90,ALL,BTTS,predictions,Poisson,yes,5,73,0.5420834002620436,0.5753424657534246
 90,ALL,BTTS,predictions,Poisson,yes,6,47,0.6420563823640822,0.574468085106383
 90,ALL,BTTS,predictions,Poisson,yes,7,17,0.7260939678623807,0.5882352941176471
 90,ALL,CORNER 10.5,predictions,Poisson,over,0,1,0.04296607278033296,0.0
 90,ALL,CORNER 10.5,predictions,Poisson,over,1,6,0.18519250766907028,0.5
 90,ALL,CORNER 10.5,predictions,Poisson,over,2,32,0.26067393257804666,0.3125
-90,ALL,CORNER 10.5,predictions,Poisson,over,3,63,0.3428228543596225,0.3492063492063492
+90,ALL,CORNER 10.5,predictions,Poisson,over,3,64,0.3432499318569702,0.34375
 90,ALL,CORNER 10.5,predictions,Poisson,over,4,58,0.4464872176005873,0.4827586206896552
 90,ALL,CORNER 10.5,predictions,Poisson,over,5,35,0.5431940523192503,0.34285714285714286
 90,ALL,CORNER 10.5,predictions,Poisson,over,6,5,0.6303357811217092,0.8
@@ -8226,13 +8226,13 @@
 90,ALL,CORNER 10.5,predictions,Poisson,under,3,5,0.3696642188782908,0.2
 90,ALL,CORNER 10.5,predictions,Poisson,under,4,35,0.4568059476807498,0.6571428571428571
 90,ALL,CORNER 10.5,predictions,Poisson,under,5,58,0.5535127823994126,0.5172413793103449
-90,ALL,CORNER 10.5,predictions,Poisson,under,6,63,0.6571771456403774,0.6507936507936508
+90,ALL,CORNER 10.5,predictions,Poisson,under,6,64,0.6567500681430298,0.65625
 90,ALL,CORNER 10.5,predictions,Poisson,under,7,32,0.7393260674219534,0.6875
 90,ALL,CORNER 10.5,predictions,Poisson,under,8,6,0.8148074923309298,0.5
 90,ALL,CORNER 10.5,predictions,Poisson,under,9,1,0.9570339272196671,1.0
 90,ALL,CORNER 10.5,shadow_predictions,Poisson,over,1,6,0.18519250766907028,0.5
 90,ALL,CORNER 10.5,shadow_predictions,Poisson,over,2,32,0.26067393257804666,0.3125
-90,ALL,CORNER 10.5,shadow_predictions,Poisson,over,3,63,0.3428228543596225,0.3492063492063492
+90,ALL,CORNER 10.5,shadow_predictions,Poisson,over,3,64,0.3432499318569702,0.34375
 90,ALL,CORNER 10.5,shadow_predictions,Poisson,over,4,58,0.4464872176005873,0.4827586206896552
 90,ALL,CORNER 10.5,shadow_predictions,Poisson,over,5,34,0.5424175753827377,0.35294117647058826
 90,ALL,CORNER 10.5,shadow_predictions,Poisson,over,6,5,0.6303357811217092,0.8
@@ -8241,31 +8241,31 @@
 90,ALL,CORNER 10.5,shadow_predictions,Poisson,under,3,5,0.3696642188782908,0.2
 90,ALL,CORNER 10.5,shadow_predictions,Poisson,under,4,34,0.45758242461726223,0.6470588235294118
 90,ALL,CORNER 10.5,shadow_predictions,Poisson,under,5,58,0.5535127823994127,0.5172413793103449
-90,ALL,CORNER 10.5,shadow_predictions,Poisson,under,6,63,0.6571771456403774,0.6507936507936508
+90,ALL,CORNER 10.5,shadow_predictions,Poisson,under,6,64,0.6567500681430298,0.65625
 90,ALL,CORNER 10.5,shadow_predictions,Poisson,under,7,32,0.7393260674219534,0.6875
 90,ALL,CORNER 10.5,shadow_predictions,Poisson,under,8,6,0.8148074923309298,0.5
 90,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,1,2,0.18598068571467213,0.5
 90,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,2,24,0.25024006570331997,0.4166666666666667
-90,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,3,87,0.35379457904173606,0.3563218390804598
+90,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,3,88,0.3538612127142693,0.3522727272727273
 90,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,4,59,0.4471100773981165,0.4067796610169492
 90,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,5,24,0.5368357319695009,0.5
 90,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,6,4,0.6198112271377284,0.5
 90,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,3,4,0.3801887728622716,0.5
 90,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,4,24,0.4631642680304991,0.5
 90,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,5,59,0.5528899226018835,0.5932203389830508
-90,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,6,87,0.6462054209582639,0.6436781609195402
+90,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,6,88,0.6461387872857307,0.6477272727272727
 90,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,7,24,0.7497599342966801,0.5833333333333334
 90,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,8,2,0.8140193142853278,0.5
 90,ALL,CORNER 8.5,predictions,Poisson,over,1,1,0.15362418113196372,1.0
 90,ALL,CORNER 8.5,predictions,Poisson,over,3,1,0.3726021323686527,1.0
 90,ALL,CORNER 8.5,predictions,Poisson,over,4,17,0.4495070187128302,0.5882352941176471
 90,ALL,CORNER 8.5,predictions,Poisson,over,5,60,0.562680854685968,0.5833333333333334
-90,ALL,CORNER 8.5,predictions,Poisson,over,6,57,0.6543221886436893,0.6666666666666666
+90,ALL,CORNER 8.5,predictions,Poisson,over,6,58,0.6537893430959912,0.6551724137931034
 90,ALL,CORNER 8.5,predictions,Poisson,over,7,57,0.7469860482647577,0.7368421052631579
 90,ALL,CORNER 8.5,predictions,Poisson,over,8,9,0.8367287299847916,0.6666666666666666
 90,ALL,CORNER 8.5,predictions,Poisson,under,1,9,0.1632712700152084,0.3333333333333333
 90,ALL,CORNER 8.5,predictions,Poisson,under,2,57,0.2530139517352424,0.2631578947368421
-90,ALL,CORNER 8.5,predictions,Poisson,under,3,57,0.34567781135631076,0.3333333333333333
+90,ALL,CORNER 8.5,predictions,Poisson,under,3,58,0.3462106569040089,0.3448275862068966
 90,ALL,CORNER 8.5,predictions,Poisson,under,4,60,0.43731914531403215,0.4166666666666667
 90,ALL,CORNER 8.5,predictions,Poisson,under,5,17,0.5504929812871698,0.4117647058823529
 90,ALL,CORNER 8.5,predictions,Poisson,under,6,1,0.6273978676313473,0.0
@@ -8273,31 +8273,31 @@
 90,ALL,CORNER 8.5,shadow_predictions,Poisson,over,3,1,0.3726021323686527,1.0
 90,ALL,CORNER 8.5,shadow_predictions,Poisson,over,4,17,0.4495070187128302,0.5882352941176471
 90,ALL,CORNER 8.5,shadow_predictions,Poisson,over,5,60,0.562680854685968,0.5833333333333334
-90,ALL,CORNER 8.5,shadow_predictions,Poisson,over,6,57,0.6543221886436893,0.6666666666666666
+90,ALL,CORNER 8.5,shadow_predictions,Poisson,over,6,58,0.6537893430959912,0.6551724137931034
 90,ALL,CORNER 8.5,shadow_predictions,Poisson,over,7,56,0.7462276016884246,0.75
 90,ALL,CORNER 8.5,shadow_predictions,Poisson,over,8,9,0.8367287299847916,0.6666666666666666
 90,ALL,CORNER 8.5,shadow_predictions,Poisson,under,1,9,0.16327127001520836,0.3333333333333333
 90,ALL,CORNER 8.5,shadow_predictions,Poisson,under,2,56,0.2537723983115754,0.25
-90,ALL,CORNER 8.5,shadow_predictions,Poisson,under,3,57,0.34567781135631076,0.3333333333333333
+90,ALL,CORNER 8.5,shadow_predictions,Poisson,under,3,58,0.3462106569040089,0.3448275862068966
 90,ALL,CORNER 8.5,shadow_predictions,Poisson,under,4,60,0.43731914531403215,0.4166666666666667
 90,ALL,CORNER 8.5,shadow_predictions,Poisson,under,5,17,0.5504929812871698,0.4117647058823529
 90,ALL,CORNER 8.5,shadow_predictions,Poisson,under,6,1,0.6273978676313473,0.0
 90,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,3,1,0.3740830854283912,1.0
 90,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,4,21,0.4612100574744978,0.5714285714285714
-90,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,5,52,0.5630229730177971,0.6923076923076923
+90,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,5,53,0.563584523542547,0.6792452830188679
 90,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,6,84,0.6425339161695952,0.6190476190476191
 90,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,7,39,0.7386029916469404,0.717948717948718
 90,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,8,3,0.8159654265522033,1.0
 90,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,1,3,0.18403457344779675,0.0
 90,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,2,39,0.2613970083530596,0.28205128205128205
 90,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,3,84,0.3574660838304048,0.38095238095238093
-90,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,4,52,0.43697702698220287,0.3076923076923077
+90,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,4,53,0.43641547645745304,0.32075471698113206
 90,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,5,21,0.5387899425255023,0.42857142857142855
 90,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,6,1,0.6259169145716088,0.0
 90,ALL,CORNER 9.5,predictions,Poisson,over,0,1,0.08449886618039844,1.0
 90,ALL,CORNER 9.5,predictions,Poisson,over,2,6,0.2846070450692964,0.5
 90,ALL,CORNER 9.5,predictions,Poisson,over,3,21,0.3554782247805733,0.38095238095238093
-90,ALL,CORNER 9.5,predictions,Poisson,over,4,65,0.4496878302575277,0.49230769230769234
+90,ALL,CORNER 9.5,predictions,Poisson,over,4,66,0.45036478413653774,0.48484848484848486
 90,ALL,CORNER 9.5,predictions,Poisson,over,5,56,0.5536296439371281,0.5714285714285714
 90,ALL,CORNER 9.5,predictions,Poisson,over,6,44,0.6472702287575385,0.5227272727272727
 90,ALL,CORNER 9.5,predictions,Poisson,over,7,7,0.7282548093786867,0.5714285714285714
@@ -8306,13 +8306,13 @@
 90,ALL,CORNER 9.5,predictions,Poisson,under,2,7,0.27174519062131325,0.42857142857142855
 90,ALL,CORNER 9.5,predictions,Poisson,under,3,44,0.3527297712424616,0.4772727272727273
 90,ALL,CORNER 9.5,predictions,Poisson,under,4,56,0.44637035606287195,0.42857142857142855
-90,ALL,CORNER 9.5,predictions,Poisson,under,5,65,0.5503121697424724,0.5076923076923077
+90,ALL,CORNER 9.5,predictions,Poisson,under,5,66,0.5496352158634623,0.5151515151515151
 90,ALL,CORNER 9.5,predictions,Poisson,under,6,21,0.6445217752194267,0.6190476190476191
 90,ALL,CORNER 9.5,predictions,Poisson,under,7,6,0.7153929549307035,0.5
 90,ALL,CORNER 9.5,predictions,Poisson,under,9,1,0.9155011338196016,0.0
 90,ALL,CORNER 9.5,shadow_predictions,Poisson,over,2,6,0.2846070450692964,0.5
 90,ALL,CORNER 9.5,shadow_predictions,Poisson,over,3,21,0.3554782247805733,0.38095238095238093
-90,ALL,CORNER 9.5,shadow_predictions,Poisson,over,4,65,0.4496878302575277,0.49230769230769234
+90,ALL,CORNER 9.5,shadow_predictions,Poisson,over,4,66,0.45036478413653774,0.48484848484848486
 90,ALL,CORNER 9.5,shadow_predictions,Poisson,over,5,56,0.5536296439371281,0.5714285714285714
 90,ALL,CORNER 9.5,shadow_predictions,Poisson,over,6,43,0.6463696928269477,0.5348837209302325
 90,ALL,CORNER 9.5,shadow_predictions,Poisson,over,7,7,0.7282548093786867,0.5714285714285714
@@ -8321,19 +8321,19 @@
 90,ALL,CORNER 9.5,shadow_predictions,Poisson,under,2,7,0.2717451906213132,0.42857142857142855
 90,ALL,CORNER 9.5,shadow_predictions,Poisson,under,3,43,0.3536303071730524,0.46511627906976744
 90,ALL,CORNER 9.5,shadow_predictions,Poisson,under,4,56,0.44637035606287195,0.42857142857142855
-90,ALL,CORNER 9.5,shadow_predictions,Poisson,under,5,65,0.5503121697424724,0.5076923076923077
+90,ALL,CORNER 9.5,shadow_predictions,Poisson,under,5,66,0.5496352158634623,0.5151515151515151
 90,ALL,CORNER 9.5,shadow_predictions,Poisson,under,6,21,0.6445217752194268,0.6190476190476191
 90,ALL,CORNER 9.5,shadow_predictions,Poisson,under,7,6,0.7153929549307035,0.5
 90,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,2,3,0.284615928327801,0.6666666666666666
 90,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,3,23,0.3554799641633054,0.4782608695652174
-90,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,4,76,0.46130373923391876,0.4605263157894737
+90,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,4,77,0.46145249903175317,0.45454545454545453
 90,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,5,63,0.5480490538491339,0.5555555555555556
 90,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,6,29,0.6351819893835329,0.5862068965517241
 90,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,7,6,0.7157819026368197,0.5
 90,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,2,6,0.2842180973631803,0.5
 90,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,3,29,0.364818010616467,0.41379310344827586
 90,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,4,63,0.451950946150866,0.4444444444444444
-90,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,5,76,0.5386962607660812,0.5394736842105263
+90,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,5,77,0.5385475009682469,0.5454545454545454
 90,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,6,23,0.6445200358366946,0.5217391304347826
 90,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,7,3,0.715384071672199,0.3333333333333333
 90,ALL,HTFT,predictions,Poisson,1/1,0,13,0.07690713150151972,0.23076923076923078
@@ -8417,17 +8417,17 @@
 90,ALL,HTFT,shadow_predictions,Poisson,X/X,2,16,0.2236990769450718,0.1875
 90,ALL,OU 1.5,predictions,Poisson,over,5,12,0.5507874571048091,0.8333333333333334
 90,ALL,OU 1.5,predictions,Poisson,over,6,31,0.6530793117769341,0.7419354838709677
-90,ALL,OU 1.5,predictions,Poisson,over,7,76,0.7531624081379487,0.7631578947368421
+90,ALL,OU 1.5,predictions,Poisson,over,7,77,0.7526550287568045,0.7532467532467533
 90,ALL,OU 1.5,predictions,Poisson,over,8,67,0.849232926778143,0.8208955223880597
 90,ALL,OU 1.5,predictions,Poisson,over,9,17,0.9193424980317177,0.8823529411764706
 90,ALL,OU 1.5,predictions,Poisson,under,0,17,0.0806575019682823,0.11764705882352941
 90,ALL,OU 1.5,predictions,Poisson,under,1,67,0.15076707322185703,0.1791044776119403
-90,ALL,OU 1.5,predictions,Poisson,under,2,76,0.2468375918620514,0.23684210526315788
+90,ALL,OU 1.5,predictions,Poisson,under,2,77,0.2473449712431955,0.24675324675324675
 90,ALL,OU 1.5,predictions,Poisson,under,3,31,0.34692068822306593,0.25806451612903225
 90,ALL,OU 1.5,predictions,Poisson,under,4,12,0.4492125428951909,0.16666666666666666
 90,ALL,OU 2.5,predictions,Poisson,over,2,8,0.2672794073328173,0.625
 90,ALL,OU 2.5,predictions,Poisson,over,3,24,0.3602087343012834,0.4166666666666667
-90,ALL,OU 2.5,predictions,Poisson,over,4,45,0.4599318548789504,0.5777777777777777
+90,ALL,OU 2.5,predictions,Poisson,over,4,46,0.45988831152401327,0.5652173913043478
 90,ALL,OU 2.5,predictions,Poisson,over,5,53,0.5494126532815374,0.5660377358490566
 90,ALL,OU 2.5,predictions,Poisson,over,6,43,0.6524767375474813,0.5581395348837209
 90,ALL,OU 2.5,predictions,Poisson,over,7,26,0.7462877585383001,0.7692307692307693
@@ -8436,12 +8436,12 @@
 90,ALL,OU 2.5,predictions,Poisson,under,2,26,0.25371224146169996,0.23076923076923078
 90,ALL,OU 2.5,predictions,Poisson,under,3,43,0.34752326245251874,0.4418604651162791
 90,ALL,OU 2.5,predictions,Poisson,under,4,53,0.45058734671846257,0.4339622641509434
-90,ALL,OU 2.5,predictions,Poisson,under,5,45,0.5400681451210496,0.4222222222222222
+90,ALL,OU 2.5,predictions,Poisson,under,5,46,0.5401116884759868,0.43478260869565216
 90,ALL,OU 2.5,predictions,Poisson,under,6,24,0.6397912656987166,0.5833333333333334
 90,ALL,OU 2.5,predictions,Poisson,under,7,8,0.7327205926671827,0.375
 90,ALL,OU 2.5,selector_predictions,Poisson,over,2,7,0.27146601186887565,0.7142857142857143
 90,ALL,OU 2.5,selector_predictions,Poisson,over,3,23,0.35947147316941225,0.43478260869565216
-90,ALL,OU 2.5,selector_predictions,Poisson,over,4,45,0.4599318548789504,0.5777777777777777
+90,ALL,OU 2.5,selector_predictions,Poisson,over,4,46,0.45988831152401327,0.5652173913043478
 90,ALL,OU 2.5,selector_predictions,Poisson,over,5,51,0.5489331657495282,0.5686274509803921
 90,ALL,OU 2.5,selector_predictions,Poisson,over,6,40,0.6510547325125724,0.6
 90,ALL,OU 2.5,selector_predictions,Poisson,over,7,24,0.7469476288830642,0.7916666666666666
@@ -8450,11 +8450,11 @@
 90,ALL,OU 2.5,selector_predictions,Poisson,under,2,24,0.25305237111693585,0.20833333333333334
 90,ALL,OU 2.5,selector_predictions,Poisson,under,3,40,0.3489452674874276,0.4
 90,ALL,OU 2.5,selector_predictions,Poisson,under,4,51,0.4510668342504717,0.43137254901960786
-90,ALL,OU 2.5,selector_predictions,Poisson,under,5,45,0.5400681451210496,0.4222222222222222
+90,ALL,OU 2.5,selector_predictions,Poisson,under,5,46,0.5401116884759868,0.43478260869565216
 90,ALL,OU 2.5,selector_predictions,Poisson,under,6,23,0.6405285268305877,0.5652173913043478
 90,ALL,OU 2.5,selector_predictions,Poisson,under,7,7,0.7285339881311244,0.2857142857142857
 90,ALL,OU 2.5,selector_predictions,Selector,over,3,14,0.3624100391804768,0.35714285714285715
-90,ALL,OU 2.5,selector_predictions,Selector,over,4,59,0.4561448570999199,0.5084745762711864
+90,ALL,OU 2.5,selector_predictions,Selector,over,4,60,0.4559963562049347,0.5
 90,ALL,OU 2.5,selector_predictions,Selector,over,5,70,0.5451306274453259,0.5857142857142857
 90,ALL,OU 2.5,selector_predictions,Selector,over,6,40,0.6398600317993015,0.75
 90,ALL,OU 2.5,selector_predictions,Selector,over,7,8,0.7377251062549532,0.875
@@ -8463,11 +8463,11 @@
 90,ALL,OU 2.5,selector_predictions,Selector,under,2,8,0.26227489374504664,0.125
 90,ALL,OU 2.5,selector_predictions,Selector,under,3,40,0.3601399682006985,0.25
 90,ALL,OU 2.5,selector_predictions,Selector,under,4,70,0.4548693725546741,0.4142857142857143
-90,ALL,OU 2.5,selector_predictions,Selector,under,5,59,0.5438551429000801,0.4915254237288136
+90,ALL,OU 2.5,selector_predictions,Selector,under,5,60,0.5440036437950653,0.5
 90,ALL,OU 2.5,selector_predictions,Selector,under,6,14,0.6375899608195231,0.6428571428571429
 90,ALL,OU 3.5,predictions,Poisson,over,0,3,0.0949296106830866,0.3333333333333333
 90,ALL,OU 3.5,predictions,Poisson,over,1,29,0.15952726545516477,0.2413793103448276
-90,ALL,OU 3.5,predictions,Poisson,over,2,58,0.25603852065748484,0.29310344827586204
+90,ALL,OU 3.5,predictions,Poisson,over,2,59,0.255832401432696,0.288135593220339
 90,ALL,OU 3.5,predictions,Poisson,over,3,48,0.34741649337487934,0.4375
 90,ALL,OU 3.5,predictions,Poisson,over,4,38,0.4468685175441679,0.3684210526315789
 90,ALL,OU 3.5,predictions,Poisson,over,5,19,0.541433097609405,0.631578947368421
@@ -8476,7 +8476,7 @@
 90,ALL,OU 3.5,predictions,Poisson,under,4,19,0.4585669023905951,0.3684210526315789
 90,ALL,OU 3.5,predictions,Poisson,under,5,38,0.5531314824558321,0.631578947368421
 90,ALL,OU 3.5,predictions,Poisson,under,6,48,0.6525835066251207,0.5625
-90,ALL,OU 3.5,predictions,Poisson,under,7,58,0.7439614793425152,0.7068965517241379
+90,ALL,OU 3.5,predictions,Poisson,under,7,59,0.7441675985673041,0.711864406779661
 90,ALL,OU 3.5,predictions,Poisson,under,8,29,0.8404727345448353,0.7586206896551724
 90,ALL,OU 3.5,predictions,Poisson,under,9,3,0.9050703893169135,0.6666666666666666
 90,B1,1X2,predictions,Poisson,1,1,1,0.11723102203857291,0.0
@@ -12687,42 +12687,42 @@
 90,T1,1X2,predictions,Poisson,1,3,3,0.3536231997270534,0.3333333333333333
 90,T1,1X2,predictions,Poisson,1,4,2,0.4673998470825874,1.0
 90,T1,1X2,predictions,Poisson,1,5,2,0.548665533579269,0.5
-90,T1,1X2,predictions,Poisson,1,6,1,0.6101269846969525,1.0
-90,T1,1X2,predictions,Poisson,2,1,1,0.11543234883763814,0.0
+90,T1,1X2,predictions,Poisson,1,6,2,0.6132875374695664,1.0
+90,T1,1X2,predictions,Poisson,2,1,2,0.13482212003667265,0.0
 90,T1,1X2,predictions,Poisson,2,2,3,0.25906147433371834,0.3333333333333333
 90,T1,1X2,predictions,Poisson,2,3,3,0.3509908299849145,0.0
 90,T1,1X2,predictions,Poisson,2,4,2,0.4532569090880121,1.0
 90,T1,1X2,predictions,Poisson,2,5,1,0.566375433398207,1.0
 90,T1,1X2,predictions,Poisson,2,6,1,0.6205517809227816,1.0
-90,T1,1X2,predictions,Poisson,X,2,11,0.23672140484370585,0.09090909090909091
+90,T1,1X2,predictions,Poisson,X,2,12,0.23610628931690644,0.08333333333333333
 90,T1,1X2,selector_predictions,Poisson,1,1,2,0.18293595305072263,0.0
 90,T1,1X2,selector_predictions,Poisson,1,2,1,0.28803500112541564,0.0
 90,T1,1X2,selector_predictions,Poisson,1,3,3,0.3536231997270534,0.3333333333333333
 90,T1,1X2,selector_predictions,Poisson,1,4,2,0.4673998470825874,1.0
 90,T1,1X2,selector_predictions,Poisson,1,5,2,0.548665533579269,0.5
-90,T1,1X2,selector_predictions,Poisson,1,6,1,0.6101269846969525,1.0
-90,T1,1X2,selector_predictions,Poisson,2,1,1,0.11543234883763814,0.0
+90,T1,1X2,selector_predictions,Poisson,1,6,2,0.6132875374695664,1.0
+90,T1,1X2,selector_predictions,Poisson,2,1,2,0.13482212003667265,0.0
 90,T1,1X2,selector_predictions,Poisson,2,2,3,0.25906147433371834,0.3333333333333333
 90,T1,1X2,selector_predictions,Poisson,2,3,3,0.3509908299849145,0.0
 90,T1,1X2,selector_predictions,Poisson,2,4,2,0.4532569090880121,1.0
 90,T1,1X2,selector_predictions,Poisson,2,5,1,0.566375433398207,1.0
 90,T1,1X2,selector_predictions,Poisson,2,6,1,0.6205517809227816,1.0
-90,T1,1X2,selector_predictions,Poisson,X,2,11,0.23672140484370585,0.09090909090909091
+90,T1,1X2,selector_predictions,Poisson,X,2,12,0.23610628931690644,0.08333333333333333
 90,T1,1X2,selector_predictions,Selector,1,0,1,0.08993579519942942,0.0
 90,T1,1X2,selector_predictions,Selector,1,1,1,0.1777613768564343,0.0
 90,T1,1X2,selector_predictions,Selector,1,2,1,0.26144996510783475,0.0
 90,T1,1X2,selector_predictions,Selector,1,3,3,0.36984256856849385,0.3333333333333333
 90,T1,1X2,selector_predictions,Selector,1,4,2,0.4608363397153679,0.5
-90,T1,1X2,selector_predictions,Selector,1,5,3,0.5472546980190574,1.0
-90,T1,1X2,selector_predictions,Selector,2,1,1,0.18518907248308056,0.0
+90,T1,1X2,selector_predictions,Selector,1,5,4,0.5603306463510468,1.0
+90,T1,1X2,selector_predictions,Selector,2,1,2,0.18682525503423522,0.0
 90,T1,1X2,selector_predictions,Selector,2,2,3,0.26336626933385393,0.0
 90,T1,1X2,selector_predictions,Selector,2,3,4,0.3584227267551887,0.75
 90,T1,1X2,selector_predictions,Selector,2,4,1,0.49945190280296503,0.0
 90,T1,1X2,selector_predictions,Selector,2,6,1,0.6246170043988724,1.0
 90,T1,1X2,selector_predictions,Selector,2,8,1,0.8026041018887362,1.0
 90,T1,1X2,selector_predictions,Selector,X,1,2,0.15254086082826387,0.0
-90,T1,1X2,selector_predictions,Selector,X,2,9,0.23968387393226814,0.1111111111111111
-90,T1,AH -0.5,predictions,Poisson,away_plus_0_5,3,1,0.3898730153030475,0.0
+90,T1,1X2,selector_predictions,Selector,X,2,10,0.2369134936458009,0.1
+90,T1,AH -0.5,predictions,Poisson,away_plus_0_5,3,2,0.38671246253043357,0.0
 90,T1,AH -0.5,predictions,Poisson,away_plus_0_5,4,2,0.4513344664207311,0.5
 90,T1,AH -0.5,predictions,Poisson,away_plus_0_5,5,2,0.5326001529174126,0.0
 90,T1,AH -0.5,predictions,Poisson,away_plus_0_5,6,3,0.6463768002729465,0.6666666666666666
@@ -12733,88 +12733,88 @@
 90,T1,AH -0.5,predictions,Poisson,home_minus_0_5,3,3,0.3536231997270534,0.3333333333333333
 90,T1,AH -0.5,predictions,Poisson,home_minus_0_5,4,2,0.4673998470825874,1.0
 90,T1,AH -0.5,predictions,Poisson,home_minus_0_5,5,2,0.548665533579269,0.5
-90,T1,AH -0.5,predictions,Poisson,home_minus_0_5,6,1,0.6101269846969525,1.0
+90,T1,AH -0.5,predictions,Poisson,home_minus_0_5,6,2,0.6132875374695664,1.0
 90,T1,BTTS,predictions,Poisson,no,3,5,0.35630235374376185,0.6
 90,T1,BTTS,predictions,Poisson,no,4,3,0.4498417091326575,0.6666666666666666
-90,T1,BTTS,predictions,Poisson,no,5,2,0.5167147716773817,0.5
+90,T1,BTTS,predictions,Poisson,no,5,3,0.5327075625450636,0.6666666666666666
 90,T1,BTTS,predictions,Poisson,no,7,1,0.7342918458980283,0.0
 90,T1,BTTS,predictions,Poisson,yes,2,1,0.26570815410197174,1.0
-90,T1,BTTS,predictions,Poisson,yes,4,2,0.48328522832261833,0.5
+90,T1,BTTS,predictions,Poisson,yes,4,3,0.4672924374549365,0.3333333333333333
 90,T1,BTTS,predictions,Poisson,yes,5,3,0.5501582908673425,0.3333333333333333
 90,T1,BTTS,predictions,Poisson,yes,6,5,0.6436976462562382,0.4
 90,T1,CORNER 10.5,predictions,Poisson,over,1,1,0.19186872659169033,0.0
 90,T1,CORNER 10.5,predictions,Poisson,over,2,3,0.2576949082177376,0.0
-90,T1,CORNER 10.5,predictions,Poisson,over,3,4,0.3407465834466138,0.25
+90,T1,CORNER 10.5,predictions,Poisson,over,3,5,0.3466284295952659,0.2
 90,T1,CORNER 10.5,predictions,Poisson,over,4,1,0.40132559261264633,1.0
 90,T1,CORNER 10.5,predictions,Poisson,over,5,2,0.525098762073126,0.0
 90,T1,CORNER 10.5,predictions,Poisson,under,4,2,0.4749012379268739,1.0
 90,T1,CORNER 10.5,predictions,Poisson,under,5,1,0.5986744073873537,0.0
-90,T1,CORNER 10.5,predictions,Poisson,under,6,4,0.6592534165533862,0.75
+90,T1,CORNER 10.5,predictions,Poisson,under,6,5,0.6533715704047341,0.8
 90,T1,CORNER 10.5,predictions,Poisson,under,7,3,0.7423050917822623,1.0
 90,T1,CORNER 10.5,predictions,Poisson,under,8,1,0.8081312734083096,1.0
 90,T1,CORNER 10.5,shadow_predictions,Poisson,over,1,1,0.19186872659169033,0.0
 90,T1,CORNER 10.5,shadow_predictions,Poisson,over,2,3,0.2576949082177376,0.0
-90,T1,CORNER 10.5,shadow_predictions,Poisson,over,3,4,0.3407465834466138,0.25
+90,T1,CORNER 10.5,shadow_predictions,Poisson,over,3,5,0.3466284295952659,0.2
 90,T1,CORNER 10.5,shadow_predictions,Poisson,over,4,1,0.40132559261264633,1.0
 90,T1,CORNER 10.5,shadow_predictions,Poisson,over,5,2,0.525098762073126,0.0
 90,T1,CORNER 10.5,shadow_predictions,Poisson,under,4,2,0.47490123792687394,1.0
 90,T1,CORNER 10.5,shadow_predictions,Poisson,under,5,1,0.5986744073873537,0.0
-90,T1,CORNER 10.5,shadow_predictions,Poisson,under,6,4,0.6592534165533862,0.75
+90,T1,CORNER 10.5,shadow_predictions,Poisson,under,6,5,0.6533715704047341,0.8
 90,T1,CORNER 10.5,shadow_predictions,Poisson,under,7,3,0.7423050917822623,1.0
 90,T1,CORNER 10.5,shadow_predictions,Poisson,under,8,1,0.8081312734083097,1.0
 90,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,2,2,0.22468932375996337,0.0
-90,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,3,6,0.33892942232948736,0.16666666666666666
+90,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,3,7,0.34189069660022653,0.14285714285714285
 90,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,4,3,0.4490920869103845,0.3333333333333333
 90,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,5,3,0.5509079130896155,0.6666666666666666
-90,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,6,6,0.6610705776705127,0.8333333333333334
+90,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,6,7,0.6581093033997735,0.8571428571428571
 90,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,7,2,0.7753106762400366,1.0
 90,T1,CORNER 8.5,predictions,Poisson,over,4,2,0.433173648443792,0.0
 90,T1,CORNER 8.5,predictions,Poisson,over,5,5,0.5581393662122254,0.6
-90,T1,CORNER 8.5,predictions,Poisson,over,6,2,0.6456353128696435,0.5
+90,T1,CORNER 8.5,predictions,Poisson,over,6,3,0.6382292575388285,0.3333333333333333
 90,T1,CORNER 8.5,predictions,Poisson,over,7,2,0.7567052072397349,0.5
 90,T1,CORNER 8.5,predictions,Poisson,under,2,2,0.2432947927602651,0.5
-90,T1,CORNER 8.5,predictions,Poisson,under,3,2,0.3543646871303565,0.5
+90,T1,CORNER 8.5,predictions,Poisson,under,3,3,0.3617707424611714,0.6666666666666666
 90,T1,CORNER 8.5,predictions,Poisson,under,4,5,0.4418606337877747,0.4
 90,T1,CORNER 8.5,predictions,Poisson,under,5,2,0.566826351556208,1.0
 90,T1,CORNER 8.5,shadow_predictions,Poisson,over,4,2,0.433173648443792,0.0
 90,T1,CORNER 8.5,shadow_predictions,Poisson,over,5,5,0.5581393662122254,0.6
-90,T1,CORNER 8.5,shadow_predictions,Poisson,over,6,2,0.6456353128696435,0.5
+90,T1,CORNER 8.5,shadow_predictions,Poisson,over,6,3,0.6382292575388285,0.3333333333333333
 90,T1,CORNER 8.5,shadow_predictions,Poisson,over,7,2,0.7567052072397349,0.5
 90,T1,CORNER 8.5,shadow_predictions,Poisson,under,2,2,0.2432947927602651,0.5
-90,T1,CORNER 8.5,shadow_predictions,Poisson,under,3,2,0.35436468713035646,0.5
+90,T1,CORNER 8.5,shadow_predictions,Poisson,under,3,3,0.3617707424611714,0.6666666666666666
 90,T1,CORNER 8.5,shadow_predictions,Poisson,under,4,5,0.4418606337877747,0.4
 90,T1,CORNER 8.5,shadow_predictions,Poisson,under,5,2,0.566826351556208,1.0
 90,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,4,2,0.44172020396992145,0.0
-90,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,5,4,0.5538864077130836,0.5
+90,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,5,5,0.5616661563363744,0.4
 90,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,6,5,0.6479112735402212,0.6
 90,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,3,5,0.35208872645977884,0.4
-90,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,4,4,0.4461135922869163,0.5
+90,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,4,5,0.4383338436636256,0.6
 90,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,5,2,0.5582797960300785,1.0
 90,T1,CORNER 9.5,predictions,Poisson,over,2,1,0.29302216516629975,0.0
 90,T1,CORNER 9.5,predictions,Poisson,over,3,2,0.3471922024848856,0.0
-90,T1,CORNER 9.5,predictions,Poisson,over,4,4,0.4399971742094514,0.5
+90,T1,CORNER 9.5,predictions,Poisson,over,4,5,0.45087109662199965,0.4
 90,T1,CORNER 9.5,predictions,Poisson,over,5,2,0.5183829317935396,0.5
 90,T1,CORNER 9.5,predictions,Poisson,over,6,2,0.6457544210764616,0.0
 90,T1,CORNER 9.5,predictions,Poisson,under,3,2,0.3542455789235383,1.0
 90,T1,CORNER 9.5,predictions,Poisson,under,4,2,0.48161706820646044,0.5
-90,T1,CORNER 9.5,predictions,Poisson,under,5,4,0.5600028257905487,0.5
+90,T1,CORNER 9.5,predictions,Poisson,under,5,5,0.5491289033780005,0.6
 90,T1,CORNER 9.5,predictions,Poisson,under,6,2,0.6528077975151144,1.0
 90,T1,CORNER 9.5,predictions,Poisson,under,7,1,0.7069778348337002,1.0
 90,T1,CORNER 9.5,shadow_predictions,Poisson,over,2,1,0.29302216516629975,0.0
 90,T1,CORNER 9.5,shadow_predictions,Poisson,over,3,2,0.3471922024848856,0.0
-90,T1,CORNER 9.5,shadow_predictions,Poisson,over,4,4,0.4399971742094514,0.5
+90,T1,CORNER 9.5,shadow_predictions,Poisson,over,4,5,0.45087109662199965,0.4
 90,T1,CORNER 9.5,shadow_predictions,Poisson,over,5,2,0.5183829317935396,0.5
 90,T1,CORNER 9.5,shadow_predictions,Poisson,over,6,2,0.6457544210764616,0.0
 90,T1,CORNER 9.5,shadow_predictions,Poisson,under,3,2,0.3542455789235383,1.0
 90,T1,CORNER 9.5,shadow_predictions,Poisson,under,4,2,0.48161706820646044,0.5
-90,T1,CORNER 9.5,shadow_predictions,Poisson,under,5,4,0.5600028257905487,0.5
+90,T1,CORNER 9.5,shadow_predictions,Poisson,under,5,5,0.5491289033780005,0.6
 90,T1,CORNER 9.5,shadow_predictions,Poisson,under,6,2,0.6528077975151145,1.0
 90,T1,CORNER 9.5,shadow_predictions,Poisson,under,7,1,0.7069778348337002,1.0
 90,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,3,2,0.3235752599934274,0.0
-90,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,4,6,0.450596370484229,0.3333333333333333
+90,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,4,7,0.4537623523675052,0.2857142857142857
 90,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,5,3,0.5630111467934434,0.3333333333333333
 90,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,4,3,0.4369888532065566,0.6666666666666666
-90,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,5,6,0.549403629515771,0.6666666666666666
+90,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,5,7,0.5462376476324948,0.7142857142857143
 90,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,6,2,0.6764247400065726,1.0
 90,T1,HTFT,predictions,Poisson,1/1,0,1,0.09081236951865207,0.0
 90,T1,HTFT,predictions,Poisson,1/1,1,3,0.15144591833285534,0.0
@@ -12875,45 +12875,45 @@
 90,T1,HTFT,shadow_predictions,Poisson,X/X,2,1,0.21665555294199004,0.0
 90,T1,OU 1.5,predictions,Poisson,over,5,1,0.5451446353248542,1.0
 90,T1,OU 1.5,predictions,Poisson,over,6,1,0.6849722911969238,0.0
-90,T1,OU 1.5,predictions,Poisson,over,7,4,0.7636028656415654,0.75
+90,T1,OU 1.5,predictions,Poisson,over,7,5,0.7537011316712231,0.6
 90,T1,OU 1.5,predictions,Poisson,over,8,5,0.8465697245838208,1.0
 90,T1,OU 1.5,predictions,Poisson,under,1,5,0.15343027541617915,0.0
-90,T1,OU 1.5,predictions,Poisson,under,2,4,0.2363971343584345,0.25
+90,T1,OU 1.5,predictions,Poisson,under,2,5,0.24629886832877687,0.4
 90,T1,OU 1.5,predictions,Poisson,under,3,1,0.3150277088030762,1.0
 90,T1,OU 1.5,predictions,Poisson,under,4,1,0.45485536467514576,0.0
 90,T1,OU 2.5,predictions,Poisson,over,2,1,0.27661602569383403,1.0
-90,T1,OU 2.5,predictions,Poisson,over,4,2,0.4529024012984568,0.5
+90,T1,OU 2.5,predictions,Poisson,over,4,3,0.45457788771625274,0.3333333333333333
 90,T1,OU 2.5,predictions,Poisson,over,5,3,0.5373422977074768,0.6666666666666666
 90,T1,OU 2.5,predictions,Poisson,over,6,5,0.6495128609243597,0.8
 90,T1,OU 2.5,predictions,Poisson,under,3,5,0.3504871390756404,0.2
 90,T1,OU 2.5,predictions,Poisson,under,4,3,0.4626577022925233,0.3333333333333333
-90,T1,OU 2.5,predictions,Poisson,under,5,2,0.5470975987015432,0.5
+90,T1,OU 2.5,predictions,Poisson,under,5,3,0.5454221122837473,0.6666666666666666
 90,T1,OU 2.5,predictions,Poisson,under,7,1,0.723383974306166,0.0
 90,T1,OU 2.5,selector_predictions,Poisson,over,2,1,0.27661602569383403,1.0
-90,T1,OU 2.5,selector_predictions,Poisson,over,4,2,0.4529024012984568,0.5
+90,T1,OU 2.5,selector_predictions,Poisson,over,4,3,0.45457788771625274,0.3333333333333333
 90,T1,OU 2.5,selector_predictions,Poisson,over,5,3,0.5373422977074768,0.6666666666666666
 90,T1,OU 2.5,selector_predictions,Poisson,over,6,5,0.6495128609243597,0.8
 90,T1,OU 2.5,selector_predictions,Poisson,under,3,5,0.3504871390756404,0.2
 90,T1,OU 2.5,selector_predictions,Poisson,under,4,3,0.4626577022925233,0.3333333333333333
-90,T1,OU 2.5,selector_predictions,Poisson,under,5,2,0.5470975987015432,0.5
+90,T1,OU 2.5,selector_predictions,Poisson,under,5,3,0.5454221122837473,0.6666666666666666
 90,T1,OU 2.5,selector_predictions,Poisson,under,7,1,0.723383974306166,0.0
 90,T1,OU 2.5,selector_predictions,Selector,over,3,1,0.3339063331530068,1.0
-90,T1,OU 2.5,selector_predictions,Selector,over,4,2,0.43656763843959634,0.5
+90,T1,OU 2.5,selector_predictions,Selector,over,4,3,0.4401233600933332,0.3333333333333333
 90,T1,OU 2.5,selector_predictions,Selector,over,5,3,0.5491718634094788,1.0
 90,T1,OU 2.5,selector_predictions,Selector,over,6,4,0.6556815154647518,0.5
 90,T1,OU 2.5,selector_predictions,Selector,over,7,1,0.7927532046096067,1.0
 90,T1,OU 2.5,selector_predictions,Selector,under,2,1,0.20724679539039326,0.0
 90,T1,OU 2.5,selector_predictions,Selector,under,3,4,0.34431848453524816,0.5
 90,T1,OU 2.5,selector_predictions,Selector,under,4,3,0.4508281365905213,0.0
-90,T1,OU 2.5,selector_predictions,Selector,under,5,2,0.5634323615604038,0.5
+90,T1,OU 2.5,selector_predictions,Selector,under,5,3,0.5598766399066668,0.6666666666666666
 90,T1,OU 2.5,selector_predictions,Selector,under,6,1,0.6660936668469932,0.0
 90,T1,OU 3.5,predictions,Poisson,over,1,1,0.11308322857552663,0.0
-90,T1,OU 3.5,predictions,Poisson,over,2,3,0.25786575040171794,0.6666666666666666
+90,T1,OU 3.5,predictions,Poisson,over,2,4,0.2543686844000238,0.5
 90,T1,OU 3.5,predictions,Poisson,over,3,2,0.32571939565715746,0.5
 90,T1,OU 3.5,predictions,Poisson,over,4,5,0.4299616311274875,0.4
 90,T1,OU 3.5,predictions,Poisson,under,5,5,0.5700383688725126,0.6
 90,T1,OU 3.5,predictions,Poisson,under,6,2,0.6742806043428425,0.5
-90,T1,OU 3.5,predictions,Poisson,under,7,3,0.742134249598282,0.3333333333333333
+90,T1,OU 3.5,predictions,Poisson,under,7,4,0.7456313155999762,0.5
 90,T1,OU 3.5,predictions,Poisson,under,8,1,0.8869167714244733,1.0
 ALL,ALL,1X2,predictions,Poisson,1,0,2,0.07411162396604887,0.0
 ALL,ALL,1X2,predictions,Poisson,1,1,15,0.16388693505792024,0.4666666666666667
@@ -12921,12 +12921,12 @@ ALL,ALL,1X2,predictions,Poisson,1,2,29,0.25927943458950253,0.13793103448275862
 ALL,ALL,1X2,predictions,Poisson,1,3,39,0.3496723460747804,0.3333333333333333
 ALL,ALL,1X2,predictions,Poisson,1,4,45,0.4503963274054877,0.4888888888888889
 ALL,ALL,1X2,predictions,Poisson,1,5,32,0.5526487946879484,0.5625
-ALL,ALL,1X2,predictions,Poisson,1,6,24,0.6426363458165457,0.5833333333333334
+ALL,ALL,1X2,predictions,Poisson,1,6,25,0.641588815593571,0.6
 ALL,ALL,1X2,predictions,Poisson,1,7,15,0.7448038441354045,0.6666666666666666
 ALL,ALL,1X2,predictions,Poisson,1,8,1,0.8398496259306903,1.0
 ALL,ALL,1X2,predictions,Poisson,1,9,1,0.9329537922494308,1.0
 ALL,ALL,1X2,predictions,Poisson,2,0,9,0.0735563829914847,0.1111111111111111
-ALL,ALL,1X2,predictions,Poisson,2,1,46,0.15478945155955817,0.17391304347826086
+ALL,ALL,1X2,predictions,Poisson,2,1,47,0.15477716304202943,0.1702127659574468
 ALL,ALL,1X2,predictions,Poisson,2,2,38,0.2525496373756835,0.13157894736842105
 ALL,ALL,1X2,predictions,Poisson,2,3,47,0.34607319255055247,0.3617021276595745
 ALL,ALL,1X2,predictions,Poisson,2,4,36,0.45026442433452707,0.3611111111111111
@@ -12936,7 +12936,7 @@ ALL,ALL,1X2,predictions,Poisson,2,7,2,0.7238264158796053,1.0
 ALL,ALL,1X2,predictions,Poisson,2,8,2,0.8105717998977939,1.0
 ALL,ALL,1X2,predictions,Poisson,X,0,2,0.07388064014137319,0.0
 ALL,ALL,1X2,predictions,Poisson,X,1,40,0.16873956622476868,0.275
-ALL,ALL,1X2,predictions,Poisson,X,2,153,0.24398267414971467,0.2679738562091503
+ALL,ALL,1X2,predictions,Poisson,X,2,154,0.24388759197031468,0.2662337662337662
 ALL,ALL,1X2,predictions,Poisson,X,3,8,0.3156068788947761,0.5
 ALL,ALL,1X2,selector_predictions,Poisson,1,0,2,0.07411162396604887,0.0
 ALL,ALL,1X2,selector_predictions,Poisson,1,1,15,0.16388693505792024,0.4666666666666667
@@ -12944,12 +12944,12 @@ ALL,ALL,1X2,selector_predictions,Poisson,1,2,29,0.25927943458950253,0.1379310344
 ALL,ALL,1X2,selector_predictions,Poisson,1,3,38,0.3504297716100709,0.3157894736842105
 ALL,ALL,1X2,selector_predictions,Poisson,1,4,45,0.4503963274054877,0.4888888888888889
 ALL,ALL,1X2,selector_predictions,Poisson,1,5,32,0.5526487946879484,0.5625
-ALL,ALL,1X2,selector_predictions,Poisson,1,6,24,0.6426363458165457,0.5833333333333334
+ALL,ALL,1X2,selector_predictions,Poisson,1,6,25,0.641588815593571,0.6
 ALL,ALL,1X2,selector_predictions,Poisson,1,7,15,0.7448038441354045,0.6666666666666666
 ALL,ALL,1X2,selector_predictions,Poisson,1,8,1,0.8398496259306903,1.0
 ALL,ALL,1X2,selector_predictions,Poisson,1,9,1,0.9329537922494308,1.0
 ALL,ALL,1X2,selector_predictions,Poisson,2,0,9,0.0735563829914847,0.1111111111111111
-ALL,ALL,1X2,selector_predictions,Poisson,2,1,46,0.15478945155955817,0.17391304347826086
+ALL,ALL,1X2,selector_predictions,Poisson,2,1,47,0.15477716304202943,0.1702127659574468
 ALL,ALL,1X2,selector_predictions,Poisson,2,2,38,0.2525496373756835,0.13157894736842105
 ALL,ALL,1X2,selector_predictions,Poisson,2,3,47,0.34607319255055247,0.3617021276595745
 ALL,ALL,1X2,selector_predictions,Poisson,2,4,35,0.4504926160499128,0.37142857142857144
@@ -12959,20 +12959,20 @@ ALL,ALL,1X2,selector_predictions,Poisson,2,7,2,0.7238264158796053,1.0
 ALL,ALL,1X2,selector_predictions,Poisson,2,8,2,0.8105717998977939,1.0
 ALL,ALL,1X2,selector_predictions,Poisson,X,0,2,0.07388064014137319,0.0
 ALL,ALL,1X2,selector_predictions,Poisson,X,1,40,0.16873956622476868,0.275
-ALL,ALL,1X2,selector_predictions,Poisson,X,2,152,0.24402971733510606,0.26973684210526316
+ALL,ALL,1X2,selector_predictions,Poisson,X,2,153,0.24393370623175314,0.2679738562091503
 ALL,ALL,1X2,selector_predictions,Poisson,X,3,8,0.3156068788947761,0.5
 ALL,ALL,1X2,selector_predictions,Selector,1,0,3,0.07820816326785596,0.0
 ALL,ALL,1X2,selector_predictions,Selector,1,1,7,0.16299279456652468,0.14285714285714285
 ALL,ALL,1X2,selector_predictions,Selector,1,2,19,0.25156724034466454,0.47368421052631576
 ALL,ALL,1X2,selector_predictions,Selector,1,3,61,0.3531571399933033,0.26229508196721313
 ALL,ALL,1X2,selector_predictions,Selector,1,4,44,0.4480837429592444,0.4772727272727273
-ALL,ALL,1X2,selector_predictions,Selector,1,5,41,0.5523998731638303,0.5853658536585366
+ALL,ALL,1X2,selector_predictions,Selector,1,5,42,0.5535226974062871,0.5952380952380952
 ALL,ALL,1X2,selector_predictions,Selector,1,6,18,0.6289282206203052,0.6111111111111112
 ALL,ALL,1X2,selector_predictions,Selector,1,7,5,0.7478622074633868,0.6
 ALL,ALL,1X2,selector_predictions,Selector,1,8,3,0.8305262539436497,1.0
 ALL,ALL,1X2,selector_predictions,Selector,1,9,1,0.9188496894274535,1.0
 ALL,ALL,1X2,selector_predictions,Selector,2,0,4,0.0574887966761273,0.0
-ALL,ALL,1X2,selector_predictions,Selector,2,1,36,0.162935391968231,0.1388888888888889
+ALL,ALL,1X2,selector_predictions,Selector,2,1,37,0.16362528509301907,0.13513513513513514
 ALL,ALL,1X2,selector_predictions,Selector,2,2,58,0.24972628426827212,0.1896551724137931
 ALL,ALL,1X2,selector_predictions,Selector,2,3,61,0.3514172481163972,0.32786885245901637
 ALL,ALL,1X2,selector_predictions,Selector,2,4,25,0.44631677137902026,0.4
@@ -12982,12 +12982,12 @@ ALL,ALL,1X2,selector_predictions,Selector,2,7,2,0.7532984433537582,1.0
 ALL,ALL,1X2,selector_predictions,Selector,2,8,2,0.8356255875128948,1.0
 ALL,ALL,1X2,selector_predictions,Selector,X,0,3,0.07774740898779402,0.0
 ALL,ALL,1X2,selector_predictions,Selector,X,1,17,0.15235857443825374,0.23529411764705882
-ALL,ALL,1X2,selector_predictions,Selector,X,2,170,0.2510896894691034,0.2823529411764706
+ALL,ALL,1X2,selector_predictions,Selector,X,2,171,0.2508609782503811,0.2807017543859649
 ALL,ALL,1X2,selector_predictions,Selector,X,3,12,0.31037097934242214,0.3333333333333333
 ALL,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,0,1,0.06704620775056924,0.0
 ALL,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,1,1,0.16015037406930965,0.0
 ALL,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,2,15,0.2551961558645956,0.3333333333333333
-ALL,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,3,24,0.35736365418345434,0.4166666666666667
+ALL,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,3,25,0.35841118440642894,0.4
 ALL,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,4,32,0.4473512053120516,0.4375
 ALL,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,5,45,0.5496036725945123,0.5111111111111111
 ALL,ALL,AH -0.5,predictions,Poisson,away_plus_0_5,6,39,0.6503276539252195,0.6666666666666666
@@ -13000,26 +13000,26 @@ ALL,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,2,29,0.25927943458950253,0.13
 ALL,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,3,39,0.3496723460747804,0.3333333333333333
 ALL,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,4,45,0.4503963274054877,0.4888888888888889
 ALL,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,5,32,0.5526487946879484,0.5625
-ALL,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,6,24,0.6426363458165457,0.5833333333333334
+ALL,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,6,25,0.641588815593571,0.6
 ALL,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,7,15,0.7448038441354045,0.6666666666666666
 ALL,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,8,1,0.8398496259306903,1.0
 ALL,ALL,AH -0.5,predictions,Poisson,home_minus_0_5,9,1,0.9329537922494308,1.0
 ALL,ALL,BTTS,predictions,Poisson,no,2,17,0.2739060321376193,0.4117647058823529
 ALL,ALL,BTTS,predictions,Poisson,no,3,47,0.3579436176359178,0.425531914893617
 ALL,ALL,BTTS,predictions,Poisson,no,4,73,0.4579165997379564,0.4246575342465753
-ALL,ALL,BTTS,predictions,Poisson,no,5,44,0.5493592561954561,0.4090909090909091
+ALL,ALL,BTTS,predictions,Poisson,no,5,45,0.549700009264011,0.4222222222222222
 ALL,ALL,BTTS,predictions,Poisson,no,6,19,0.6409265715961104,0.5263157894736842
 ALL,ALL,BTTS,predictions,Poisson,no,7,3,0.7332213364639756,0.3333333333333333
 ALL,ALL,BTTS,predictions,Poisson,yes,2,3,0.2667786635360245,0.6666666666666666
 ALL,ALL,BTTS,predictions,Poisson,yes,3,19,0.3590734284038895,0.47368421052631576
-ALL,ALL,BTTS,predictions,Poisson,yes,4,44,0.45064074380454394,0.5909090909090909
+ALL,ALL,BTTS,predictions,Poisson,yes,4,45,0.450299990735989,0.5777777777777777
 ALL,ALL,BTTS,predictions,Poisson,yes,5,73,0.5420834002620436,0.5753424657534246
 ALL,ALL,BTTS,predictions,Poisson,yes,6,47,0.6420563823640822,0.574468085106383
 ALL,ALL,BTTS,predictions,Poisson,yes,7,17,0.7260939678623807,0.5882352941176471
 ALL,ALL,CORNER 10.5,predictions,Poisson,over,0,1,0.04296607278033296,0.0
 ALL,ALL,CORNER 10.5,predictions,Poisson,over,1,6,0.18519250766907028,0.5
 ALL,ALL,CORNER 10.5,predictions,Poisson,over,2,32,0.26067393257804666,0.3125
-ALL,ALL,CORNER 10.5,predictions,Poisson,over,3,63,0.3428228543596225,0.3492063492063492
+ALL,ALL,CORNER 10.5,predictions,Poisson,over,3,64,0.3432499318569702,0.34375
 ALL,ALL,CORNER 10.5,predictions,Poisson,over,4,58,0.4464872176005873,0.4827586206896552
 ALL,ALL,CORNER 10.5,predictions,Poisson,over,5,35,0.5431940523192503,0.34285714285714286
 ALL,ALL,CORNER 10.5,predictions,Poisson,over,6,5,0.6303357811217092,0.8
@@ -13028,13 +13028,13 @@ ALL,ALL,CORNER 10.5,predictions,Poisson,under,2,2,0.2758707406545343,0.5
 ALL,ALL,CORNER 10.5,predictions,Poisson,under,3,5,0.3696642188782908,0.2
 ALL,ALL,CORNER 10.5,predictions,Poisson,under,4,35,0.4568059476807498,0.6571428571428571
 ALL,ALL,CORNER 10.5,predictions,Poisson,under,5,58,0.5535127823994126,0.5172413793103449
-ALL,ALL,CORNER 10.5,predictions,Poisson,under,6,63,0.6571771456403774,0.6507936507936508
+ALL,ALL,CORNER 10.5,predictions,Poisson,under,6,64,0.6567500681430298,0.65625
 ALL,ALL,CORNER 10.5,predictions,Poisson,under,7,32,0.7393260674219534,0.6875
 ALL,ALL,CORNER 10.5,predictions,Poisson,under,8,6,0.8148074923309298,0.5
 ALL,ALL,CORNER 10.5,predictions,Poisson,under,9,1,0.9570339272196671,1.0
 ALL,ALL,CORNER 10.5,shadow_predictions,Poisson,over,1,6,0.18519250766907028,0.5
 ALL,ALL,CORNER 10.5,shadow_predictions,Poisson,over,2,32,0.26067393257804666,0.3125
-ALL,ALL,CORNER 10.5,shadow_predictions,Poisson,over,3,63,0.3428228543596225,0.3492063492063492
+ALL,ALL,CORNER 10.5,shadow_predictions,Poisson,over,3,64,0.3432499318569702,0.34375
 ALL,ALL,CORNER 10.5,shadow_predictions,Poisson,over,4,58,0.4464872176005873,0.4827586206896552
 ALL,ALL,CORNER 10.5,shadow_predictions,Poisson,over,5,34,0.5424175753827377,0.35294117647058826
 ALL,ALL,CORNER 10.5,shadow_predictions,Poisson,over,6,5,0.6303357811217092,0.8
@@ -13043,31 +13043,31 @@ ALL,ALL,CORNER 10.5,shadow_predictions,Poisson,under,2,2,0.2758707406545343,0.5
 ALL,ALL,CORNER 10.5,shadow_predictions,Poisson,under,3,5,0.3696642188782908,0.2
 ALL,ALL,CORNER 10.5,shadow_predictions,Poisson,under,4,34,0.45758242461726223,0.6470588235294118
 ALL,ALL,CORNER 10.5,shadow_predictions,Poisson,under,5,58,0.5535127823994127,0.5172413793103449
-ALL,ALL,CORNER 10.5,shadow_predictions,Poisson,under,6,63,0.6571771456403774,0.6507936507936508
+ALL,ALL,CORNER 10.5,shadow_predictions,Poisson,under,6,64,0.6567500681430298,0.65625
 ALL,ALL,CORNER 10.5,shadow_predictions,Poisson,under,7,32,0.7393260674219534,0.6875
 ALL,ALL,CORNER 10.5,shadow_predictions,Poisson,under,8,6,0.8148074923309298,0.5
 ALL,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,1,2,0.18598068571467213,0.5
 ALL,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,2,24,0.25024006570331997,0.4166666666666667
-ALL,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,3,87,0.35379457904173606,0.3563218390804598
+ALL,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,3,88,0.3538612127142693,0.3522727272727273
 ALL,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,4,59,0.4471100773981165,0.4067796610169492
 ALL,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,5,24,0.5368357319695009,0.5
 ALL,ALL,CORNER 10.5,shadow_predictions,Weighted NB,over,6,4,0.6198112271377284,0.5
 ALL,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,3,4,0.3801887728622716,0.5
 ALL,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,4,24,0.4631642680304991,0.5
 ALL,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,5,59,0.5528899226018835,0.5932203389830508
-ALL,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,6,87,0.6462054209582639,0.6436781609195402
+ALL,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,6,88,0.6461387872857307,0.6477272727272727
 ALL,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,7,24,0.7497599342966801,0.5833333333333334
 ALL,ALL,CORNER 10.5,shadow_predictions,Weighted NB,under,8,2,0.8140193142853278,0.5
 ALL,ALL,CORNER 8.5,predictions,Poisson,over,1,1,0.15362418113196372,1.0
 ALL,ALL,CORNER 8.5,predictions,Poisson,over,3,1,0.3726021323686527,1.0
 ALL,ALL,CORNER 8.5,predictions,Poisson,over,4,17,0.4495070187128302,0.5882352941176471
 ALL,ALL,CORNER 8.5,predictions,Poisson,over,5,60,0.562680854685968,0.5833333333333334
-ALL,ALL,CORNER 8.5,predictions,Poisson,over,6,57,0.6543221886436893,0.6666666666666666
+ALL,ALL,CORNER 8.5,predictions,Poisson,over,6,58,0.6537893430959912,0.6551724137931034
 ALL,ALL,CORNER 8.5,predictions,Poisson,over,7,57,0.7469860482647577,0.7368421052631579
 ALL,ALL,CORNER 8.5,predictions,Poisson,over,8,9,0.8367287299847916,0.6666666666666666
 ALL,ALL,CORNER 8.5,predictions,Poisson,under,1,9,0.1632712700152084,0.3333333333333333
 ALL,ALL,CORNER 8.5,predictions,Poisson,under,2,57,0.2530139517352424,0.2631578947368421
-ALL,ALL,CORNER 8.5,predictions,Poisson,under,3,57,0.34567781135631076,0.3333333333333333
+ALL,ALL,CORNER 8.5,predictions,Poisson,under,3,58,0.3462106569040089,0.3448275862068966
 ALL,ALL,CORNER 8.5,predictions,Poisson,under,4,60,0.43731914531403215,0.4166666666666667
 ALL,ALL,CORNER 8.5,predictions,Poisson,under,5,17,0.5504929812871698,0.4117647058823529
 ALL,ALL,CORNER 8.5,predictions,Poisson,under,6,1,0.6273978676313473,0.0
@@ -13075,31 +13075,31 @@ ALL,ALL,CORNER 8.5,predictions,Poisson,under,8,1,0.8463758188680363,0.0
 ALL,ALL,CORNER 8.5,shadow_predictions,Poisson,over,3,1,0.3726021323686527,1.0
 ALL,ALL,CORNER 8.5,shadow_predictions,Poisson,over,4,17,0.4495070187128302,0.5882352941176471
 ALL,ALL,CORNER 8.5,shadow_predictions,Poisson,over,5,60,0.562680854685968,0.5833333333333334
-ALL,ALL,CORNER 8.5,shadow_predictions,Poisson,over,6,57,0.6543221886436893,0.6666666666666666
+ALL,ALL,CORNER 8.5,shadow_predictions,Poisson,over,6,58,0.6537893430959912,0.6551724137931034
 ALL,ALL,CORNER 8.5,shadow_predictions,Poisson,over,7,56,0.7462276016884246,0.75
 ALL,ALL,CORNER 8.5,shadow_predictions,Poisson,over,8,9,0.8367287299847916,0.6666666666666666
 ALL,ALL,CORNER 8.5,shadow_predictions,Poisson,under,1,9,0.16327127001520836,0.3333333333333333
 ALL,ALL,CORNER 8.5,shadow_predictions,Poisson,under,2,56,0.2537723983115754,0.25
-ALL,ALL,CORNER 8.5,shadow_predictions,Poisson,under,3,57,0.34567781135631076,0.3333333333333333
+ALL,ALL,CORNER 8.5,shadow_predictions,Poisson,under,3,58,0.3462106569040089,0.3448275862068966
 ALL,ALL,CORNER 8.5,shadow_predictions,Poisson,under,4,60,0.43731914531403215,0.4166666666666667
 ALL,ALL,CORNER 8.5,shadow_predictions,Poisson,under,5,17,0.5504929812871698,0.4117647058823529
 ALL,ALL,CORNER 8.5,shadow_predictions,Poisson,under,6,1,0.6273978676313473,0.0
 ALL,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,3,1,0.3740830854283912,1.0
 ALL,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,4,21,0.4612100574744978,0.5714285714285714
-ALL,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,5,52,0.5630229730177971,0.6923076923076923
+ALL,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,5,53,0.563584523542547,0.6792452830188679
 ALL,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,6,84,0.6425339161695952,0.6190476190476191
 ALL,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,7,39,0.7386029916469404,0.717948717948718
 ALL,ALL,CORNER 8.5,shadow_predictions,Weighted NB,over,8,3,0.8159654265522033,1.0
 ALL,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,1,3,0.18403457344779675,0.0
 ALL,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,2,39,0.2613970083530596,0.28205128205128205
 ALL,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,3,84,0.3574660838304048,0.38095238095238093
-ALL,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,4,52,0.43697702698220287,0.3076923076923077
+ALL,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,4,53,0.43641547645745304,0.32075471698113206
 ALL,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,5,21,0.5387899425255023,0.42857142857142855
 ALL,ALL,CORNER 8.5,shadow_predictions,Weighted NB,under,6,1,0.6259169145716088,0.0
 ALL,ALL,CORNER 9.5,predictions,Poisson,over,0,1,0.08449886618039844,1.0
 ALL,ALL,CORNER 9.5,predictions,Poisson,over,2,6,0.2846070450692964,0.5
 ALL,ALL,CORNER 9.5,predictions,Poisson,over,3,21,0.3554782247805733,0.38095238095238093
-ALL,ALL,CORNER 9.5,predictions,Poisson,over,4,65,0.4496878302575277,0.49230769230769234
+ALL,ALL,CORNER 9.5,predictions,Poisson,over,4,66,0.45036478413653774,0.48484848484848486
 ALL,ALL,CORNER 9.5,predictions,Poisson,over,5,56,0.5536296439371281,0.5714285714285714
 ALL,ALL,CORNER 9.5,predictions,Poisson,over,6,44,0.6472702287575385,0.5227272727272727
 ALL,ALL,CORNER 9.5,predictions,Poisson,over,7,7,0.7282548093786867,0.5714285714285714
@@ -13108,13 +13108,13 @@ ALL,ALL,CORNER 9.5,predictions,Poisson,under,1,2,0.18467868493136141,0.5
 ALL,ALL,CORNER 9.5,predictions,Poisson,under,2,7,0.27174519062131325,0.42857142857142855
 ALL,ALL,CORNER 9.5,predictions,Poisson,under,3,44,0.3527297712424616,0.4772727272727273
 ALL,ALL,CORNER 9.5,predictions,Poisson,under,4,56,0.44637035606287195,0.42857142857142855
-ALL,ALL,CORNER 9.5,predictions,Poisson,under,5,65,0.5503121697424724,0.5076923076923077
+ALL,ALL,CORNER 9.5,predictions,Poisson,under,5,66,0.5496352158634623,0.5151515151515151
 ALL,ALL,CORNER 9.5,predictions,Poisson,under,6,21,0.6445217752194267,0.6190476190476191
 ALL,ALL,CORNER 9.5,predictions,Poisson,under,7,6,0.7153929549307035,0.5
 ALL,ALL,CORNER 9.5,predictions,Poisson,under,9,1,0.9155011338196016,0.0
 ALL,ALL,CORNER 9.5,shadow_predictions,Poisson,over,2,6,0.2846070450692964,0.5
 ALL,ALL,CORNER 9.5,shadow_predictions,Poisson,over,3,21,0.3554782247805733,0.38095238095238093
-ALL,ALL,CORNER 9.5,shadow_predictions,Poisson,over,4,65,0.4496878302575277,0.49230769230769234
+ALL,ALL,CORNER 9.5,shadow_predictions,Poisson,over,4,66,0.45036478413653774,0.48484848484848486
 ALL,ALL,CORNER 9.5,shadow_predictions,Poisson,over,5,56,0.5536296439371281,0.5714285714285714
 ALL,ALL,CORNER 9.5,shadow_predictions,Poisson,over,6,43,0.6463696928269477,0.5348837209302325
 ALL,ALL,CORNER 9.5,shadow_predictions,Poisson,over,7,7,0.7282548093786867,0.5714285714285714
@@ -13123,19 +13123,19 @@ ALL,ALL,CORNER 9.5,shadow_predictions,Poisson,under,1,2,0.18467868493136141,0.5
 ALL,ALL,CORNER 9.5,shadow_predictions,Poisson,under,2,7,0.2717451906213132,0.42857142857142855
 ALL,ALL,CORNER 9.5,shadow_predictions,Poisson,under,3,43,0.3536303071730524,0.46511627906976744
 ALL,ALL,CORNER 9.5,shadow_predictions,Poisson,under,4,56,0.44637035606287195,0.42857142857142855
-ALL,ALL,CORNER 9.5,shadow_predictions,Poisson,under,5,65,0.5503121697424724,0.5076923076923077
+ALL,ALL,CORNER 9.5,shadow_predictions,Poisson,under,5,66,0.5496352158634623,0.5151515151515151
 ALL,ALL,CORNER 9.5,shadow_predictions,Poisson,under,6,21,0.6445217752194268,0.6190476190476191
 ALL,ALL,CORNER 9.5,shadow_predictions,Poisson,under,7,6,0.7153929549307035,0.5
 ALL,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,2,3,0.284615928327801,0.6666666666666666
 ALL,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,3,23,0.3554799641633054,0.4782608695652174
-ALL,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,4,76,0.46130373923391876,0.4605263157894737
+ALL,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,4,77,0.46145249903175317,0.45454545454545453
 ALL,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,5,63,0.5480490538491339,0.5555555555555556
 ALL,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,6,29,0.6351819893835329,0.5862068965517241
 ALL,ALL,CORNER 9.5,shadow_predictions,Weighted NB,over,7,6,0.7157819026368197,0.5
 ALL,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,2,6,0.2842180973631803,0.5
 ALL,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,3,29,0.364818010616467,0.41379310344827586
 ALL,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,4,63,0.451950946150866,0.4444444444444444
-ALL,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,5,76,0.5386962607660812,0.5394736842105263
+ALL,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,5,77,0.5385475009682469,0.5454545454545454
 ALL,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,6,23,0.6445200358366946,0.5217391304347826
 ALL,ALL,CORNER 9.5,shadow_predictions,Weighted NB,under,7,3,0.715384071672199,0.3333333333333333
 ALL,ALL,HTFT,predictions,Poisson,1/1,0,13,0.07690713150151972,0.23076923076923078
@@ -13219,17 +13219,17 @@ ALL,ALL,HTFT,shadow_predictions,Poisson,X/X,1,142,0.14298872556371428,0.15492957
 ALL,ALL,HTFT,shadow_predictions,Poisson,X/X,2,16,0.2236990769450718,0.1875
 ALL,ALL,OU 1.5,predictions,Poisson,over,5,12,0.5507874571048091,0.8333333333333334
 ALL,ALL,OU 1.5,predictions,Poisson,over,6,31,0.6530793117769341,0.7419354838709677
-ALL,ALL,OU 1.5,predictions,Poisson,over,7,76,0.7531624081379487,0.7631578947368421
+ALL,ALL,OU 1.5,predictions,Poisson,over,7,77,0.7526550287568045,0.7532467532467533
 ALL,ALL,OU 1.5,predictions,Poisson,over,8,67,0.849232926778143,0.8208955223880597
 ALL,ALL,OU 1.5,predictions,Poisson,over,9,17,0.9193424980317177,0.8823529411764706
 ALL,ALL,OU 1.5,predictions,Poisson,under,0,17,0.0806575019682823,0.11764705882352941
 ALL,ALL,OU 1.5,predictions,Poisson,under,1,67,0.15076707322185703,0.1791044776119403
-ALL,ALL,OU 1.5,predictions,Poisson,under,2,76,0.2468375918620514,0.23684210526315788
+ALL,ALL,OU 1.5,predictions,Poisson,under,2,77,0.2473449712431955,0.24675324675324675
 ALL,ALL,OU 1.5,predictions,Poisson,under,3,31,0.34692068822306593,0.25806451612903225
 ALL,ALL,OU 1.5,predictions,Poisson,under,4,12,0.4492125428951909,0.16666666666666666
 ALL,ALL,OU 2.5,predictions,Poisson,over,2,8,0.2672794073328173,0.625
 ALL,ALL,OU 2.5,predictions,Poisson,over,3,24,0.3602087343012834,0.4166666666666667
-ALL,ALL,OU 2.5,predictions,Poisson,over,4,45,0.4599318548789504,0.5777777777777777
+ALL,ALL,OU 2.5,predictions,Poisson,over,4,46,0.45988831152401327,0.5652173913043478
 ALL,ALL,OU 2.5,predictions,Poisson,over,5,53,0.5494126532815374,0.5660377358490566
 ALL,ALL,OU 2.5,predictions,Poisson,over,6,43,0.6524767375474813,0.5581395348837209
 ALL,ALL,OU 2.5,predictions,Poisson,over,7,26,0.7462877585383001,0.7692307692307693
@@ -13238,12 +13238,12 @@ ALL,ALL,OU 2.5,predictions,Poisson,under,1,4,0.17412074123631618,0.25
 ALL,ALL,OU 2.5,predictions,Poisson,under,2,26,0.25371224146169996,0.23076923076923078
 ALL,ALL,OU 2.5,predictions,Poisson,under,3,43,0.34752326245251874,0.4418604651162791
 ALL,ALL,OU 2.5,predictions,Poisson,under,4,53,0.45058734671846257,0.4339622641509434
-ALL,ALL,OU 2.5,predictions,Poisson,under,5,45,0.5400681451210496,0.4222222222222222
+ALL,ALL,OU 2.5,predictions,Poisson,under,5,46,0.5401116884759868,0.43478260869565216
 ALL,ALL,OU 2.5,predictions,Poisson,under,6,24,0.6397912656987166,0.5833333333333334
 ALL,ALL,OU 2.5,predictions,Poisson,under,7,8,0.7327205926671827,0.375
 ALL,ALL,OU 2.5,selector_predictions,Poisson,over,2,7,0.27146601186887565,0.7142857142857143
 ALL,ALL,OU 2.5,selector_predictions,Poisson,over,3,23,0.35947147316941225,0.43478260869565216
-ALL,ALL,OU 2.5,selector_predictions,Poisson,over,4,45,0.4599318548789504,0.5777777777777777
+ALL,ALL,OU 2.5,selector_predictions,Poisson,over,4,46,0.45988831152401327,0.5652173913043478
 ALL,ALL,OU 2.5,selector_predictions,Poisson,over,5,51,0.5489331657495282,0.5686274509803921
 ALL,ALL,OU 2.5,selector_predictions,Poisson,over,6,40,0.6510547325125724,0.6
 ALL,ALL,OU 2.5,selector_predictions,Poisson,over,7,24,0.7469476288830642,0.7916666666666666
@@ -13252,11 +13252,11 @@ ALL,ALL,OU 2.5,selector_predictions,Poisson,under,1,2,0.18169173648942766,0.5
 ALL,ALL,OU 2.5,selector_predictions,Poisson,under,2,24,0.25305237111693585,0.20833333333333334
 ALL,ALL,OU 2.5,selector_predictions,Poisson,under,3,40,0.3489452674874276,0.4
 ALL,ALL,OU 2.5,selector_predictions,Poisson,under,4,51,0.4510668342504717,0.43137254901960786
-ALL,ALL,OU 2.5,selector_predictions,Poisson,under,5,45,0.5400681451210496,0.4222222222222222
+ALL,ALL,OU 2.5,selector_predictions,Poisson,under,5,46,0.5401116884759868,0.43478260869565216
 ALL,ALL,OU 2.5,selector_predictions,Poisson,under,6,23,0.6405285268305877,0.5652173913043478
 ALL,ALL,OU 2.5,selector_predictions,Poisson,under,7,7,0.7285339881311244,0.2857142857142857
 ALL,ALL,OU 2.5,selector_predictions,Selector,over,3,14,0.3624100391804768,0.35714285714285715
-ALL,ALL,OU 2.5,selector_predictions,Selector,over,4,59,0.4561448570999199,0.5084745762711864
+ALL,ALL,OU 2.5,selector_predictions,Selector,over,4,60,0.4559963562049347,0.5
 ALL,ALL,OU 2.5,selector_predictions,Selector,over,5,70,0.5451306274453259,0.5857142857142857
 ALL,ALL,OU 2.5,selector_predictions,Selector,over,6,40,0.6398600317993015,0.75
 ALL,ALL,OU 2.5,selector_predictions,Selector,over,7,8,0.7377251062549532,0.875
@@ -13265,11 +13265,11 @@ ALL,ALL,OU 2.5,selector_predictions,Selector,under,1,1,0.19158562496429055,0.0
 ALL,ALL,OU 2.5,selector_predictions,Selector,under,2,8,0.26227489374504664,0.125
 ALL,ALL,OU 2.5,selector_predictions,Selector,under,3,40,0.3601399682006985,0.25
 ALL,ALL,OU 2.5,selector_predictions,Selector,under,4,70,0.4548693725546741,0.4142857142857143
-ALL,ALL,OU 2.5,selector_predictions,Selector,under,5,59,0.5438551429000801,0.4915254237288136
+ALL,ALL,OU 2.5,selector_predictions,Selector,under,5,60,0.5440036437950653,0.5
 ALL,ALL,OU 2.5,selector_predictions,Selector,under,6,14,0.6375899608195231,0.6428571428571429
 ALL,ALL,OU 3.5,predictions,Poisson,over,0,3,0.0949296106830866,0.3333333333333333
 ALL,ALL,OU 3.5,predictions,Poisson,over,1,29,0.15952726545516477,0.2413793103448276
-ALL,ALL,OU 3.5,predictions,Poisson,over,2,58,0.25603852065748484,0.29310344827586204
+ALL,ALL,OU 3.5,predictions,Poisson,over,2,59,0.255832401432696,0.288135593220339
 ALL,ALL,OU 3.5,predictions,Poisson,over,3,48,0.34741649337487934,0.4375
 ALL,ALL,OU 3.5,predictions,Poisson,over,4,38,0.4468685175441679,0.3684210526315789
 ALL,ALL,OU 3.5,predictions,Poisson,over,5,19,0.541433097609405,0.631578947368421
@@ -13278,7 +13278,7 @@ ALL,ALL,OU 3.5,predictions,Poisson,under,3,8,0.3659179342830562,0.375
 ALL,ALL,OU 3.5,predictions,Poisson,under,4,19,0.4585669023905951,0.3684210526315789
 ALL,ALL,OU 3.5,predictions,Poisson,under,5,38,0.5531314824558321,0.631578947368421
 ALL,ALL,OU 3.5,predictions,Poisson,under,6,48,0.6525835066251207,0.5625
-ALL,ALL,OU 3.5,predictions,Poisson,under,7,58,0.7439614793425152,0.7068965517241379
+ALL,ALL,OU 3.5,predictions,Poisson,under,7,59,0.7441675985673041,0.711864406779661
 ALL,ALL,OU 3.5,predictions,Poisson,under,8,29,0.8404727345448353,0.7586206896551724
 ALL,ALL,OU 3.5,predictions,Poisson,under,9,3,0.9050703893169135,0.6666666666666666
 ALL,B1,1X2,predictions,Poisson,1,1,1,0.11723102203857291,0.0
@@ -17489,42 +17489,42 @@ ALL,T1,1X2,predictions,Poisson,1,2,1,0.28803500112541564,0.0
 ALL,T1,1X2,predictions,Poisson,1,3,3,0.3536231997270534,0.3333333333333333
 ALL,T1,1X2,predictions,Poisson,1,4,2,0.4673998470825874,1.0
 ALL,T1,1X2,predictions,Poisson,1,5,2,0.548665533579269,0.5
-ALL,T1,1X2,predictions,Poisson,1,6,1,0.6101269846969525,1.0
-ALL,T1,1X2,predictions,Poisson,2,1,1,0.11543234883763814,0.0
+ALL,T1,1X2,predictions,Poisson,1,6,2,0.6132875374695664,1.0
+ALL,T1,1X2,predictions,Poisson,2,1,2,0.13482212003667265,0.0
 ALL,T1,1X2,predictions,Poisson,2,2,3,0.25906147433371834,0.3333333333333333
 ALL,T1,1X2,predictions,Poisson,2,3,3,0.3509908299849145,0.0
 ALL,T1,1X2,predictions,Poisson,2,4,2,0.4532569090880121,1.0
 ALL,T1,1X2,predictions,Poisson,2,5,1,0.566375433398207,1.0
 ALL,T1,1X2,predictions,Poisson,2,6,1,0.6205517809227816,1.0
-ALL,T1,1X2,predictions,Poisson,X,2,11,0.23672140484370585,0.09090909090909091
+ALL,T1,1X2,predictions,Poisson,X,2,12,0.23610628931690644,0.08333333333333333
 ALL,T1,1X2,selector_predictions,Poisson,1,1,2,0.18293595305072263,0.0
 ALL,T1,1X2,selector_predictions,Poisson,1,2,1,0.28803500112541564,0.0
 ALL,T1,1X2,selector_predictions,Poisson,1,3,3,0.3536231997270534,0.3333333333333333
 ALL,T1,1X2,selector_predictions,Poisson,1,4,2,0.4673998470825874,1.0
 ALL,T1,1X2,selector_predictions,Poisson,1,5,2,0.548665533579269,0.5
-ALL,T1,1X2,selector_predictions,Poisson,1,6,1,0.6101269846969525,1.0
-ALL,T1,1X2,selector_predictions,Poisson,2,1,1,0.11543234883763814,0.0
+ALL,T1,1X2,selector_predictions,Poisson,1,6,2,0.6132875374695664,1.0
+ALL,T1,1X2,selector_predictions,Poisson,2,1,2,0.13482212003667265,0.0
 ALL,T1,1X2,selector_predictions,Poisson,2,2,3,0.25906147433371834,0.3333333333333333
 ALL,T1,1X2,selector_predictions,Poisson,2,3,3,0.3509908299849145,0.0
 ALL,T1,1X2,selector_predictions,Poisson,2,4,2,0.4532569090880121,1.0
 ALL,T1,1X2,selector_predictions,Poisson,2,5,1,0.566375433398207,1.0
 ALL,T1,1X2,selector_predictions,Poisson,2,6,1,0.6205517809227816,1.0
-ALL,T1,1X2,selector_predictions,Poisson,X,2,11,0.23672140484370585,0.09090909090909091
+ALL,T1,1X2,selector_predictions,Poisson,X,2,12,0.23610628931690644,0.08333333333333333
 ALL,T1,1X2,selector_predictions,Selector,1,0,1,0.08993579519942942,0.0
 ALL,T1,1X2,selector_predictions,Selector,1,1,1,0.1777613768564343,0.0
 ALL,T1,1X2,selector_predictions,Selector,1,2,1,0.26144996510783475,0.0
 ALL,T1,1X2,selector_predictions,Selector,1,3,3,0.36984256856849385,0.3333333333333333
 ALL,T1,1X2,selector_predictions,Selector,1,4,2,0.4608363397153679,0.5
-ALL,T1,1X2,selector_predictions,Selector,1,5,3,0.5472546980190574,1.0
-ALL,T1,1X2,selector_predictions,Selector,2,1,1,0.18518907248308056,0.0
+ALL,T1,1X2,selector_predictions,Selector,1,5,4,0.5603306463510468,1.0
+ALL,T1,1X2,selector_predictions,Selector,2,1,2,0.18682525503423522,0.0
 ALL,T1,1X2,selector_predictions,Selector,2,2,3,0.26336626933385393,0.0
 ALL,T1,1X2,selector_predictions,Selector,2,3,4,0.3584227267551887,0.75
 ALL,T1,1X2,selector_predictions,Selector,2,4,1,0.49945190280296503,0.0
 ALL,T1,1X2,selector_predictions,Selector,2,6,1,0.6246170043988724,1.0
 ALL,T1,1X2,selector_predictions,Selector,2,8,1,0.8026041018887362,1.0
 ALL,T1,1X2,selector_predictions,Selector,X,1,2,0.15254086082826387,0.0
-ALL,T1,1X2,selector_predictions,Selector,X,2,9,0.23968387393226814,0.1111111111111111
-ALL,T1,AH -0.5,predictions,Poisson,away_plus_0_5,3,1,0.3898730153030475,0.0
+ALL,T1,1X2,selector_predictions,Selector,X,2,10,0.2369134936458009,0.1
+ALL,T1,AH -0.5,predictions,Poisson,away_plus_0_5,3,2,0.38671246253043357,0.0
 ALL,T1,AH -0.5,predictions,Poisson,away_plus_0_5,4,2,0.4513344664207311,0.5
 ALL,T1,AH -0.5,predictions,Poisson,away_plus_0_5,5,2,0.5326001529174126,0.0
 ALL,T1,AH -0.5,predictions,Poisson,away_plus_0_5,6,3,0.6463768002729465,0.6666666666666666
@@ -17535,88 +17535,88 @@ ALL,T1,AH -0.5,predictions,Poisson,home_minus_0_5,2,1,0.28803500112541564,0.0
 ALL,T1,AH -0.5,predictions,Poisson,home_minus_0_5,3,3,0.3536231997270534,0.3333333333333333
 ALL,T1,AH -0.5,predictions,Poisson,home_minus_0_5,4,2,0.4673998470825874,1.0
 ALL,T1,AH -0.5,predictions,Poisson,home_minus_0_5,5,2,0.548665533579269,0.5
-ALL,T1,AH -0.5,predictions,Poisson,home_minus_0_5,6,1,0.6101269846969525,1.0
+ALL,T1,AH -0.5,predictions,Poisson,home_minus_0_5,6,2,0.6132875374695664,1.0
 ALL,T1,BTTS,predictions,Poisson,no,3,5,0.35630235374376185,0.6
 ALL,T1,BTTS,predictions,Poisson,no,4,3,0.4498417091326575,0.6666666666666666
-ALL,T1,BTTS,predictions,Poisson,no,5,2,0.5167147716773817,0.5
+ALL,T1,BTTS,predictions,Poisson,no,5,3,0.5327075625450636,0.6666666666666666
 ALL,T1,BTTS,predictions,Poisson,no,7,1,0.7342918458980283,0.0
 ALL,T1,BTTS,predictions,Poisson,yes,2,1,0.26570815410197174,1.0
-ALL,T1,BTTS,predictions,Poisson,yes,4,2,0.48328522832261833,0.5
+ALL,T1,BTTS,predictions,Poisson,yes,4,3,0.4672924374549365,0.3333333333333333
 ALL,T1,BTTS,predictions,Poisson,yes,5,3,0.5501582908673425,0.3333333333333333
 ALL,T1,BTTS,predictions,Poisson,yes,6,5,0.6436976462562382,0.4
 ALL,T1,CORNER 10.5,predictions,Poisson,over,1,1,0.19186872659169033,0.0
 ALL,T1,CORNER 10.5,predictions,Poisson,over,2,3,0.2576949082177376,0.0
-ALL,T1,CORNER 10.5,predictions,Poisson,over,3,4,0.3407465834466138,0.25
+ALL,T1,CORNER 10.5,predictions,Poisson,over,3,5,0.3466284295952659,0.2
 ALL,T1,CORNER 10.5,predictions,Poisson,over,4,1,0.40132559261264633,1.0
 ALL,T1,CORNER 10.5,predictions,Poisson,over,5,2,0.525098762073126,0.0
 ALL,T1,CORNER 10.5,predictions,Poisson,under,4,2,0.4749012379268739,1.0
 ALL,T1,CORNER 10.5,predictions,Poisson,under,5,1,0.5986744073873537,0.0
-ALL,T1,CORNER 10.5,predictions,Poisson,under,6,4,0.6592534165533862,0.75
+ALL,T1,CORNER 10.5,predictions,Poisson,under,6,5,0.6533715704047341,0.8
 ALL,T1,CORNER 10.5,predictions,Poisson,under,7,3,0.7423050917822623,1.0
 ALL,T1,CORNER 10.5,predictions,Poisson,under,8,1,0.8081312734083096,1.0
 ALL,T1,CORNER 10.5,shadow_predictions,Poisson,over,1,1,0.19186872659169033,0.0
 ALL,T1,CORNER 10.5,shadow_predictions,Poisson,over,2,3,0.2576949082177376,0.0
-ALL,T1,CORNER 10.5,shadow_predictions,Poisson,over,3,4,0.3407465834466138,0.25
+ALL,T1,CORNER 10.5,shadow_predictions,Poisson,over,3,5,0.3466284295952659,0.2
 ALL,T1,CORNER 10.5,shadow_predictions,Poisson,over,4,1,0.40132559261264633,1.0
 ALL,T1,CORNER 10.5,shadow_predictions,Poisson,over,5,2,0.525098762073126,0.0
 ALL,T1,CORNER 10.5,shadow_predictions,Poisson,under,4,2,0.47490123792687394,1.0
 ALL,T1,CORNER 10.5,shadow_predictions,Poisson,under,5,1,0.5986744073873537,0.0
-ALL,T1,CORNER 10.5,shadow_predictions,Poisson,under,6,4,0.6592534165533862,0.75
+ALL,T1,CORNER 10.5,shadow_predictions,Poisson,under,6,5,0.6533715704047341,0.8
 ALL,T1,CORNER 10.5,shadow_predictions,Poisson,under,7,3,0.7423050917822623,1.0
 ALL,T1,CORNER 10.5,shadow_predictions,Poisson,under,8,1,0.8081312734083097,1.0
 ALL,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,2,2,0.22468932375996337,0.0
-ALL,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,3,6,0.33892942232948736,0.16666666666666666
+ALL,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,3,7,0.34189069660022653,0.14285714285714285
 ALL,T1,CORNER 10.5,shadow_predictions,Weighted NB,over,4,3,0.4490920869103845,0.3333333333333333
 ALL,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,5,3,0.5509079130896155,0.6666666666666666
-ALL,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,6,6,0.6610705776705127,0.8333333333333334
+ALL,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,6,7,0.6581093033997735,0.8571428571428571
 ALL,T1,CORNER 10.5,shadow_predictions,Weighted NB,under,7,2,0.7753106762400366,1.0
 ALL,T1,CORNER 8.5,predictions,Poisson,over,4,2,0.433173648443792,0.0
 ALL,T1,CORNER 8.5,predictions,Poisson,over,5,5,0.5581393662122254,0.6
-ALL,T1,CORNER 8.5,predictions,Poisson,over,6,2,0.6456353128696435,0.5
+ALL,T1,CORNER 8.5,predictions,Poisson,over,6,3,0.6382292575388285,0.3333333333333333
 ALL,T1,CORNER 8.5,predictions,Poisson,over,7,2,0.7567052072397349,0.5
 ALL,T1,CORNER 8.5,predictions,Poisson,under,2,2,0.2432947927602651,0.5
-ALL,T1,CORNER 8.5,predictions,Poisson,under,3,2,0.3543646871303565,0.5
+ALL,T1,CORNER 8.5,predictions,Poisson,under,3,3,0.3617707424611714,0.6666666666666666
 ALL,T1,CORNER 8.5,predictions,Poisson,under,4,5,0.4418606337877747,0.4
 ALL,T1,CORNER 8.5,predictions,Poisson,under,5,2,0.566826351556208,1.0
 ALL,T1,CORNER 8.5,shadow_predictions,Poisson,over,4,2,0.433173648443792,0.0
 ALL,T1,CORNER 8.5,shadow_predictions,Poisson,over,5,5,0.5581393662122254,0.6
-ALL,T1,CORNER 8.5,shadow_predictions,Poisson,over,6,2,0.6456353128696435,0.5
+ALL,T1,CORNER 8.5,shadow_predictions,Poisson,over,6,3,0.6382292575388285,0.3333333333333333
 ALL,T1,CORNER 8.5,shadow_predictions,Poisson,over,7,2,0.7567052072397349,0.5
 ALL,T1,CORNER 8.5,shadow_predictions,Poisson,under,2,2,0.2432947927602651,0.5
-ALL,T1,CORNER 8.5,shadow_predictions,Poisson,under,3,2,0.35436468713035646,0.5
+ALL,T1,CORNER 8.5,shadow_predictions,Poisson,under,3,3,0.3617707424611714,0.6666666666666666
 ALL,T1,CORNER 8.5,shadow_predictions,Poisson,under,4,5,0.4418606337877747,0.4
 ALL,T1,CORNER 8.5,shadow_predictions,Poisson,under,5,2,0.566826351556208,1.0
 ALL,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,4,2,0.44172020396992145,0.0
-ALL,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,5,4,0.5538864077130836,0.5
+ALL,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,5,5,0.5616661563363744,0.4
 ALL,T1,CORNER 8.5,shadow_predictions,Weighted NB,over,6,5,0.6479112735402212,0.6
 ALL,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,3,5,0.35208872645977884,0.4
-ALL,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,4,4,0.4461135922869163,0.5
+ALL,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,4,5,0.4383338436636256,0.6
 ALL,T1,CORNER 8.5,shadow_predictions,Weighted NB,under,5,2,0.5582797960300785,1.0
 ALL,T1,CORNER 9.5,predictions,Poisson,over,2,1,0.29302216516629975,0.0
 ALL,T1,CORNER 9.5,predictions,Poisson,over,3,2,0.3471922024848856,0.0
-ALL,T1,CORNER 9.5,predictions,Poisson,over,4,4,0.4399971742094514,0.5
+ALL,T1,CORNER 9.5,predictions,Poisson,over,4,5,0.45087109662199965,0.4
 ALL,T1,CORNER 9.5,predictions,Poisson,over,5,2,0.5183829317935396,0.5
 ALL,T1,CORNER 9.5,predictions,Poisson,over,6,2,0.6457544210764616,0.0
 ALL,T1,CORNER 9.5,predictions,Poisson,under,3,2,0.3542455789235383,1.0
 ALL,T1,CORNER 9.5,predictions,Poisson,under,4,2,0.48161706820646044,0.5
-ALL,T1,CORNER 9.5,predictions,Poisson,under,5,4,0.5600028257905487,0.5
+ALL,T1,CORNER 9.5,predictions,Poisson,under,5,5,0.5491289033780005,0.6
 ALL,T1,CORNER 9.5,predictions,Poisson,under,6,2,0.6528077975151144,1.0
 ALL,T1,CORNER 9.5,predictions,Poisson,under,7,1,0.7069778348337002,1.0
 ALL,T1,CORNER 9.5,shadow_predictions,Poisson,over,2,1,0.29302216516629975,0.0
 ALL,T1,CORNER 9.5,shadow_predictions,Poisson,over,3,2,0.3471922024848856,0.0
-ALL,T1,CORNER 9.5,shadow_predictions,Poisson,over,4,4,0.4399971742094514,0.5
+ALL,T1,CORNER 9.5,shadow_predictions,Poisson,over,4,5,0.45087109662199965,0.4
 ALL,T1,CORNER 9.5,shadow_predictions,Poisson,over,5,2,0.5183829317935396,0.5
 ALL,T1,CORNER 9.5,shadow_predictions,Poisson,over,6,2,0.6457544210764616,0.0
 ALL,T1,CORNER 9.5,shadow_predictions,Poisson,under,3,2,0.3542455789235383,1.0
 ALL,T1,CORNER 9.5,shadow_predictions,Poisson,under,4,2,0.48161706820646044,0.5
-ALL,T1,CORNER 9.5,shadow_predictions,Poisson,under,5,4,0.5600028257905487,0.5
+ALL,T1,CORNER 9.5,shadow_predictions,Poisson,under,5,5,0.5491289033780005,0.6
 ALL,T1,CORNER 9.5,shadow_predictions,Poisson,under,6,2,0.6528077975151145,1.0
 ALL,T1,CORNER 9.5,shadow_predictions,Poisson,under,7,1,0.7069778348337002,1.0
 ALL,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,3,2,0.3235752599934274,0.0
-ALL,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,4,6,0.450596370484229,0.3333333333333333
+ALL,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,4,7,0.4537623523675052,0.2857142857142857
 ALL,T1,CORNER 9.5,shadow_predictions,Weighted NB,over,5,3,0.5630111467934434,0.3333333333333333
 ALL,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,4,3,0.4369888532065566,0.6666666666666666
-ALL,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,5,6,0.549403629515771,0.6666666666666666
+ALL,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,5,7,0.5462376476324948,0.7142857142857143
 ALL,T1,CORNER 9.5,shadow_predictions,Weighted NB,under,6,2,0.6764247400065726,1.0
 ALL,T1,HTFT,predictions,Poisson,1/1,0,1,0.09081236951865207,0.0
 ALL,T1,HTFT,predictions,Poisson,1/1,1,3,0.15144591833285534,0.0
@@ -17677,43 +17677,43 @@ ALL,T1,HTFT,shadow_predictions,Poisson,X/X,1,8,0.1291968171907,0.0
 ALL,T1,HTFT,shadow_predictions,Poisson,X/X,2,1,0.21665555294199004,0.0
 ALL,T1,OU 1.5,predictions,Poisson,over,5,1,0.5451446353248542,1.0
 ALL,T1,OU 1.5,predictions,Poisson,over,6,1,0.6849722911969238,0.0
-ALL,T1,OU 1.5,predictions,Poisson,over,7,4,0.7636028656415654,0.75
+ALL,T1,OU 1.5,predictions,Poisson,over,7,5,0.7537011316712231,0.6
 ALL,T1,OU 1.5,predictions,Poisson,over,8,5,0.8465697245838208,1.0
 ALL,T1,OU 1.5,predictions,Poisson,under,1,5,0.15343027541617915,0.0
-ALL,T1,OU 1.5,predictions,Poisson,under,2,4,0.2363971343584345,0.25
+ALL,T1,OU 1.5,predictions,Poisson,under,2,5,0.24629886832877687,0.4
 ALL,T1,OU 1.5,predictions,Poisson,under,3,1,0.3150277088030762,1.0
 ALL,T1,OU 1.5,predictions,Poisson,under,4,1,0.45485536467514576,0.0
 ALL,T1,OU 2.5,predictions,Poisson,over,2,1,0.27661602569383403,1.0
-ALL,T1,OU 2.5,predictions,Poisson,over,4,2,0.4529024012984568,0.5
+ALL,T1,OU 2.5,predictions,Poisson,over,4,3,0.45457788771625274,0.3333333333333333
 ALL,T1,OU 2.5,predictions,Poisson,over,5,3,0.5373422977074768,0.6666666666666666
 ALL,T1,OU 2.5,predictions,Poisson,over,6,5,0.6495128609243597,0.8
 ALL,T1,OU 2.5,predictions,Poisson,under,3,5,0.3504871390756404,0.2
 ALL,T1,OU 2.5,predictions,Poisson,under,4,3,0.4626577022925233,0.3333333333333333
-ALL,T1,OU 2.5,predictions,Poisson,under,5,2,0.5470975987015432,0.5
+ALL,T1,OU 2.5,predictions,Poisson,under,5,3,0.5454221122837473,0.6666666666666666
 ALL,T1,OU 2.5,predictions,Poisson,under,7,1,0.723383974306166,0.0
 ALL,T1,OU 2.5,selector_predictions,Poisson,over,2,1,0.27661602569383403,1.0
-ALL,T1,OU 2.5,selector_predictions,Poisson,over,4,2,0.4529024012984568,0.5
+ALL,T1,OU 2.5,selector_predictions,Poisson,over,4,3,0.45457788771625274,0.3333333333333333
 ALL,T1,OU 2.5,selector_predictions,Poisson,over,5,3,0.5373422977074768,0.6666666666666666
 ALL,T1,OU 2.5,selector_predictions,Poisson,over,6,5,0.6495128609243597,0.8
 ALL,T1,OU 2.5,selector_predictions,Poisson,under,3,5,0.3504871390756404,0.2
 ALL,T1,OU 2.5,selector_predictions,Poisson,under,4,3,0.4626577022925233,0.3333333333333333
-ALL,T1,OU 2.5,selector_predictions,Poisson,under,5,2,0.5470975987015432,0.5
+ALL,T1,OU 2.5,selector_predictions,Poisson,under,5,3,0.5454221122837473,0.6666666666666666
 ALL,T1,OU 2.5,selector_predictions,Poisson,under,7,1,0.723383974306166,0.0
 ALL,T1,OU 2.5,selector_predictions,Selector,over,3,1,0.3339063331530068,1.0
-ALL,T1,OU 2.5,selector_predictions,Selector,over,4,2,0.43656763843959634,0.5
+ALL,T1,OU 2.5,selector_predictions,Selector,over,4,3,0.4401233600933332,0.3333333333333333
 ALL,T1,OU 2.5,selector_predictions,Selector,over,5,3,0.5491718634094788,1.0
 ALL,T1,OU 2.5,selector_predictions,Selector,over,6,4,0.6556815154647518,0.5
 ALL,T1,OU 2.5,selector_predictions,Selector,over,7,1,0.7927532046096067,1.0
 ALL,T1,OU 2.5,selector_predictions,Selector,under,2,1,0.20724679539039326,0.0
 ALL,T1,OU 2.5,selector_predictions,Selector,under,3,4,0.34431848453524816,0.5
 ALL,T1,OU 2.5,selector_predictions,Selector,under,4,3,0.4508281365905213,0.0
-ALL,T1,OU 2.5,selector_predictions,Selector,under,5,2,0.5634323615604038,0.5
+ALL,T1,OU 2.5,selector_predictions,Selector,under,5,3,0.5598766399066668,0.6666666666666666
 ALL,T1,OU 2.5,selector_predictions,Selector,under,6,1,0.6660936668469932,0.0
 ALL,T1,OU 3.5,predictions,Poisson,over,1,1,0.11308322857552663,0.0
-ALL,T1,OU 3.5,predictions,Poisson,over,2,3,0.25786575040171794,0.6666666666666666
+ALL,T1,OU 3.5,predictions,Poisson,over,2,4,0.2543686844000238,0.5
 ALL,T1,OU 3.5,predictions,Poisson,over,3,2,0.32571939565715746,0.5
 ALL,T1,OU 3.5,predictions,Poisson,over,4,5,0.4299616311274875,0.4
 ALL,T1,OU 3.5,predictions,Poisson,under,5,5,0.5700383688725126,0.6
 ALL,T1,OU 3.5,predictions,Poisson,under,6,2,0.6742806043428425,0.5
-ALL,T1,OU 3.5,predictions,Poisson,under,7,3,0.742134249598282,0.3333333333333333
+ALL,T1,OU 3.5,predictions,Poisson,under,7,4,0.7456313155999762,0.5
 ALL,T1,OU 3.5,predictions,Poisson,under,8,1,0.8869167714244733,1.0
