@@ -1,8 +1,8 @@
 ﻿league,home,away,canonical_home,canonical_away,time,source,status
-D1,Bayer Leverkusen,Eintracht Frankfurt,,Ein Frankfurt,17:30,PitchAPI,unmatched_team
-D1,Elversberg,Hamburger SV,Elversberg,Hamburg,17:30,PitchAPI,candidate
 D1,Augsburg,Paderborn,Augsburg,Paderborn,17:30,PitchAPI,candidate
+D1,Elversberg,Hamburger SV,Elversberg,Hamburg,17:30,PitchAPI,candidate
 D1,Mainz 05,1. FC Köln,,FC Koln,17:30,PitchAPI,unmatched_team
+D1,Bayer Leverkusen,Eintracht Frankfurt,,Ein Frankfurt,17:30,PitchAPI,unmatched_team
 D1,RB Leipzig,Borussia Dortmund,RB Leipzig,Dortmund,20:30,PitchAPI,candidate
 D1,Augsburg,Paderborn,Augsburg,Paderborn,17:30,Football-data,candidate
 D1,Elversberg,Hamburg,Elversberg,Hamburg,17:30,Football-data,candidate
@@ -27,11 +27,11 @@ E0,Bournemouth,Coventry,Bournemouth,Coventry,18:00,Football-data,candidate
 E0,Leeds,Fulham,Leeds,Fulham,18:00,Football-data,candidate
 E0,Man City,Hull,Man City,Hull,18:00,Football-data,candidate
 E0,Liverpool,Tottenham,Liverpool,Tottenham,20:30,Football-data,candidate
-E1,Watford,Bolton Wanderers,Watford,Bolton,15:30,PitchAPI,candidate
-E1,Swansea City,Preston North End,Swansea,Preston,15:30,PitchAPI,candidate
-E1,Millwall,Charlton Athletic,Millwall,Charlton,15:30,PitchAPI,candidate
 E1,Bristol City,Cardiff City,Bristol City,Cardiff,15:30,PitchAPI,candidate
+E1,Swansea City,Preston North End,Swansea,Preston,15:30,PitchAPI,candidate
+E1,Watford,Bolton Wanderers,Watford,Bolton,15:30,PitchAPI,candidate
 E1,Birmingham City,West Ham United,Birmingham,West Ham,15:30,PitchAPI,candidate
+E1,Millwall,Charlton Athletic,Millwall,Charlton,15:30,PitchAPI,candidate
 E1,Middlesbrough,Portsmouth,Middlesbrough,Portsmouth,18:00,PitchAPI,candidate
 E1,Derby County,Lincoln City,Derby,,18:00,PitchAPI,unmatched_team
 E1,Norwich City,Wolverhampton Wanderers,,Wolves,18:00,PitchAPI,unmatched_team
@@ -51,6 +51,7 @@ E1,Southampton,Blackburn,Southampton,Blackburn,18:00,Football-data,candidate
 E1,Wrexham,QPR,Wrexham,QPR,18:00,Football-data,candidate
 E2,Sheffield Wednesday,Luton Town,Sheffield Weds,Luton,15:30,PitchAPI,candidate
 E2,Barnsley,Huddersfield Town,Barnsley,Huddersfield,15:30,PitchAPI,candidate
+E2,Plymouth Argyle,Mansfield Town,Plymouth,Mansfield,18:00,PitchAPI,candidate
 E2,Wigan Athletic,Peterborough United,Wigan,Peterboro,18:00,PitchAPI,candidate
 E2,AFC Wimbledon,Oxford United,AFC Wimbledon,Oxford,18:00,PitchAPI,candidate
 E2,Reading,Leicester City,Reading,Leicester,18:00,PitchAPI,candidate
@@ -58,7 +59,6 @@ E2,Blackpool,Burton Albion,Blackpool,Burton,18:00,PitchAPI,candidate
 E2,Bromley,Bradford City,Bromley,Bradford,18:00,PitchAPI,candidate
 E2,Leyton Orient,Notts County,Leyton Orient,Notts County,18:00,PitchAPI,candidate
 E2,Wycombe Wanderers,Doncaster Rovers,Wycombe,Doncaster,18:00,PitchAPI,candidate
-E2,Plymouth Argyle,Mansfield Town,Plymouth,Mansfield,18:00,PitchAPI,candidate
 E2,Stockport County,Milton Keynes Dons,Stockport,Milton Keynes Dons,18:00,PitchAPI,candidate
 E2,Barnsley,Huddersfield,Barnsley,Huddersfield,15:30,Football-data,candidate
 E2,Sheffield Weds,Luton,Sheffield Weds,Luton,15:30,Football-data,candidate
@@ -80,9 +80,9 @@ I1,Roma,Juventus,Roma,Juventus,22:45,Football-data,candidate
 I2,Benevento,Pisa,Benevento,Pisa,17:00,PitchAPI,candidate
 I2,Juve Stabia,Mantova,Juve Stabia,Mantova,17:00,PitchAPI,candidate
 I2,Carrarese,Avellino,Carrarese,Avellino,17:00,PitchAPI,candidate
-I2,Vicenza,Südtirol,Vicenza,Sudtirol,17:00,PitchAPI,candidate
-I2,LR Vicenza,Südtirol,Vicenza,Sudtirol,17:00,PitchAPI,candidate
 I2,Padova,Cesena,Padova,Cesena,17:00,PitchAPI,candidate
+I2,LR Vicenza,Südtirol,Vicenza,Sudtirol,17:00,PitchAPI,candidate
+I2,Vicenza,Südtirol,Vicenza,Sudtirol,17:00,PitchAPI,candidate
 I2,Empoli,Sampdoria,Empoli,Sampdoria,19:15,PitchAPI,candidate
 I2,Ascoli,Modena,Ascoli,Modena,21:30,PitchAPI,candidate
 I2,Benevento,Pisa,Benevento,Pisa,17:00,Football-data,candidate
@@ -120,7 +120,7 @@ SP2,Ceuta,Eibar,Ceuta,Eibar,18:15,Football-data,candidate
 SP2,Burgos,Girona,Burgos,Girona,20:30,Football-data,candidate
 SP2,Sociedad B,Cordoba,Sociedad B,Cordoba,20:30,Football-data,candidate
 SP2,Almeria,Valladolid,Almeria,Valladolid,23:00,Football-data,candidate
-T1,Konyaspor,Eyüpspor,Konyaspor,Eyupspor,13:30,PitchAPI,candidate
+T1,Konyaspor,Eyüpspor,Konyaspor,Eyupspor,13:30,PitchAPI,started
 T1,Başakşehir,Erzurumspor FK,,Erzurumspor,16:00,PitchAPI,unmatched_team
 T1,Galatasaray,Alanyaspor,Galatasaray,Alanyaspor,19:00,PitchAPI,candidate
 T1,Konyaspor,Eyupspor,Konyaspor,Eyupspor,13:30,Football-data,candidate
