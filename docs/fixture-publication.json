@@ -3,56 +3,6 @@
   "matches": [
     [
       "I1",
-      "Milan",
-      "Como"
-    ],
-    [
-      "D1",
-      "RB Leipzig",
-      "Dortmund"
-    ],
-    [
-      "E0",
-      "Liverpool",
-      "Tottenham"
-    ],
-    [
-      "SP1",
-      "Osasuna",
-      "Villarreal"
-    ],
-    [
-      "SP2",
-      "Burgos",
-      "Girona"
-    ],
-    [
-      "SP2",
-      "Sociedad B",
-      "Cordoba"
-    ],
-    [
-      "N1",
-      "For Sittard",
-      "Sparta Rotterdam"
-    ],
-    [
-      "P1",
-      "Alverca",
-      "Gil Vicente"
-    ],
-    [
-      "I2",
-      "Ascoli",
-      "Modena"
-    ],
-    [
-      "D2",
-      "Bochum",
-      "Magdeburg"
-    ],
-    [
-      "I1",
       "Roma",
       "Juventus"
     ],
@@ -82,7 +32,7 @@
     {
       "league": "Türkiye Süper Lig",
       "history": 1474,
-      "fixtures": 2,
+      "fixtures": 1,
       "usable": 0,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi; Eslesmedi: Başakşehir - Erzurumspor FK",
       "status": "baslamis veya gecmis veri yetersiz"
@@ -90,47 +40,47 @@
     {
       "league": "Almanya Bundesliga",
       "history": 1340,
-      "fixtures": 3,
-      "usable": 1,
+      "fixtures": 2,
+      "usable": 0,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi; Eslesmedi: Bayer Leverkusen - Eintracht Frankfurt; Eslesmedi: Mainz 05 - 1. FC Köln",
-      "status": "ok"
+      "status": "baslamis veya gecmis veri yetersiz"
     },
     {
       "league": "Almanya Bundesliga 2",
       "history": 1359,
+      "fixtures": 1,
+      "usable": 0,
+      "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi",
+      "status": "baslamis veya gecmis veri yetersiz"
+    },
+    {
+      "league": "İtalya Serie A",
+      "history": 1670,
       "fixtures": 1,
       "usable": 1,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi",
       "status": "ok"
     },
     {
-      "league": "İtalya Serie A",
-      "history": 1670,
-      "fixtures": 2,
-      "usable": 2,
-      "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi",
-      "status": "ok"
-    },
-    {
       "league": "İtalya Serie B",
       "history": 1690,
-      "fixtures": 2,
-      "usable": 1,
+      "fixtures": 1,
+      "usable": 0,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi",
-      "status": "ok"
+      "status": "baslamis veya gecmis veri yetersiz"
     },
     {
       "league": "İngiltere Premier League",
       "history": 1670,
-      "fixtures": 4,
-      "usable": 1,
+      "fixtures": 3,
+      "usable": 0,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi; Eslesmedi: AFC Bournemouth - Coventry City; Eslesmedi: Manchester City - Hull City; Eslesmedi: Liverpool - Tottenham Hotspur",
-      "status": "ok"
+      "status": "baslamis veya gecmis veri yetersiz"
     },
     {
       "league": "İngiltere Championship",
       "history": 2460,
-      "fixtures": 6,
+      "fixtures": 2,
       "usable": 0,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi; Eslesmedi: Norwich City - Wolverhampton Wanderers; Eslesmedi: Derby County - Lincoln City",
       "status": "baslamis veya gecmis veri yetersiz"
@@ -138,24 +88,24 @@
     {
       "league": "İngiltere League One",
       "history": 2427,
-      "fixtures": 9,
+      "fixtures": 0,
       "usable": 0,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi",
-      "status": "baslamis veya gecmis veri yetersiz"
+      "status": "gunluk fikstur yok"
     },
     {
       "league": "İspanya La Liga",
       "history": 1682,
-      "fixtures": 3,
-      "usable": 2,
+      "fixtures": 2,
+      "usable": 1,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi; Eslesmedi: Valencia - Espanyol; Eslesmedi: Barcelona - Real Sociedad",
       "status": "ok"
     },
     {
       "league": "İspanya Segunda División",
       "history": 2046,
-      "fixtures": 4,
-      "usable": 3,
+      "fixtures": 2,
+      "usable": 1,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi; Eslesmedi: Burgos CF - Girona; Eslesmedi: Almería - Real Valladolid",
       "status": "ok"
     },
@@ -179,15 +129,15 @@
       "league": "Portekiz Primeira Liga",
       "history": 1349,
       "fixtures": 2,
-      "usable": 2,
+      "usable": 1,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi; Eslesmedi: Arouca - Casa Pia AC",
       "status": "ok"
     },
     {
       "league": "Hollanda Eredivisie",
       "history": 1366,
-      "fixtures": 3,
-      "usable": 2,
+      "fixtures": 2,
+      "usable": 1,
       "source_notes": "2026-12-18: 35 API kaydi; 2026-12-19: 135 API kaydi",
       "status": "ok"
     }

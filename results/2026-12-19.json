@@ -595,13 +595,20 @@
         "league_code": "E1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        3,
+        3
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        5,
+        3
+      ],
       "match_id": "m_1KNdKS",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E1|2026-12-19|Derby|Lincoln",
@@ -628,13 +635,20 @@
         "league_code": "E1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        6,
+        4
+      ],
       "match_id": "m_0t29Gp",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E1|2026-12-19|Norwich|Wolves",
@@ -661,13 +675,20 @@
         "league_code": "E1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        3,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        7,
+        5
+      ],
       "match_id": "m_2SGBHk",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E1|2026-12-19|Wrexham|QPR",
@@ -679,13 +700,20 @@
         "league_code": "E1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        3,
+        4
+      ],
       "match_id": "m_1J408X",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E2|2026-12-19|AFC Wimbledon|Oxford",
@@ -697,13 +725,20 @@
         "league_code": "E2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        6,
+        13
+      ],
       "match_id": "m_3DVCyC",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E2|2026-12-19|Blackpool|Burton",
@@ -715,13 +750,20 @@
         "league_code": "E2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        7,
+        2
+      ],
       "match_id": "m_4YILUH",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E2|2026-12-19|Bromley|Bradford",
@@ -733,13 +775,20 @@
         "league_code": "E2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        6,
+        2
+      ],
       "match_id": "m_2724e1",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E2|2026-12-19|Leyton Orient|Notts County",
@@ -751,13 +800,20 @@
         "league_code": "E2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        6,
+        3
+      ],
       "match_id": "m_0vsoR6",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E2|2026-12-19|Plymouth|Mansfield",
@@ -769,13 +825,20 @@
         "league_code": "E2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        5,
+        4
+      ],
       "match_id": "m_1OraLk",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E2|2026-12-19|Reading|Leicester",
@@ -787,13 +850,20 @@
         "league_code": "E2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        3,
+        4
+      ],
       "match_id": "m_0nwTiB",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E2|2026-12-19|Stockport|Milton Keynes Dons",
@@ -805,13 +875,20 @@
         "league_code": "E2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        4,
+        3
+      ],
       "match_id": "m_1jBu1z",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E2|2026-12-19|Wigan|Peterboro",
@@ -823,13 +900,20 @@
         "league_code": "E2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        4,
+        2
+      ],
       "match_id": "m_2gtXyB",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E2|2026-12-19|Wycombe|Doncaster",
@@ -841,13 +925,20 @@
         "league_code": "E2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        12,
+        5
+      ],
       "match_id": "m_1Fc0IT",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E0|2026-12-19|Bournemouth|Coventry",
@@ -874,13 +965,20 @@
         "league_code": "E0",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        3,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        5,
+        1
+      ],
       "match_id": "m_3dQ5jz",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E0|2026-12-19|Man City|Hull",
@@ -922,13 +1020,20 @@
         "league_code": "SP2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        7,
+        7
+      ],
       "match_id": "m_0jDcBW",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "N1|2026-12-19|Excelsior|AZ Alkmaar",
@@ -940,13 +1045,20 @@
         "league_code": "N1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        3
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        6,
+        5
+      ],
       "match_id": "m_0E97Pe",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "T1|2026-12-19|Galatasaray|Alanyaspor",
@@ -958,13 +1070,20 @@
         "league_code": "T1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        8,
+        6
+      ],
       "match_id": "m_33uGg5",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I2|2026-12-19|Empoli|Sampdoria",
@@ -976,13 +1095,20 @@
         "league_code": "I2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        4,
+        8
+      ],
       "match_id": "m_3EM9Km",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I1|2026-12-19|Milan|Como",
@@ -994,13 +1120,20 @@
         "league_code": "I1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        7,
+        5
+      ],
       "match_id": "m_1zaNRf",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "D1|2026-12-19|RB Leipzig|Dortmund",
@@ -1012,13 +1145,20 @@
         "league_code": "D1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        7,
+        3
+      ],
       "match_id": "m_3PIyWy",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E0|2026-12-19|Liverpool|Tottenham",
@@ -1045,13 +1185,20 @@
         "league_code": "SP1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        3
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        3,
+        5
+      ],
       "match_id": "m_0go2rn",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "SP2|2026-12-19|Burgos|Girona",
@@ -1078,13 +1225,20 @@
         "league_code": "SP2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        1,
+        7
+      ],
       "match_id": "m_2PdeNE",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "N1|2026-12-19|For Sittard|Sparta Rotterdam",
@@ -1242,5 +1396,5 @@
   ],
   "date": "2026-12-19",
   "date_errors": [],
-  "stats_calls": 20
+  "stats_calls": 22
 }
