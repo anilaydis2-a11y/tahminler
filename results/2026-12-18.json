@@ -85,13 +85,20 @@
         "league_code": "N1",
         "source": "PitchAPI"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        1,
+        2
+      ],
       "match_id": "m_2YXYKz",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E2|2026-12-18|Cambridge|Stevenage",
@@ -103,13 +110,20 @@
         "league_code": "E2",
         "source": "PitchAPI"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        3,
+        5
+      ],
       "match_id": "m_0t0dK2",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I1|2026-12-18|Lecce|Inter",
@@ -121,13 +135,20 @@
         "league_code": "I1",
         "source": "PitchAPI"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        5
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        8,
+        1
+      ],
       "match_id": "m_16Pqtw",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "E1|2026-12-18|West Brom|Sheffield United",
@@ -139,13 +160,20 @@
         "league_code": "E1",
         "source": "PitchAPI"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        7,
+        1
+      ],
       "match_id": "m_4PK2vb",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "T1|2026-12-18|Amedspor|Goztep",
@@ -207,13 +235,20 @@
         "league_code": "D1",
         "source": "PitchAPI"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        8,
+        1
+      ],
       "match_id": "m_2MOmPS",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I2|2026-12-18|Verona|Cremonese",
@@ -225,16 +260,23 @@
         "league_code": "I2",
         "source": "PitchAPI"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        7,
+        4
+      ],
       "match_id": "m_0CEmrq",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     }
   ],
   "date": "2026-12-18",
   "date_errors": [],
-  "stats_calls": 5
+  "stats_calls": 6
 }

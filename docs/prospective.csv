@@ -1,4 +1,58 @@
 ﻿league,date,home,away,market,status,actual,champion_ll,challenger_ll,champion_correct,challenger_correct,champion_brier,challenger_brier
+I2,2026-12-19,Vicenza,Sudtirol,1X2,pending,,,,,,,
+I2,2026-12-19,Vicenza,Sudtirol,OU1.5,pending,,,,,,,
+I2,2026-12-19,Vicenza,Sudtirol,OU2.5,pending,,,,,,,
+I2,2026-12-19,Vicenza,Sudtirol,OU3.5,pending,,,,,,,
+I2,2026-12-19,Vicenza,Sudtirol,BTTS,pending,,,,,,,
+I2,2026-12-19,Vicenza,Sudtirol,HTFT,pending,,,,,,,
+I2,2026-12-19,Vicenza,Sudtirol,CORNER8.5,pending,,,,,,,
+I2,2026-12-19,Vicenza,Sudtirol,CORNER9.5,pending,,,,,,,
+I2,2026-12-19,Vicenza,Sudtirol,CORNER10.5,pending,,,,,,,
+E0,2026-12-19,Brentford,Newcastle,1X2,pending,,,,,,,
+E0,2026-12-19,Brentford,Newcastle,OU1.5,pending,,,,,,,
+E0,2026-12-19,Brentford,Newcastle,OU2.5,pending,,,,,,,
+E0,2026-12-19,Brentford,Newcastle,OU3.5,pending,,,,,,,
+E0,2026-12-19,Brentford,Newcastle,BTTS,pending,,,,,,,
+E0,2026-12-19,Brentford,Newcastle,HTFT,pending,,,,,,,
+E0,2026-12-19,Brentford,Newcastle,CORNER8.5,pending,,,,,,,
+E0,2026-12-19,Brentford,Newcastle,CORNER9.5,pending,,,,,,,
+E0,2026-12-19,Brentford,Newcastle,CORNER10.5,pending,,,,,,,
+E1,2026-12-19,Burnley,Stoke,1X2,pending,,,,,,,
+E1,2026-12-19,Burnley,Stoke,OU1.5,pending,,,,,,,
+E1,2026-12-19,Burnley,Stoke,OU2.5,pending,,,,,,,
+E1,2026-12-19,Burnley,Stoke,OU3.5,pending,,,,,,,
+E1,2026-12-19,Burnley,Stoke,BTTS,pending,,,,,,,
+E1,2026-12-19,Burnley,Stoke,HTFT,pending,,,,,,,
+E1,2026-12-19,Burnley,Stoke,CORNER8.5,pending,,,,,,,
+E1,2026-12-19,Burnley,Stoke,CORNER9.5,pending,,,,,,,
+E1,2026-12-19,Burnley,Stoke,CORNER10.5,pending,,,,,,,
+I2,2026-12-19,Benevento,Pisa,1X2,pending,,,,,,,
+I2,2026-12-19,Benevento,Pisa,OU1.5,pending,,,,,,,
+I2,2026-12-19,Benevento,Pisa,OU2.5,pending,,,,,,,
+I2,2026-12-19,Benevento,Pisa,OU3.5,pending,,,,,,,
+I2,2026-12-19,Benevento,Pisa,BTTS,pending,,,,,,,
+I2,2026-12-19,Benevento,Pisa,HTFT,pending,,,,,,,
+I2,2026-12-19,Benevento,Pisa,CORNER8.5,pending,,,,,,,
+I2,2026-12-19,Benevento,Pisa,CORNER9.5,pending,,,,,,,
+I2,2026-12-19,Benevento,Pisa,CORNER10.5,pending,,,,,,,
+I2,2026-12-19,Empoli,Sampdoria,1X2,pending,,,,,,,
+I2,2026-12-19,Empoli,Sampdoria,OU1.5,pending,,,,,,,
+I2,2026-12-19,Empoli,Sampdoria,OU2.5,pending,,,,,,,
+I2,2026-12-19,Empoli,Sampdoria,OU3.5,pending,,,,,,,
+I2,2026-12-19,Empoli,Sampdoria,BTTS,pending,,,,,,,
+I2,2026-12-19,Empoli,Sampdoria,HTFT,pending,,,,,,,
+I2,2026-12-19,Empoli,Sampdoria,CORNER8.5,pending,,,,,,,
+I2,2026-12-19,Empoli,Sampdoria,CORNER9.5,pending,,,,,,,
+I2,2026-12-19,Empoli,Sampdoria,CORNER10.5,pending,,,,,,,
+SP2,2026-12-19,Ceuta,Eibar,1X2,pending,,,,,,,
+SP2,2026-12-19,Ceuta,Eibar,OU1.5,pending,,,,,,,
+SP2,2026-12-19,Ceuta,Eibar,OU2.5,pending,,,,,,,
+SP2,2026-12-19,Ceuta,Eibar,OU3.5,pending,,,,,,,
+SP2,2026-12-19,Ceuta,Eibar,BTTS,pending,,,,,,,
+SP2,2026-12-19,Ceuta,Eibar,HTFT,pending,,,,,,,
+SP2,2026-12-19,Ceuta,Eibar,CORNER8.5,pending,,,,,,,
+SP2,2026-12-19,Ceuta,Eibar,CORNER9.5,pending,,,,,,,
+SP2,2026-12-19,Ceuta,Eibar,CORNER10.5,pending,,,,,,,
 T1,2026-12-18,Kasimpasa,Fenerbahce,1X2,paired,X,1.2782485204228422,1.4602180616158718,0,0,0.7812310865729312,0.9161163171668603
 T1,2026-12-18,Kasimpasa,Fenerbahce,OU1.5,paired,under,1.1550946795709396,1.58286134907178,0,0,0.4691870397075634,0.6314104968795071
 T1,2026-12-18,Kasimpasa,Fenerbahce,OU2.5,paired,under,0.5489373675252774,0.8367636239331638,1,0,0.17845283153964037,0.32136431249431446
@@ -8,6 +62,69 @@ T1,2026-12-18,Kasimpasa,Fenerbahce,HTFT,pending,,,,,,,
 T1,2026-12-18,Kasimpasa,Fenerbahce,CORNER8.5,paired,over,0.42628376482362895,0.4833031006898573,1,1,0.12045686509883773,0.14688603547265572
 T1,2026-12-18,Kasimpasa,Fenerbahce,CORNER9.5,paired,over,0.641813391858378,0.68197914582601,1,1,0.22435654027667462,0.2444162167432698
 T1,2026-12-18,Kasimpasa,Fenerbahce,CORNER10.5,paired,over,0.9129822294775043,0.9403976838039595,0,0,0.3584110460605991,0.371523749021077
+E2,2026-12-19,Wycombe,Doncaster,1X2,pending,,,,,,,
+E2,2026-12-19,Wycombe,Doncaster,OU1.5,pending,,,,,,,
+E2,2026-12-19,Wycombe,Doncaster,OU2.5,pending,,,,,,,
+E2,2026-12-19,Wycombe,Doncaster,OU3.5,pending,,,,,,,
+E2,2026-12-19,Wycombe,Doncaster,BTTS,pending,,,,,,,
+E2,2026-12-19,Wycombe,Doncaster,HTFT,pending,,,,,,,
+E2,2026-12-19,Wycombe,Doncaster,CORNER8.5,pending,,,,,,,
+E2,2026-12-19,Wycombe,Doncaster,CORNER9.5,pending,,,,,,,
+E2,2026-12-19,Wycombe,Doncaster,CORNER10.5,pending,,,,,,,
+T1,2026-12-19,Buyuksehyr,Erzurumspor,1X2,pending,,,,,,,
+T1,2026-12-19,Buyuksehyr,Erzurumspor,OU1.5,pending,,,,,,,
+T1,2026-12-19,Buyuksehyr,Erzurumspor,OU2.5,pending,,,,,,,
+T1,2026-12-19,Buyuksehyr,Erzurumspor,OU3.5,pending,,,,,,,
+T1,2026-12-19,Buyuksehyr,Erzurumspor,BTTS,pending,,,,,,,
+T1,2026-12-19,Buyuksehyr,Erzurumspor,HTFT,pending,,,,,,,
+T1,2026-12-19,Buyuksehyr,Erzurumspor,CORNER8.5,pending,,,,,,,
+T1,2026-12-19,Buyuksehyr,Erzurumspor,CORNER9.5,pending,,,,,,,
+T1,2026-12-19,Buyuksehyr,Erzurumspor,CORNER10.5,pending,,,,,,,
+E0,2026-12-19,Leeds,Fulham,1X2,pending,,,,,,,
+E0,2026-12-19,Leeds,Fulham,OU1.5,pending,,,,,,,
+E0,2026-12-19,Leeds,Fulham,OU2.5,pending,,,,,,,
+E0,2026-12-19,Leeds,Fulham,OU3.5,pending,,,,,,,
+E0,2026-12-19,Leeds,Fulham,BTTS,pending,,,,,,,
+E0,2026-12-19,Leeds,Fulham,HTFT,pending,,,,,,,
+E0,2026-12-19,Leeds,Fulham,CORNER8.5,pending,,,,,,,
+E0,2026-12-19,Leeds,Fulham,CORNER9.5,pending,,,,,,,
+E0,2026-12-19,Leeds,Fulham,CORNER10.5,pending,,,,,,,
+D2,2026-12-19,Bochum,Magdeburg,1X2,pending,,,,,,,
+D2,2026-12-19,Bochum,Magdeburg,OU1.5,pending,,,,,,,
+D2,2026-12-19,Bochum,Magdeburg,OU2.5,pending,,,,,,,
+D2,2026-12-19,Bochum,Magdeburg,OU3.5,pending,,,,,,,
+D2,2026-12-19,Bochum,Magdeburg,BTTS,pending,,,,,,,
+D2,2026-12-19,Bochum,Magdeburg,HTFT,pending,,,,,,,
+D2,2026-12-19,Bochum,Magdeburg,CORNER8.5,pending,,,,,,,
+D2,2026-12-19,Bochum,Magdeburg,CORNER9.5,pending,,,,,,,
+D2,2026-12-19,Bochum,Magdeburg,CORNER10.5,pending,,,,,,,
+I2,2026-12-19,Carrarese,Avellino,1X2,pending,,,,,,,
+I2,2026-12-19,Carrarese,Avellino,OU1.5,pending,,,,,,,
+I2,2026-12-19,Carrarese,Avellino,OU2.5,pending,,,,,,,
+I2,2026-12-19,Carrarese,Avellino,OU3.5,pending,,,,,,,
+I2,2026-12-19,Carrarese,Avellino,BTTS,pending,,,,,,,
+I2,2026-12-19,Carrarese,Avellino,HTFT,pending,,,,,,,
+I2,2026-12-19,Carrarese,Avellino,CORNER8.5,pending,,,,,,,
+I2,2026-12-19,Carrarese,Avellino,CORNER9.5,pending,,,,,,,
+I2,2026-12-19,Carrarese,Avellino,CORNER10.5,pending,,,,,,,
+D2,2026-12-19,St Pauli,Hertha,1X2,pending,,,,,,,
+D2,2026-12-19,St Pauli,Hertha,OU1.5,pending,,,,,,,
+D2,2026-12-19,St Pauli,Hertha,OU2.5,pending,,,,,,,
+D2,2026-12-19,St Pauli,Hertha,OU3.5,pending,,,,,,,
+D2,2026-12-19,St Pauli,Hertha,BTTS,pending,,,,,,,
+D2,2026-12-19,St Pauli,Hertha,HTFT,pending,,,,,,,
+D2,2026-12-19,St Pauli,Hertha,CORNER8.5,pending,,,,,,,
+D2,2026-12-19,St Pauli,Hertha,CORNER9.5,pending,,,,,,,
+D2,2026-12-19,St Pauli,Hertha,CORNER10.5,pending,,,,,,,
+E2,2026-12-19,Plymouth,Mansfield,1X2,pending,,,,,,,
+E2,2026-12-19,Plymouth,Mansfield,OU1.5,pending,,,,,,,
+E2,2026-12-19,Plymouth,Mansfield,OU2.5,pending,,,,,,,
+E2,2026-12-19,Plymouth,Mansfield,OU3.5,pending,,,,,,,
+E2,2026-12-19,Plymouth,Mansfield,BTTS,pending,,,,,,,
+E2,2026-12-19,Plymouth,Mansfield,HTFT,pending,,,,,,,
+E2,2026-12-19,Plymouth,Mansfield,CORNER8.5,pending,,,,,,,
+E2,2026-12-19,Plymouth,Mansfield,CORNER9.5,pending,,,,,,,
+E2,2026-12-19,Plymouth,Mansfield,CORNER10.5,pending,,,,,,,
 T1,2026-12-18,Amedspor,Goztep,1X2,paired,1,0.6507605311365455,0.6423825938859734,1,1,0.34382332326995546,0.337603915924681
 T1,2026-12-18,Amedspor,Goztep,OU1.5,paired,over,0.18553553136395923,0.16560900867063907,1,1,0.028676265700356154,0.023293631573108448
 T1,2026-12-18,Amedspor,Goztep,OU2.5,paired,over,0.4730806155666476,0.43078472463149803,1,1,0.14206880760344562,0.12250082288590275
@@ -17,15 +134,24 @@ T1,2026-12-18,Amedspor,Goztep,HTFT,pending,,,,,,,
 T1,2026-12-18,Amedspor,Goztep,CORNER8.5,paired,over,0.5981563795560519,0.514224141429821,1,1,0.20265809810920313,0.16163266350389094
 T1,2026-12-18,Amedspor,Goztep,CORNER9.5,paired,under,0.5414246999932347,0.6642973707934131,1,1,0.17479205528298777,0.2355791848923318
 T1,2026-12-18,Amedspor,Goztep,CORNER10.5,paired,under,0.3551957445702268,0.46281017998247775,1,1,0.08937935027447341,0.1372612728069666
-E2,2026-12-18,Cambridge,Stevenage,1X2,pending,,,,,,,
-E2,2026-12-18,Cambridge,Stevenage,OU1.5,pending,,,,,,,
-E2,2026-12-18,Cambridge,Stevenage,OU2.5,pending,,,,,,,
-E2,2026-12-18,Cambridge,Stevenage,OU3.5,pending,,,,,,,
-E2,2026-12-18,Cambridge,Stevenage,BTTS,pending,,,,,,,
+SP1,2026-12-19,Valencia,Espanol,1X2,pending,,,,,,,
+SP1,2026-12-19,Valencia,Espanol,OU1.5,pending,,,,,,,
+SP1,2026-12-19,Valencia,Espanol,OU2.5,pending,,,,,,,
+SP1,2026-12-19,Valencia,Espanol,OU3.5,pending,,,,,,,
+SP1,2026-12-19,Valencia,Espanol,BTTS,pending,,,,,,,
+SP1,2026-12-19,Valencia,Espanol,HTFT,pending,,,,,,,
+SP1,2026-12-19,Valencia,Espanol,CORNER8.5,pending,,,,,,,
+SP1,2026-12-19,Valencia,Espanol,CORNER9.5,pending,,,,,,,
+SP1,2026-12-19,Valencia,Espanol,CORNER10.5,pending,,,,,,,
+E2,2026-12-18,Cambridge,Stevenage,1X2,paired,1,1.0660205494893646,1.0760176157525727,0,0,0.6520978435831613,0.6534171290516645
+E2,2026-12-18,Cambridge,Stevenage,OU1.5,paired,under,1.2751393780016207,1.1638263318995783,0,0,0.519275854490426,0.4729464599155185
+E2,2026-12-18,Cambridge,Stevenage,OU2.5,paired,under,0.6276318627075451,0.5812945443496177,1,1,0.21729158419232808,0.19432754266128555
+E2,2026-12-18,Cambridge,Stevenage,OU3.5,paired,under,0.2887323318998226,0.31636626331700607,1,1,0.06289426035599457,0.0735535236070868
+E2,2026-12-18,Cambridge,Stevenage,BTTS,paired,no,0.7264754391596355,0.6599799285397533,0,1,0.26665811113579013,0.23342260865863135
 E2,2026-12-18,Cambridge,Stevenage,HTFT,pending,,,,,,,
-E2,2026-12-18,Cambridge,Stevenage,CORNER8.5,pending,,,,,,,
-E2,2026-12-18,Cambridge,Stevenage,CORNER9.5,pending,,,,,,,
-E2,2026-12-18,Cambridge,Stevenage,CORNER10.5,pending,,,,,,,
+E2,2026-12-18,Cambridge,Stevenage,CORNER8.5,paired,under,0.8980387687083918,1.021967420578563,0,0,0.3512129015876956,0.40974568246168463
+E2,2026-12-18,Cambridge,Stevenage,CORNER9.5,paired,under,0.6196632071014797,0.7422651609268168,1,0,0.21332792075456813,0.27453995121671554
+E2,2026-12-18,Cambridge,Stevenage,CORNER10.5,paired,under,0.4144385927697258,0.5160359168494597,1,1,0.11511695454522729,0.16250415887374525
 E0,2026-12-14,Hull,Tottenham,1X2,paired,1,0.8768704639227763,0.7047926646081127,1,1,0.5127864687437557,0.38613725301432233
 E0,2026-12-14,Hull,Tottenham,OU1.5,paired,over,0.5895468551613733,0.4833310245438549,1,1,0.1984002839735946,0.14689923636936472
 E0,2026-12-14,Hull,Tottenham,OU2.5,paired,under,0.33590624576101114,0.43562328300431963,1,1,0.0814017345287883,0.12470689644014513
@@ -35,6 +161,24 @@ E0,2026-12-14,Hull,Tottenham,HTFT,paired,1/1,1.4709830143035711,1.17656987794529
 E0,2026-12-14,Hull,Tottenham,CORNER8.5,paired,over,0.5622389312016952,0.34768819197057915,1,1,0.18495883154515463,0.08624848403952227
 E0,2026-12-14,Hull,Tottenham,CORNER9.5,paired,over,0.824500269980945,0.5117694341484372,0,1,0.31533385803212444,0.16045313564168645
 E0,2026-12-14,Hull,Tottenham,CORNER10.5,paired,over,1.1471462680747426,0.7268675918328232,0,0,0.46574939078352257,0.26685397434885844
+E1,2026-12-19,Birmingham,West Ham,1X2,pending,,,,,,,
+E1,2026-12-19,Birmingham,West Ham,OU1.5,pending,,,,,,,
+E1,2026-12-19,Birmingham,West Ham,OU2.5,pending,,,,,,,
+E1,2026-12-19,Birmingham,West Ham,OU3.5,pending,,,,,,,
+E1,2026-12-19,Birmingham,West Ham,BTTS,pending,,,,,,,
+E1,2026-12-19,Birmingham,West Ham,HTFT,pending,,,,,,,
+E1,2026-12-19,Birmingham,West Ham,CORNER8.5,pending,,,,,,,
+E1,2026-12-19,Birmingham,West Ham,CORNER9.5,pending,,,,,,,
+E1,2026-12-19,Birmingham,West Ham,CORNER10.5,pending,,,,,,,
+E1,2026-12-19,Middlesbrough,Portsmouth,1X2,pending,,,,,,,
+E1,2026-12-19,Middlesbrough,Portsmouth,OU1.5,pending,,,,,,,
+E1,2026-12-19,Middlesbrough,Portsmouth,OU2.5,pending,,,,,,,
+E1,2026-12-19,Middlesbrough,Portsmouth,OU3.5,pending,,,,,,,
+E1,2026-12-19,Middlesbrough,Portsmouth,BTTS,pending,,,,,,,
+E1,2026-12-19,Middlesbrough,Portsmouth,HTFT,pending,,,,,,,
+E1,2026-12-19,Middlesbrough,Portsmouth,CORNER8.5,pending,,,,,,,
+E1,2026-12-19,Middlesbrough,Portsmouth,CORNER9.5,pending,,,,,,,
+E1,2026-12-19,Middlesbrough,Portsmouth,CORNER10.5,pending,,,,,,,
 SC1,2026-12-15,Dunfermline,Morton,1X2,paired,1,0.29002143763882027,0.37960998732875917,1,1,0.09784618310454017,0.15733430431233436
 SC1,2026-12-15,Dunfermline,Morton,OU1.5,paired,under,1.6098952947990488,1.505727520688212,0,0,0.6401463372542244,0.6055083486845566
 SC1,2026-12-15,Dunfermline,Morton,OU2.5,paired,under,0.8572449529413139,0.73135649223171,0,0,0.33139650015711436,0.2690956202912226
@@ -53,15 +197,51 @@ D2,2026-12-18,Cottbus,Holstein Kiel,HTFT,pending,,,,,,,
 D2,2026-12-18,Cottbus,Holstein Kiel,CORNER8.5,paired,over,0.27875367713274535,0.27954733583502117,1,1,0.059182103209204806,0.059474559523281206
 D2,2026-12-18,Cottbus,Holstein Kiel,CORNER9.5,paired,over,0.43731028618182244,0.428921995489833,1,1,0.12547816567065276,0.12165395865257235
 D2,2026-12-18,Cottbus,Holstein Kiel,CORNER10.5,paired,under,0.744666161732656,0.7779081018312479,0,0,0.27573756007276584,0.29228517201695187
-I2,2026-12-18,Verona,Cremonese,1X2,pending,,,,,,,
-I2,2026-12-18,Verona,Cremonese,OU1.5,pending,,,,,,,
-I2,2026-12-18,Verona,Cremonese,OU2.5,pending,,,,,,,
-I2,2026-12-18,Verona,Cremonese,OU3.5,pending,,,,,,,
-I2,2026-12-18,Verona,Cremonese,BTTS,pending,,,,,,,
+I2,2026-12-18,Verona,Cremonese,1X2,paired,X,1.414883320683578,1.2983100501903426,0,0,0.866822923026467,0.8000794951884979
+I2,2026-12-18,Verona,Cremonese,OU1.5,paired,over,0.23183780749523156,0.30112884932144723,1,1,0.04281806171347894,0.06760914171609872
+I2,2026-12-18,Verona,Cremonese,OU2.5,paired,over,0.5704968465512144,0.7126292347200359,1,0,0.18901231945491662,0.25973981252109246
+I2,2026-12-18,Verona,Cremonese,OU3.5,paired,over,1.0749885465520463,1.2975570198760153,0,0,0.43388349737562176,0.5282405705510542
+I2,2026-12-18,Verona,Cremonese,BTTS,paired,yes,0.5269899390159997,0.6325033140128538,1,1,0.1677890558289525,0.21971697773433474
 I2,2026-12-18,Verona,Cremonese,HTFT,pending,,,,,,,
-I2,2026-12-18,Verona,Cremonese,CORNER8.5,pending,,,,,,,
-I2,2026-12-18,Verona,Cremonese,CORNER9.5,pending,,,,,,,
-I2,2026-12-18,Verona,Cremonese,CORNER10.5,pending,,,,,,,
+I2,2026-12-18,Verona,Cremonese,CORNER8.5,paired,over,0.5202467994308896,0.5385697750060253,1,1,0.164532582696962,0.173403692717801
+I2,2026-12-18,Verona,Cremonese,CORNER9.5,paired,over,0.7685392118258866,0.7537267308504024,0,0,0.2876284948530625,0.28025435876820526
+I2,2026-12-18,Verona,Cremonese,CORNER10.5,paired,over,1.0758955189880544,1.031553227889683,0,0,0.434291209957166,0.4141528984649195
+T1,2026-12-19,Konyaspor,Eyupspor,1X2,pending,,,,,,,
+T1,2026-12-19,Konyaspor,Eyupspor,OU1.5,pending,,,,,,,
+T1,2026-12-19,Konyaspor,Eyupspor,OU2.5,pending,,,,,,,
+T1,2026-12-19,Konyaspor,Eyupspor,OU3.5,pending,,,,,,,
+T1,2026-12-19,Konyaspor,Eyupspor,BTTS,pending,,,,,,,
+T1,2026-12-19,Konyaspor,Eyupspor,HTFT,pending,,,,,,,
+T1,2026-12-19,Konyaspor,Eyupspor,CORNER8.5,pending,,,,,,,
+T1,2026-12-19,Konyaspor,Eyupspor,CORNER9.5,pending,,,,,,,
+T1,2026-12-19,Konyaspor,Eyupspor,CORNER10.5,pending,,,,,,,
+SP2,2026-12-19,Sociedad B,Cordoba,1X2,pending,,,,,,,
+SP2,2026-12-19,Sociedad B,Cordoba,OU1.5,pending,,,,,,,
+SP2,2026-12-19,Sociedad B,Cordoba,OU2.5,pending,,,,,,,
+SP2,2026-12-19,Sociedad B,Cordoba,OU3.5,pending,,,,,,,
+SP2,2026-12-19,Sociedad B,Cordoba,BTTS,pending,,,,,,,
+SP2,2026-12-19,Sociedad B,Cordoba,HTFT,pending,,,,,,,
+SP2,2026-12-19,Sociedad B,Cordoba,CORNER8.5,pending,,,,,,,
+SP2,2026-12-19,Sociedad B,Cordoba,CORNER9.5,pending,,,,,,,
+SP2,2026-12-19,Sociedad B,Cordoba,CORNER10.5,pending,,,,,,,
+D1,2026-12-19,Elversberg,Hamburg,1X2,pending,,,,,,,
+D1,2026-12-19,Elversberg,Hamburg,OU1.5,pending,,,,,,,
+D1,2026-12-19,Elversberg,Hamburg,OU2.5,pending,,,,,,,
+D1,2026-12-19,Elversberg,Hamburg,OU3.5,pending,,,,,,,
+D1,2026-12-19,Elversberg,Hamburg,BTTS,pending,,,,,,,
+D1,2026-12-19,Elversberg,Hamburg,HTFT,pending,,,,,,,
+D1,2026-12-19,Elversberg,Hamburg,CORNER8.5,pending,,,,,,,
+D1,2026-12-19,Elversberg,Hamburg,CORNER9.5,pending,,,,,,,
+D1,2026-12-19,Elversberg,Hamburg,CORNER10.5,pending,,,,,,,
+E2,2026-12-19,Wigan,Peterboro,1X2,pending,,,,,,,
+E2,2026-12-19,Wigan,Peterboro,OU1.5,pending,,,,,,,
+E2,2026-12-19,Wigan,Peterboro,OU2.5,pending,,,,,,,
+E2,2026-12-19,Wigan,Peterboro,OU3.5,pending,,,,,,,
+E2,2026-12-19,Wigan,Peterboro,BTTS,pending,,,,,,,
+E2,2026-12-19,Wigan,Peterboro,HTFT,pending,,,,,,,
+E2,2026-12-19,Wigan,Peterboro,CORNER8.5,pending,,,,,,,
+E2,2026-12-19,Wigan,Peterboro,CORNER9.5,pending,,,,,,,
+E2,2026-12-19,Wigan,Peterboro,CORNER10.5,pending,,,,,,,
 E3,2026-12-15,Colchester,Port Vale,1X2,paired,1,0.7759375458361691,1.038402838621733,1,0,0.43744772632115353,0.6286714616466315
 E3,2026-12-15,Colchester,Port Vale,OU1.5,paired,over,0.29246320545234944,0.3262772841080464,1,1,0.06430144260393775,0.07750373701067409
 E3,2026-12-15,Colchester,Port Vale,OU2.5,paired,over,0.693605640124278,0.7570177479986329,0,0,0.2502292297661116,0.28189387721723547
@@ -89,6 +269,24 @@ F2,2026-12-14,Sochaux,Montpellier,HTFT,paired,X/X,1.704977874649538,1.6039727382
 F2,2026-12-14,Sochaux,Montpellier,CORNER8.5,paired,under,1.0170495979620149,1.0261674571197257,0,0,0.4074774305903599,0.41167900860603684
 F2,2026-12-14,Sochaux,Montpellier,CORNER9.5,paired,under,0.714225293147189,0.7374335310724492,0,0,0.26053751993861146,0.27212916997349107
 F2,2026-12-14,Sochaux,Montpellier,CORNER10.5,paired,under,0.48729743470352604,0.5308401201558208,1,1,0.14877660407899876,0.1696528132146623
+E2,2026-12-19,Bromley,Bradford,1X2,pending,,,,,,,
+E2,2026-12-19,Bromley,Bradford,OU1.5,pending,,,,,,,
+E2,2026-12-19,Bromley,Bradford,OU2.5,pending,,,,,,,
+E2,2026-12-19,Bromley,Bradford,OU3.5,pending,,,,,,,
+E2,2026-12-19,Bromley,Bradford,BTTS,pending,,,,,,,
+E2,2026-12-19,Bromley,Bradford,HTFT,pending,,,,,,,
+E2,2026-12-19,Bromley,Bradford,CORNER8.5,pending,,,,,,,
+E2,2026-12-19,Bromley,Bradford,CORNER9.5,pending,,,,,,,
+E2,2026-12-19,Bromley,Bradford,CORNER10.5,pending,,,,,,,
+P1,2026-12-19,Arouca,Casa Pia,1X2,pending,,,,,,,
+P1,2026-12-19,Arouca,Casa Pia,OU1.5,pending,,,,,,,
+P1,2026-12-19,Arouca,Casa Pia,OU2.5,pending,,,,,,,
+P1,2026-12-19,Arouca,Casa Pia,OU3.5,pending,,,,,,,
+P1,2026-12-19,Arouca,Casa Pia,BTTS,pending,,,,,,,
+P1,2026-12-19,Arouca,Casa Pia,HTFT,pending,,,,,,,
+P1,2026-12-19,Arouca,Casa Pia,CORNER8.5,pending,,,,,,,
+P1,2026-12-19,Arouca,Casa Pia,CORNER9.5,pending,,,,,,,
+P1,2026-12-19,Arouca,Casa Pia,CORNER10.5,pending,,,,,,,
 SC2,2026-12-15,Cove Rangers,East Kilbride,1X2,paired,2,1.6333295963970251,1.1649391980291384,0,0,1.0058144112454284,0.7223878721106773
 SC2,2026-12-15,Cove Rangers,East Kilbride,OU1.5,paired,over,0.44777768241313576,0.2919509960515087,1,1,0.13028725621530474,0.06410764144643817
 SC2,2026-12-15,Cove Rangers,East Kilbride,OU2.5,paired,over,0.9934245878753675,0.7179549658977378,0,0,0.3965140671650982,0.26240139490906683
@@ -98,6 +296,42 @@ SC2,2026-12-15,Cove Rangers,East Kilbride,HTFT,paired,1/2,4.673807700633812,3.75
 SC2,2026-12-15,Cove Rangers,East Kilbride,CORNER8.5,paired,over,0.8157564904463739,0.5754428118802933,0,1,0.31102415743734685,0.19144496933762434
 SC2,2026-12-15,Cove Rangers,East Kilbride,CORNER9.5,paired,over,1.1556939084401747,0.8189748438759621,0,0,0.46944560735855506,0.31261137549565804
 SC2,2026-12-15,Cove Rangers,East Kilbride,CORNER10.5,paired,over,1.5621733710659775,1.0946606777611692,0,0,0.6246059181927724,0.4426864402015245
+E0,2026-12-19,Liverpool,Tottenham,1X2,pending,,,,,,,
+E0,2026-12-19,Liverpool,Tottenham,OU1.5,pending,,,,,,,
+E0,2026-12-19,Liverpool,Tottenham,OU2.5,pending,,,,,,,
+E0,2026-12-19,Liverpool,Tottenham,OU3.5,pending,,,,,,,
+E0,2026-12-19,Liverpool,Tottenham,BTTS,pending,,,,,,,
+E0,2026-12-19,Liverpool,Tottenham,HTFT,pending,,,,,,,
+E0,2026-12-19,Liverpool,Tottenham,CORNER8.5,pending,,,,,,,
+E0,2026-12-19,Liverpool,Tottenham,CORNER9.5,pending,,,,,,,
+E0,2026-12-19,Liverpool,Tottenham,CORNER10.5,pending,,,,,,,
+I1,2026-12-19,Sassuolo,Parma,1X2,pending,,,,,,,
+I1,2026-12-19,Sassuolo,Parma,OU1.5,pending,,,,,,,
+I1,2026-12-19,Sassuolo,Parma,OU2.5,pending,,,,,,,
+I1,2026-12-19,Sassuolo,Parma,OU3.5,pending,,,,,,,
+I1,2026-12-19,Sassuolo,Parma,BTTS,pending,,,,,,,
+I1,2026-12-19,Sassuolo,Parma,HTFT,pending,,,,,,,
+I1,2026-12-19,Sassuolo,Parma,CORNER8.5,pending,,,,,,,
+I1,2026-12-19,Sassuolo,Parma,CORNER9.5,pending,,,,,,,
+I1,2026-12-19,Sassuolo,Parma,CORNER10.5,pending,,,,,,,
+P1,2026-12-19,Alverca,Gil Vicente,1X2,pending,,,,,,,
+P1,2026-12-19,Alverca,Gil Vicente,OU1.5,pending,,,,,,,
+P1,2026-12-19,Alverca,Gil Vicente,OU2.5,pending,,,,,,,
+P1,2026-12-19,Alverca,Gil Vicente,OU3.5,pending,,,,,,,
+P1,2026-12-19,Alverca,Gil Vicente,BTTS,pending,,,,,,,
+P1,2026-12-19,Alverca,Gil Vicente,HTFT,pending,,,,,,,
+P1,2026-12-19,Alverca,Gil Vicente,CORNER8.5,pending,,,,,,,
+P1,2026-12-19,Alverca,Gil Vicente,CORNER9.5,pending,,,,,,,
+P1,2026-12-19,Alverca,Gil Vicente,CORNER10.5,pending,,,,,,,
+E2,2026-12-19,AFC Wimbledon,Oxford,1X2,pending,,,,,,,
+E2,2026-12-19,AFC Wimbledon,Oxford,OU1.5,pending,,,,,,,
+E2,2026-12-19,AFC Wimbledon,Oxford,OU2.5,pending,,,,,,,
+E2,2026-12-19,AFC Wimbledon,Oxford,OU3.5,pending,,,,,,,
+E2,2026-12-19,AFC Wimbledon,Oxford,BTTS,pending,,,,,,,
+E2,2026-12-19,AFC Wimbledon,Oxford,HTFT,pending,,,,,,,
+E2,2026-12-19,AFC Wimbledon,Oxford,CORNER8.5,pending,,,,,,,
+E2,2026-12-19,AFC Wimbledon,Oxford,CORNER9.5,pending,,,,,,,
+E2,2026-12-19,AFC Wimbledon,Oxford,CORNER10.5,pending,,,,,,,
 I1,2026-12-14,Atalanta,Genoa,1X2,paired,1,0.87839787209,0.6028501380994216,1,1,0.5130271814399442,0.307477115605439
 I1,2026-12-14,Atalanta,Genoa,OU1.5,paired,over,0.3798876531937548,0.3124153905337365,1,1,0.09989503412822867,0.07199694620395379
 I1,2026-12-14,Atalanta,Genoa,OU2.5,paired,over,0.8646175103751601,0.7193590416128128,0,0,0.3349948181884125,0.26310298729061177
@@ -107,15 +341,87 @@ I1,2026-12-14,Atalanta,Genoa,HTFT,paired,1/1,1.4416164208849516,0.96926090955825
 I1,2026-12-14,Atalanta,Genoa,CORNER8.5,paired,under,0.8102994276973885,0.8456006622285351,0,0,0.30833045518530283,0.32569915565767793
 I1,2026-12-14,Atalanta,Genoa,CORNER9.5,paired,under,0.550901346482733,0.6067320020251606,1,1,0.17941153389382852,0.2069072234256091
 I1,2026-12-14,Atalanta,Genoa,CORNER10.5,paired,under,0.3623162944345509,0.42803017064297844,1,1,0.09237820302853383,0.12124898569822991
-D1,2026-12-18,Bayern Munich,Werder Bremen,1X2,pending,,,,,,,
-D1,2026-12-18,Bayern Munich,Werder Bremen,OU1.5,pending,,,,,,,
-D1,2026-12-18,Bayern Munich,Werder Bremen,OU2.5,pending,,,,,,,
-D1,2026-12-18,Bayern Munich,Werder Bremen,OU3.5,pending,,,,,,,
-D1,2026-12-18,Bayern Munich,Werder Bremen,BTTS,pending,,,,,,,
+E1,2026-12-19,Millwall,Charlton,1X2,pending,,,,,,,
+E1,2026-12-19,Millwall,Charlton,OU1.5,pending,,,,,,,
+E1,2026-12-19,Millwall,Charlton,OU2.5,pending,,,,,,,
+E1,2026-12-19,Millwall,Charlton,OU3.5,pending,,,,,,,
+E1,2026-12-19,Millwall,Charlton,BTTS,pending,,,,,,,
+E1,2026-12-19,Millwall,Charlton,HTFT,pending,,,,,,,
+E1,2026-12-19,Millwall,Charlton,CORNER8.5,pending,,,,,,,
+E1,2026-12-19,Millwall,Charlton,CORNER9.5,pending,,,,,,,
+E1,2026-12-19,Millwall,Charlton,CORNER10.5,pending,,,,,,,
+E1,2026-12-19,Bristol City,Cardiff,1X2,pending,,,,,,,
+E1,2026-12-19,Bristol City,Cardiff,OU1.5,pending,,,,,,,
+E1,2026-12-19,Bristol City,Cardiff,OU2.5,pending,,,,,,,
+E1,2026-12-19,Bristol City,Cardiff,OU3.5,pending,,,,,,,
+E1,2026-12-19,Bristol City,Cardiff,BTTS,pending,,,,,,,
+E1,2026-12-19,Bristol City,Cardiff,HTFT,pending,,,,,,,
+E1,2026-12-19,Bristol City,Cardiff,CORNER8.5,pending,,,,,,,
+E1,2026-12-19,Bristol City,Cardiff,CORNER9.5,pending,,,,,,,
+E1,2026-12-19,Bristol City,Cardiff,CORNER10.5,pending,,,,,,,
+D1,2026-12-18,Bayern Munich,Werder Bremen,1X2,paired,1,0.2828672991274821,0.1968168794476949,1,1,0.09134318677691693,0.04913282283332897
+D1,2026-12-18,Bayern Munich,Werder Bremen,OU1.5,paired,over,0.07730657299957654,0.08911099324120667,1,1,0.005534460647199388,0.00726857913599569
+D1,2026-12-18,Bayern Munich,Werder Bremen,OU2.5,paired,under,1.5962162976172873,1.488558339078465,0,0,0.6357480754182508,0.5995438956735498
+D1,2026-12-18,Bayern Munich,Werder Bremen,OU3.5,paired,under,0.955229717850364,0.8763351782390801,0,0,0.3785648558316102,0.3406989121256833
+D1,2026-12-18,Bayern Munich,Werder Bremen,BTTS,paired,no,1.0759070476751205,0.9804540190975377,0,0,0.43429639131601,0.3904490959059814
 D1,2026-12-18,Bayern Munich,Werder Bremen,HTFT,pending,,,,,,,
-D1,2026-12-18,Bayern Munich,Werder Bremen,CORNER8.5,pending,,,,,,,
-D1,2026-12-18,Bayern Munich,Werder Bremen,CORNER9.5,pending,,,,,,,
-D1,2026-12-18,Bayern Munich,Werder Bremen,CORNER10.5,pending,,,,,,,
+D1,2026-12-18,Bayern Munich,Werder Bremen,CORNER8.5,paired,over,0.2591677141598744,0.4186148495092998,1,1,0.05212381764700556,0.11699303134273543
+D1,2026-12-18,Bayern Munich,Werder Bremen,CORNER9.5,paired,under,1.090626476161367,0.7950277984682187,0,0,0.4408881275815069,0.3007769107491745
+D1,2026-12-18,Bayern Munich,Werder Bremen,CORNER10.5,paired,under,0.7876245904845177,0.5662659310665694,0,1,0.2971076888293824,0.18693422081281263
+E0,2026-12-19,Man City,Hull,1X2,pending,,,,,,,
+E0,2026-12-19,Man City,Hull,OU1.5,pending,,,,,,,
+E0,2026-12-19,Man City,Hull,OU2.5,pending,,,,,,,
+E0,2026-12-19,Man City,Hull,OU3.5,pending,,,,,,,
+E0,2026-12-19,Man City,Hull,BTTS,pending,,,,,,,
+E0,2026-12-19,Man City,Hull,HTFT,pending,,,,,,,
+E0,2026-12-19,Man City,Hull,CORNER8.5,pending,,,,,,,
+E0,2026-12-19,Man City,Hull,CORNER9.5,pending,,,,,,,
+E0,2026-12-19,Man City,Hull,CORNER10.5,pending,,,,,,,
+E2,2026-12-19,Stockport,Milton Keynes Dons,1X2,pending,,,,,,,
+E2,2026-12-19,Stockport,Milton Keynes Dons,OU1.5,pending,,,,,,,
+E2,2026-12-19,Stockport,Milton Keynes Dons,OU2.5,pending,,,,,,,
+E2,2026-12-19,Stockport,Milton Keynes Dons,OU3.5,pending,,,,,,,
+E2,2026-12-19,Stockport,Milton Keynes Dons,BTTS,pending,,,,,,,
+E2,2026-12-19,Stockport,Milton Keynes Dons,HTFT,pending,,,,,,,
+E2,2026-12-19,Stockport,Milton Keynes Dons,CORNER8.5,pending,,,,,,,
+E2,2026-12-19,Stockport,Milton Keynes Dons,CORNER9.5,pending,,,,,,,
+E2,2026-12-19,Stockport,Milton Keynes Dons,CORNER10.5,pending,,,,,,,
+E1,2026-12-19,Watford,Bolton,1X2,pending,,,,,,,
+E1,2026-12-19,Watford,Bolton,OU1.5,pending,,,,,,,
+E1,2026-12-19,Watford,Bolton,OU2.5,pending,,,,,,,
+E1,2026-12-19,Watford,Bolton,OU3.5,pending,,,,,,,
+E1,2026-12-19,Watford,Bolton,BTTS,pending,,,,,,,
+E1,2026-12-19,Watford,Bolton,HTFT,pending,,,,,,,
+E1,2026-12-19,Watford,Bolton,CORNER8.5,pending,,,,,,,
+E1,2026-12-19,Watford,Bolton,CORNER9.5,pending,,,,,,,
+E1,2026-12-19,Watford,Bolton,CORNER10.5,pending,,,,,,,
+I2,2026-12-19,Padova,Cesena,1X2,pending,,,,,,,
+I2,2026-12-19,Padova,Cesena,OU1.5,pending,,,,,,,
+I2,2026-12-19,Padova,Cesena,OU2.5,pending,,,,,,,
+I2,2026-12-19,Padova,Cesena,OU3.5,pending,,,,,,,
+I2,2026-12-19,Padova,Cesena,BTTS,pending,,,,,,,
+I2,2026-12-19,Padova,Cesena,HTFT,pending,,,,,,,
+I2,2026-12-19,Padova,Cesena,CORNER8.5,pending,,,,,,,
+I2,2026-12-19,Padova,Cesena,CORNER9.5,pending,,,,,,,
+I2,2026-12-19,Padova,Cesena,CORNER10.5,pending,,,,,,,
+E2,2026-12-19,Barnsley,Huddersfield,1X2,pending,,,,,,,
+E2,2026-12-19,Barnsley,Huddersfield,OU1.5,pending,,,,,,,
+E2,2026-12-19,Barnsley,Huddersfield,OU2.5,pending,,,,,,,
+E2,2026-12-19,Barnsley,Huddersfield,OU3.5,pending,,,,,,,
+E2,2026-12-19,Barnsley,Huddersfield,BTTS,pending,,,,,,,
+E2,2026-12-19,Barnsley,Huddersfield,HTFT,pending,,,,,,,
+E2,2026-12-19,Barnsley,Huddersfield,CORNER8.5,pending,,,,,,,
+E2,2026-12-19,Barnsley,Huddersfield,CORNER9.5,pending,,,,,,,
+E2,2026-12-19,Barnsley,Huddersfield,CORNER10.5,pending,,,,,,,
+E1,2026-12-19,Swansea,Preston,1X2,pending,,,,,,,
+E1,2026-12-19,Swansea,Preston,OU1.5,pending,,,,,,,
+E1,2026-12-19,Swansea,Preston,OU2.5,pending,,,,,,,
+E1,2026-12-19,Swansea,Preston,OU3.5,pending,,,,,,,
+E1,2026-12-19,Swansea,Preston,BTTS,pending,,,,,,,
+E1,2026-12-19,Swansea,Preston,HTFT,pending,,,,,,,
+E1,2026-12-19,Swansea,Preston,CORNER8.5,pending,,,,,,,
+E1,2026-12-19,Swansea,Preston,CORNER9.5,pending,,,,,,,
+E1,2026-12-19,Swansea,Preston,CORNER10.5,pending,,,,,,,
 E2,2026-12-15,Doncaster,Oxford,1X2,paired,1,1.8172694752683818,1.583832506569782,0,0,1.1272276953453606,0.9974332390151426
 E2,2026-12-15,Doncaster,Oxford,OU1.5,paired,under,1.3362510899397873,1.5492777120562964,0,0,0.5434208668440379,0.6203116596970182
 E2,2026-12-15,Doncaster,Oxford,OU2.5,paired,under,0.6684933576383717,0.76179640242064,1,0,0.23767563273189515,0.28427337962855626
@@ -125,6 +431,15 @@ E2,2026-12-15,Doncaster,Oxford,HTFT,paired,X/1,2.6905266387802476,2.142789748343
 E2,2026-12-15,Doncaster,Oxford,CORNER8.5,paired,over,0.3517760934767841,0.37419105557342625,1,1,0.08794925198471101,0.09744044275749207
 E2,2026-12-15,Doncaster,Oxford,CORNER9.5,paired,over,0.5395343940595785,0.549447581969748,1,1,0.17387261512280325,0.1787018230970613
 E2,2026-12-15,Doncaster,Oxford,CORNER10.5,paired,over,0.7796036151597641,0.7833903754904301,0,0,0.29312722172553657,0.2950070619441928
+E2,2026-12-19,Reading,Leicester,1X2,pending,,,,,,,
+E2,2026-12-19,Reading,Leicester,OU1.5,pending,,,,,,,
+E2,2026-12-19,Reading,Leicester,OU2.5,pending,,,,,,,
+E2,2026-12-19,Reading,Leicester,OU3.5,pending,,,,,,,
+E2,2026-12-19,Reading,Leicester,BTTS,pending,,,,,,,
+E2,2026-12-19,Reading,Leicester,HTFT,pending,,,,,,,
+E2,2026-12-19,Reading,Leicester,CORNER8.5,pending,,,,,,,
+E2,2026-12-19,Reading,Leicester,CORNER9.5,pending,,,,,,,
+E2,2026-12-19,Reading,Leicester,CORNER10.5,pending,,,,,,,
 SP2,2026-12-14,Eldense,Andorra,1X2,paired,2,1.176103971144572,1.2629077977658891,0,0,0.7463202853795129,0.7971972100598708
 SP2,2026-12-14,Eldense,Andorra,OU1.5,paired,over,0.1694619663304938,0.22528445800584274,1,1,0.024298930179464964,0.04068728446313409
 SP2,2026-12-14,Eldense,Andorra,OU2.5,paired,over,0.4383949533737564,0.5536360942710699,1,1,0.12597462372838603,0.18074761133584516
@@ -134,15 +449,87 @@ SP2,2026-12-14,Eldense,Andorra,HTFT,paired,X/2,2.234462636699651,2.5156473756185
 SP2,2026-12-14,Eldense,Andorra,CORNER8.5,paired,over,0.6081676409456594,0.5533909452249359,1,1,0.20761929582580277,0.18062778931868212
 SP2,2026-12-14,Eldense,Andorra,CORNER9.5,paired,over,0.8852966599598894,0.7886335326888592,0,0,0.3450484455091339,0.29760801805132137
 SP2,2026-12-14,Eldense,Andorra,CORNER10.5,paired,over,1.2241357856995885,1.0852144545659583,0,0,0.49841950845721733,0.43846999742199827
-I1,2026-12-18,Lecce,Inter,1X2,pending,,,,,,,
-I1,2026-12-18,Lecce,Inter,OU1.5,pending,,,,,,,
-I1,2026-12-18,Lecce,Inter,OU2.5,pending,,,,,,,
-I1,2026-12-18,Lecce,Inter,OU3.5,pending,,,,,,,
-I1,2026-12-18,Lecce,Inter,BTTS,pending,,,,,,,
+SP2,2026-12-19,Burgos,Girona,1X2,pending,,,,,,,
+SP2,2026-12-19,Burgos,Girona,OU1.5,pending,,,,,,,
+SP2,2026-12-19,Burgos,Girona,OU2.5,pending,,,,,,,
+SP2,2026-12-19,Burgos,Girona,OU3.5,pending,,,,,,,
+SP2,2026-12-19,Burgos,Girona,BTTS,pending,,,,,,,
+SP2,2026-12-19,Burgos,Girona,HTFT,pending,,,,,,,
+SP2,2026-12-19,Burgos,Girona,CORNER8.5,pending,,,,,,,
+SP2,2026-12-19,Burgos,Girona,CORNER9.5,pending,,,,,,,
+SP2,2026-12-19,Burgos,Girona,CORNER10.5,pending,,,,,,,
+D1,2026-12-19,Leverkusen,Ein Frankfurt,1X2,pending,,,,,,,
+D1,2026-12-19,Leverkusen,Ein Frankfurt,OU1.5,pending,,,,,,,
+D1,2026-12-19,Leverkusen,Ein Frankfurt,OU2.5,pending,,,,,,,
+D1,2026-12-19,Leverkusen,Ein Frankfurt,OU3.5,pending,,,,,,,
+D1,2026-12-19,Leverkusen,Ein Frankfurt,BTTS,pending,,,,,,,
+D1,2026-12-19,Leverkusen,Ein Frankfurt,HTFT,pending,,,,,,,
+D1,2026-12-19,Leverkusen,Ein Frankfurt,CORNER8.5,pending,,,,,,,
+D1,2026-12-19,Leverkusen,Ein Frankfurt,CORNER9.5,pending,,,,,,,
+D1,2026-12-19,Leverkusen,Ein Frankfurt,CORNER10.5,pending,,,,,,,
+T1,2026-12-19,Galatasaray,Alanyaspor,1X2,pending,,,,,,,
+T1,2026-12-19,Galatasaray,Alanyaspor,OU1.5,pending,,,,,,,
+T1,2026-12-19,Galatasaray,Alanyaspor,OU2.5,pending,,,,,,,
+T1,2026-12-19,Galatasaray,Alanyaspor,OU3.5,pending,,,,,,,
+T1,2026-12-19,Galatasaray,Alanyaspor,BTTS,pending,,,,,,,
+T1,2026-12-19,Galatasaray,Alanyaspor,HTFT,pending,,,,,,,
+T1,2026-12-19,Galatasaray,Alanyaspor,CORNER8.5,pending,,,,,,,
+T1,2026-12-19,Galatasaray,Alanyaspor,CORNER9.5,pending,,,,,,,
+T1,2026-12-19,Galatasaray,Alanyaspor,CORNER10.5,pending,,,,,,,
+I2,2026-12-19,Juve Stabia,Mantova,1X2,pending,,,,,,,
+I2,2026-12-19,Juve Stabia,Mantova,OU1.5,pending,,,,,,,
+I2,2026-12-19,Juve Stabia,Mantova,OU2.5,pending,,,,,,,
+I2,2026-12-19,Juve Stabia,Mantova,OU3.5,pending,,,,,,,
+I2,2026-12-19,Juve Stabia,Mantova,BTTS,pending,,,,,,,
+I2,2026-12-19,Juve Stabia,Mantova,HTFT,pending,,,,,,,
+I2,2026-12-19,Juve Stabia,Mantova,CORNER8.5,pending,,,,,,,
+I2,2026-12-19,Juve Stabia,Mantova,CORNER9.5,pending,,,,,,,
+I2,2026-12-19,Juve Stabia,Mantova,CORNER10.5,pending,,,,,,,
+D2,2026-12-19,Karlsruhe,Dresden,1X2,pending,,,,,,,
+D2,2026-12-19,Karlsruhe,Dresden,OU1.5,pending,,,,,,,
+D2,2026-12-19,Karlsruhe,Dresden,OU2.5,pending,,,,,,,
+D2,2026-12-19,Karlsruhe,Dresden,OU3.5,pending,,,,,,,
+D2,2026-12-19,Karlsruhe,Dresden,BTTS,pending,,,,,,,
+D2,2026-12-19,Karlsruhe,Dresden,HTFT,pending,,,,,,,
+D2,2026-12-19,Karlsruhe,Dresden,CORNER8.5,pending,,,,,,,
+D2,2026-12-19,Karlsruhe,Dresden,CORNER9.5,pending,,,,,,,
+D2,2026-12-19,Karlsruhe,Dresden,CORNER10.5,pending,,,,,,,
+N1,2026-12-19,For Sittard,Sparta Rotterdam,1X2,pending,,,,,,,
+N1,2026-12-19,For Sittard,Sparta Rotterdam,OU1.5,pending,,,,,,,
+N1,2026-12-19,For Sittard,Sparta Rotterdam,OU2.5,pending,,,,,,,
+N1,2026-12-19,For Sittard,Sparta Rotterdam,OU3.5,pending,,,,,,,
+N1,2026-12-19,For Sittard,Sparta Rotterdam,BTTS,pending,,,,,,,
+N1,2026-12-19,For Sittard,Sparta Rotterdam,HTFT,pending,,,,,,,
+N1,2026-12-19,For Sittard,Sparta Rotterdam,CORNER8.5,pending,,,,,,,
+N1,2026-12-19,For Sittard,Sparta Rotterdam,CORNER9.5,pending,,,,,,,
+N1,2026-12-19,For Sittard,Sparta Rotterdam,CORNER10.5,pending,,,,,,,
+I1,2026-12-18,Lecce,Inter,1X2,paired,2,0.3311499164482799,0.34656719012855486,1,1,0.11932136941356844,0.13029715982282736
+I1,2026-12-18,Lecce,Inter,OU1.5,paired,over,0.08245367683509233,0.11763513625558643,1,1,0.006264074476947489,0.012316479441268199
+I1,2026-12-18,Lecce,Inter,OU2.5,paired,over,0.2391297690261659,0.34331109432031603,1,1,0.04523588462920714,0.08443820007010579
+I1,2026-12-18,Lecce,Inter,OU3.5,paired,over,0.5088689770502915,0.6328374702279523,1,1,0.15906127109268386,0.2198834064672366
+I1,2026-12-18,Lecce,Inter,BTTS,paired,yes,0.3934019261544064,0.531347302725685,1,1,0.10578269005491703,0.16989855610886562
 I1,2026-12-18,Lecce,Inter,HTFT,pending,,,,,,,
-I1,2026-12-18,Lecce,Inter,CORNER8.5,pending,,,,,,,
-I1,2026-12-18,Lecce,Inter,CORNER9.5,pending,,,,,,,
-I1,2026-12-18,Lecce,Inter,CORNER10.5,pending,,,,,,,
+I1,2026-12-18,Lecce,Inter,CORNER8.5,paired,over,0.7167752283903837,0.5231192297189022,0,1,0.2618118639200657,0.16591855087223875
+I1,2026-12-18,Lecce,Inter,CORNER9.5,paired,under,0.44297032324674607,0.6500702201174327,1,1,0.1280736116145187,0.22847528142788945
+I1,2026-12-18,Lecce,Inter,CORNER10.5,paired,under,0.2822349852168703,0.4628147180527435,1,1,0.06046854990704123,0.13726338960783102
+N1,2026-12-19,Utrecht,Heerenveen,1X2,pending,,,,,,,
+N1,2026-12-19,Utrecht,Heerenveen,OU1.5,pending,,,,,,,
+N1,2026-12-19,Utrecht,Heerenveen,OU2.5,pending,,,,,,,
+N1,2026-12-19,Utrecht,Heerenveen,OU3.5,pending,,,,,,,
+N1,2026-12-19,Utrecht,Heerenveen,BTTS,pending,,,,,,,
+N1,2026-12-19,Utrecht,Heerenveen,HTFT,pending,,,,,,,
+N1,2026-12-19,Utrecht,Heerenveen,CORNER8.5,pending,,,,,,,
+N1,2026-12-19,Utrecht,Heerenveen,CORNER9.5,pending,,,,,,,
+N1,2026-12-19,Utrecht,Heerenveen,CORNER10.5,pending,,,,,,,
+I2,2026-12-19,Ascoli,Modena,1X2,pending,,,,,,,
+I2,2026-12-19,Ascoli,Modena,OU1.5,pending,,,,,,,
+I2,2026-12-19,Ascoli,Modena,OU2.5,pending,,,,,,,
+I2,2026-12-19,Ascoli,Modena,OU3.5,pending,,,,,,,
+I2,2026-12-19,Ascoli,Modena,BTTS,pending,,,,,,,
+I2,2026-12-19,Ascoli,Modena,HTFT,pending,,,,,,,
+I2,2026-12-19,Ascoli,Modena,CORNER8.5,pending,,,,,,,
+I2,2026-12-19,Ascoli,Modena,CORNER9.5,pending,,,,,,,
+I2,2026-12-19,Ascoli,Modena,CORNER10.5,pending,,,,,,,
 I1,2026-12-18,Frosinone,Lazio,1X2,paired,2,0.6644482702751496,0.8186844165486902,1,1,0.354152906330988,0.47810710284817076
 I1,2026-12-18,Frosinone,Lazio,OU1.5,paired,over,0.19118908154329725,0.14605932756298556,1,1,0.030284214577421188,0.018467060645611127
 I1,2026-12-18,Frosinone,Lazio,OU2.5,paired,over,0.48516486869464426,0.4132832882969192,1,1,0.14776666898097332,0.11459926486423586
@@ -152,6 +539,24 @@ I1,2026-12-18,Frosinone,Lazio,HTFT,pending,,,,,,,
 I1,2026-12-18,Frosinone,Lazio,CORNER8.5,paired,over,0.3105937488488021,0.3800158619948222,1,1,0.0712828045616052,0.09995046721584344
 I1,2026-12-18,Frosinone,Lazio,CORNER9.5,paired,under,0.9608924437409524,0.8748205711041994,0,0,0.38124286249423295,0.33996266781221474
 I1,2026-12-18,Frosinone,Lazio,CORNER10.5,paired,under,0.6825298614311514,0.6575031805779328,1,1,0.24469154150918432,0.2321857527637065
+E2,2026-12-19,Sheffield Weds,Luton,1X2,pending,,,,,,,
+E2,2026-12-19,Sheffield Weds,Luton,OU1.5,pending,,,,,,,
+E2,2026-12-19,Sheffield Weds,Luton,OU2.5,pending,,,,,,,
+E2,2026-12-19,Sheffield Weds,Luton,OU3.5,pending,,,,,,,
+E2,2026-12-19,Sheffield Weds,Luton,BTTS,pending,,,,,,,
+E2,2026-12-19,Sheffield Weds,Luton,HTFT,pending,,,,,,,
+E2,2026-12-19,Sheffield Weds,Luton,CORNER8.5,pending,,,,,,,
+E2,2026-12-19,Sheffield Weds,Luton,CORNER9.5,pending,,,,,,,
+E2,2026-12-19,Sheffield Weds,Luton,CORNER10.5,pending,,,,,,,
+N1,2026-12-19,Excelsior,AZ Alkmaar,1X2,pending,,,,,,,
+N1,2026-12-19,Excelsior,AZ Alkmaar,OU1.5,pending,,,,,,,
+N1,2026-12-19,Excelsior,AZ Alkmaar,OU2.5,pending,,,,,,,
+N1,2026-12-19,Excelsior,AZ Alkmaar,OU3.5,pending,,,,,,,
+N1,2026-12-19,Excelsior,AZ Alkmaar,BTTS,pending,,,,,,,
+N1,2026-12-19,Excelsior,AZ Alkmaar,HTFT,pending,,,,,,,
+N1,2026-12-19,Excelsior,AZ Alkmaar,CORNER8.5,pending,,,,,,,
+N1,2026-12-19,Excelsior,AZ Alkmaar,CORNER9.5,pending,,,,,,,
+N1,2026-12-19,Excelsior,AZ Alkmaar,CORNER10.5,pending,,,,,,,
 E2,2026-12-15,Barnsley,Milton Keynes Dons,1X2,paired,X,1.3859194535763373,1.4523300839766629,0,0,0.8747094935567763,0.9250630356840811
 E2,2026-12-15,Barnsley,Milton Keynes Dons,OU1.5,paired,over,0.29961038362593634,0.20995695376310683,1,1,0.06702563110403924,0.03586511039088651
 E2,2026-12-15,Barnsley,Milton Keynes Dons,OU2.5,paired,under,0.6786605504220866,0.8192642307353994,1,0,0.2427571971737187,0.31275404187468464
@@ -161,6 +566,24 @@ E2,2026-12-15,Barnsley,Milton Keynes Dons,HTFT,paired,X/X,1.871973302314471,2.12
 E2,2026-12-15,Barnsley,Milton Keynes Dons,CORNER8.5,paired,over,0.11161674104642502,0.31137048716887417,1,1,0.01115411133749776,0.07158703450312519
 E2,2026-12-15,Barnsley,Milton Keynes Dons,CORNER9.5,paired,over,0.19143690767544094,0.4612330023750417,1,1,0.030355492394692266,0.13652600008533539
 E2,2026-12-15,Barnsley,Milton Keynes Dons,CORNER10.5,paired,over,0.30458466849512283,0.6634114533644213,1,1,0.06894322097543783,0.2351366176238701
+SP1,2026-12-19,Sevilla,Santander,1X2,pending,,,,,,,
+SP1,2026-12-19,Sevilla,Santander,OU1.5,pending,,,,,,,
+SP1,2026-12-19,Sevilla,Santander,OU2.5,pending,,,,,,,
+SP1,2026-12-19,Sevilla,Santander,OU3.5,pending,,,,,,,
+SP1,2026-12-19,Sevilla,Santander,BTTS,pending,,,,,,,
+SP1,2026-12-19,Sevilla,Santander,HTFT,pending,,,,,,,
+SP1,2026-12-19,Sevilla,Santander,CORNER8.5,pending,,,,,,,
+SP1,2026-12-19,Sevilla,Santander,CORNER9.5,pending,,,,,,,
+SP1,2026-12-19,Sevilla,Santander,CORNER10.5,pending,,,,,,,
+SP2,2026-12-19,Almeria,Valladolid,1X2,pending,,,,,,,
+SP2,2026-12-19,Almeria,Valladolid,OU1.5,pending,,,,,,,
+SP2,2026-12-19,Almeria,Valladolid,OU2.5,pending,,,,,,,
+SP2,2026-12-19,Almeria,Valladolid,OU3.5,pending,,,,,,,
+SP2,2026-12-19,Almeria,Valladolid,BTTS,pending,,,,,,,
+SP2,2026-12-19,Almeria,Valladolid,HTFT,pending,,,,,,,
+SP2,2026-12-19,Almeria,Valladolid,CORNER8.5,pending,,,,,,,
+SP2,2026-12-19,Almeria,Valladolid,CORNER9.5,pending,,,,,,,
+SP2,2026-12-19,Almeria,Valladolid,CORNER10.5,pending,,,,,,,
 D2,2026-12-18,Nurnberg,Osnabruck,1X2,paired,X,1.5823675029440019,1.414400788973579,0,0,1.0485144988160284,0.9453427979557992
 D2,2026-12-18,Nurnberg,Osnabruck,OU1.5,paired,over,0.21387758428096884,0.27577912364493395,1,1,0.03707657185135232,0.05809037378070897
 D2,2026-12-18,Nurnberg,Osnabruck,OU2.5,paired,over,0.5331109378636366,0.672110803664865,1,1,0.1707534944394786,0.2394833878086005
@@ -179,15 +602,33 @@ G1,2026-12-16,Atromitos,AEK,HTFT,paired,X/2,1.815449090185907,1.5645950270948115
 G1,2026-12-16,Atromitos,AEK,CORNER8.5,paired,under,0.7038950854307644,0.6962817644755175,0,0,0.25537374716666705,0.25156728683663315
 G1,2026-12-16,Atromitos,AEK,CORNER9.5,paired,under,0.46876356316872536,0.4705334710844899,1,1,0.14004395989841517,0.14087340717988356
 G1,2026-12-16,Atromitos,AEK,CORNER10.5,paired,under,0.30115942287814823,0.30779112486193555,1,1,0.0676209072686457,0.07018851976125193
-E1,2026-12-18,West Brom,Sheffield United,1X2,pending,,,,,,,
-E1,2026-12-18,West Brom,Sheffield United,OU1.5,pending,,,,,,,
-E1,2026-12-18,West Brom,Sheffield United,OU2.5,pending,,,,,,,
-E1,2026-12-18,West Brom,Sheffield United,OU3.5,pending,,,,,,,
-E1,2026-12-18,West Brom,Sheffield United,BTTS,pending,,,,,,,
+E1,2026-12-18,West Brom,Sheffield United,1X2,paired,1,0.7756988999212961,0.7865771606518742,1,1,0.4367845829491511,0.4448880123036343
+E1,2026-12-18,West Brom,Sheffield United,OU1.5,paired,over,0.3622828192837264,0.3564273780298108,1,1,0.09236403935372543,0.08989603948551281
+E1,2026-12-18,West Brom,Sheffield United,OU2.5,paired,under,0.5722520037674561,0.5786618767166191,1,1,0.18987518112087665,0.1930301086416405
+E1,2026-12-18,West Brom,Sheffield United,OU3.5,paired,under,0.2557448053704101,0.25952591007786224,1,1,0.05092263829925375,0.0522500871960426
+E1,2026-12-18,West Brom,Sheffield United,BTTS,paired,no,0.6560175067637873,0.6813929668775588,1,1,0.2314439360849984,0.24412316622140254
 E1,2026-12-18,West Brom,Sheffield United,HTFT,pending,,,,,,,
-E1,2026-12-18,West Brom,Sheffield United,CORNER8.5,pending,,,,,,,
-E1,2026-12-18,West Brom,Sheffield United,CORNER9.5,pending,,,,,,,
-E1,2026-12-18,West Brom,Sheffield United,CORNER10.5,pending,,,,,,,
+E1,2026-12-18,West Brom,Sheffield United,CORNER8.5,paired,under,1.335864740111608,1.1967222032365568,0,0,0.5432711376872628,0.4869484467170926
+E1,2026-12-18,West Brom,Sheffield United,CORNER9.5,paired,under,0.9735183732837592,0.8841720136870056,0,0,0.38719303888892814,0.34450321631820585
+E1,2026-12-18,West Brom,Sheffield United,CORNER10.5,paired,under,0.6926927450068356,0.6480442556449638,1,1,0.24977278223909158,0.227464357841827
+E1,2026-12-19,Wrexham,QPR,1X2,pending,,,,,,,
+E1,2026-12-19,Wrexham,QPR,OU1.5,pending,,,,,,,
+E1,2026-12-19,Wrexham,QPR,OU2.5,pending,,,,,,,
+E1,2026-12-19,Wrexham,QPR,OU3.5,pending,,,,,,,
+E1,2026-12-19,Wrexham,QPR,BTTS,pending,,,,,,,
+E1,2026-12-19,Wrexham,QPR,HTFT,pending,,,,,,,
+E1,2026-12-19,Wrexham,QPR,CORNER8.5,pending,,,,,,,
+E1,2026-12-19,Wrexham,QPR,CORNER9.5,pending,,,,,,,
+E1,2026-12-19,Wrexham,QPR,CORNER10.5,pending,,,,,,,
+E2,2026-12-19,Leyton Orient,Notts County,1X2,pending,,,,,,,
+E2,2026-12-19,Leyton Orient,Notts County,OU1.5,pending,,,,,,,
+E2,2026-12-19,Leyton Orient,Notts County,OU2.5,pending,,,,,,,
+E2,2026-12-19,Leyton Orient,Notts County,OU3.5,pending,,,,,,,
+E2,2026-12-19,Leyton Orient,Notts County,BTTS,pending,,,,,,,
+E2,2026-12-19,Leyton Orient,Notts County,HTFT,pending,,,,,,,
+E2,2026-12-19,Leyton Orient,Notts County,CORNER8.5,pending,,,,,,,
+E2,2026-12-19,Leyton Orient,Notts County,CORNER9.5,pending,,,,,,,
+E2,2026-12-19,Leyton Orient,Notts County,CORNER10.5,pending,,,,,,,
 SP1,2026-12-14,Espanol,Celta,1X2,paired,X,1.0750175780902766,1.1786526339608596,0,0,0.6543953315408177,0.7210705630228735
 SP1,2026-12-14,Espanol,Celta,OU1.5,paired,over,0.6910041319687181,0.5820017603473058,1,1,0.2489284773474069,0.194676230951992
 SP1,2026-12-14,Espanol,Celta,OU2.5,paired,under,0.27177352126470733,0.3361313708569914,1,1,0.056631232295824056,0.08149355976358984
@@ -197,6 +638,33 @@ SP1,2026-12-14,Espanol,Celta,HTFT,paired,1/X,3.2259511928469817,3.05660032189900
 SP1,2026-12-14,Espanol,Celta,CORNER8.5,paired,over,0.5981563795560519,0.6820703144362568,1,1,0.20265809810920313,0.24446179534604562
 SP1,2026-12-14,Espanol,Celta,CORNER9.5,paired,over,0.8720791335598781,0.9220728693375903,0,0,0.3386292594519659,0.36277273594990633
 SP1,2026-12-14,Espanol,Celta,CORNER10.5,paired,over,1.2074328023764116,1.214134842253457,0,0,0.491451761767392,0.49425564327090316
+SP1,2026-12-19,Barcelona,Sociedad,1X2,pending,,,,,,,
+SP1,2026-12-19,Barcelona,Sociedad,OU1.5,pending,,,,,,,
+SP1,2026-12-19,Barcelona,Sociedad,OU2.5,pending,,,,,,,
+SP1,2026-12-19,Barcelona,Sociedad,OU3.5,pending,,,,,,,
+SP1,2026-12-19,Barcelona,Sociedad,BTTS,pending,,,,,,,
+SP1,2026-12-19,Barcelona,Sociedad,HTFT,pending,,,,,,,
+SP1,2026-12-19,Barcelona,Sociedad,CORNER8.5,pending,,,,,,,
+SP1,2026-12-19,Barcelona,Sociedad,CORNER9.5,pending,,,,,,,
+SP1,2026-12-19,Barcelona,Sociedad,CORNER10.5,pending,,,,,,,
+I1,2026-12-19,Milan,Como,1X2,pending,,,,,,,
+I1,2026-12-19,Milan,Como,OU1.5,pending,,,,,,,
+I1,2026-12-19,Milan,Como,OU2.5,pending,,,,,,,
+I1,2026-12-19,Milan,Como,OU3.5,pending,,,,,,,
+I1,2026-12-19,Milan,Como,BTTS,pending,,,,,,,
+I1,2026-12-19,Milan,Como,HTFT,pending,,,,,,,
+I1,2026-12-19,Milan,Como,CORNER8.5,pending,,,,,,,
+I1,2026-12-19,Milan,Como,CORNER9.5,pending,,,,,,,
+I1,2026-12-19,Milan,Como,CORNER10.5,pending,,,,,,,
+D1,2026-12-19,Augsburg,Paderborn,1X2,pending,,,,,,,
+D1,2026-12-19,Augsburg,Paderborn,OU1.5,pending,,,,,,,
+D1,2026-12-19,Augsburg,Paderborn,OU2.5,pending,,,,,,,
+D1,2026-12-19,Augsburg,Paderborn,OU3.5,pending,,,,,,,
+D1,2026-12-19,Augsburg,Paderborn,BTTS,pending,,,,,,,
+D1,2026-12-19,Augsburg,Paderborn,HTFT,pending,,,,,,,
+D1,2026-12-19,Augsburg,Paderborn,CORNER8.5,pending,,,,,,,
+D1,2026-12-19,Augsburg,Paderborn,CORNER9.5,pending,,,,,,,
+D1,2026-12-19,Augsburg,Paderborn,CORNER10.5,pending,,,,,,,
 I1,2026-12-14,Juventus,Monza,1X2,paired,2,2.6982694033002477,1.9180129470944587,0,0,1.5211937940234894,1.2008521636391265
 I1,2026-12-14,Juventus,Monza,OU1.5,paired,over,0.18892584394032966,0.1819825203534267,1,1,0.02963634747751702,0.027683664872732966
 I1,2026-12-14,Juventus,Monza,OU2.5,paired,over,0.48033419738267985,0.4837603983472218,1,1,0.14548378674915727,0.14710224946227668
@@ -206,6 +674,15 @@ I1,2026-12-14,Juventus,Monza,HTFT,paired,1/2,5.385109179589286,4.748920057445235
 I1,2026-12-14,Juventus,Monza,CORNER8.5,paired,under,0.9109211933138789,0.8925442907808541,0,0,0.35742032738178,0.3485576916275074
 I1,2026-12-14,Juventus,Monza,CORNER9.5,paired,under,0.6298304683518924,0.6453947146317323,1,1,0.21838601982235611,0.2261425800493315
 I1,2026-12-14,Juventus,Monza,CORNER10.5,paired,under,0.4222098553155153,0.459095333809236,1,1,0.11861380900128396,0.13553073742926447
+SP2,2026-12-19,Sabadell,Las Palmas,1X2,pending,,,,,,,
+SP2,2026-12-19,Sabadell,Las Palmas,OU1.5,pending,,,,,,,
+SP2,2026-12-19,Sabadell,Las Palmas,OU2.5,pending,,,,,,,
+SP2,2026-12-19,Sabadell,Las Palmas,OU3.5,pending,,,,,,,
+SP2,2026-12-19,Sabadell,Las Palmas,BTTS,pending,,,,,,,
+SP2,2026-12-19,Sabadell,Las Palmas,HTFT,pending,,,,,,,
+SP2,2026-12-19,Sabadell,Las Palmas,CORNER8.5,pending,,,,,,,
+SP2,2026-12-19,Sabadell,Las Palmas,CORNER9.5,pending,,,,,,,
+SP2,2026-12-19,Sabadell,Las Palmas,CORNER10.5,pending,,,,,,,
 SC3,2026-12-15,Spartans,Dumbarton,1X2,paired,1,0.43227188807137773,0.5424523332780458,1,1,0.1850137662586455,0.2630257215255657
 SC3,2026-12-15,Spartans,Dumbarton,OU1.5,paired,over,0.15690907690406802,0.16593854157039273,1,1,0.02108833296222986,0.023378931722023048
 SC3,2026-12-15,Spartans,Dumbarton,OU2.5,paired,over,0.41093953592445315,0.4309494915611201,1,1,0.11355078944917811,0.12257579724738127
@@ -215,6 +692,24 @@ SC3,2026-12-15,Spartans,Dumbarton,HTFT,paired,2/1,3.266785173734212,3.3974348510
 SC3,2026-12-15,Spartans,Dumbarton,CORNER8.5,paired,over,0.46453490623059024,0.47709417510853575,1,1,0.13806626034170866,0.14395643809722067
 SC3,2026-12-15,Spartans,Dumbarton,CORNER9.5,paired,over,0.6936743865948024,0.6867968621929347,0,1,0.2502636029930157,0.24682488370144204
 SC3,2026-12-15,Spartans,Dumbarton,CORNER10.5,paired,over,0.9799354845417286,0.9482490849469614,0,0,0.3902059711847814,0.3752557666600541
+E2,2026-12-19,Blackpool,Burton,1X2,pending,,,,,,,
+E2,2026-12-19,Blackpool,Burton,OU1.5,pending,,,,,,,
+E2,2026-12-19,Blackpool,Burton,OU2.5,pending,,,,,,,
+E2,2026-12-19,Blackpool,Burton,OU3.5,pending,,,,,,,
+E2,2026-12-19,Blackpool,Burton,BTTS,pending,,,,,,,
+E2,2026-12-19,Blackpool,Burton,HTFT,pending,,,,,,,
+E2,2026-12-19,Blackpool,Burton,CORNER8.5,pending,,,,,,,
+E2,2026-12-19,Blackpool,Burton,CORNER9.5,pending,,,,,,,
+E2,2026-12-19,Blackpool,Burton,CORNER10.5,pending,,,,,,,
+D1,2026-12-19,RB Leipzig,Dortmund,1X2,pending,,,,,,,
+D1,2026-12-19,RB Leipzig,Dortmund,OU1.5,pending,,,,,,,
+D1,2026-12-19,RB Leipzig,Dortmund,OU2.5,pending,,,,,,,
+D1,2026-12-19,RB Leipzig,Dortmund,OU3.5,pending,,,,,,,
+D1,2026-12-19,RB Leipzig,Dortmund,BTTS,pending,,,,,,,
+D1,2026-12-19,RB Leipzig,Dortmund,HTFT,pending,,,,,,,
+D1,2026-12-19,RB Leipzig,Dortmund,CORNER8.5,pending,,,,,,,
+D1,2026-12-19,RB Leipzig,Dortmund,CORNER9.5,pending,,,,,,,
+D1,2026-12-19,RB Leipzig,Dortmund,CORNER10.5,pending,,,,,,,
 T1,2026-12-14,Gaziantep,Besiktas,1X2,paired,2,0.5684981107809021,0.4393200390631868,1,1,0.2829659323543449,0.19134661195215227
 T1,2026-12-14,Gaziantep,Besiktas,OU1.5,paired,over,0.30925171864598056,0.22559202065692577,1,1,0.07075813530735153,0.04078637919217944
 T1,2026-12-14,Gaziantep,Besiktas,OU2.5,paired,over,0.726976960107974,0.5614697031969161,0,1,0.26690859817108575,0.18458178852894833
@@ -224,6 +719,15 @@ T1,2026-12-14,Gaziantep,Besiktas,HTFT,paired,X/2,1.6358849113039542,2.0968117794
 T1,2026-12-14,Gaziantep,Besiktas,CORNER8.5,paired,under,1.0170495979620149,0.9259111723754817,0,0,0.4074774305903599,0.36461033660386666
 T1,2026-12-14,Gaziantep,Besiktas,CORNER9.5,paired,under,0.714225293147189,0.6758245098678353,0,1,0.26053751993861146,0.2413395423509567
 T1,2026-12-14,Gaziantep,Besiktas,CORNER10.5,paired,under,0.48729743470352604,0.47165395210573435,1,1,0.14877660407899876,0.14139901299467134
+E0,2026-12-19,Bournemouth,Coventry,1X2,pending,,,,,,,
+E0,2026-12-19,Bournemouth,Coventry,OU1.5,pending,,,,,,,
+E0,2026-12-19,Bournemouth,Coventry,OU2.5,pending,,,,,,,
+E0,2026-12-19,Bournemouth,Coventry,OU3.5,pending,,,,,,,
+E0,2026-12-19,Bournemouth,Coventry,BTTS,pending,,,,,,,
+E0,2026-12-19,Bournemouth,Coventry,HTFT,pending,,,,,,,
+E0,2026-12-19,Bournemouth,Coventry,CORNER8.5,pending,,,,,,,
+E0,2026-12-19,Bournemouth,Coventry,CORNER9.5,pending,,,,,,,
+E0,2026-12-19,Bournemouth,Coventry,CORNER10.5,pending,,,,,,,
 E2,2026-12-15,Peterboro,Notts County,1X2,paired,2,0.8825386252210403,0.981789918539868,1,1,0.5166861856140139,0.5868724609209574
 E2,2026-12-15,Peterboro,Notts County,OU1.5,paired,over,0.5822153329762267,0.553850612847209,1,1,0.19478154450087296,0.18085247052062506
 E2,2026-12-15,Peterboro,Notts County,OU2.5,paired,over,1.240920055132743,1.0816713304990648,0,0,0.5053530886166684,0.4368834251718472
@@ -233,6 +737,60 @@ E2,2026-12-15,Peterboro,Notts County,HTFT,paired,2/2,1.476514468328366,1.5943890
 E2,2026-12-15,Peterboro,Notts County,CORNER8.5,paired,over,0.3802588109364444,0.4288503870379824,1,1,0.10005553267427444,0.12162143004577426
 E2,2026-12-15,Peterboro,Notts County,CORNER9.5,paired,under,0.8222175504202456,0.7689648169985407,0,0,0.3142095117836078,0.2878401690756845
 E2,2026-12-15,Peterboro,Notts County,CORNER10.5,paired,under,0.5719406718694597,0.5365737669543867,1,1,0.18972209286687153,0.1724339676545213
+D2,2026-12-19,Wolfsburg,Bielefeld,1X2,pending,,,,,,,
+D2,2026-12-19,Wolfsburg,Bielefeld,OU1.5,pending,,,,,,,
+D2,2026-12-19,Wolfsburg,Bielefeld,OU2.5,pending,,,,,,,
+D2,2026-12-19,Wolfsburg,Bielefeld,OU3.5,pending,,,,,,,
+D2,2026-12-19,Wolfsburg,Bielefeld,BTTS,pending,,,,,,,
+D2,2026-12-19,Wolfsburg,Bielefeld,HTFT,pending,,,,,,,
+D2,2026-12-19,Wolfsburg,Bielefeld,CORNER8.5,pending,,,,,,,
+D2,2026-12-19,Wolfsburg,Bielefeld,CORNER9.5,pending,,,,,,,
+D2,2026-12-19,Wolfsburg,Bielefeld,CORNER10.5,pending,,,,,,,
+SP1,2026-12-19,Osasuna,Villarreal,1X2,pending,,,,,,,
+SP1,2026-12-19,Osasuna,Villarreal,OU1.5,pending,,,,,,,
+SP1,2026-12-19,Osasuna,Villarreal,OU2.5,pending,,,,,,,
+SP1,2026-12-19,Osasuna,Villarreal,OU3.5,pending,,,,,,,
+SP1,2026-12-19,Osasuna,Villarreal,BTTS,pending,,,,,,,
+SP1,2026-12-19,Osasuna,Villarreal,HTFT,pending,,,,,,,
+SP1,2026-12-19,Osasuna,Villarreal,CORNER8.5,pending,,,,,,,
+SP1,2026-12-19,Osasuna,Villarreal,CORNER9.5,pending,,,,,,,
+SP1,2026-12-19,Osasuna,Villarreal,CORNER10.5,pending,,,,,,,
+I1,2026-12-19,Roma,Juventus,1X2,pending,,,,,,,
+I1,2026-12-19,Roma,Juventus,OU1.5,pending,,,,,,,
+I1,2026-12-19,Roma,Juventus,OU2.5,pending,,,,,,,
+I1,2026-12-19,Roma,Juventus,OU3.5,pending,,,,,,,
+I1,2026-12-19,Roma,Juventus,BTTS,pending,,,,,,,
+I1,2026-12-19,Roma,Juventus,HTFT,pending,,,,,,,
+I1,2026-12-19,Roma,Juventus,CORNER8.5,pending,,,,,,,
+I1,2026-12-19,Roma,Juventus,CORNER9.5,pending,,,,,,,
+I1,2026-12-19,Roma,Juventus,CORNER10.5,pending,,,,,,,
+E1,2026-12-19,Southampton,Blackburn,1X2,pending,,,,,,,
+E1,2026-12-19,Southampton,Blackburn,OU1.5,pending,,,,,,,
+E1,2026-12-19,Southampton,Blackburn,OU2.5,pending,,,,,,,
+E1,2026-12-19,Southampton,Blackburn,OU3.5,pending,,,,,,,
+E1,2026-12-19,Southampton,Blackburn,BTTS,pending,,,,,,,
+E1,2026-12-19,Southampton,Blackburn,HTFT,pending,,,,,,,
+E1,2026-12-19,Southampton,Blackburn,CORNER8.5,pending,,,,,,,
+E1,2026-12-19,Southampton,Blackburn,CORNER9.5,pending,,,,,,,
+E1,2026-12-19,Southampton,Blackburn,CORNER10.5,pending,,,,,,,
+D1,2026-12-19,Mainz,FC Koln,1X2,pending,,,,,,,
+D1,2026-12-19,Mainz,FC Koln,OU1.5,pending,,,,,,,
+D1,2026-12-19,Mainz,FC Koln,OU2.5,pending,,,,,,,
+D1,2026-12-19,Mainz,FC Koln,OU3.5,pending,,,,,,,
+D1,2026-12-19,Mainz,FC Koln,BTTS,pending,,,,,,,
+D1,2026-12-19,Mainz,FC Koln,HTFT,pending,,,,,,,
+D1,2026-12-19,Mainz,FC Koln,CORNER8.5,pending,,,,,,,
+D1,2026-12-19,Mainz,FC Koln,CORNER9.5,pending,,,,,,,
+D1,2026-12-19,Mainz,FC Koln,CORNER10.5,pending,,,,,,,
+E1,2026-12-19,Derby,Lincoln,1X2,pending,,,,,,,
+E1,2026-12-19,Derby,Lincoln,OU1.5,pending,,,,,,,
+E1,2026-12-19,Derby,Lincoln,OU2.5,pending,,,,,,,
+E1,2026-12-19,Derby,Lincoln,OU3.5,pending,,,,,,,
+E1,2026-12-19,Derby,Lincoln,BTTS,pending,,,,,,,
+E1,2026-12-19,Derby,Lincoln,HTFT,pending,,,,,,,
+E1,2026-12-19,Derby,Lincoln,CORNER8.5,pending,,,,,,,
+E1,2026-12-19,Derby,Lincoln,CORNER9.5,pending,,,,,,,
+E1,2026-12-19,Derby,Lincoln,CORNER10.5,pending,,,,,,,
 P1,2026-12-14,Benfica,Sp Braga,1X2,paired,1,0.5476373924356032,0.40481041182530114,1,1,0.26818278726155736,0.16692043356008257
 P1,2026-12-14,Benfica,Sp Braga,OU1.5,paired,over,0.32327589791086925,0.2431359963720266,1,1,0.07630072625991215,0.04658480638831599
 P1,2026-12-14,Benfica,Sp Braga,OU2.5,paired,over,0.7546451975626678,0.6043977482402707,0,1,0.2807119819295527,0.2057498755528442
@@ -251,12 +809,21 @@ E3,2026-12-17,Crewe,Salford,HTFT,pending,,,,,,,
 E3,2026-12-17,Crewe,Salford,CORNER8.5,paired,over,0.2838505400792416,0.45527041328005896,1,1,0.06106870879255681,0.13375373112625835
 E3,2026-12-17,Crewe,Salford,CORNER9.5,paired,over,0.44452093263089804,0.6523994835213877,1,1,0.12878670968945916,0.2296377788106685
 E3,2026-12-17,Crewe,Salford,CORNER10.5,paired,over,0.6537895233763334,0.9364656519303183,1,0,0.23033163793061603,0.3696507545251785
-N1,2026-12-18,Telstar,Willem II,1X2,pending,,,,,,,
-N1,2026-12-18,Telstar,Willem II,OU1.5,pending,,,,,,,
-N1,2026-12-18,Telstar,Willem II,OU2.5,pending,,,,,,,
-N1,2026-12-18,Telstar,Willem II,OU3.5,pending,,,,,,,
-N1,2026-12-18,Telstar,Willem II,BTTS,pending,,,,,,,
+E1,2026-12-19,Norwich,Wolves,1X2,pending,,,,,,,
+E1,2026-12-19,Norwich,Wolves,OU1.5,pending,,,,,,,
+E1,2026-12-19,Norwich,Wolves,OU2.5,pending,,,,,,,
+E1,2026-12-19,Norwich,Wolves,OU3.5,pending,,,,,,,
+E1,2026-12-19,Norwich,Wolves,BTTS,pending,,,,,,,
+E1,2026-12-19,Norwich,Wolves,HTFT,pending,,,,,,,
+E1,2026-12-19,Norwich,Wolves,CORNER8.5,pending,,,,,,,
+E1,2026-12-19,Norwich,Wolves,CORNER9.5,pending,,,,,,,
+E1,2026-12-19,Norwich,Wolves,CORNER10.5,pending,,,,,,,
+N1,2026-12-18,Telstar,Willem II,1X2,paired,1,0.4333729671740144,0.5628491100785106,1,1,0.18557465674902474,0.2779229297132007
+N1,2026-12-18,Telstar,Willem II,OU1.5,paired,over,0.08824127031663632,0.13456354416685545,1,1,0.007133498786139421,0.015851481475877113
+N1,2026-12-18,Telstar,Willem II,OU2.5,paired,under,1.4974953048329507,1.2365978166966227,0,0,0.6026576296090698,0.5035741226669552
+N1,2026-12-18,Telstar,Willem II,OU3.5,paired,under,0.8818610013083442,0.7086261290195502,0,0,0.3433822666892442,0.2577388632336935
+N1,2026-12-18,Telstar,Willem II,BTTS,paired,no,1.2165601756595055,1.2169823662431716,0,0,0.4952676439153626,0.49544366311958976
 N1,2026-12-18,Telstar,Willem II,HTFT,pending,,,,,,,
-N1,2026-12-18,Telstar,Willem II,CORNER8.5,pending,,,,,,,
-N1,2026-12-18,Telstar,Willem II,CORNER9.5,pending,,,,,,,
-N1,2026-12-18,Telstar,Willem II,CORNER10.5,pending,,,,,,,
+N1,2026-12-18,Telstar,Willem II,CORNER8.5,paired,under,1.3667210722849301,1.1853359436105377,0,0,0.5551121305764335,0.4821309723194488
+N1,2026-12-18,Telstar,Willem II,CORNER9.5,paired,under,0.9990037999168657,0.8366992027968853,0,0,0.3991129834605095,0.32133267816174105
+N1,2026-12-18,Telstar,Willem II,CORNER10.5,paired,under,0.7132508546016396,0.616305892505727,0,1,0.26005050307278055,0.21165949395025693
