@@ -1,12 +1,64 @@
 date,time,home,away,league_code,source,reason
-2026-12-18,20:00,Kasimpasa,Fenerbahce,T1,PitchAPI,in_scope
-2026-12-18,20:30,Cottbus,Holstein Kiel,D2,PitchAPI,in_scope
-2026-12-18,20:30,Frosinone,Lazio,I1,PitchAPI,in_scope
-2026-12-18,22:00,Telstar,Willem II,N1,PitchAPI,in_scope
-2026-12-18,22:45,Cambridge,Stevenage,E2,PitchAPI,in_scope
-2026-12-18,22:45,Lecce,Inter,I1,PitchAPI,in_scope
-2026-12-18,23:00,West Brom,Sheffield United,E1,PitchAPI,in_scope
-2026-12-18,20:00,Amedspor,Goztep,T1,PitchAPI,in_scope
-2026-12-18,20:30,Nurnberg,Osnabruck,D2,PitchAPI,in_scope
-2026-12-18,22:30,Bayern Munich,Werder Bremen,D1,PitchAPI,in_scope
-2026-12-18,22:30,Verona,Cremonese,I2,PitchAPI,in_scope
+2026-12-19,13:30,Konyaspor,Eyupspor,T1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,15:00,Karlsruhe,Dresden,D2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,15:00,St Pauli,Hertha,D2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,15:00,Wolfsburg,Bielefeld,D2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,15:30,Birmingham,West Ham,E1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,15:30,Bristol City,Cardiff,E1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,15:30,Millwall,Charlton,E1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,15:30,Swansea,Preston,E1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,15:30,Watford,Bolton,E1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,15:30,Barnsley,Huddersfield,E2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,15:30,Sheffield Weds,Luton,E2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,15:30,Brentford,Newcastle,E0,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,16:00,Buyuksehyr,Erzurumspor,T1,Football-data.co.uk,in_scope
+2026-12-19,16:00,Sevilla,Santander,SP1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,16:00,Sabadell,Las Palmas,SP2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,17:00,Sassuolo,Parma,I1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,17:00,Benevento,Pisa,I2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,17:00,Carrarese,Avellino,I2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,17:00,Juve Stabia,Mantova,I2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,17:00,Padova,Cesena,I2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,17:00,Vicenza,Sudtirol,I2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,17:30,Augsburg,Paderborn,D1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,17:30,Elversberg,Hamburg,D1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,17:30,Leverkusen,Ein Frankfurt,D1,Football-data.co.uk,in_scope
+2026-12-19,17:30,Mainz,FC Koln,D1,Football-data.co.uk,in_scope
+2026-12-19,18:00,Burnley,Stoke,E1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,18:00,Derby,Lincoln,E1,Football-data.co.uk,in_scope
+2026-12-19,18:00,Middlesbrough,Portsmouth,E1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,18:00,Norwich,Wolves,E1,Football-data.co.uk,in_scope
+2026-12-19,18:00,Southampton,Blackburn,E1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,18:00,Wrexham,QPR,E1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,18:00,AFC Wimbledon,Oxford,E2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,18:00,Blackpool,Burton,E2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,18:00,Bromley,Bradford,E2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,18:00,Leyton Orient,Notts County,E2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,18:00,Plymouth,Mansfield,E2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,18:00,Reading,Leicester,E2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,18:00,Stockport,Milton Keynes Dons,E2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,18:00,Wigan,Peterboro,E2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,18:00,Wycombe,Doncaster,E2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,18:00,Bournemouth,Coventry,E0,Football-data.co.uk,in_scope
+2026-12-19,18:00,Leeds,Fulham,E0,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,18:00,Man City,Hull,E0,Football-data.co.uk,in_scope
+2026-12-19,18:15,Valencia,Espanol,SP1,Football-data.co.uk,in_scope
+2026-12-19,18:15,Ceuta,Eibar,SP2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,18:30,Excelsior,AZ Alkmaar,N1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,19:00,Galatasaray,Alanyaspor,T1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,19:15,Empoli,Sampdoria,I2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,20:00,Milan,Como,I1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,20:30,RB Leipzig,Dortmund,D1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,20:30,Liverpool,Tottenham,E0,Football-data.co.uk,in_scope
+2026-12-19,20:30,Osasuna,Villarreal,SP1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,20:30,Burgos,Girona,SP2,Football-data.co.uk,in_scope
+2026-12-19,20:30,Sociedad B,Cordoba,SP2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,20:45,For Sittard,Sparta Rotterdam,N1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,21:00,Alverca,Gil Vicente,P1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,21:30,Ascoli,Modena,I2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,22:30,Bochum,Magdeburg,D2,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,22:45,Roma,Juventus,I1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,23:00,Utrecht,Heerenveen,N1,PitchAPI + Football-data.co.uk,in_scope
+2026-12-19,23:00,Barcelona,Sociedad,SP1,Football-data.co.uk,in_scope
+2026-12-19,23:00,Almeria,Valladolid,SP2,Football-data.co.uk,in_scope
+2026-12-19,23:30,Arouca,Casa Pia,P1,Football-data.co.uk,in_scope
