@@ -2,16 +2,6 @@
   "date": "2026-12-20",
   "matches": [
     [
-      "N1",
-      "Cambuur",
-      "Groningen"
-    ],
-    [
-      "N1",
-      "Feyenoord",
-      "Twente"
-    ],
-    [
       "E0",
       "Brighton",
       "Ipswich"
@@ -176,7 +166,7 @@
     {
       "league": "İtalya Serie A",
       "history": 1670,
-      "fixtures": 5,
+      "fixtures": 4,
       "usable": 4,
       "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi",
       "status": "ok"
@@ -257,8 +247,8 @@
       "league": "Hollanda Eredivisie",
       "history": 1366,
       "fixtures": 5,
-      "usable": 4,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: NEC Nijmegen - ADO Den Haag; Eslesmedi: Feyenoord - FC Twente; Eslesmedi: Cambuur - FC Groningen",
+      "usable": 2,
+      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: NEC Nijmegen - ADO Den Haag; Eslesmedi: Cambuur - FC Groningen; Eslesmedi: Feyenoord - FC Twente",
       "status": "ok"
     }
   ]

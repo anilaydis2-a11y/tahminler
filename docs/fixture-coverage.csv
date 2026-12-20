@@ -10,14 +10,14 @@ E0,Brighton,Ipswich,17:00,Football-data,published,0,False
 E0,Nott'm Forest,Everton,17:00,Football-data,published,0,False
 E0,Sunderland,Crystal Palace,17:00,Football-data + PitchAPI,published,0,False
 I1,Atalanta,Napoli,22:45,Football-data + PitchAPI,published,0,False
-I1,Fiorentina,Bologna,14:30,Football-data + PitchAPI,started,0,False
+I1,Fiorentina,Bologna,14:30,Football-data + PitchAPI,provider_status_excluded,0,False
 I1,Genoa,Udinese,20:00,Football-data + PitchAPI,published,0,False
 I1,Torino,Cagliari,17:00,Football-data + PitchAPI,published,0,False
 I1,Venezia,Monza,17:00,Football-data + PitchAPI,published,0,False
 I2,Catanzaro,Arezzo,17:00,Football-data + PitchAPI,published,0,False
 I2,Palermo,Virtus Entella,19:15,Football-data + PitchAPI,published,0,False
-N1,Cambuur,Groningen,16:30,Football-data,published,0,False
-N1,Feyenoord,Twente,16:30,Football-data,published,0,False
+N1,Cambuur,Groningen,16:30,Football-data,started,0,False
+N1,Feyenoord,Twente,16:30,Football-data,started,0,False
 N1,Go Ahead Eagles,Ajax,18:45,Football-data + PitchAPI,published,0,False
 N1,Nijmegen,Den Haag,14:15,Football-data,started,0,False
 N1,PSV Eindhoven,Zwolle,22:00,Football-data + PitchAPI,published,0,False
