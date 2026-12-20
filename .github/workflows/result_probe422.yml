@@ -1,0 +1,29 @@
+name: V4.2.2 Sonuc Kaynagi Teshisi
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Mac tarihi YYYY-MM-DD'
+        default: '2026-12-19'
+        required: true
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python result_probe422.py
+        env:
+          PROBE_DATE: ${{ inputs.date }}
+          PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
+          SPORTAPI_KEY: ${{ secrets.SPORTAPI_KEY }}
+          BSD_API_KEY: ${{ secrets.BSD_API_KEY }}
+      - uses: actions/upload-artifact@v6
+        with:
+          name: v422-result-probe
+          path: result_probe422/report.json
