@@ -1250,13 +1250,20 @@
         "league_code": "N1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        12,
+        4
+      ],
       "match_id": "m_4EZ1OH",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "P1|2026-12-19|Alverca|Gil Vicente",
@@ -1268,13 +1275,20 @@
         "league_code": "P1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        5,
+        6
+      ],
       "match_id": "m_31AIgJ",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I2|2026-12-19|Ascoli|Modena",
@@ -1286,13 +1300,20 @@
         "league_code": "I2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        2,
+        5
+      ],
       "match_id": "m_0yWgtt",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "D2|2026-12-19|Bochum|Magdeburg",
@@ -1304,13 +1325,20 @@
         "league_code": "D2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        3
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        2,
+        5
+      ],
       "match_id": "m_0ptIDd",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "I1|2026-12-19|Roma|Juventus",
@@ -1322,13 +1350,20 @@
         "league_code": "I1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        3
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        8,
+        3
+      ],
       "match_id": "m_1cTvKm",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "N1|2026-12-19|Utrecht|Heerenveen",
@@ -1340,13 +1375,20 @@
         "league_code": "N1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        2,
+        6
+      ],
       "match_id": "m_2u1yYO",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "stats_status": "ok"
     },
     {
       "key": "SP1|2026-12-19|Barcelona|Sociedad",
@@ -1396,5 +1438,5 @@
   ],
   "date": "2026-12-19",
   "date_errors": [],
-  "stats_calls": 22
+  "stats_calls": 6
 }

@@ -1,141 +1,18 @@
 {
   "window": [
-    "2026-12-19",
     "2026-12-20",
     "2026-12-21"
   ],
   "counts": {
-    "2026-12-19": 5,
     "2026-12-20": 38,
     "2026-12-21": 6
   },
   "external_completeness_verified": false,
   "notes": [
     {
-      "date": "2026-12-20",
-      "sources": [
-        "2026-12-19: 135 API kaydi",
-        "2026-12-20: 73 API kaydi"
-      ],
-      "leagues": [
-        {
-          "league": "Türkiye Süper Lig",
-          "history": 1474,
-          "fixtures": 3,
-          "usable": 3,
-          "source_notes": "Kayitli API testi; Eslesmedi: Samsunspor - Gaziantep FK",
-          "status": "ok"
-        },
-        {
-          "league": "Almanya Bundesliga",
-          "history": 1340,
-          "fixtures": 3,
-          "usable": 3,
-          "source_notes": "Kayitli API testi",
-          "status": "ok"
-        },
-        {
-          "league": "Almanya Bundesliga 2",
-          "history": 1359,
-          "fixtures": 3,
-          "usable": 3,
-          "source_notes": "Kayitli API testi; Eslesmedi: FC Heidenheim - Eintracht Braunschweig",
-          "status": "ok"
-        },
-        {
-          "league": "İtalya Serie A",
-          "history": 1670,
-          "fixtures": 5,
-          "usable": 5,
-          "source_notes": "Kayitli API testi",
-          "status": "ok"
-        },
-        {
-          "league": "İtalya Serie B",
-          "history": 1690,
-          "fixtures": 2,
-          "usable": 2,
-          "source_notes": "Kayitli API testi",
-          "status": "ok"
-        },
-        {
-          "league": "İngiltere Premier League",
-          "history": 1670,
-          "fixtures": 4,
-          "usable": 4,
-          "source_notes": "Kayitli API testi; Eslesmedi: Nottingham Forest - Everton; Eslesmedi: Brighton & Hove Albion - Ipswich Town; Eslesmedi: Arsenal - Manchester United",
-          "status": "ok"
-        },
-        {
-          "league": "İngiltere Championship",
-          "history": 2460,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "İngiltere League One",
-          "history": 2427,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "İspanya La Liga",
-          "history": 1682,
-          "fixtures": 5,
-          "usable": 5,
-          "source_notes": "Kayitli API testi; Eslesmedi: Celta Vigo - Atlético Madrid; Eslesmedi: Deportivo A Coruña - Real Madrid",
-          "status": "ok"
-        },
-        {
-          "league": "İspanya Segunda División",
-          "history": 2046,
-          "fixtures": 5,
-          "usable": 5,
-          "source_notes": "Kayitli API testi; Eslesmedi: Sporting Gijón - Leganés; Eslesmedi: FC Andorra - Cádiz",
-          "status": "ok"
-        },
-        {
-          "league": "Fransa Ligue 1",
-          "history": 1424,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "Fransa Ligue 2",
-          "history": 1504,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "Portekiz Primeira Liga",
-          "history": 1349,
-          "fixtures": 3,
-          "usable": 3,
-          "source_notes": "Kayitli API testi; Eslesmedi: Estrela da Amadora - Marítimo; Eslesmedi: Santa Clara - Vitória de Guimarães",
-          "status": "ok"
-        },
-        {
-          "league": "Hollanda Eredivisie",
-          "history": 1366,
-          "fixtures": 5,
-          "usable": 5,
-          "source_notes": "Kayitli API testi; Eslesmedi: NEC Nijmegen - ADO Den Haag; Eslesmedi: Feyenoord - FC Twente; Eslesmedi: Cambuur - FC Groningen",
-          "status": "ok"
-        }
-      ]
-    },
-    {
       "date": "2026-12-21",
       "sources": [
-        "2026-12-20: 73 API kaydi",
+        "2026-12-20: 74 API kaydi",
         "2026-12-21: 17 API kaydi"
       ],
       "leagues": [

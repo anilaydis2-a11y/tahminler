@@ -1,64 +1,39 @@
 ﻿league,home,away,time,sources,status,duplicate_records,cross_source_time_conflict
-D1,Augsburg,Paderborn,17:30,Football-data + PitchAPI,provider_status_excluded,0,False
-D1,Elversberg,Hamburg,17:30,Football-data + PitchAPI,provider_status_excluded,0,False
-D1,Leverkusen,Ein Frankfurt,17:30,Football-data,started,0,False
-D1,Mainz,FC Koln,17:30,Football-data,started,0,False
-D1,RB Leipzig,Dortmund,20:30,Football-data + PitchAPI,provider_status_excluded,0,False
-D2,Bochum,Magdeburg,22:30,Football-data + PitchAPI,started,0,False
-D2,Karlsruhe,Dresden,15:00,Football-data + PitchAPI,provider_status_excluded,0,False
-D2,St Pauli,Hertha,15:00,Football-data + PitchAPI,provider_status_excluded,0,False
-D2,Wolfsburg,Bielefeld,15:00,Football-data + PitchAPI,provider_status_excluded,0,False
-E0,Bournemouth,Coventry,18:00,Football-data,started,0,False
-E0,Brentford,Newcastle,15:30,Football-data + PitchAPI,provider_status_excluded,0,False
-E0,Leeds,Fulham,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
-E0,Liverpool,Tottenham,20:30,Football-data,started,0,False
-E0,Man City,Hull,18:00,Football-data,started,0,False
-E1,Birmingham,West Ham,15:30,Football-data + PitchAPI,provider_status_excluded,0,False
-E1,Bristol City,Cardiff,15:30,Football-data + PitchAPI,provider_status_excluded,0,False
-E1,Burnley,Stoke,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
-E1,Derby,Lincoln,18:00,Football-data,started,0,False
-E1,Middlesbrough,Portsmouth,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
-E1,Millwall,Charlton,15:30,Football-data + PitchAPI,provider_status_excluded,0,False
-E1,Norwich,Wolves,18:00,Football-data,started,0,False
-E1,Southampton,Blackburn,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
-E1,Swansea,Preston,15:30,Football-data + PitchAPI,provider_status_excluded,0,False
-E1,Watford,Bolton,15:30,Football-data + PitchAPI,provider_status_excluded,0,False
-E1,Wrexham,QPR,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
-E2,AFC Wimbledon,Oxford,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
-E2,Barnsley,Huddersfield,15:30,Football-data + PitchAPI,provider_status_excluded,0,False
-E2,Blackpool,Burton,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
-E2,Bromley,Bradford,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
-E2,Leyton Orient,Notts County,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
-E2,Plymouth,Mansfield,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
-E2,Reading,Leicester,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
-E2,Sheffield Weds,Luton,15:30,Football-data + PitchAPI,provider_status_excluded,0,False
-E2,Stockport,Milton Keynes Dons,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
-E2,Wigan,Peterboro,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
-E2,Wycombe,Doncaster,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
-I1,Milan,Como,20:00,Football-data + PitchAPI,provider_status_excluded,0,False
-I1,Roma,Juventus,22:45,Football-data + PitchAPI,published,0,False
-I1,Sassuolo,Parma,17:00,Football-data + PitchAPI,provider_status_excluded,0,False
-I2,Ascoli,Modena,21:30,Football-data + PitchAPI,started,0,False
-I2,Benevento,Pisa,17:00,Football-data + PitchAPI,provider_status_excluded,0,False
-I2,Carrarese,Avellino,17:00,Football-data + PitchAPI,provider_status_excluded,0,False
-I2,Empoli,Sampdoria,19:15,Football-data + PitchAPI,provider_status_excluded,0,False
-I2,Juve Stabia,Mantova,17:00,Football-data + PitchAPI,provider_status_excluded,0,False
-I2,Padova,Cesena,17:00,Football-data + PitchAPI,provider_status_excluded,0,False
-I2,Vicenza,Sudtirol,17:00,Football-data + PitchAPI,provider_status_excluded,1,False
-N1,Excelsior,AZ Alkmaar,18:30,Football-data + PitchAPI,provider_status_excluded,0,False
-N1,For Sittard,Sparta Rotterdam,20:45,Football-data + PitchAPI,started,0,False
-N1,Utrecht,Heerenveen,23:00,Football-data + PitchAPI,published,0,False
-P1,Alverca,Gil Vicente,21:00,Football-data + PitchAPI,started,0,False
-P1,Arouca,Casa Pia,23:30,Football-data,published,0,False
-SP1,Barcelona,Sociedad,23:00,Football-data,published,0,False
-SP1,Osasuna,Villarreal,20:30,Football-data + PitchAPI,provider_status_excluded,0,False
-SP1,Sevilla,Santander,16:00,Football-data + PitchAPI,provider_status_excluded,0,False
-SP1,Valencia,Espanol,18:15,Football-data,started,0,False
-SP2,Almeria,Valladolid,23:00,Football-data,published,0,False
-SP2,Burgos,Girona,20:30,Football-data,started,0,False
-SP2,Ceuta,Eibar,18:15,Football-data + PitchAPI,provider_status_excluded,0,False
-SP2,Sabadell,Las Palmas,16:00,Football-data + PitchAPI,provider_status_excluded,0,False
-SP2,Sociedad B,Cordoba,20:30,Football-data + PitchAPI,provider_status_excluded,0,False
-T1,Buyuksehyr,Erzurumspor,16:00,Football-data,started,0,False
-T1,Galatasaray,Alanyaspor,19:00,Football-data + PitchAPI,provider_status_excluded,0,False
-T1,Konyaspor,Eyupspor,13:30,Football-data + PitchAPI,provider_status_excluded,0,False
+D1,Freiburg,Stuttgart,17:30,Football-data + PitchAPI,published,0,False
+D1,Schalke 04,M'gladbach,21:30,Football-data + PitchAPI,published,0,False
+D1,Union Berlin,Hoffenheim,19:30,Football-data + PitchAPI,published,0,False
+D2,Darmstadt,Greuther Furth,15:30,Football-data + PitchAPI,published,0,False
+D2,Hannover,Kaiserslautern,15:30,Football-data + PitchAPI,published,0,False
+D2,Heidenheim,Braunschweig,15:30,Football-data,published,0,False
+E0,Arsenal,Man United,19:30,Football-data,published,0,False
+E0,Brighton,Ipswich,17:00,Football-data,published,0,False
+E0,Nott'm Forest,Everton,17:00,Football-data,published,0,False
+E0,Sunderland,Crystal Palace,17:00,Football-data + PitchAPI,published,0,False
+I1,Atalanta,Napoli,22:45,Football-data + PitchAPI,published,0,False
+I1,Fiorentina,Bologna,14:30,Football-data + PitchAPI,published,0,False
+I1,Genoa,Udinese,20:00,Football-data + PitchAPI,published,0,False
+I1,Torino,Cagliari,17:00,Football-data + PitchAPI,published,0,False
+I1,Venezia,Monza,17:00,Football-data + PitchAPI,published,0,False
+I2,Catanzaro,Arezzo,17:00,Football-data + PitchAPI,published,0,False
+I2,Palermo,Virtus Entella,19:15,Football-data + PitchAPI,published,0,False
+N1,Cambuur,Groningen,16:30,Football-data,published,0,False
+N1,Feyenoord,Twente,16:30,Football-data,published,0,False
+N1,Go Ahead Eagles,Ajax,18:45,Football-data + PitchAPI,published,0,False
+N1,Nijmegen,Den Haag,14:15,Football-data,published,0,False
+N1,PSV Eindhoven,Zwolle,22:00,Football-data + PitchAPI,published,0,False
+P1,Estrela,Maritimo,21:00,Football-data,published,0,False
+P1,Nacional,Moreirense,18:30,Football-data + PitchAPI,published,0,False
+P1,Santa Clara,Guimaraes,23:30,Football-data,published,0,False
+SP1,Alaves,Elche,20:30,Football-data + PitchAPI,published,0,False
+SP1,Celta,Ath Madrid,18:15,Football-data,published,0,False
+SP1,Getafe,Levante,20:30,Football-data + PitchAPI,published,0,False
+SP1,La Coruna,Real Madrid,23:00,Football-data,published,0,False
+SP1,Vallecano,Malaga,16:00,Football-data + PitchAPI,published,0,False
+SP2,Albacete,Mallorca,16:00,Football-data + PitchAPI,published,0,False
+SP2,Andorra,Cadiz,20:30,Football-data,published,0,False
+SP2,Castellon,Granada,23:00,Football-data + PitchAPI,published,0,False
+SP2,Sp Gijon,Leganes,20:30,Football-data,published,0,False
+SP2,Tenerife,Oviedo,18:15,Football-data + PitchAPI,published,0,False
+T1,Besiktas,Rizespor,19:00,Football-data + PitchAPI,published,0,False
+T1,Genclerbirligi,Corum,13:30,Football-data + PitchAPI,published,0,False
+T1,Samsunspor,Gaziantep,16:00,Football-data,published,0,False
