@@ -3,46 +3,6 @@
   "matches": [
     [
       "SP1",
-      "Alaves",
-      "Elche"
-    ],
-    [
-      "SP1",
-      "Getafe",
-      "Levante"
-    ],
-    [
-      "SP2",
-      "Andorra",
-      "Cadiz"
-    ],
-    [
-      "SP2",
-      "Sp Gijon",
-      "Leganes"
-    ],
-    [
-      "P1",
-      "Estrela",
-      "Maritimo"
-    ],
-    [
-      "D1",
-      "Schalke 04",
-      "M'gladbach"
-    ],
-    [
-      "N1",
-      "PSV Eindhoven",
-      "Zwolle"
-    ],
-    [
-      "I1",
-      "Atalanta",
-      "Napoli"
-    ],
-    [
-      "SP1",
       "La Coruna",
       "Real Madrid"
     ],
@@ -62,7 +22,7 @@
     {
       "league": "Türkiye Süper Lig",
       "history": 1474,
-      "fixtures": 2,
+      "fixtures": 1,
       "usable": 0,
       "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: Samsunspor - Gaziantep FK",
       "status": "baslamis veya gecmis veri yetersiz"
@@ -70,10 +30,10 @@
     {
       "league": "Almanya Bundesliga",
       "history": 1340,
-      "fixtures": 2,
-      "usable": 1,
+      "fixtures": 1,
+      "usable": 0,
       "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi",
-      "status": "ok"
+      "status": "baslamis veya gecmis veri yetersiz"
     },
     {
       "league": "Almanya Bundesliga 2",
@@ -86,25 +46,25 @@
     {
       "league": "İtalya Serie A",
       "history": 1670,
-      "fixtures": 2,
-      "usable": 1,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi",
-      "status": "ok"
-    },
-    {
-      "league": "İtalya Serie B",
-      "history": 1690,
       "fixtures": 1,
       "usable": 0,
       "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi",
       "status": "baslamis veya gecmis veri yetersiz"
     },
     {
+      "league": "İtalya Serie B",
+      "history": 1690,
+      "fixtures": 0,
+      "usable": 0,
+      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi",
+      "status": "gunluk fikstur yok"
+    },
+    {
       "league": "İngiltere Premier League",
       "history": 1670,
       "fixtures": 3,
       "usable": 0,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: Brighton & Hove Albion - Ipswich Town; Eslesmedi: Nottingham Forest - Everton; Eslesmedi: Arsenal - Manchester United",
+      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: Nottingham Forest - Everton; Eslesmedi: Brighton & Hove Albion - Ipswich Town; Eslesmedi: Arsenal - Manchester United",
       "status": "baslamis veya gecmis veri yetersiz"
     },
     {
@@ -126,17 +86,17 @@
     {
       "league": "İspanya La Liga",
       "history": 1682,
-      "fixtures": 4,
-      "usable": 3,
+      "fixtures": 2,
+      "usable": 1,
       "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: Celta Vigo - Atlético Madrid; Eslesmedi: Deportivo A Coruña - Real Madrid",
       "status": "ok"
     },
     {
       "league": "İspanya Segunda División",
       "history": 2046,
-      "fixtures": 4,
-      "usable": 3,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: FC Andorra - Cádiz; Eslesmedi: Sporting Gijón - Leganés",
+      "fixtures": 3,
+      "usable": 1,
+      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: Sporting Gijón - Leganés; Eslesmedi: FC Andorra - Cádiz",
       "status": "ok"
     },
     {
@@ -158,18 +118,18 @@
     {
       "league": "Portekiz Primeira Liga",
       "history": 1349,
-      "fixtures": 3,
-      "usable": 2,
+      "fixtures": 2,
+      "usable": 1,
       "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: Estrela da Amadora - Marítimo; Eslesmedi: Santa Clara - Vitória de Guimarães",
       "status": "ok"
     },
     {
       "league": "Hollanda Eredivisie",
       "history": 1366,
-      "fixtures": 5,
-      "usable": 1,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: NEC Nijmegen - ADO Den Haag; Eslesmedi: Feyenoord - FC Twente; Eslesmedi: Cambuur - FC Groningen",
-      "status": "ok"
+      "fixtures": 4,
+      "usable": 0,
+      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: NEC Nijmegen - ADO Den Haag; Eslesmedi: Cambuur - FC Groningen; Eslesmedi: Feyenoord - FC Twente",
+      "status": "baslamis veya gecmis veri yetersiz"
     }
   ]
 }

@@ -375,13 +375,21 @@
         "league_code": "D1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        5,
+        9
+      ],
       "match_id": "m_3ujtw7",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
     },
     {
       "key": "SP1|2026-12-20|Celta|Ath Madrid",
@@ -408,13 +416,21 @@
         "league_code": "SP2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        9,
+        1
+      ],
       "match_id": "m_3bE7Bo",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
     },
     {
       "key": "P1|2026-12-20|Nacional|Moreirense",
@@ -426,13 +442,21 @@
         "league_code": "P1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        6,
+        2
+      ],
       "match_id": "m_2yW38R",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
     },
     {
       "key": "N1|2026-12-20|Go Ahead Eagles|Ajax",
@@ -444,13 +468,21 @@
         "league_code": "N1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        11,
+        7
+      ],
       "match_id": "m_2xwpLs",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
     },
     {
       "key": "T1|2026-12-20|Besiktas|Rizespor",
@@ -462,13 +494,21 @@
         "league_code": "T1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        3,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        9,
+        2
+      ],
       "match_id": "m_3LHRt1",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
     },
     {
       "key": "I2|2026-12-20|Palermo|Virtus Entella",
@@ -480,13 +520,21 @@
         "league_code": "I2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        5,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        6,
+        4
+      ],
       "match_id": "m_0OBXP1",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
     },
     {
       "key": "D1|2026-12-20|Union Berlin|Hoffenheim",
@@ -498,13 +546,21 @@
         "league_code": "D1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        5
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        5,
+        4
+      ],
       "match_id": "m_1qud6t",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
     },
     {
       "key": "E0|2026-12-20|Arsenal|Man United",
