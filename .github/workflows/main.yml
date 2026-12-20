@@ -44,7 +44,9 @@ jobs:
       - name: Merkezi sonuc toplama
         env:
           PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
-        run: python refresh_results.py
+        run: |
+          python -m unittest test_result_repair42
+          python result_repair42.py
 
       - name: Alternatif sonuc tamamlama
         env:
@@ -142,6 +144,11 @@ jobs:
           python -m unittest test_bulletin42
           python bulletin42.py
 
+      - name: Olasilik dagilimi denetimi
+        run: |
+          python -m unittest test_confidence_audit
+          python confidence_audit.py
+
       - name: Raporlari depoya kaydet
         run: |
           git config user.name "rapor-bot"
@@ -155,6 +162,8 @@ jobs:
         with:
           name: v40-rc2
           path: |
+            docs/confidence-audit.*
+            docs/result-repair42.*
             docs/bulletin*.html
             docs/bulletin-status.json
             docs/final4.html
