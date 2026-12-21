@@ -1,13 +1,13 @@
 ﻿league,home,away,canonical_home,canonical_away,time,source,status
 E0,Chelsea,Aston Villa,Chelsea,Aston Villa,23:00,PitchAPI,candidate
 E0,Chelsea,Aston Villa,Chelsea,Aston Villa,23:00,Football-data,candidate
-P1,Rio Ave,Benfica,Rio Ave,Benfica,21:45,PitchAPI,candidate
+P1,Rio Ave,Benfica,Rio Ave,Benfica,21:45,PitchAPI,started
 P1,Famalicão,FC Porto,Famalicao,,23:45,PitchAPI,unmatched_team
 P1,Rio Ave,Benfica,Rio Ave,Benfica,21:45,Football-data,candidate
 P1,Famalicao,Porto,Famalicao,Porto,23:45,Football-data,candidate
 SP1,Athletic Club,Real Betis,,Betis,23:00,PitchAPI,unmatched_team
 SP1,Ath Bilbao,Betis,Ath Bilbao,Betis,23:00,Football-data,candidate
-SP2,Celta Fortuna,Eldense,Celta B,Eldense,22:30,PitchAPI,candidate
+SP2,Celta Fortuna,Eldense,Celta B,Eldense,22:30,PitchAPI,started
 SP2,Celta B,Eldense,Celta B,Eldense,22:30,Football-data,candidate
-T1,Trabzonspor,Kocaelispor,Trabzonspor,Kocaelispor,20:00,PitchAPI,candidate
+T1,Trabzonspor,Kocaelispor,Trabzonspor,Kocaelispor,20:00,PitchAPI,provider_not_started_false
 T1,Trabzonspor,Kocaelispor,Trabzonspor,Kocaelispor,20:00,Football-data,candidate

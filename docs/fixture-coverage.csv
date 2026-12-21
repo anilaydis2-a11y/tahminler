@@ -1,7 +1,7 @@
 ﻿league,home,away,time,sources,status,duplicate_records,cross_source_time_conflict
 E0,Chelsea,Aston Villa,23:00,Football-data + PitchAPI,published,0,False
 P1,Famalicao,Porto,23:45,Football-data,published,0,False
-P1,Rio Ave,Benfica,21:45,Football-data + PitchAPI,published,0,False
+P1,Rio Ave,Benfica,21:45,Football-data + PitchAPI,started,0,False
 SP1,Ath Bilbao,Betis,23:00,Football-data,published,0,False
-SP2,Celta B,Eldense,22:30,Football-data + PitchAPI,published,0,False
-T1,Trabzonspor,Kocaelispor,20:00,Football-data + PitchAPI,published,0,False
+SP2,Celta B,Eldense,22:30,Football-data + PitchAPI,started,0,False
+T1,Trabzonspor,Kocaelispor,20:00,Football-data + PitchAPI,provider_status_excluded,0,False
