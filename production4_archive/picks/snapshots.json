@@ -974,5 +974,69 @@
     "probability": 0.8313491976931522,
     "captured_at": "2026-12-20T07:52:22.189344+03:00",
     "kickoff": "2026-12-20T23:00:00+03:00"
+  },
+  "[\"T1\", \"2026-12-21\", \"Trabzonspor\", \"Kocaelispor\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-21",
+      "time": "20:00",
+      "home": "Trabzonspor",
+      "away": "Kocaelispor",
+      "league_code": "T1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "Türkiye Süper Lig",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8245274640032858,
+    "captured_at": "2026-12-21T08:06:36.458855+03:00",
+    "kickoff": "2026-12-21T20:00:00+03:00"
+  },
+  "[\"P1\", \"2026-12-21\", \"Rio Ave\", \"Benfica\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-21",
+      "time": "21:45",
+      "home": "Rio Ave",
+      "away": "Benfica",
+      "league_code": "P1",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "Portekiz Primeira Liga",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8716820266077927,
+    "captured_at": "2026-12-21T08:06:36.458855+03:00",
+    "kickoff": "2026-12-21T21:45:00+03:00"
+  },
+  "[\"E0\", \"2026-12-21\", \"Chelsea\", \"Aston Villa\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-21",
+      "time": "23:00",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "league_code": "E0",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "İngiltere Premier League",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8584419714255889,
+    "captured_at": "2026-12-21T08:06:36.458855+03:00",
+    "kickoff": "2026-12-21T23:00:00+03:00"
+  },
+  "[\"SP1\", \"2026-12-21\", \"Ath Bilbao\", \"Betis\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-21",
+      "time": "23:00",
+      "home": "Ath Bilbao",
+      "away": "Betis",
+      "league_code": "SP1",
+      "source": "Football-data.co.uk"
+    },
+    "league": "İspanya La Liga",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8521123217417169,
+    "captured_at": "2026-12-21T08:06:36.458855+03:00",
+    "kickoff": "2026-12-21T23:00:00+03:00"
   }
 }

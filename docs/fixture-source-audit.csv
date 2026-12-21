@@ -1,77 +1,13 @@
 ﻿league,home,away,canonical_home,canonical_away,time,source,status
-D1,Freiburg,VfB Stuttgart,Freiburg,Stuttgart,17:30,PitchAPI,provider_not_started_false
-D1,Union Berlin,Hoffenheim,Union Berlin,Hoffenheim,19:30,PitchAPI,provider_not_started_false
-D1,Schalke 04,Borussia Mönchengladbach,Schalke 04,M'gladbach,21:30,PitchAPI,started
-D1,Freiburg,Stuttgart,Freiburg,Stuttgart,17:30,Football-data,candidate
-D1,Union Berlin,Hoffenheim,Union Berlin,Hoffenheim,19:30,Football-data,candidate
-D1,Schalke 04,M'gladbach,Schalke 04,M'gladbach,21:30,Football-data,candidate
-D2,Hannover 96,Kaiserslautern,Hannover,Kaiserslautern,15:30,PitchAPI,provider_not_started_false
-D2,Darmstadt,Greuther Fürth,Darmstadt,Greuther Furth,15:30,PitchAPI,provider_not_started_false
-D2,FC Heidenheim,Eintracht Braunschweig,,Braunschweig,15:30,PitchAPI,unmatched_team
-D2,Darmstadt,Greuther Furth,Darmstadt,Greuther Furth,15:30,Football-data,candidate
-D2,Hannover,Kaiserslautern,Hannover,Kaiserslautern,15:30,Football-data,candidate
-D2,Heidenheim,Braunschweig,Heidenheim,Braunschweig,15:30,Football-data,candidate
-E0,Nottingham Forest,Everton,,Everton,17:00,PitchAPI,unmatched_team
-E0,Brighton & Hove Albion,Ipswich Town,,Ipswich,17:00,PitchAPI,unmatched_team
-E0,Sunderland,Crystal Palace,Sunderland,Crystal Palace,17:00,PitchAPI,provider_not_started_false
-E0,Arsenal,Manchester United,Arsenal,,19:30,PitchAPI,unmatched_team
-E0,Brighton,Ipswich,Brighton,Ipswich,17:00,Football-data,candidate
-E0,Nott'm Forest,Everton,Nott'm Forest,Everton,17:00,Football-data,candidate
-E0,Sunderland,Crystal Palace,Sunderland,Crystal Palace,17:00,Football-data,candidate
-E0,Arsenal,Man United,Arsenal,Man United,19:30,Football-data,candidate
-I1,Fiorentina,Bologna,Fiorentina,Bologna,14:30,PitchAPI,provider_not_started_false
-I1,Torino,Cagliari,Torino,Cagliari,17:00,PitchAPI,provider_not_started_false
-I1,Venezia,Monza,Venezia,Monza,17:00,PitchAPI,provider_not_started_false
-I1,Genoa,Udinese,Genoa,Udinese,20:00,PitchAPI,provider_not_started_false
-I1,Atalanta,Napoli,Atalanta,Napoli,22:45,PitchAPI,started
-I1,Fiorentina,Bologna,Fiorentina,Bologna,14:30,Football-data,candidate
-I1,Torino,Cagliari,Torino,Cagliari,17:00,Football-data,candidate
-I1,Venezia,Monza,Venezia,Monza,17:00,Football-data,candidate
-I1,Genoa,Udinese,Genoa,Udinese,20:00,Football-data,candidate
-I1,Atalanta,Napoli,Atalanta,Napoli,22:45,Football-data,candidate
-I2,Catanzaro,Arezzo,Catanzaro,Arezzo,17:00,PitchAPI,provider_not_started_false
-I2,Palermo,Virtus Entella,Palermo,Virtus Entella,19:15,PitchAPI,provider_not_started_false
-I2,Catanzaro,Arezzo,Catanzaro,Arezzo,17:00,Football-data,candidate
-I2,Palermo,Virtus Entella,Palermo,Virtus Entella,19:15,Football-data,candidate
-N1,NEC Nijmegen,ADO Den Haag,,,14:15,PitchAPI,unmatched_team
-N1,Cambuur,FC Groningen,Cambuur,,16:30,PitchAPI,unmatched_team
-N1,Feyenoord,FC Twente,Feyenoord,,16:30,PitchAPI,unmatched_team
-N1,Go Ahead Eagles,Ajax,Go Ahead Eagles,Ajax,18:45,PitchAPI,provider_not_started_false
-N1,PSV Eindhoven,PEC Zwolle,PSV Eindhoven,Zwolle,22:00,PitchAPI,started
-N1,Nijmegen,Den Haag,Nijmegen,Den Haag,14:15,Football-data,candidate
-N1,Cambuur,Groningen,Cambuur,Groningen,16:30,Football-data,candidate
-N1,Feyenoord,Twente,Feyenoord,Twente,16:30,Football-data,candidate
-N1,Go Ahead Eagles,Ajax,Go Ahead Eagles,Ajax,18:45,Football-data,candidate
-N1,PSV Eindhoven,Zwolle,PSV Eindhoven,Zwolle,22:00,Football-data,candidate
-P1,Nacional,Moreirense,Nacional,Moreirense,18:30,PitchAPI,provider_not_started_false
-P1,Estrela da Amadora,Marítimo,,Maritimo,21:00,PitchAPI,unmatched_team
-P1,Santa Clara,Vitória de Guimarães,Santa Clara,,23:30,PitchAPI,unmatched_team
-P1,Nacional,Moreirense,Nacional,Moreirense,18:30,Football-data,candidate
-P1,Estrela,Maritimo,Estrela,Maritimo,21:00,Football-data,candidate
-P1,Santa Clara,Guimaraes,Santa Clara,Guimaraes,23:30,Football-data,candidate
-SP1,Rayo Vallecano,Málaga,Vallecano,Malaga,16:00,PitchAPI,provider_not_started_false
-SP1,Celta Vigo,Atlético Madrid,,,18:15,PitchAPI,unmatched_team
-SP1,Getafe,Levante,Getafe,Levante,20:30,PitchAPI,provider_not_started_false
-SP1,Deportivo Alavés,Elche,Alaves,Elche,20:30,PitchAPI,provider_not_started_false
-SP1,Deportivo A Coruña,Real Madrid,,Real Madrid,23:00,PitchAPI,unmatched_team
-SP1,Vallecano,Malaga,Vallecano,Malaga,16:00,Football-data,candidate
-SP1,Celta,Ath Madrid,Celta,Ath Madrid,18:15,Football-data,candidate
-SP1,Alaves,Elche,Alaves,Elche,20:30,Football-data,candidate
-SP1,Getafe,Levante,Getafe,Levante,20:30,Football-data,candidate
-SP1,La Coruna,Real Madrid,La Coruna,Real Madrid,23:00,Football-data,candidate
-SP2,Albacete,Mallorca,Albacete,Mallorca,16:00,PitchAPI,provider_not_started_false
-SP2,Tenerife,Real Oviedo,Tenerife,Oviedo,18:15,PitchAPI,provider_not_started_false
-SP2,Sporting Gijón,Leganés,,Leganes,20:30,PitchAPI,unmatched_team
-SP2,FC Andorra,Cádiz,,Cadiz,20:30,PitchAPI,unmatched_team
-SP2,Castellón,Granada,Castellon,Granada,23:00,PitchAPI,candidate
-SP2,Albacete,Mallorca,Albacete,Mallorca,16:00,Football-data,candidate
-SP2,Tenerife,Oviedo,Tenerife,Oviedo,18:15,Football-data,candidate
-SP2,Andorra,Cadiz,Andorra,Cadiz,20:30,Football-data,candidate
-SP2,Sp Gijon,Leganes,Sp Gijon,Leganes,20:30,Football-data,candidate
-SP2,Castellon,Granada,Castellon,Granada,23:00,Football-data,candidate
-T1,Gençlerbirliği,Çorum FK,Genclerbirligi,Corum,13:30,PitchAPI,provider_not_started_false
-T1,Samsunspor,Gaziantep FK,Samsunspor,,16:00,PitchAPI,unmatched_team
-T1,Beşiktaş,Rizespor,Besiktas,Rizespor,19:00,PitchAPI,provider_not_started_false
-T1,Genclerbirligi,Corum,Genclerbirligi,Corum,13:30,Football-data,candidate
-T1,Samsunspor,Gaziantep,Samsunspor,Gaziantep,16:00,Football-data,candidate
-T1,Besiktas,Rizespor,Besiktas,Rizespor,19:00,Football-data,candidate
+E0,Chelsea,Aston Villa,Chelsea,Aston Villa,23:00,PitchAPI,candidate
+E0,Chelsea,Aston Villa,Chelsea,Aston Villa,23:00,Football-data,candidate
+P1,Rio Ave,Benfica,Rio Ave,Benfica,21:45,PitchAPI,candidate
+P1,Famalicão,FC Porto,Famalicao,,23:45,PitchAPI,unmatched_team
+P1,Rio Ave,Benfica,Rio Ave,Benfica,21:45,Football-data,candidate
+P1,Famalicao,Porto,Famalicao,Porto,23:45,Football-data,candidate
+SP1,Athletic Club,Real Betis,,Betis,23:00,PitchAPI,unmatched_team
+SP1,Ath Bilbao,Betis,Ath Bilbao,Betis,23:00,Football-data,candidate
+SP2,Celta Fortuna,Eldense,Celta B,Eldense,22:30,PitchAPI,candidate
+SP2,Celta B,Eldense,Celta B,Eldense,22:30,Football-data,candidate
+T1,Trabzonspor,Kocaelispor,Trabzonspor,Kocaelispor,20:00,PitchAPI,candidate
+T1,Trabzonspor,Kocaelispor,Trabzonspor,Kocaelispor,20:00,Football-data,candidate

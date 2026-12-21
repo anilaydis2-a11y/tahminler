@@ -587,13 +587,21 @@
         "league_code": "I1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        0,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        3,
+        4
+      ],
       "match_id": "m_3NwpXx",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
     },
     {
       "key": "SP1|2026-12-20|Alaves|Elche",
@@ -605,13 +613,21 @@
         "league_code": "SP1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        6,
+        1
+      ],
       "match_id": "m_0s01wq",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
     },
     {
       "key": "SP1|2026-12-20|Getafe|Levante",
@@ -623,13 +639,21 @@
         "league_code": "SP1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        4,
+        2
+      ],
       "match_id": "m_2hhg1S",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
     },
     {
       "key": "SP2|2026-12-20|Andorra|Cadiz",
@@ -686,13 +710,21 @@
         "league_code": "D1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        6,
+        8
+      ],
       "match_id": "m_4HGRNS",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
     },
     {
       "key": "N1|2026-12-20|PSV Eindhoven|Zwolle",
@@ -704,13 +736,21 @@
         "league_code": "N1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        13,
+        1
+      ],
       "match_id": "m_01li3J",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
     },
     {
       "key": "I1|2026-12-20|Atalanta|Napoli",
@@ -722,13 +762,21 @@
         "league_code": "I1",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        2,
+        2
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        1,
+        7
+      ],
       "match_id": "m_3JvQpY",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
     },
     {
       "key": "SP1|2026-12-20|La Coruna|Real Madrid",
@@ -755,13 +803,21 @@
         "league_code": "SP2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "not_finished",
-      "score": null,
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
       "half": null,
-      "corners": null,
+      "corners": [
+        9,
+        1
+      ],
       "match_id": "m_20iSAz",
       "source": "PitchAPI",
-      "provider_status": "not_started"
+      "provider_status": "finished",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
     },
     {
       "key": "P1|2026-12-20|Santa Clara|Guimaraes",

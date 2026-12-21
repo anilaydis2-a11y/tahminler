@@ -1,20 +1,35 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "matches": [
     [
-      "SP1",
-      "La Coruna",
-      "Real Madrid"
-    ],
-    [
-      "SP2",
-      "Castellon",
-      "Granada"
+      "T1",
+      "Trabzonspor",
+      "Kocaelispor"
     ],
     [
       "P1",
-      "Santa Clara",
-      "Guimaraes"
+      "Rio Ave",
+      "Benfica"
+    ],
+    [
+      "SP2",
+      "Celta B",
+      "Eldense"
+    ],
+    [
+      "E0",
+      "Chelsea",
+      "Aston Villa"
+    ],
+    [
+      "SP1",
+      "Ath Bilbao",
+      "Betis"
+    ],
+    [
+      "P1",
+      "Famalicao",
+      "Porto"
     ]
   ],
   "source_errors": [],
@@ -23,56 +38,56 @@
       "league": "Türkiye Süper Lig",
       "history": 1474,
       "fixtures": 1,
-      "usable": 0,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: Samsunspor - Gaziantep FK",
-      "status": "baslamis veya gecmis veri yetersiz"
+      "usable": 1,
+      "source_notes": "2026-12-20: 74 API kaydi; 2026-12-21: 17 API kaydi",
+      "status": "ok"
     },
     {
       "league": "Almanya Bundesliga",
       "history": 1340,
-      "fixtures": 1,
+      "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi",
-      "status": "baslamis veya gecmis veri yetersiz"
+      "source_notes": "2026-12-20: 74 API kaydi; 2026-12-21: 17 API kaydi",
+      "status": "gunluk fikstur yok"
     },
     {
       "league": "Almanya Bundesliga 2",
       "history": 1359,
-      "fixtures": 1,
+      "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: FC Heidenheim - Eintracht Braunschweig",
-      "status": "baslamis veya gecmis veri yetersiz"
+      "source_notes": "2026-12-20: 74 API kaydi; 2026-12-21: 17 API kaydi",
+      "status": "gunluk fikstur yok"
     },
     {
       "league": "İtalya Serie A",
       "history": 1670,
-      "fixtures": 1,
+      "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi",
-      "status": "baslamis veya gecmis veri yetersiz"
+      "source_notes": "2026-12-20: 74 API kaydi; 2026-12-21: 17 API kaydi",
+      "status": "gunluk fikstur yok"
     },
     {
       "league": "İtalya Serie B",
       "history": 1690,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi",
+      "source_notes": "2026-12-20: 74 API kaydi; 2026-12-21: 17 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
       "league": "İngiltere Premier League",
       "history": 1670,
-      "fixtures": 3,
-      "usable": 0,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: Nottingham Forest - Everton; Eslesmedi: Brighton & Hove Albion - Ipswich Town; Eslesmedi: Arsenal - Manchester United",
-      "status": "baslamis veya gecmis veri yetersiz"
+      "fixtures": 1,
+      "usable": 1,
+      "source_notes": "2026-12-20: 74 API kaydi; 2026-12-21: 17 API kaydi",
+      "status": "ok"
     },
     {
       "league": "İngiltere Championship",
       "history": 2460,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi",
+      "source_notes": "2026-12-20: 74 API kaydi; 2026-12-21: 17 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -80,23 +95,23 @@
       "history": 2427,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi",
+      "source_notes": "2026-12-20: 74 API kaydi; 2026-12-21: 17 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
       "league": "İspanya La Liga",
       "history": 1682,
-      "fixtures": 2,
+      "fixtures": 1,
       "usable": 1,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: Celta Vigo - Atlético Madrid; Eslesmedi: Deportivo A Coruña - Real Madrid",
+      "source_notes": "2026-12-20: 74 API kaydi; 2026-12-21: 17 API kaydi; Eslesmedi: Athletic Club - Real Betis",
       "status": "ok"
     },
     {
       "league": "İspanya Segunda División",
       "history": 2046,
-      "fixtures": 3,
+      "fixtures": 1,
       "usable": 1,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: Sporting Gijón - Leganés; Eslesmedi: FC Andorra - Cádiz",
+      "source_notes": "2026-12-20: 74 API kaydi; 2026-12-21: 17 API kaydi",
       "status": "ok"
     },
     {
@@ -104,7 +119,7 @@
       "history": 1424,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi",
+      "source_notes": "2026-12-20: 74 API kaydi; 2026-12-21: 17 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -112,24 +127,24 @@
       "history": 1504,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi",
+      "source_notes": "2026-12-20: 74 API kaydi; 2026-12-21: 17 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
       "league": "Portekiz Primeira Liga",
       "history": 1349,
       "fixtures": 2,
-      "usable": 1,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: Estrela da Amadora - Marítimo; Eslesmedi: Santa Clara - Vitória de Guimarães",
+      "usable": 2,
+      "source_notes": "2026-12-20: 74 API kaydi; 2026-12-21: 17 API kaydi; Eslesmedi: Famalicão - FC Porto",
       "status": "ok"
     },
     {
       "league": "Hollanda Eredivisie",
       "history": 1366,
-      "fixtures": 4,
+      "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-19: 134 API kaydi; 2026-12-20: 74 API kaydi; Eslesmedi: NEC Nijmegen - ADO Den Haag; Eslesmedi: Cambuur - FC Groningen; Eslesmedi: Feyenoord - FC Twente",
-      "status": "baslamis veya gecmis veri yetersiz"
+      "source_notes": "2026-12-20: 74 API kaydi; 2026-12-21: 17 API kaydi",
+      "status": "gunluk fikstur yok"
     }
   ]
 }
