@@ -178,6 +178,19 @@ jobs:
           test -s docs/rc4.html
           test -s docs/rc4-status.json
 
+      - name: RC5 P0 paralel deney ve sezon testi
+        id: rc5
+        continue-on-error: true
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python -m unittest test_rc5_p0
+          python rc5_daily.py
+          test -s docs/rc5-status.json
+          test -s docs/rc5.html
+          if compgen -G 'rc5_shadow/*.json' > /dev/null; then git add rc5_shadow; fi
+
       - name: Raporlari depoya kaydet
         run: |
           git config user.name "rapor-bot"
@@ -186,11 +199,13 @@ jobs:
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
 
-      - name: RC4 P0 daily artifact
+      - name: RC5 P0 daily artifact
+        if: steps.rc5.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc4-p0
+          name: v40-rc5-p0
           path: |
+            docs/rc5*
             docs/rc4*
             docs/rc3*
             docs/integrity-audit.*
@@ -222,3 +237,9 @@ jobs:
             docs/index.html
             rc1-rare-research.csv
           if-no-files-found: error
+
+      - name: RC5 deney durumunu bildir
+        if: steps.rc5.outcome == 'failure'
+        run: |
+          echo "::error::RC5 deneyi tamamlanamadi. RC4 gunluk raporu korundu."
+          exit 1
