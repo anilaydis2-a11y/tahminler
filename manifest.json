@@ -1,38 +1,26 @@
 {
   ".github/workflows/main.yml": {
-    "rc3": "937d16edf4e39c200de8c6e4ae69f4853cff8766ea912fbf9cc849d2233c176b",
-    "rc4": "61fb9639ff593afd397418c70d9c01fb062aa76a8e71cbf7fcab9be9bea3fd84"
+    "rc4": "61fb9639ff593afd397418c70d9c01fb062aa76a8e71cbf7fcab9be9bea3fd84",
+    "rc5": "dcaa3b62c5b826f7dc5ad258c454c2f634da3c75bc25fd6913355771bb59179c"
   },
-  "audit.py": {
-    "rc3": "a6e97c2446b032bca29bd53776e755e07bb1247501d799ee9f2cad50d206eed9",
-    "rc4": "fbb78e7912fe5a021278d817da0b1c1afe49b82b2ebf377e1741f1a92a1b55eb"
+  "rc5_data.py": {
+    "rc4": null,
+    "rc5": "06931a96837fd2646fdac810273dc2f670483fe270af8dad24999c27d2654f94"
   },
-  "validation.py": {
-    "rc3": "2ff92af532f80eedca2224130246ee30e0a117c7b0625978602a4e8458f058f2",
-    "rc4": "9a51dae7b5fe510d310e8ae8b40ade5947b6a6bcad036313af907dbfe9629e74"
+  "rc5_engine.py": {
+    "rc4": null,
+    "rc5": "1094051f08229e7d90d2fc3d94520cf42894c31fa6d09cfbe3f7b0b142a02df5"
   },
-  "picks_performance.py": {
-    "rc3": "14237303de9f2387da757b2a141ceac4f46a5f7f056eb871a4687474f0fc5925",
-    "rc4": "ad22f55edba9c780afb9bafba545cfdb462bf0750878c89b86ecaa4842a30dfd"
+  "rc5_daily.py": {
+    "rc4": null,
+    "rc5": "0ae2a18cf17d2555173cdb857498e6d32be6b1e2fa8c6b7efadf6d85a6768de2"
   },
-  "rc3_page.py": {
-    "rc3": "1352cdbb2bd0094aaf0e6afc1e70efcccb883cc9124f28391827a3256116663b",
-    "rc4": "5c9a2a7187e8e89fe3348d7a0ccb8368c6820ef0ad4449381ebf8f5c9bd5fb1b"
+  "rc5_page.py": {
+    "rc4": null,
+    "rc5": "8d4962957e99de03aa334b5f39c8dd74a61406b01cdbb28f51dfb0ec070442f5"
   },
-  "rc4_daily.py": {
-    "rc3": null,
-    "rc4": "63a5462dcd78e998dfb4a8b5a6e88d18986254c86f1b9847f54a55146d30b1d4"
-  },
-  "rc4_page.py": {
-    "rc3": null,
-    "rc4": "3cefaaf594e654b06d1bec1ff282a46531fc3f8274b9e36fe1eb70228f98a08e"
-  },
-  "rc4_corners.py": {
-    "rc3": null,
-    "rc4": "ac4cc20d58a89f05f6bf5dacc0c291e89fe8a1d577011e90cd5e89d618cfea42"
-  },
-  "test_rc4_p0.py": {
-    "rc3": null,
-    "rc4": "d838e1886ad9b5336a4308b690016d032d3b7a97ae64ff4ba3f6a038b3c73099"
+  "test_rc5_p0.py": {
+    "rc4": null,
+    "rc5": "ce842308b01e1345584280608093f5cbdc35263f1ce8fd7bebe283dbba10cf0e"
   }
 }
