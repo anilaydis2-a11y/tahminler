@@ -1,8 +1,8 @@
 ﻿league,market,cohort,model,n,span_days,log_loss_gain,ci_low,ci_high,status
 ALL,1X2,selector_predictions,Selector,309,11,0.0025002160631910904,,,Yetersiz veri
-ALL,CORNER 10.5,shadow_predictions,Weighted NB,305,11,-0.00315143711658277,,,Yetersiz veri
-ALL,CORNER 8.5,shadow_predictions,Weighted NB,305,11,0.0021426392898360198,,,Yetersiz veri
-ALL,CORNER 9.5,shadow_predictions,Weighted NB,305,11,0.004347880852928191,,,Yetersiz veri
+ALL,CORNER 10.5,shadow_predictions,Weighted NB,306,11,-0.0028985400960023257,,,Yetersiz veri
+ALL,CORNER 8.5,shadow_predictions,Weighted NB,306,11,0.0026415912164763243,,,Yetersiz veri
+ALL,CORNER 9.5,shadow_predictions,Weighted NB,306,11,0.004691657539211932,,,Yetersiz veri
 ALL,HTFT,shadow_predictions,Half Rates,304,11,-0.015278560182543132,,,Yetersiz veri
 ALL,OU 2.5,selector_predictions,Selector,289,11,0.034244803181409,,,Yetersiz veri
 B1,1X2,selector_predictions,Selector,9,3,0.13577084347939572,,,Yetersiz veri
@@ -72,9 +72,9 @@ I1,CORNER 9.5,shadow_predictions,Weighted NB,20,10,-0.07670341059074352,,,Yeters
 I1,HTFT,shadow_predictions,Half Rates,20,10,0.0026038487640756614,,,Yetersiz veri
 I1,OU 2.5,selector_predictions,Selector,20,10,0.0552339035502276,,,Yetersiz veri
 I2,1X2,selector_predictions,Selector,20,9,-0.01365938711905943,,,Yetersiz veri
-I2,CORNER 10.5,shadow_predictions,Weighted NB,19,9,0.0015735831262568658,,,Yetersiz veri
-I2,CORNER 8.5,shadow_predictions,Weighted NB,19,9,0.04471441343141548,,,Yetersiz veri
-I2,CORNER 9.5,shadow_predictions,Weighted NB,19,9,0.029097413783964014,,,Yetersiz veri
+I2,CORNER 10.5,shadow_predictions,Weighted NB,20,9,0.0052066565289956845,,,Yetersiz veri
+I2,CORNER 8.5,shadow_predictions,Weighted NB,20,9,0.050219789201933165,,,Yetersiz veri
+I2,CORNER 9.5,shadow_predictions,Weighted NB,20,9,0.03311972043755347,,,Yetersiz veri
 I2,HTFT,shadow_predictions,Half Rates,20,9,-0.009209658476720084,,,Yetersiz veri
 I2,OU 2.5,selector_predictions,Selector,20,9,0.015517226788834765,,,Yetersiz veri
 N1,1X2,selector_predictions,Selector,17,9,-0.08707984679539464,,,Yetersiz veri

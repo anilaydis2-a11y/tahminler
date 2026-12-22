@@ -2663,13 +2663,19 @@
         1,
         0
       ],
-      "corners": null,
+      "corners": [
+        5,
+        3
+      ],
       "score_source": "BSD",
       "half_source": "BSD",
       "supplementary_ids": {
         "BSD": 605766,
         "SportAPI": 19067740
-      }
+      },
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "I2_2627.csv"
     },
     {
       "key": "F2|2026-12-12|Metz|Reims",
