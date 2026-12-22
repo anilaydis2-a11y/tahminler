@@ -191,6 +191,21 @@ jobs:
           test -s docs/rc5.html
           if compgen -G 'rc5_shadow/*.json' > /dev/null; then git add rc5_shadow; fi
 
+      - name: RC6 P0 P1 P2 secici tahmin ve performans izlemesi
+        id: rc6
+        if: steps.rc5.outcome == 'success'
+        continue-on-error: true
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python -m unittest test_rc6
+          python rc6_daily.py
+          for f in rc6.html rc6-status.json rc6-results.csv rc6-agreement.csv rc6-periods.csv rc6-thresholds.csv rc6-drift.csv; do
+            test -s "docs/$f"
+          done
+          if compgen -G 'rc6_shadow/*.json' > /dev/null; then git add rc6_shadow; fi
+
       - name: Raporlari depoya kaydet
         run: |
           git config user.name "rapor-bot"
@@ -199,12 +214,13 @@ jobs:
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
 
-      - name: RC5 P0 daily artifact
-        if: steps.rc5.outcome == 'success'
+      - name: RC6 P0 P1 P2 daily artifact
+        if: steps.rc6.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc5-p0
+          name: v40-rc6-p0-p1-p2
           path: |
+            docs/rc6*
             docs/rc5*
             docs/rc4*
             docs/rc3*
@@ -242,4 +258,10 @@ jobs:
         if: steps.rc5.outcome == 'failure'
         run: |
           echo "::error::RC5 deneyi tamamlanamadi. RC4 gunluk raporu korundu."
+          exit 1
+
+      - name: RC6 deney durumunu bildir
+        if: steps.rc6.outcome == 'failure'
+        run: |
+          echo "::error::RC6 tamamlanamadi. RC5 ve aktif raporun kayit adimi korundu."
           exit 1
