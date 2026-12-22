@@ -2014,10 +2014,12 @@
         "league_code": "SC3",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
+      "status": "postponed",
       "score": null,
       "half": null,
-      "corners": null
+      "corners": null,
+      "status_source": "https://stranraerfc.org/stranraer-v-forfar-athletic-10/",
+      "rescheduled_to": "2027-01-16T18:00:00+03:00"
     },
     {
       "key": "SC0|2026-12-12|Dundee United|St Mirren",
@@ -2424,7 +2426,10 @@
         2,
         2
       ],
-      "half": null,
+      "half": [
+        1,
+        0
+      ],
       "corners": [
         4,
         6
@@ -2433,7 +2438,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "stats_status": "ok",
-      "score_source": "PitchAPI"
+      "score_source": "PitchAPI",
+      "half_source": "https://www.football-data.co.uk/mmz4281/2627/B1.csv",
+      "rc3_half_sha256": "f92f202f3a268b09f32d0ed4ef48d63f940afd6238dfe7387b16e0b5d40e097c"
     },
     {
       "key": "D1|2026-12-12|M'gladbach|Ein Frankfurt",

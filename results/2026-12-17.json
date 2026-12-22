@@ -15,7 +15,10 @@
         1,
         1
       ],
-      "half": null,
+      "half": [
+        0,
+        1
+      ],
       "corners": [
         8,
         4
@@ -24,7 +27,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "stats_status": "ok",
-      "score_source": "PitchAPI"
+      "score_source": "PitchAPI",
+      "half_source": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+      "rc3_half_sha256": "41eaf1441ef8564e8e66dbfd0baa49d383dc052f5a5787d609234e3e41f59383"
     }
   ],
   "date": "2026-12-17",
