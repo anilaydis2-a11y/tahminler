@@ -628,10 +628,28 @@
         "league_code": "I2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "ambiguous",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        0,
+        1
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        5,
+        7
+      ],
+      "score_source": "BSD",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 605777,
+        "SportAPI": 19230148
+      },
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "I2_2627.csv"
     },
     {
       "key": "D1|2026-12-19|Augsburg|Paderborn",

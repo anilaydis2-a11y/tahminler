@@ -648,7 +648,10 @@
         4,
         1
       ],
-      "half": null,
+      "half": [
+        3,
+        1
+      ],
       "corners": [
         4,
         14
@@ -657,7 +660,11 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "stats_status": "ok",
-      "score_source": "PitchAPI"
+      "score_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 213776
+      }
     },
     {
       "key": "D1|2026-12-12|Paderborn|Elversberg",
@@ -2647,10 +2654,22 @@
         "league_code": "I2",
         "source": "PitchAPI + Football-data.co.uk"
       },
-      "status": "ambiguous",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": null,
+      "score_source": "BSD",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 605766,
+        "SportAPI": 19067740
+      }
     },
     {
       "key": "F2|2026-12-12|Metz|Reims",
