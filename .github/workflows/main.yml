@@ -45,7 +45,7 @@ jobs:
 
       - name: RC3 veri kaydi ve dogrulanmis sonuc duzeltmeleri
         run: |
-          python -m unittest test_rc3_daily
+          python -m unittest test_rc3_daily test_rc4_p0
           python rc3_inputs.py
           python rc3_results.py
 
@@ -172,6 +172,12 @@ jobs:
           test -s docs/rc3.html
           test -s docs/rc3-status.json
 
+      - name: RC4 P0 beraberlik, IY-MS, secim dagilimi ve kornerler
+        run: |
+          python rc4_daily.py
+          test -s docs/rc4.html
+          test -s docs/rc4-status.json
+
       - name: Raporlari depoya kaydet
         run: |
           git config user.name "rapor-bot"
@@ -180,11 +186,12 @@ jobs:
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
 
-      - name: RC3 daily artifact
+      - name: RC4 P0 daily artifact
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc3-daily
+          name: v40-rc4-p0
           path: |
+            docs/rc4*
             docs/rc3*
             docs/integrity-audit.*
             docs/prospective-summary.csv
