@@ -33,6 +33,11 @@ jobs:
       - name: Prospective dependencies
         run: python -m pip install numpy==2.2.6 scipy==1.15.3 pandas==2.2.3 scikit-learn==1.6.1 catboost==1.2.8 joblib==1.4.2
 
+      - name: Kurulum ve protokol kontrolu
+        run: |
+          python -m unittest test_result423 test_result_repair42 test_bulletin42 test_confidence_audit test_production401 test_player_absence test_v5
+          python -c "import rc1; print(rc1.audit())"
+
       - name: Gunluk analiz raporu
         env:
           PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
@@ -46,3 +51,151 @@ jobs:
           PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
         run: |
           python -m unittest test_result_repair42
+          python result_repair42.py
+
+      - name: V4.2.3 tamamlayici sonuc kaynaklari
+        env:
+          BSD_API_KEY: ${{ secrets.BSD_API_KEY }}
+          SPORTAPI_KEY: ${{ secrets.SPORTAPI_KEY }}
+        run: |
+          python -m unittest test_result423
+          python result423.py
+
+      - name: Sonuc kapsami ve yerel CSV tamamlama
+        run: python result_coverage.py
+
+      - name: Arsivlenen tahminleri degerlendir
+        run: python audit.py
+      - name: Paralel model performansi
+        run: python selector_audit.py
+
+      - name: HTFT ve korner ileri donem performansi
+        run: python live_halves_corners.py
+
+      - name: Merkezi model dogrulamasi
+        run: python validation.py
+
+      - name: Canli performans paneli
+        run: python performance_live.py
+
+      - name: Gunun onerileri performansi
+        run: python picks_performance.py
+
+      - name: Lig ve bahis performans matrisi
+        run: python performance_matrix.py
+
+      - name: Veri kalitesi raporu
+        run: python data_quality.py
+
+      - name: Olasilik dogrulugu
+        run: python probability_quality.py
+
+      - name: Champion Challenger report
+        run: |
+          python prospective.py
+          python prospective_dashboard.py
+          test -s docs/prospective-summary.csv
+          test -s docs/prospective-daily.csv
+          test -s docs/prospective-rare.csv
+
+      - name: Interaktif performans paneli
+        run: |
+          python performance_explorer.py
+          test -s docs/performance-explorer.html
+
+      - name: Arsiv ve istatistik denetimi
+        run: |
+          python integrity_audit.py
+          test -s docs/integrity-audit.html
+
+      - name: Rapor dosyalarini kontrol et
+        run: |
+          ls -la docs
+          test -s docs/validation.html
+          test -s docs/index.html
+          test -s docs/performance.html
+          test -s docs/comparison.html
+          test -s docs/comparison.json
+          test -s docs/ensemble.html
+          test -s docs/ensemble.json
+          test -s docs/adaptive.html
+          test -s docs/adaptive.json
+          test -s docs/adaptive-calibration.csv
+          test -s docs/dynamic.html
+          test -s docs/dynamic-results.csv
+          test -s docs/dynamic-weights.csv
+          test -s docs/live-audit.html
+          test -s docs/live-audit.json
+          test -s docs/performance-live.html
+          test -s docs/daily-picks-performance.html
+          test -s docs/performance-matrix.html
+          test -s docs/data-quality.html
+          test -s docs/probability-quality.html
+          test -s docs/probability-quality.csv
+
+      - name: RC2 protokol denetimi
+        run: python rc2.py status
+
+      - name: V4 aday motoru
+        run: |
+          python final4.py
+          python production4.py
+          cp docs/probability-quality.html docs/research-probability-quality.html
+          python production401.py
+          python -m unittest test_production401 test_player_absence
+
+      - name: V4.2 cok gunlu bulten
+        env:
+          PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
+        run: |
+          python -m unittest test_bulletin42
+          python bulletin42.py
+
+      - name: Olasilik dagilimi denetimi
+        run: |
+          python -m unittest test_confidence_audit
+          python confidence_audit.py
+
+      - name: Sonuc raporu tutarlilik denetimi
+        run: python result_consistency424.py
+
+      - name: Raporlari depoya kaydet
+        run: |
+          git config user.name "rapor-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs bulletin42_archive data predictions selector_predictions shadow_predictions results prospective_archive audit_manifest.json final4_archive production4_archive
+          git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
+          git push
+
+      - name: RC2 status artifact
+        uses: actions/upload-artifact@v6
+        with:
+          name: v40-rc2
+          path: |
+            docs/confidence-audit.*
+            docs/result-repair42.*
+            docs/result423.*
+            docs/result-consistency424.*
+            docs/live-audit.json
+            docs/realized-predictions.csv
+            docs/bulletin*.html
+            docs/bulletin-status.json
+            docs/final4.html
+            docs/final4.json
+            docs/production4-calibration.csv
+            docs/probability-quality.html
+            docs/performance-matrix.html
+            docs/production4-status.json
+            docs/daily-picks.html
+            docs/live-audit.html
+            docs/rc2-status.json
+            docs/rc2.html
+            docs/rc2-fixtures.csv
+            docs/fixture-*.csv
+            docs/fixture-*.json
+            docs/fixture-reliability.html
+            docs/rc1-status.json
+            docs/rc1.html
+            docs/index.html
+            rc1-rare-research.csv
+          if-no-files-found: error
