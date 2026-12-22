@@ -49,6 +49,8 @@ def apply(r,batches):
     return '+'.join(changed) or 'unchanged'
 
 def pending(r):
+    from rc3_results import postponed
+    if postponed(r):return 0
     if r.get('status')!='finished' or not pair(r.get('score')):return 9
     return int(not pair(r.get('half')) or any(a>b for a,b in zip(r['half'],r['score'])))+3*int(not pair(r.get('corners')))
 

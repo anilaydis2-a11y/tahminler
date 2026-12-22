@@ -72,6 +72,10 @@ def run(root=Path('.'),now=None,get=None):
             if len(matches)>1:continue
             r=matches[0] if matches else dict(key=k,fixture=f,status='unmatched',score=None,half=None,corners=None)
             if any(r['fixture'].get(x)!=f.get(x) for x in ('league_code','date','time','home','away')):continue
+            from rc3_results import postponed
+            if postponed(r):
+                report.append(dict(date=p.stem,key=k,state='postponed',missing_score=True,missing_half=True,missing_corners=True,pending=0))
+                continue
             state,_=merge(r,idx.get(key(f),[]))
             if not complete(r) and get:
                 if day not in batches and date_budget>=2:

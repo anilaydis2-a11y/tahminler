@@ -31,6 +31,7 @@ def history(root):
     return idx
 
 def merge(row,candidates):
+    if row.get('status')=='postponed':return 'postponed',[]
     if len(candidates)!=1: return 'ambiguous_csv' if candidates else 'no_csv_match',[]
     c=candidates[0]; changed=[]
     if row.get('status')=='finished' and row.get('score')!=c['score']: return 'score_conflict',[]
@@ -66,7 +67,7 @@ def main(root=Path('.'),now=None):
             valid=row.get('status')=='finished' and pair(row.get('score'))
             half=valid and pair(row.get('half')) and all(a<=b for a,b in zip(row['half'],row['score']))
             corners=valid and pair(row.get('corners'))
-            state='complete' if half and corners else 'partial' if valid else 'not_due' if before else 'awaiting_result'
+            state='postponed' if row.get('status')=='postponed' else 'complete' if half and corners else 'partial' if valid else 'not_due' if before else 'awaiting_result'
             out.append(dict(key=k,date=day,league=f['league_code'],state=state,csv_status=status,added='|'.join(added),score=valid,half=half,corners=corners,score_source=row.get('score_source',row.get('source','')) if valid else '',half_source=row.get('half_source',row.get('source','')) if half else '',corners_source=row.get('corners_source',row.get('source','')) if corners else '',api_error=payload.get('alternate_error','')))
         if dirty:atomic(p,payload)
     d=root/'docs';d.mkdir(exist_ok=True); fields=['key','date','league','state','csv_status','added','score','half','corners','score_source','half_source','corners_source','api_error']
