@@ -3,16 +3,6 @@
   "matches": [
     [
       "P1",
-      "Sp Braga",
-      "Academico Viseu"
-    ],
-    [
-      "E2",
-      "Mansfield",
-      "Leyton Orient"
-    ],
-    [
-      "P1",
       "Sp Lisbon",
       "Estoril"
     ]
@@ -79,9 +69,9 @@
       "league": "İngiltere League One",
       "history": 2439,
       "fixtures": 1,
-      "usable": 1,
+      "usable": 0,
       "source_notes": "2026-12-21: 17 API kaydi; 2026-12-22: 15 API kaydi",
-      "status": "ok"
+      "status": "baslamis veya gecmis veri yetersiz"
     },
     {
       "league": "İspanya La Liga",
@@ -119,7 +109,7 @@
       "league": "Portekiz Primeira Liga",
       "history": 1356,
       "fixtures": 2,
-      "usable": 2,
+      "usable": 1,
       "source_notes": "2026-12-21: 17 API kaydi; 2026-12-22: 15 API kaydi",
       "status": "ok"
     },
