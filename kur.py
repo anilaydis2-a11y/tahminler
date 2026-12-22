@@ -12,15 +12,15 @@ def digest(data):
 
 
 def install():
-    parser = argparse.ArgumentParser(description="RC3 günlük denetim kurulumu")
+    parser = argparse.ArgumentParser(description="RC4 P0 günlük denetim kurulumu")
     parser.add_argument("repo",type=Path)
     parser.add_argument("--kontrol",action="store_true")
     args = parser.parse_args()
     root = args.repo.resolve(strict=True)
     package = Path(__file__).resolve().parent
     manifest = json.loads((package/"manifest.json").read_text(encoding="utf8"))
-    if not all((root/x).is_file() for x in ("rc2.py","production401.py","package4_archive/protocol.json")):
-        raise SystemExit("Hedef dizinde gerekli RC2 dosyaları bulunamadı.")
+    if not all((root/x).is_file() for x in ("rc3_audit.py","production401.py","package4_archive/protocol.json")):
+        raise SystemExit("Hedef dizinde gerekli RC3 dosyaları bulunamadı.")
     changes = {}
     for name,entry in manifest.items():
         path = root/name
@@ -29,21 +29,21 @@ def install():
             raise SystemExit("Geçersiz yol "+name)
         new = (package/"dosyalar"/name).read_bytes()
         old = path.read_bytes() if path.exists() else None
-        if digest(new)!=entry["rc3"]:
+        if digest(new)!=entry["rc4"]:
             raise SystemExit("Paket bütünlüğü hatası "+name)
         current = digest(old) if old is not None else None
-        if current==entry["rc3"]:
+        if current==entry["rc4"]:
             continue
-        if current!=entry["rc2"]:
+        if current!=entry["rc3"]:
             raise SystemExit("Yerel değişiklik veya farklı sürüm bulundu. Dosyalar korunuyor. "+name)
         changes[name] = old,new
     if not changes:
-        print("RC3 zaten kurulu.")
+        print("RC4 zaten kurulu.")
         return
     print("Uyumlu dosyalar",*changes,sep="\n")
     if args.kontrol:
         return
-    with tempfile.NamedTemporaryFile(dir=root.parent,prefix="rc3-yedek-",suffix=".zip",delete=False) as f:
+    with tempfile.NamedTemporaryFile(dir=root.parent,prefix="rc4-yedek-",suffix=".zip",delete=False) as f:
         with zipfile.ZipFile(f,"w",zipfile.ZIP_DEFLATED) as z:
             for name,(old,new) in changes.items():
                 if old is not None:
@@ -66,7 +66,7 @@ def install():
             else:
                 (root/name).write_bytes(old)
         raise
-    print("RC3 dosyaları yerleştirildi. GitHub'a gönderim yapılmadı.")
+    print("RC4 dosyaları yerleştirildi. GitHub'a gönderim yapılmadı.")
 
 
 if __name__=="__main__":

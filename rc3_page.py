@@ -83,7 +83,7 @@ def render(d):
         elif r["state"] in ("filled","verified"):
             note = "İlk yarı "+score(r["expected_ht"])+" · Maç sonu "+score(r["expected_ft"])
         if r.get("corner_conflict"):
-            note += ". Korner uyuşmazlığı sürüyor. Önbellek "+score(r["cache_corners"])+", Football-Data "+score(r["source_corners"])+"."
+            note += ". Ham korner sayıları farklı. Güncel karar RC4 panelinde. Önbellek "+score(r["cache_corners"])+", Football-Data "+score(r["source_corners"])+"."
         page += f'<p><a href="{escape(r["source"])}">{name}</a> &nbsp; {note}</p>'
     page += f'<p>Eski sonuç önbelleğinde tamamlanmamış maç sayısı {d["cache"]}. Ertelenen maçlar ayrı tutulur.</p></section>'
     page += '<section><h2>Package3 ve Package4</h2><p>Ortak arşivdeki maçların log loss değerleri karşılaştırılır. Pozitif fark Package4 lehinedir. Otomatik model geçişi kapalı.</p>'

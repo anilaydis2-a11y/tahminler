@@ -4,7 +4,7 @@ from collections import defaultdict, Counter
 from datetime import datetime, timedelta
 from pathlib import Path
 import markets, evaluation
-import result_lookup as rl
+import rc4_corners as rl
 
 def valid(p,y):
     return y in p and len(p)>1 and all(math.isfinite(v) and 0<=v<=1 for v in p.values()) and abs(sum(p.values())-1)<1e-6

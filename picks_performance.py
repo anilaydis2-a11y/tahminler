@@ -4,7 +4,7 @@ from pathlib import Path
 from datetime import datetime, timedelta
 from collections import defaultdict
 import markets
-import result_lookup as rl
+import rc4_corners as rl
 
 ARCHIVE=Path('predictions/daily_picks/snapshots.json')
 

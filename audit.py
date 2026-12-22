@@ -4,7 +4,7 @@ from pathlib import Path
 from collections import defaultdict
 from datetime import datetime, timedelta
 import markets
-import result_lookup as rl
+import rc4_corners as rl
 
 def collect(cfg, data='data', archive='predictions', now=None):
     now=now or datetime.now(markets.TR)

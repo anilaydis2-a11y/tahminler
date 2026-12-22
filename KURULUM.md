@@ -1,41 +1,53 @@
-# Günlük Futbol Analizi · v4.0 RC3 Daily
+# Günlük Futbol Analizi · v4.0 RC4 P0
 
-Bu güncelleme anilaydis2-a11y/tahminler deposunun 7f6795c34af1d80a6e7863bb017cc8a048074984 sürümünde denendi. Mevcut matematik araştırması ayrı çalışır. Üretimde Package3 korunur.
+Bu tek paket RC3 günlük sürümünün üstüne kurulur. Denenen depo anilaydis2-a11y/tahminler, sürüm 41ef4d85eecf981b43d7b5582ff52ac7f8082c85. Ana motor Package3 olarak kalır. Depodaki ayrı RC4 araştırma çalışması devam edebilir.
 
 ## Kurulum
 
-1. ZIP’i deponun dışında bir klasöre çıkarın. Depoyu güncelleyin. İlk deneme için ayrı bir dal açmanız önerilir.
-2. Terminali kur.py dosyasının bulunduğu klasörde açın. Aşağıdaki komutlarda ../tahminler yerine kendi depo yolunuzu yazın. Windows’ta python yerine py -3.12 kullanılabilir.
+1. ZIP'i depo dışında bir klasöre açın. Güncel RC3 deposunun yerel kopyasını hazırlayın. Örneği görmek için ornek/rc4.html dosyasını açın.
+2. Terminali kur.py dosyasının bulunduğu klasörde açın. Aşağıdaki komutlardaki ../tahminler bölümünü depo yolunuzla değiştirin. Python 3.12 kullanın. Windows'ta python yerine py -3.12 yazabilirsiniz.
 
 ```sh
 python kur.py ../tahminler --kontrol
 python kur.py ../tahminler
 ```
 
-İlk komut uyumluluk kontrolüdür. İkinci komut dört mevcut dosyayı günceller, altı dosya ekler. Her değişiklikten önce RC2 ve paket özetleri kontrol edilir. Satır sonu farkları yok sayılır. Beklenmeyen yerel değişiklik varsa kurulum durur. Yedek ZIP, deponun üst klasörüne kaydedilir. Kurucu sonuç verilerine dokunmaz ve GitHub’a gönderim yapmaz.
+İlk komut değişiklik yapmadan dosyaları karşılaştırır. İkinci komut beş dosyayı günceller, dört yeni dosya ekler ve deponun üst klasörüne yedek ZIP kaydeder. Kurucu dosya özetlerini kontrol eder. Uyuşmazlıkta işlemi durdurur. Bu durumda dosyaları zorla değiştirmeyin. GitHub'a otomatik gönderim yapılmaz.
 
-3. Değişiklikleri inceleyip GitHub’a gönderin. Sadece dosyalar/ içeriği depo köküne karşılık gelir. Gizli .github/workflows/main.yml dosyasının da gönderildiğini kontrol edin. Örnek raporu, kurucuyu ve yedeği depoya eklemeyin.
-4. Ana dala aldıktan sonra GitHub Actions → Gunluk futbol analizi → Run workflow üzerinden çalıştırın veya sıradaki zamanlanmış çalışmayı bekleyin. Mevcut iş akışı raporları çalıştığı dala kaydeder. Yeni bir anahtar gerekmez. ESPN herkese açık bir uç noktadır ve kesintiye uğrayabilir.
-5. Ana sayfadaki RC3 denetimi bağlantısını veya docs/rc3.html dosyasını açın. Çalışma çıktısı v40-rc3-daily adını taşır. ZIP içindeki ornek/rc3.html kurulum öncesinde de açılabilir.
+3. Depoda değişiklikleri inceleyin. Güncellenen dosyaları ve dört yeni Python dosyasını GitHub'a aynı commit içinde gönderin. Gizli .github/workflows/main.yml dosyasını da dahil edin. Kurucu, yedekler, manifest ve örnek rapor depo dışındadır. GitHub üzerinden elle kurulumda yalnızca dosyalar/ içeriğini, alt klasör yapısını koruyarak depo köküne yerleştirin.
+4. Ana dalda Actions → Gunluk futbol analizi → Run workflow seçeneğini kullanın. Bu iş akışı raporları depoya kaydeder. Ek API anahtarı gerekmez.
+5. Ana sayfada RC4 analizi bağlantısı ve çalıştırma çıktılarında v40-rc4-p0 görünür. RC3 denetimi aynı pakette korunur.
 
-## Çalışma ve sınırlar
+## Dört P0 değişikliği
 
-- İlk çalıştırmada rc3_results.py, 22 Aralık 2026'da doğrulanan üç kayıt için kuralları uygular. Kimlik, tarih, saat, mevcut maç sonucu ve durum kontrol edilir. Yinelenen veya çelişkili kayıtlar incelemeye ayrılır. Bu kurallar diğer maçlara genellenmez.
-- [Crewe – Salford](https://www.football-data.co.uk/mmz4281/2627/E3.csv) ilk yarı 0–1 ve [RAAL La Louviere – Antwerp](https://www.football-data.co.uk/mmz4281/2627/B1.csv) ilk yarı 1–0. Kaynak dosyaların SHA-256 değerleri kodda tutulur. Sezon dosyaları güncellendikçe özetleri değişebilir. Antwerp maçının kornerleri önbellekte 4–6, CSV’de 4–5. RC3 mevcut değeri korur ve uyuşmazlığı gösterir.
-- [Stranraer – Forfar](https://stranraerfc.org/stranraer-v-forfar-athletic-10/) 16 Ocak 2027’ye ertelendi. Dokuz eski tahmin başarı hesabına alınmaz. Yeni tarihe skor veya tahmin taşınmaz. Eski arşiv sayfalarında bu kayıtlar sonuçlanmamış görünebilir.
-- ESPN karşılaştırması 14 lig için Türkiye saatiyle fikstür raporu anından sonraki aynı gün maçlarını arşivle karşılaştırır. Maç eklemez. İki tarih için lig başına iki istek yapar. İsim, saat, kaynak veya eksik veri farkları inceleme gerektirir. RC2’nin kendi dış doğrulama alanı aynen kalır. RC3 durumu docs/rc3-fixtures.json içindedir.
-- rc3-markets.csv seçim dağılımını, tüm örneklemdeki en sık gerçek sonucun payını (hindsight) ve önceki maç günleri referansını kaydeder. Eşitlikte alfabetik sıra kullanılır. İlk gün dışarıda kalır. Sonuçların sisteme giriş zamanı bilinmediğinden bu karşılaştırma geriye dönüktür. Brier, log loss ve 10 aralıklı ECE aktif modelin mevcut kalibrasyon raporundan alınır. Genel isabet aynı maçın farklı marketlerini içerir.
-- rc3-pairs.csv, Package4 arşivindeki tahminleri SHA-256 üzerinden Package3 üst kayıtlarıyla eşler ve ortak sonuçların log loss farkını hesaplar. Ayrı çalışan deneyler güncellenene kadar son eşleşen kayıtlar görünür. Otomatik geçiş yoktur.
-- rc3-inputs.json güncel girdi özetlerini saklar. Günlük çıktı ZIP’leri eski özetlerin korunmasına yardımcı olur. Geçmiş eğitim kopyaları geri getirilemez. Haftalık bootstrap yeniden hesaplaması yalnızca istatistiksel koşulları sağlayan gruplarda çalışır. Eski uyarılar gizlenmez.
+- Beraberlik olasılığı, ilk ve ikinci sıra, gerçekleşme, Brier ve 10 puanlık olasılık dilimleri ayrı izlenir. Aralıklar soldan dahildir, son aralık %100'ü kapsar.
+- Dokuz İY/MS sonucu, hiç seçilmese de rapora girer. İsabet, doğru seçim sayısının o sınıfın seçim sayısına oranıdır. Yakalama, doğru seçim sayısının o sınıfın gerçekleşme sayısına oranıdır. Sıfır paydalarda oran gösterilmez.
+- Dokuz market için en sık seçimin olasılık aralığı, seçim sıklığı, gerçekleşme sıklığı, ilk iki olasılığın farkı ve sabit seçimle isabet farkı ölçülür. En yüksek olasılık ilk seçimdir. %95 ve üzeri yoğunluk rapor uyarısıdır. Bu eşik tahmin değiştirmez. Bu ölçümler seçimin hangi olasılıklarla oluştuğunu açıklar. Eğitim özelliklerinin nedensel etkisini ölçmez.
+- Korner kontrolü, eşleşen önbellek ve tarihsel CSV kayıtlarını karşılaştırır. Eski okuyucunun tam sayı değerindeki CSV ondalıklarını atlayabildiği durumlar ayrıca denetlenir. Üç maçın ESPN tam zamanlı istatistikleri 22 Aralık 2026 tarihinde maç ve takım kimlikleriyle doğrulandı. İki kaynağın aynı ev/deplasman çiftini vermesi aranır. Yeni farklılıklarda doğrulanmış üçüncü kaynak yoksa ilgili kornerler incelemeye ayrılır. Kimliği, skoru veya saati farklı karşılaşmaya karar taşınmaz.
 
-## Test ve geri dönüş
+## Korner kararları
 
-Depo kökünde günlük iş akışındaki Python 3.12 bağımlılıklarıyla aşağıdaki komutu çalıştırabilirsiniz.
+| Maç | PitchAPI | Football-Data | ESPN | Rapor |
+|---|---|---|---|---|
+| RAAL La Louviere – Antwerp | 4–6 | 4–5 | [4–6](https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/summary?event=401878922) | 10 |
+| FC Köln – RB Leipzig | 4–14 | 4–13 | [4–13](https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884703) | 17 |
+| Preston – Middlesbrough | 11–4 | 10–4 | [10–4](https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401880094) | 14 |
+
+Günlük rapor, doğrulama ve öneri performansı uzlaşılan sayıları kullanır. Arşivler, ham sonuçlar, eğitim verileri ve dondurulmuş araştırma modülleri korunur. RC3 ham kaynak farkını göstermeye devam eder. ESPN doğrulaması pakette kayıtlıdır. Her günlük çalıştırmada yeni bir dış sorgu yapılmaz. Güncel ESPN değerlerini tekrar kontrol etmek için depo kökünde python rc4_corners.py çalıştırın. Değişiklik varsa kontrol hata verir, kayıtları otomatik değiştirmez.
+
+## Çıktılar ve doğrulama
+
+docs/rc4.html paneli çevrimdışı açılır. rc4-matches.csv her maç için X ve dokuz İY/MS olasılığını içerir. rc4-categories.csv, rc4-draw-bins.csv ve rc4-directions.csv hem lig hem genel sonuçları verir. rc4-corners.json ham çiftleri ve kararı, rc4-status.json toplu raporu içerir. Örnekler 22 Aralık 2026 verisini yansıtır.
+
+Yerel doğrulama için güncel RC3 raporları ve günlük iş akışı bağımlılıkları bulunan depoda çalıştırın.
 
 ```sh
-python -m unittest test_rc3_daily test_result423 test_result_repair42 test_production401
+python -m unittest test_rc4_p0 test_rc3_daily
+python rc4_daily.py
 ```
 
-Yerel doğrulamada 34 test geçti. Önceden kapalı V5 testi atlandı. Gerçek ESPN sorgusu 3/3 eşleşti. Sonuç taraması 310 tamamlanan maç ve 1 erteleme bildirdi. Aktif raporda 634/1062 doğru ve 27 bekleyen tahmin korundu. Yerel testlerde özel API anahtarları, canlı eğitim, GitHub’a gönderim veya yayınlama kullanılmadı.
+Temiz RC3 kopyasında 14 yeni test dahil 48 test geçti. Önceden kapalı bir V5 testi atlandı. Yeniden kurulum ve raporun iki kez üretimi denendi. 121 maçın 118'i sonuçlanmıştı. Aktif rapordaki 1.089 kayıt RC3 ile birebir eşleşti. İstatistikler başarı artışı garantisi vermez.
 
-Geri dönüş için güncelleme commit’ini geri alın. Git kullanmıyorsanız yedekteki dosyaları eski yollarına geri yükleyin ve yeni-dosyalar.txt listesindeki yalnızca bu paketle eklenen dosyaları ayırın. Çalışma sonrası results/ ve docs/ değişiklikleri ayrı rapor commit’inde yer alır. Gerekiyorsa ilgili iki günlük sonuç dosyasının değişikliklerini ayrıca inceleyin. Sonraki maç verilerini topluca geri almayın.
+## Geri alma
+
+Güncelleme commit'ini geri alın veya yedekteki dosyaları özgün yollarına geri koyup yeni-dosyalar.txt listesindeki paket dosyalarını ayırın. Raporları tekrar üretin. Daha yeni maç verilerini eski yedeklerle değiştirmeyin.
