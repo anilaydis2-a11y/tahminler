@@ -1,0 +1,89 @@
+[
+  {
+    "key": [
+      "B1",
+      "2026-12-12",
+      "20:15",
+      "RAAL La Louviere",
+      "Antwerp"
+    ],
+    "source": "PitchAPI",
+    "cache": [
+      4,
+      6
+    ],
+    "football_data": [
+      4,
+      5
+    ],
+    "espn": [
+      4,
+      6
+    ],
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/summary?event=401878922",
+    "chosen": [
+      4,
+      6
+    ],
+    "state": "resolved",
+    "reason": "ESPN + PitchAPI"
+  },
+  {
+    "key": [
+      "D1",
+      "2026-12-12",
+      "17:30",
+      "FC Koln",
+      "RB Leipzig"
+    ],
+    "source": "PitchAPI",
+    "cache": [
+      4,
+      14
+    ],
+    "football_data": [
+      4,
+      13
+    ],
+    "espn": [
+      4,
+      13
+    ],
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884703",
+    "chosen": [
+      4,
+      13
+    ],
+    "state": "resolved",
+    "reason": "ESPN + Football-Data"
+  },
+  {
+    "key": [
+      "E1",
+      "2026-12-12",
+      "15:30",
+      "Preston",
+      "Middlesbrough"
+    ],
+    "source": "PitchAPI",
+    "cache": [
+      11,
+      4
+    ],
+    "football_data": [
+      10,
+      4
+    ],
+    "espn": [
+      10,
+      4
+    ],
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401880094",
+    "chosen": [
+      10,
+      4
+    ],
+    "state": "resolved",
+    "reason": "ESPN + Football-Data"
+  }
+]
