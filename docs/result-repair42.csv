@@ -1,42 +1,10 @@
 ﻿date,key,state,missing_score,missing_half,missing_corners,pending
-2026-12-20,T1|2026-12-20|Genclerbirligi|Corum,missing_fields,False,True,False,1
-2026-12-20,N1|2026-12-20|Nijmegen|Den Haag,unmatched_or_conflict,True,True,True,9
-2026-12-20,I1|2026-12-20|Fiorentina|Bologna,missing_fields,False,True,False,1
-2026-12-20,D2|2026-12-20|Darmstadt|Greuther Furth,missing_fields,False,True,False,1
-2026-12-20,D2|2026-12-20|Hannover|Kaiserslautern,missing_fields,False,True,False,1
-2026-12-20,D2|2026-12-20|Heidenheim|Braunschweig,unmatched_or_conflict,True,True,True,9
-2026-12-20,T1|2026-12-20|Samsunspor|Gaziantep,unmatched_or_conflict,True,True,True,9
-2026-12-20,SP1|2026-12-20|Vallecano|Malaga,missing_fields,False,True,False,1
-2026-12-20,SP2|2026-12-20|Albacete|Mallorca,missing_fields,False,True,False,1
-2026-12-20,N1|2026-12-20|Cambuur|Groningen,unmatched_or_conflict,True,True,True,9
-2026-12-20,N1|2026-12-20|Feyenoord|Twente,unmatched_or_conflict,True,True,True,9
-2026-12-20,E0|2026-12-20|Brighton|Ipswich,unmatched_or_conflict,True,True,True,9
-2026-12-20,E0|2026-12-20|Nott'm Forest|Everton,unmatched_or_conflict,True,True,True,9
-2026-12-20,E0|2026-12-20|Sunderland|Crystal Palace,missing_fields,False,True,False,1
-2026-12-20,I1|2026-12-20|Torino|Cagliari,missing_fields,False,True,False,1
-2026-12-20,I1|2026-12-20|Venezia|Monza,missing_fields,False,True,False,1
-2026-12-20,I2|2026-12-20|Catanzaro|Arezzo,missing_fields,False,True,False,1
-2026-12-20,D1|2026-12-20|Freiburg|Stuttgart,missing_fields,False,True,False,1
-2026-12-20,SP1|2026-12-20|Celta|Ath Madrid,unmatched_or_conflict,True,True,True,9
-2026-12-20,SP2|2026-12-20|Tenerife|Oviedo,missing_fields,False,True,False,1
-2026-12-20,P1|2026-12-20|Nacional|Moreirense,missing_fields,False,True,False,1
-2026-12-20,N1|2026-12-20|Go Ahead Eagles|Ajax,missing_fields,False,True,False,1
-2026-12-20,T1|2026-12-20|Besiktas|Rizespor,missing_fields,False,True,False,1
-2026-12-20,I2|2026-12-20|Palermo|Virtus Entella,missing_fields,False,True,False,1
-2026-12-20,D1|2026-12-20|Union Berlin|Hoffenheim,missing_fields,False,True,False,1
-2026-12-20,E0|2026-12-20|Arsenal|Man United,unmatched_or_conflict,True,True,True,9
-2026-12-20,I1|2026-12-20|Genoa|Udinese,missing_fields,False,True,False,1
-2026-12-20,SP1|2026-12-20|Alaves|Elche,missing_fields,False,True,False,1
-2026-12-20,SP1|2026-12-20|Getafe|Levante,missing_fields,False,True,False,1
-2026-12-20,SP2|2026-12-20|Andorra|Cadiz,unmatched_or_conflict,True,True,True,9
-2026-12-20,SP2|2026-12-20|Sp Gijon|Leganes,unmatched_or_conflict,True,True,True,9
-2026-12-20,P1|2026-12-20|Estrela|Maritimo,unmatched_or_conflict,True,True,True,9
-2026-12-20,D1|2026-12-20|Schalke 04|M'gladbach,missing_fields,False,True,False,1
-2026-12-20,N1|2026-12-20|PSV Eindhoven|Zwolle,missing_fields,False,True,False,1
-2026-12-20,I1|2026-12-20|Atalanta|Napoli,missing_fields,False,True,False,1
-2026-12-20,SP1|2026-12-20|La Coruna|Real Madrid,unmatched_or_conflict,True,True,True,9
-2026-12-20,SP2|2026-12-20|Castellon|Granada,missing_fields,False,True,False,1
-2026-12-20,P1|2026-12-20|Santa Clara|Guimaraes,unmatched_or_conflict,True,True,True,9
+2026-12-21,T1|2026-12-21|Trabzonspor|Kocaelispor,complete,False,False,False,0
+2026-12-21,P1|2026-12-21|Rio Ave|Benfica,complete,False,False,False,0
+2026-12-21,SP2|2026-12-21|Celta B|Eldense,complete,False,False,False,0
+2026-12-21,E0|2026-12-21|Chelsea|Aston Villa,complete,False,False,False,0
+2026-12-21,SP1|2026-12-21|Ath Bilbao|Betis,complete,False,False,False,0
+2026-12-21,P1|2026-12-21|Famalicao|Porto,complete,False,False,False,0
 2026-12-10,E2|2026-12-10|Leicester|Sheffield Weds,complete,False,False,False,0
 2026-12-11,T1|2026-12-11|Corum|Amedspor,complete,False,False,False,0
 2026-12-11,D2|2026-12-11|Magdeburg|Nurnberg,complete,False,False,False,0
@@ -230,77 +198,115 @@
 2026-12-15,SC3|2026-12-15|Spartans|Dumbarton,complete,False,False,False,0
 2026-12-16,G1|2026-12-16|Atromitos|AEK,complete,False,False,False,0
 2026-12-17,E3|2026-12-17|Crewe|Salford,missing_fields,False,True,False,1
-2026-12-18,T1|2026-12-18|Kasimpasa|Fenerbahce,missing_fields,False,True,False,1
-2026-12-18,D2|2026-12-18|Cottbus|Holstein Kiel,missing_fields,False,True,False,1
-2026-12-18,I1|2026-12-18|Frosinone|Lazio,missing_fields,False,True,False,1
-2026-12-18,N1|2026-12-18|Telstar|Willem II,missing_fields,False,True,False,1
-2026-12-18,E2|2026-12-18|Cambridge|Stevenage,missing_fields,False,True,False,1
-2026-12-18,I1|2026-12-18|Lecce|Inter,missing_fields,False,True,False,1
-2026-12-18,E1|2026-12-18|West Brom|Sheffield United,missing_fields,False,True,False,1
-2026-12-18,T1|2026-12-18|Amedspor|Goztep,missing_fields,False,True,False,1
-2026-12-18,D2|2026-12-18|Nurnberg|Osnabruck,missing_fields,False,True,False,1
-2026-12-18,D1|2026-12-18|Bayern Munich|Werder Bremen,missing_fields,False,True,False,1
-2026-12-18,I2|2026-12-18|Verona|Cremonese,missing_fields,False,True,False,1
-2026-12-19,T1|2026-12-19|Konyaspor|Eyupspor,date_budget_or_source_error,False,True,False,1
-2026-12-19,D2|2026-12-19|Karlsruhe|Dresden,date_budget_or_source_error,False,True,False,1
-2026-12-19,D2|2026-12-19|St Pauli|Hertha,date_budget_or_source_error,False,True,False,1
-2026-12-19,D2|2026-12-19|Wolfsburg|Bielefeld,date_budget_or_source_error,False,True,False,1
-2026-12-19,E1|2026-12-19|Birmingham|West Ham,date_budget_or_source_error,False,True,False,1
-2026-12-19,E1|2026-12-19|Bristol City|Cardiff,date_budget_or_source_error,False,True,False,1
-2026-12-19,E1|2026-12-19|Millwall|Charlton,date_budget_or_source_error,False,True,False,1
-2026-12-19,E1|2026-12-19|Swansea|Preston,date_budget_or_source_error,False,True,False,1
-2026-12-19,E1|2026-12-19|Watford|Bolton,date_budget_or_source_error,False,True,False,1
-2026-12-19,E2|2026-12-19|Barnsley|Huddersfield,date_budget_or_source_error,False,True,False,1
-2026-12-19,E2|2026-12-19|Sheffield Weds|Luton,date_budget_or_source_error,False,True,False,1
-2026-12-19,E0|2026-12-19|Brentford|Newcastle,date_budget_or_source_error,False,True,False,1
-2026-12-19,T1|2026-12-19|Buyuksehyr|Erzurumspor,date_budget_or_source_error,True,True,True,9
-2026-12-19,SP1|2026-12-19|Sevilla|Santander,date_budget_or_source_error,False,True,False,1
-2026-12-19,SP2|2026-12-19|Sabadell|Las Palmas,date_budget_or_source_error,False,True,False,1
-2026-12-19,I1|2026-12-19|Sassuolo|Parma,date_budget_or_source_error,False,True,False,1
-2026-12-19,I2|2026-12-19|Benevento|Pisa,date_budget_or_source_error,False,True,False,1
-2026-12-19,I2|2026-12-19|Carrarese|Avellino,date_budget_or_source_error,False,True,False,1
-2026-12-19,I2|2026-12-19|Juve Stabia|Mantova,date_budget_or_source_error,False,True,False,1
-2026-12-19,I2|2026-12-19|Padova|Cesena,date_budget_or_source_error,False,True,False,1
-2026-12-19,I2|2026-12-19|Vicenza|Sudtirol,date_budget_or_source_error,True,True,True,9
-2026-12-19,D1|2026-12-19|Augsburg|Paderborn,date_budget_or_source_error,False,True,False,1
-2026-12-19,D1|2026-12-19|Elversberg|Hamburg,date_budget_or_source_error,False,True,False,1
-2026-12-19,D1|2026-12-19|Leverkusen|Ein Frankfurt,date_budget_or_source_error,True,True,True,9
-2026-12-19,D1|2026-12-19|Mainz|FC Koln,date_budget_or_source_error,True,True,True,9
-2026-12-19,E1|2026-12-19|Burnley|Stoke,date_budget_or_source_error,False,True,False,1
-2026-12-19,E1|2026-12-19|Derby|Lincoln,date_budget_or_source_error,True,True,True,9
-2026-12-19,E1|2026-12-19|Middlesbrough|Portsmouth,date_budget_or_source_error,False,True,False,1
-2026-12-19,E1|2026-12-19|Norwich|Wolves,date_budget_or_source_error,True,True,True,9
-2026-12-19,E1|2026-12-19|Southampton|Blackburn,date_budget_or_source_error,False,True,False,1
-2026-12-19,E1|2026-12-19|Wrexham|QPR,date_budget_or_source_error,False,True,False,1
-2026-12-19,E2|2026-12-19|AFC Wimbledon|Oxford,date_budget_or_source_error,False,True,False,1
-2026-12-19,E2|2026-12-19|Blackpool|Burton,date_budget_or_source_error,False,True,False,1
-2026-12-19,E2|2026-12-19|Bromley|Bradford,date_budget_or_source_error,False,True,False,1
-2026-12-19,E2|2026-12-19|Leyton Orient|Notts County,date_budget_or_source_error,False,True,False,1
-2026-12-19,E2|2026-12-19|Plymouth|Mansfield,date_budget_or_source_error,False,True,False,1
-2026-12-19,E2|2026-12-19|Reading|Leicester,date_budget_or_source_error,False,True,False,1
-2026-12-19,E2|2026-12-19|Stockport|Milton Keynes Dons,date_budget_or_source_error,False,True,False,1
-2026-12-19,E2|2026-12-19|Wigan|Peterboro,date_budget_or_source_error,False,True,False,1
-2026-12-19,E2|2026-12-19|Wycombe|Doncaster,date_budget_or_source_error,False,True,False,1
-2026-12-19,E0|2026-12-19|Bournemouth|Coventry,date_budget_or_source_error,True,True,True,9
-2026-12-19,E0|2026-12-19|Leeds|Fulham,date_budget_or_source_error,False,True,False,1
-2026-12-19,E0|2026-12-19|Man City|Hull,date_budget_or_source_error,True,True,True,9
-2026-12-19,SP1|2026-12-19|Valencia|Espanol,date_budget_or_source_error,True,True,True,9
-2026-12-19,SP2|2026-12-19|Ceuta|Eibar,date_budget_or_source_error,False,True,False,1
-2026-12-19,N1|2026-12-19|Excelsior|AZ Alkmaar,date_budget_or_source_error,False,True,False,1
-2026-12-19,T1|2026-12-19|Galatasaray|Alanyaspor,date_budget_or_source_error,False,True,False,1
-2026-12-19,I2|2026-12-19|Empoli|Sampdoria,date_budget_or_source_error,False,True,False,1
-2026-12-19,I1|2026-12-19|Milan|Como,date_budget_or_source_error,False,True,False,1
-2026-12-19,D1|2026-12-19|RB Leipzig|Dortmund,date_budget_or_source_error,False,True,False,1
-2026-12-19,E0|2026-12-19|Liverpool|Tottenham,date_budget_or_source_error,True,True,True,9
-2026-12-19,SP1|2026-12-19|Osasuna|Villarreal,date_budget_or_source_error,False,True,False,1
-2026-12-19,SP2|2026-12-19|Burgos|Girona,date_budget_or_source_error,True,True,True,9
-2026-12-19,SP2|2026-12-19|Sociedad B|Cordoba,date_budget_or_source_error,False,True,False,1
-2026-12-19,N1|2026-12-19|For Sittard|Sparta Rotterdam,date_budget_or_source_error,False,True,False,1
-2026-12-19,P1|2026-12-19|Alverca|Gil Vicente,date_budget_or_source_error,False,True,False,1
-2026-12-19,I2|2026-12-19|Ascoli|Modena,date_budget_or_source_error,False,True,False,1
-2026-12-19,D2|2026-12-19|Bochum|Magdeburg,date_budget_or_source_error,False,True,False,1
-2026-12-19,I1|2026-12-19|Roma|Juventus,date_budget_or_source_error,False,True,False,1
-2026-12-19,N1|2026-12-19|Utrecht|Heerenveen,date_budget_or_source_error,False,True,False,1
-2026-12-19,SP1|2026-12-19|Barcelona|Sociedad,date_budget_or_source_error,True,True,True,9
-2026-12-19,SP2|2026-12-19|Almeria|Valladolid,date_budget_or_source_error,True,True,True,9
-2026-12-19,P1|2026-12-19|Arouca|Casa Pia,date_budget_or_source_error,True,True,True,9
+2026-12-18,T1|2026-12-18|Kasimpasa|Fenerbahce,complete,False,False,False,0
+2026-12-18,D2|2026-12-18|Cottbus|Holstein Kiel,complete,False,False,False,0
+2026-12-18,I1|2026-12-18|Frosinone|Lazio,complete,False,False,False,0
+2026-12-18,N1|2026-12-18|Telstar|Willem II,complete,False,False,False,0
+2026-12-18,E2|2026-12-18|Cambridge|Stevenage,complete,False,False,False,0
+2026-12-18,I1|2026-12-18|Lecce|Inter,complete,False,False,False,0
+2026-12-18,E1|2026-12-18|West Brom|Sheffield United,complete,False,False,False,0
+2026-12-18,T1|2026-12-18|Amedspor|Goztep,complete,False,False,False,0
+2026-12-18,D2|2026-12-18|Nurnberg|Osnabruck,complete,False,False,False,0
+2026-12-18,D1|2026-12-18|Bayern Munich|Werder Bremen,complete,False,False,False,0
+2026-12-18,I2|2026-12-18|Verona|Cremonese,complete,False,False,False,0
+2026-12-19,T1|2026-12-19|Konyaspor|Eyupspor,complete,False,False,False,0
+2026-12-19,D2|2026-12-19|Karlsruhe|Dresden,complete,False,False,False,0
+2026-12-19,D2|2026-12-19|St Pauli|Hertha,complete,False,False,False,0
+2026-12-19,D2|2026-12-19|Wolfsburg|Bielefeld,complete,False,False,False,0
+2026-12-19,E1|2026-12-19|Birmingham|West Ham,complete,False,False,False,0
+2026-12-19,E1|2026-12-19|Bristol City|Cardiff,complete,False,False,False,0
+2026-12-19,E1|2026-12-19|Millwall|Charlton,complete,False,False,False,0
+2026-12-19,E1|2026-12-19|Swansea|Preston,complete,False,False,False,0
+2026-12-19,E1|2026-12-19|Watford|Bolton,complete,False,False,False,0
+2026-12-19,E2|2026-12-19|Barnsley|Huddersfield,complete,False,False,False,0
+2026-12-19,E2|2026-12-19|Sheffield Weds|Luton,complete,False,False,False,0
+2026-12-19,E0|2026-12-19|Brentford|Newcastle,complete,False,False,False,0
+2026-12-19,T1|2026-12-19|Buyuksehyr|Erzurumspor,complete,False,False,False,0
+2026-12-19,SP1|2026-12-19|Sevilla|Santander,complete,False,False,False,0
+2026-12-19,SP2|2026-12-19|Sabadell|Las Palmas,complete,False,False,False,0
+2026-12-19,I1|2026-12-19|Sassuolo|Parma,complete,False,False,False,0
+2026-12-19,I2|2026-12-19|Benevento|Pisa,complete,False,False,False,0
+2026-12-19,I2|2026-12-19|Carrarese|Avellino,complete,False,False,False,0
+2026-12-19,I2|2026-12-19|Juve Stabia|Mantova,complete,False,False,False,0
+2026-12-19,I2|2026-12-19|Padova|Cesena,complete,False,False,False,0
+2026-12-19,I2|2026-12-19|Vicenza|Sudtirol,ambiguous,True,True,True,9
+2026-12-19,D1|2026-12-19|Augsburg|Paderborn,complete,False,False,False,0
+2026-12-19,D1|2026-12-19|Elversberg|Hamburg,complete,False,False,False,0
+2026-12-19,D1|2026-12-19|Leverkusen|Ein Frankfurt,complete,False,False,False,0
+2026-12-19,D1|2026-12-19|Mainz|FC Koln,complete,False,False,False,0
+2026-12-19,E1|2026-12-19|Burnley|Stoke,complete,False,False,False,0
+2026-12-19,E1|2026-12-19|Derby|Lincoln,complete,False,False,False,0
+2026-12-19,E1|2026-12-19|Middlesbrough|Portsmouth,complete,False,False,False,0
+2026-12-19,E1|2026-12-19|Norwich|Wolves,complete,False,False,False,0
+2026-12-19,E1|2026-12-19|Southampton|Blackburn,complete,False,False,False,0
+2026-12-19,E1|2026-12-19|Wrexham|QPR,complete,False,False,False,0
+2026-12-19,E2|2026-12-19|AFC Wimbledon|Oxford,complete,False,False,False,0
+2026-12-19,E2|2026-12-19|Blackpool|Burton,complete,False,False,False,0
+2026-12-19,E2|2026-12-19|Bromley|Bradford,complete,False,False,False,0
+2026-12-19,E2|2026-12-19|Leyton Orient|Notts County,complete,False,False,False,0
+2026-12-19,E2|2026-12-19|Plymouth|Mansfield,complete,False,False,False,0
+2026-12-19,E2|2026-12-19|Reading|Leicester,complete,False,False,False,0
+2026-12-19,E2|2026-12-19|Stockport|Milton Keynes Dons,complete,False,False,False,0
+2026-12-19,E2|2026-12-19|Wigan|Peterboro,complete,False,False,False,0
+2026-12-19,E2|2026-12-19|Wycombe|Doncaster,complete,False,False,False,0
+2026-12-19,E0|2026-12-19|Bournemouth|Coventry,complete,False,False,False,0
+2026-12-19,E0|2026-12-19|Leeds|Fulham,complete,False,False,False,0
+2026-12-19,E0|2026-12-19|Man City|Hull,complete,False,False,False,0
+2026-12-19,SP1|2026-12-19|Valencia|Espanol,complete,False,False,False,0
+2026-12-19,SP2|2026-12-19|Ceuta|Eibar,complete,False,False,False,0
+2026-12-19,N1|2026-12-19|Excelsior|AZ Alkmaar,complete,False,False,False,0
+2026-12-19,T1|2026-12-19|Galatasaray|Alanyaspor,complete,False,False,False,0
+2026-12-19,I2|2026-12-19|Empoli|Sampdoria,complete,False,False,False,0
+2026-12-19,I1|2026-12-19|Milan|Como,complete,False,False,False,0
+2026-12-19,D1|2026-12-19|RB Leipzig|Dortmund,complete,False,False,False,0
+2026-12-19,E0|2026-12-19|Liverpool|Tottenham,complete,False,False,False,0
+2026-12-19,SP1|2026-12-19|Osasuna|Villarreal,complete,False,False,False,0
+2026-12-19,SP2|2026-12-19|Burgos|Girona,complete,False,False,False,0
+2026-12-19,SP2|2026-12-19|Sociedad B|Cordoba,complete,False,False,False,0
+2026-12-19,N1|2026-12-19|For Sittard|Sparta Rotterdam,complete,False,False,False,0
+2026-12-19,P1|2026-12-19|Alverca|Gil Vicente,complete,False,False,False,0
+2026-12-19,I2|2026-12-19|Ascoli|Modena,complete,False,False,False,0
+2026-12-19,D2|2026-12-19|Bochum|Magdeburg,complete,False,False,False,0
+2026-12-19,I1|2026-12-19|Roma|Juventus,complete,False,False,False,0
+2026-12-19,N1|2026-12-19|Utrecht|Heerenveen,complete,False,False,False,0
+2026-12-19,SP1|2026-12-19|Barcelona|Sociedad,complete,False,False,False,0
+2026-12-19,SP2|2026-12-19|Almeria|Valladolid,complete,False,False,False,0
+2026-12-19,P1|2026-12-19|Arouca|Casa Pia,complete,False,False,False,0
+2026-12-20,T1|2026-12-20|Genclerbirligi|Corum,complete,False,False,False,0
+2026-12-20,N1|2026-12-20|Nijmegen|Den Haag,complete,False,False,False,0
+2026-12-20,I1|2026-12-20|Fiorentina|Bologna,complete,False,False,False,0
+2026-12-20,D2|2026-12-20|Darmstadt|Greuther Furth,complete,False,False,False,0
+2026-12-20,D2|2026-12-20|Hannover|Kaiserslautern,complete,False,False,False,0
+2026-12-20,D2|2026-12-20|Heidenheim|Braunschweig,complete,False,False,False,0
+2026-12-20,T1|2026-12-20|Samsunspor|Gaziantep,complete,False,False,False,0
+2026-12-20,SP1|2026-12-20|Vallecano|Malaga,complete,False,False,False,0
+2026-12-20,SP2|2026-12-20|Albacete|Mallorca,complete,False,False,False,0
+2026-12-20,N1|2026-12-20|Cambuur|Groningen,complete,False,False,False,0
+2026-12-20,N1|2026-12-20|Feyenoord|Twente,complete,False,False,False,0
+2026-12-20,E0|2026-12-20|Brighton|Ipswich,complete,False,False,False,0
+2026-12-20,E0|2026-12-20|Nott'm Forest|Everton,complete,False,False,False,0
+2026-12-20,E0|2026-12-20|Sunderland|Crystal Palace,complete,False,False,False,0
+2026-12-20,I1|2026-12-20|Torino|Cagliari,complete,False,False,False,0
+2026-12-20,I1|2026-12-20|Venezia|Monza,complete,False,False,False,0
+2026-12-20,I2|2026-12-20|Catanzaro|Arezzo,complete,False,False,False,0
+2026-12-20,D1|2026-12-20|Freiburg|Stuttgart,complete,False,False,False,0
+2026-12-20,SP1|2026-12-20|Celta|Ath Madrid,complete,False,False,False,0
+2026-12-20,SP2|2026-12-20|Tenerife|Oviedo,complete,False,False,False,0
+2026-12-20,P1|2026-12-20|Nacional|Moreirense,complete,False,False,False,0
+2026-12-20,N1|2026-12-20|Go Ahead Eagles|Ajax,complete,False,False,False,0
+2026-12-20,T1|2026-12-20|Besiktas|Rizespor,complete,False,False,False,0
+2026-12-20,I2|2026-12-20|Palermo|Virtus Entella,complete,False,False,False,0
+2026-12-20,D1|2026-12-20|Union Berlin|Hoffenheim,complete,False,False,False,0
+2026-12-20,E0|2026-12-20|Arsenal|Man United,complete,False,False,False,0
+2026-12-20,I1|2026-12-20|Genoa|Udinese,complete,False,False,False,0
+2026-12-20,SP1|2026-12-20|Alaves|Elche,complete,False,False,False,0
+2026-12-20,SP1|2026-12-20|Getafe|Levante,complete,False,False,False,0
+2026-12-20,SP2|2026-12-20|Andorra|Cadiz,complete,False,False,False,0
+2026-12-20,SP2|2026-12-20|Sp Gijon|Leganes,complete,False,False,False,0
+2026-12-20,P1|2026-12-20|Estrela|Maritimo,complete,False,False,False,0
+2026-12-20,D1|2026-12-20|Schalke 04|M'gladbach,complete,False,False,False,0
+2026-12-20,N1|2026-12-20|PSV Eindhoven|Zwolle,complete,False,False,False,0
+2026-12-20,I1|2026-12-20|Atalanta|Napoli,complete,False,False,False,0
+2026-12-20,SP1|2026-12-20|La Coruna|Real Madrid,complete,False,False,False,0
+2026-12-20,SP2|2026-12-20|Castellon|Granada,complete,False,False,False,0
+2026-12-20,P1|2026-12-20|Santa Clara|Guimaraes,complete,False,False,False,0

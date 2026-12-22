@@ -15,7 +15,10 @@
         2,
         1
       ],
-      "half": null,
+      "half": [
+        1,
+        1
+      ],
       "corners": [
         5,
         5
@@ -24,7 +27,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "T1_2627.csv"
     },
     {
       "key": "N1|2026-12-20|Nijmegen|Den Haag",
@@ -36,10 +41,24 @@
         "league_code": "N1",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        3,
+        0
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        11,
+        1
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "N1_2627.csv"
     },
     {
       "key": "I1|2026-12-20|Fiorentina|Bologna",
@@ -56,7 +75,10 @@
         1,
         3
       ],
-      "half": null,
+      "half": [
+        1,
+        0
+      ],
       "corners": [
         5,
         5
@@ -65,7 +87,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "I1_2627.csv"
     },
     {
       "key": "D2|2026-12-20|Darmstadt|Greuther Furth",
@@ -82,7 +106,10 @@
         2,
         0
       ],
-      "half": null,
+      "half": [
+        2,
+        0
+      ],
       "corners": [
         1,
         8
@@ -91,7 +118,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "D2_2627.csv"
     },
     {
       "key": "D2|2026-12-20|Hannover|Kaiserslautern",
@@ -108,7 +137,10 @@
         3,
         1
       ],
-      "half": null,
+      "half": [
+        2,
+        1
+      ],
       "corners": [
         2,
         4
@@ -117,7 +149,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "D2_2627.csv"
     },
     {
       "key": "D2|2026-12-20|Heidenheim|Braunschweig",
@@ -129,10 +163,24 @@
         "league_code": "D2",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        3,
+        2
+      ],
+      "half": [
+        1,
+        1
+      ],
+      "corners": [
+        12,
+        4
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "D2_2627.csv"
     },
     {
       "key": "T1|2026-12-20|Samsunspor|Gaziantep",
@@ -144,10 +192,24 @@
         "league_code": "T1",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        6,
+        3
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "T1_2627.csv"
     },
     {
       "key": "SP1|2026-12-20|Vallecano|Malaga",
@@ -164,7 +226,10 @@
         3,
         2
       ],
-      "half": null,
+      "half": [
+        1,
+        1
+      ],
       "corners": [
         12,
         7
@@ -173,7 +238,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "SP1_2627.csv"
     },
     {
       "key": "SP2|2026-12-20|Albacete|Mallorca",
@@ -190,7 +257,10 @@
         1,
         1
       ],
-      "half": null,
+      "half": [
+        0,
+        1
+      ],
       "corners": [
         5,
         4
@@ -199,7 +269,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "SP2_2627.csv"
     },
     {
       "key": "N1|2026-12-20|Cambuur|Groningen",
@@ -211,10 +283,24 @@
         "league_code": "N1",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        1,
+        2
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        6,
+        7
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "N1_2627.csv"
     },
     {
       "key": "N1|2026-12-20|Feyenoord|Twente",
@@ -226,10 +312,24 @@
         "league_code": "N1",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        1,
+        4
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        4,
+        1
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "N1_2627.csv"
     },
     {
       "key": "E0|2026-12-20|Brighton|Ipswich",
@@ -241,10 +341,24 @@
         "league_code": "E0",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        4,
+        0
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        12,
+        1
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "E0_2627.csv"
     },
     {
       "key": "E0|2026-12-20|Nott'm Forest|Everton",
@@ -256,10 +370,24 @@
         "league_code": "E0",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        4,
+        3
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "E0_2627.csv"
     },
     {
       "key": "E0|2026-12-20|Sunderland|Crystal Palace",
@@ -276,7 +404,10 @@
         2,
         2
       ],
-      "half": null,
+      "half": [
+        0,
+        2
+      ],
       "corners": [
         7,
         2
@@ -285,7 +416,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "E0_2627.csv"
     },
     {
       "key": "I1|2026-12-20|Torino|Cagliari",
@@ -302,7 +435,10 @@
         1,
         0
       ],
-      "half": null,
+      "half": [
+        1,
+        0
+      ],
       "corners": [
         6,
         6
@@ -311,7 +447,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "I1_2627.csv"
     },
     {
       "key": "I1|2026-12-20|Venezia|Monza",
@@ -328,7 +466,10 @@
         1,
         2
       ],
-      "half": null,
+      "half": [
+        1,
+        1
+      ],
       "corners": [
         2,
         3
@@ -337,7 +478,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "I1_2627.csv"
     },
     {
       "key": "I2|2026-12-20|Catanzaro|Arezzo",
@@ -354,7 +497,10 @@
         1,
         1
       ],
-      "half": null,
+      "half": [
+        0,
+        1
+      ],
       "corners": [
         6,
         2
@@ -363,7 +509,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "I2_2627.csv"
     },
     {
       "key": "D1|2026-12-20|Freiburg|Stuttgart",
@@ -380,7 +528,10 @@
         2,
         1
       ],
-      "half": null,
+      "half": [
+        1,
+        0
+      ],
       "corners": [
         5,
         9
@@ -389,7 +540,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "D1_2627.csv"
     },
     {
       "key": "SP1|2026-12-20|Celta|Ath Madrid",
@@ -401,10 +554,24 @@
         "league_code": "SP1",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        0,
+        2
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        6,
+        8
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "SP1_2627.csv"
     },
     {
       "key": "SP2|2026-12-20|Tenerife|Oviedo",
@@ -421,7 +588,10 @@
         0,
         0
       ],
-      "half": null,
+      "half": [
+        0,
+        0
+      ],
       "corners": [
         9,
         1
@@ -430,7 +600,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "SP2_2627.csv"
     },
     {
       "key": "P1|2026-12-20|Nacional|Moreirense",
@@ -447,7 +619,10 @@
         1,
         1
       ],
-      "half": null,
+      "half": [
+        0,
+        1
+      ],
       "corners": [
         6,
         2
@@ -456,7 +631,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "P1_2627.csv"
     },
     {
       "key": "N1|2026-12-20|Go Ahead Eagles|Ajax",
@@ -473,7 +650,10 @@
         0,
         0
       ],
-      "half": null,
+      "half": [
+        0,
+        0
+      ],
       "corners": [
         11,
         7
@@ -482,7 +662,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "N1_2627.csv"
     },
     {
       "key": "T1|2026-12-20|Besiktas|Rizespor",
@@ -499,7 +681,10 @@
         3,
         0
       ],
-      "half": null,
+      "half": [
+        1,
+        0
+      ],
       "corners": [
         9,
         2
@@ -508,7 +693,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "T1_2627.csv"
     },
     {
       "key": "I2|2026-12-20|Palermo|Virtus Entella",
@@ -525,7 +712,10 @@
         5,
         0
       ],
-      "half": null,
+      "half": [
+        3,
+        0
+      ],
       "corners": [
         6,
         4
@@ -534,7 +724,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "I2_2627.csv"
     },
     {
       "key": "D1|2026-12-20|Union Berlin|Hoffenheim",
@@ -551,7 +743,10 @@
         1,
         5
       ],
-      "half": null,
+      "half": [
+        0,
+        3
+      ],
       "corners": [
         5,
         4
@@ -560,7 +755,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "D1_2627.csv"
     },
     {
       "key": "E0|2026-12-20|Arsenal|Man United",
@@ -572,10 +769,24 @@
         "league_code": "E0",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        3,
+        2
+      ],
+      "half": [
+        2,
+        1
+      ],
+      "corners": [
+        4,
+        6
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "E0_2627.csv"
     },
     {
       "key": "I1|2026-12-20|Genoa|Udinese",
@@ -592,7 +803,10 @@
         0,
         2
       ],
-      "half": null,
+      "half": [
+        0,
+        0
+      ],
       "corners": [
         3,
         4
@@ -601,7 +815,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "I1_2627.csv"
     },
     {
       "key": "SP1|2026-12-20|Alaves|Elche",
@@ -618,7 +834,10 @@
         2,
         0
       ],
-      "half": null,
+      "half": [
+        0,
+        0
+      ],
       "corners": [
         6,
         1
@@ -627,7 +846,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "SP1_2627.csv"
     },
     {
       "key": "SP1|2026-12-20|Getafe|Levante",
@@ -644,7 +865,10 @@
         1,
         0
       ],
-      "half": null,
+      "half": [
+        0,
+        0
+      ],
       "corners": [
         4,
         2
@@ -653,7 +877,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "SP1_2627.csv"
     },
     {
       "key": "SP2|2026-12-20|Andorra|Cadiz",
@@ -665,10 +891,24 @@
         "league_code": "SP2",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        7,
+        3
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "SP2_2627.csv"
     },
     {
       "key": "SP2|2026-12-20|Sp Gijon|Leganes",
@@ -680,10 +920,24 @@
         "league_code": "SP2",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        3,
+        0
+      ],
+      "half": [
+        2,
+        0
+      ],
+      "corners": [
+        1,
+        4
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "SP2_2627.csv"
     },
     {
       "key": "P1|2026-12-20|Estrela|Maritimo",
@@ -695,10 +949,24 @@
         "league_code": "P1",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        6,
+        1
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "P1_2627.csv"
     },
     {
       "key": "D1|2026-12-20|Schalke 04|M'gladbach",
@@ -715,7 +983,10 @@
         2,
         1
       ],
-      "half": null,
+      "half": [
+        1,
+        0
+      ],
       "corners": [
         6,
         8
@@ -724,7 +995,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "D1_2627.csv"
     },
     {
       "key": "N1|2026-12-20|PSV Eindhoven|Zwolle",
@@ -741,7 +1014,10 @@
         1,
         0
       ],
-      "half": null,
+      "half": [
+        0,
+        0
+      ],
       "corners": [
         13,
         1
@@ -750,7 +1026,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "N1_2627.csv"
     },
     {
       "key": "I1|2026-12-20|Atalanta|Napoli",
@@ -767,7 +1045,10 @@
         2,
         2
       ],
-      "half": null,
+      "half": [
+        1,
+        2
+      ],
       "corners": [
         1,
         7
@@ -776,7 +1057,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "I1_2627.csv"
     },
     {
       "key": "SP1|2026-12-20|La Coruna|Real Madrid",
@@ -788,10 +1071,24 @@
         "league_code": "SP1",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        0,
+        3
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        4,
+        6
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "SP1_2627.csv"
     },
     {
       "key": "SP2|2026-12-20|Castellon|Granada",
@@ -808,7 +1105,10 @@
         1,
         0
       ],
-      "half": null,
+      "half": [
+        0,
+        0
+      ],
       "corners": [
         9,
         1
@@ -817,7 +1117,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "SP2_2627.csv"
     },
     {
       "key": "P1|2026-12-20|Santa Clara|Guimaraes",
@@ -829,10 +1131,24 @@
         "league_code": "P1",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        10,
+        7
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "P1_2627.csv"
     }
   ],
   "date": "2026-12-20",

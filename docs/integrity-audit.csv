@@ -8,9 +8,9 @@ Git historical bytes,PASS,[]
 Archive identity and probabilities,PASS,[]
 Pre-kickoff timestamps,PASS,[]
 Threshold monotonicity,PASS,[]
-HTFT marginal consistency,WARN,136 mismatches; max=0.138289
+HTFT marginal consistency,WARN,138 mismatches; max=0.138289
 Missing challengers,PASS,0
 Historical input provenance,WARN,Training snapshots were not archived; timestamps and hashes do not prove absence of leakage
-Paired rows and recomputed metrics,PASS,1224 rows; []; missing=0
+Paired rows and recomputed metrics,PASS,1242 rows; []; missing=0
 Statistical eligibility and Holm,PASS,0 eligible; []
 Bootstrap numerical reproduction,WARN,Bounds and eligibility checked; independent resampling not implemented

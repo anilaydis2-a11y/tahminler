@@ -15,7 +15,10 @@
         0,
         0
       ],
-      "half": null,
+      "half": [
+        0,
+        0
+      ],
       "corners": [
         5,
         12
@@ -24,7 +27,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "stats_status": "ok",
-      "score_source": "PitchAPI"
+      "score_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "T1_2627.csv"
     },
     {
       "key": "D2|2026-12-18|Cottbus|Holstein Kiel",
@@ -41,7 +46,10 @@
         1,
         0
       ],
-      "half": null,
+      "half": [
+        0,
+        0
+      ],
       "corners": [
         4,
         6
@@ -50,7 +58,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "stats_status": "ok",
-      "score_source": "PitchAPI"
+      "score_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "D2_2627.csv"
     },
     {
       "key": "I1|2026-12-18|Frosinone|Lazio",
@@ -67,7 +77,10 @@
         2,
         6
       ],
-      "half": null,
+      "half": [
+        0,
+        2
+      ],
       "corners": [
         5,
         4
@@ -76,7 +89,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "stats_status": "ok",
-      "score_source": "PitchAPI"
+      "score_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "I1_2627.csv"
     },
     {
       "key": "N1|2026-12-18|Telstar|Willem II",
@@ -93,7 +108,10 @@
         2,
         0
       ],
-      "half": null,
+      "half": [
+        2,
+        0
+      ],
       "corners": [
         1,
         2
@@ -102,7 +120,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "stats_status": "ok",
-      "score_source": "PitchAPI"
+      "score_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "N1_2627.csv"
     },
     {
       "key": "E2|2026-12-18|Cambridge|Stevenage",
@@ -119,7 +139,10 @@
         1,
         0
       ],
-      "half": null,
+      "half": [
+        0,
+        0
+      ],
       "corners": [
         3,
         5
@@ -128,7 +151,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "stats_status": "ok",
-      "score_source": "PitchAPI"
+      "score_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "E2_2627.csv"
     },
     {
       "key": "I1|2026-12-18|Lecce|Inter",
@@ -145,7 +170,10 @@
         1,
         5
       ],
-      "half": null,
+      "half": [
+        0,
+        3
+      ],
       "corners": [
         8,
         1
@@ -154,7 +182,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "stats_status": "ok",
-      "score_source": "PitchAPI"
+      "score_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "I1_2627.csv"
     },
     {
       "key": "E1|2026-12-18|West Brom|Sheffield United",
@@ -171,7 +201,10 @@
         2,
         0
       ],
-      "half": null,
+      "half": [
+        1,
+        0
+      ],
       "corners": [
         7,
         1
@@ -180,7 +213,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "stats_status": "ok",
-      "score_source": "PitchAPI"
+      "score_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "E1_2627.csv"
     },
     {
       "key": "T1|2026-12-18|Amedspor|Goztep",
@@ -197,7 +232,10 @@
         3,
         0
       ],
-      "half": null,
+      "half": [
+        3,
+        0
+      ],
       "corners": [
         5,
         4
@@ -206,7 +244,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "stats_status": "ok",
-      "score_source": "PitchAPI"
+      "score_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "T1_2627.csv"
     },
     {
       "key": "D2|2026-12-18|Nurnberg|Osnabruck",
@@ -223,7 +263,10 @@
         2,
         2
       ],
-      "half": null,
+      "half": [
+        1,
+        0
+      ],
       "corners": [
         6,
         5
@@ -232,7 +275,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "stats_status": "ok",
-      "score_source": "PitchAPI"
+      "score_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "D2_2627.csv"
     },
     {
       "key": "D1|2026-12-18|Bayern Munich|Werder Bremen",
@@ -249,7 +294,10 @@
         2,
         0
       ],
-      "half": null,
+      "half": [
+        1,
+        0
+      ],
       "corners": [
         8,
         1
@@ -258,7 +306,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "stats_status": "ok",
-      "score_source": "PitchAPI"
+      "score_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "D1_2627.csv"
     },
     {
       "key": "I2|2026-12-18|Verona|Cremonese",
@@ -275,7 +325,10 @@
         2,
         2
       ],
-      "half": null,
+      "half": [
+        0,
+        1
+      ],
       "corners": [
         7,
         4
@@ -284,7 +337,9 @@
       "source": "PitchAPI",
       "provider_status": "finished",
       "stats_status": "ok",
-      "score_source": "PitchAPI"
+      "score_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "I2_2627.csv"
     }
   ],
   "date": "2026-12-18",
