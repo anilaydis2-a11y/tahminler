@@ -1,0 +1,1325 @@
+{
+  "day": "2026-12-23",
+  "active": "Package3",
+  "promotion": false,
+  "protocol": "5e12fbc8708079bdeb49231a0192ae80f3f2cf53e453e546e8f45b01ceb166d5",
+  "inputs": "66cd1528aef9b04f73a9afc563124099adc4e73aee33e81ee70ee6d6a8000e69",
+  "counts": {
+    "games": 0,
+    "pending": 0,
+    "other": 0
+  },
+  "settled": 0,
+  "missing": 0,
+  "health": {
+    "checks": [
+      {
+        "source": "Fikstür",
+        "state": "kontrol edildi",
+        "count": 0
+      },
+      {
+        "source": "ESPN fikstür",
+        "state": "boş",
+        "count": 0
+      },
+      {
+        "source": "BSD",
+        "state": "çağrıldı",
+        "count": 2
+      },
+      {
+        "source": "SportAPI",
+        "state": "çağrıldı",
+        "count": 2
+      },
+      {
+        "source": "ESPN devre",
+        "state": "tamamlandı",
+        "count": 3
+      }
+    ],
+    "results": {
+      "day": "2026-12-23",
+      "requests": 3,
+      "rows": [
+        {
+          "key": "P1|2026-12-22|Sp Lisbon|Estoril",
+          "state": "filled",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885358",
+          "half": [
+            0,
+            1
+          ]
+        },
+        {
+          "key": "P1|2026-12-22|Sp Braga|Academico Viseu",
+          "state": "filled",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885363",
+          "half": [
+            1,
+            0
+          ]
+        }
+      ],
+      "states": {
+        "filled": 2
+      }
+    },
+    "waiting": 0
+  },
+  "model": {
+    "forward_weight": 0.5,
+    "temperatures": {
+      "HTFT": 1.2,
+      "CORNER 10.5": 0.95,
+      "X": 1.1
+    },
+    "guard": {
+      "HTFT": {
+        "before": 1.9361663542320773,
+        "after": 1.9301465141748932,
+        "accepted": true
+      },
+      "CORNER 10.5": {
+        "before": 0.6428871623629384,
+        "after": 0.6423301015385882,
+        "accepted": true
+      },
+      "X": {
+        "before": 0.5674473583714829,
+        "after": 0.5680044862289959,
+        "accepted": false
+      }
+    },
+    "corner_cut": 0.6808300349555401,
+    "draw_cut": 0.2993354315364202,
+    "blocks": [
+      10756,
+      1947,
+      1695,
+      876,
+      744,
+      5227
+    ],
+    "test": {
+      "HTFT": {
+        "n": 5227,
+        "logloss": 1.9122098719832188,
+        "brier": 0.8171036206324447,
+        "accuracy": 0.29959823990816914,
+        "auc": null
+      },
+      "CORNER 10.5": {
+        "n": 5227,
+        "logloss": 0.664247021477645,
+        "brier": 0.23575632238264305,
+        "accuracy": 0.6139276831834705,
+        "auc": 0.5543179471986001
+      },
+      "X": {
+        "n": 5227,
+        "logloss": 0.57443123075894,
+        "brier": 0.1933291568424896,
+        "accuracy": 0.7354122823799503,
+        "auc": 0.5513457601332667
+      }
+    },
+    "draw": {
+      "n": 5227,
+      "observed": 1383,
+      "signals": 1212,
+      "hits": 371,
+      "precision": 0.3061056105610561,
+      "recall": 0.26825741142443965,
+      "f1": 0.2859344894026975
+    },
+    "corner_selected": 948,
+    "corner_hits": 658
+  },
+  "policy": {
+    "1X2": {
+      "weights": {
+        "Package3": 1.0,
+        "RC6": 0.0,
+        "Form7": 0.0
+      },
+      "cut": 0.5549999999999999,
+      "support": 0,
+      "paired7": 0,
+      "rollback": false,
+      "specialist": false,
+      "blocked": false,
+      "threshold_source": "Package3"
+    },
+    "HTFT": {
+      "weights": {
+        "Package3": 1.0,
+        "RC6": 0.0,
+        "Form7": 0.0
+      },
+      "cut": 0.38,
+      "support": 0,
+      "paired7": 0,
+      "rollback": false,
+      "specialist": false,
+      "blocked": false,
+      "threshold_source": "Package3"
+    },
+    "BTTS": {
+      "weights": {
+        "Package3": 1.0,
+        "RC6": 0.0,
+        "Form7": 0.0
+      },
+      "cut": 0.5750000000000001,
+      "support": 0,
+      "paired7": 0,
+      "rollback": false,
+      "specialist": false,
+      "blocked": false,
+      "threshold_source": "Package3"
+    },
+    "OU 1.5": {
+      "weights": {
+        "Package3": 1.0,
+        "RC6": 0.0,
+        "Form7": 0.0
+      },
+      "cut": 0.825,
+      "support": 0,
+      "paired7": 0,
+      "rollback": false,
+      "specialist": false,
+      "blocked": false,
+      "threshold_source": "Package3"
+    },
+    "OU 2.5": {
+      "weights": {
+        "Package3": 1.0,
+        "RC6": 0.0,
+        "Form7": 0.0
+      },
+      "cut": 0.625,
+      "support": 0,
+      "paired7": 0,
+      "rollback": false,
+      "specialist": false,
+      "blocked": false,
+      "threshold_source": "Package3"
+    },
+    "OU 3.5": {
+      "weights": {
+        "Package3": 1.0,
+        "RC6": 0.0,
+        "Form7": 0.0
+      },
+      "cut": 0.7200000000000001,
+      "support": 0,
+      "paired7": 0,
+      "rollback": false,
+      "specialist": false,
+      "blocked": false,
+      "threshold_source": "Package3"
+    },
+    "CORNER 8.5": {
+      "weights": {
+        "Package3": 1.0,
+        "RC6": 0.0,
+        "Form7": 0.0
+      },
+      "cut": 0.6,
+      "support": 0,
+      "paired7": 0,
+      "rollback": false,
+      "specialist": false,
+      "blocked": false,
+      "threshold_source": "Package3"
+    },
+    "CORNER 9.5": {
+      "weights": {
+        "Package3": 1.0,
+        "RC6": 0.0,
+        "Form7": 0.0
+      },
+      "cut": 0.5850000000000001,
+      "support": 0,
+      "paired7": 0,
+      "rollback": false,
+      "specialist": false,
+      "blocked": false,
+      "threshold_source": "Package3"
+    },
+    "CORNER 10.5": {
+      "weights": {
+        "Package3": 1.0,
+        "RC6": 0.0,
+        "Form7": 0.0
+      },
+      "cut": null,
+      "support": 0,
+      "paired7": 0,
+      "rollback": false,
+      "specialist": false,
+      "blocked": false,
+      "threshold_source": "Package3"
+    }
+  },
+  "today": [],
+  "picks": [],
+  "filter": [
+    {
+      "market": "1X2",
+      "total": 121,
+      "before": 0.5619834710743802,
+      "n": 71,
+      "after": 0.5915492957746479,
+      "coverage": 0.5867768595041323,
+      "delta": 0.029565824700267695
+    },
+    {
+      "market": "HTFT",
+      "total": 121,
+      "before": 0.3305785123966942,
+      "n": 58,
+      "after": 0.41379310344827586,
+      "coverage": 0.4793388429752066,
+      "delta": 0.08321459105158163
+    },
+    {
+      "market": "BTTS",
+      "total": 121,
+      "before": 0.6033057851239669,
+      "n": 74,
+      "after": 0.6621621621621622,
+      "coverage": 0.6115702479338843,
+      "delta": 0.05885637703819524
+    },
+    {
+      "market": "OU 1.5",
+      "total": 121,
+      "before": 0.8264462809917356,
+      "n": 93,
+      "after": 0.8494623655913979,
+      "coverage": 0.768595041322314,
+      "delta": 0.023016084599662312
+    },
+    {
+      "market": "OU 2.5",
+      "total": 121,
+      "before": 0.6198347107438017,
+      "n": 55,
+      "after": 0.6181818181818182,
+      "coverage": 0.45454545454545453,
+      "delta": -0.0016528925619835322
+    },
+    {
+      "market": "OU 3.5",
+      "total": 121,
+      "before": 0.6446280991735537,
+      "n": 48,
+      "after": 0.7916666666666666,
+      "coverage": 0.39669421487603307,
+      "delta": 0.14703856749311295
+    },
+    {
+      "market": "CORNER 8.5",
+      "total": 121,
+      "before": 0.6611570247933884,
+      "n": 72,
+      "after": 0.6805555555555556,
+      "coverage": 0.5950413223140496,
+      "delta": 0.019398530762167132
+    },
+    {
+      "market": "CORNER 9.5",
+      "total": 121,
+      "before": 0.5289256198347108,
+      "n": 17,
+      "after": 0.5882352941176471,
+      "coverage": 0.14049586776859505,
+      "delta": 0.05930967428293632
+    },
+    {
+      "market": "CORNER 10.5",
+      "total": 121,
+      "before": 0.6033057851239669,
+      "n": 19,
+      "after": 0.42105263157894735,
+      "coverage": 0.15702479338842976,
+      "delta": -0.18225315354501959
+    }
+  ],
+  "risk": {
+    "multi": 0,
+    "multi_loss": 0
+  },
+  "matrix": [],
+  "favorites": [],
+  "weekly": [],
+  "rolling": [
+    {
+      "days": 30,
+      "group": "tümü",
+      "model": "Package3",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "tümü",
+      "model": "RC6",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "tümü",
+      "model": "Form7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "tümü",
+      "model": "RC7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "tümü",
+      "model": "RC8",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "agree",
+      "model": "Package3",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "agree",
+      "model": "RC6",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "agree",
+      "model": "Form7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "agree",
+      "model": "RC7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "agree",
+      "model": "RC8",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "selected",
+      "model": "Package3",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "selected",
+      "model": "RC6",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "selected",
+      "model": "Form7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "selected",
+      "model": "RC7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "selected",
+      "model": "RC8",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "priority",
+      "model": "Package3",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "priority",
+      "model": "RC6",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "priority",
+      "model": "Form7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "priority",
+      "model": "RC7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "priority",
+      "model": "RC8",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "high",
+      "model": "Package3",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "high",
+      "model": "RC6",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "high",
+      "model": "Form7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "high",
+      "model": "RC7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 30,
+      "group": "high",
+      "model": "RC8",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "tümü",
+      "model": "Package3",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "tümü",
+      "model": "RC6",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "tümü",
+      "model": "Form7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "tümü",
+      "model": "RC7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "tümü",
+      "model": "RC8",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "agree",
+      "model": "Package3",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "agree",
+      "model": "RC6",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "agree",
+      "model": "Form7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "agree",
+      "model": "RC7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "agree",
+      "model": "RC8",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "selected",
+      "model": "Package3",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "selected",
+      "model": "RC6",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "selected",
+      "model": "Form7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "selected",
+      "model": "RC7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "selected",
+      "model": "RC8",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "priority",
+      "model": "Package3",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "priority",
+      "model": "RC6",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "priority",
+      "model": "Form7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "priority",
+      "model": "RC7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "priority",
+      "model": "RC8",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "high",
+      "model": "Package3",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "high",
+      "model": "RC6",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "high",
+      "model": "Form7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "high",
+      "model": "RC7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 60,
+      "group": "high",
+      "model": "RC8",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "tümü",
+      "model": "Package3",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "tümü",
+      "model": "RC6",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "tümü",
+      "model": "Form7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "tümü",
+      "model": "RC7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "tümü",
+      "model": "RC8",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "agree",
+      "model": "Package3",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "agree",
+      "model": "RC6",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "agree",
+      "model": "Form7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "agree",
+      "model": "RC7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "agree",
+      "model": "RC8",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "selected",
+      "model": "Package3",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "selected",
+      "model": "RC6",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "selected",
+      "model": "Form7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "selected",
+      "model": "RC7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "selected",
+      "model": "RC8",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "priority",
+      "model": "Package3",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "priority",
+      "model": "RC6",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "priority",
+      "model": "Form7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "priority",
+      "model": "RC7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "priority",
+      "model": "RC8",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "high",
+      "model": "Package3",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "high",
+      "model": "RC6",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "high",
+      "model": "Form7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "high",
+      "model": "RC7",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    },
+    {
+      "days": 90,
+      "group": "high",
+      "model": "RC8",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null
+    }
+  ],
+  "validation": [
+    {
+      "market": "1X2",
+      "weeks": 0,
+      "delta": null,
+      "delta_lo": null,
+      "delta_hi": null,
+      "p": null,
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null,
+      "recommend": false
+    },
+    {
+      "market": "HTFT",
+      "weeks": 0,
+      "delta": null,
+      "delta_lo": null,
+      "delta_hi": null,
+      "p": null,
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null,
+      "recommend": false
+    },
+    {
+      "market": "BTTS",
+      "weeks": 0,
+      "delta": null,
+      "delta_lo": null,
+      "delta_hi": null,
+      "p": null,
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null,
+      "recommend": false
+    },
+    {
+      "market": "OU 1.5",
+      "weeks": 0,
+      "delta": null,
+      "delta_lo": null,
+      "delta_hi": null,
+      "p": null,
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null,
+      "recommend": false
+    },
+    {
+      "market": "OU 2.5",
+      "weeks": 0,
+      "delta": null,
+      "delta_lo": null,
+      "delta_hi": null,
+      "p": null,
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null,
+      "recommend": false
+    },
+    {
+      "market": "OU 3.5",
+      "weeks": 0,
+      "delta": null,
+      "delta_lo": null,
+      "delta_hi": null,
+      "p": null,
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null,
+      "recommend": false
+    },
+    {
+      "market": "CORNER 8.5",
+      "weeks": 0,
+      "delta": null,
+      "delta_lo": null,
+      "delta_hi": null,
+      "p": null,
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null,
+      "recommend": false
+    },
+    {
+      "market": "CORNER 9.5",
+      "weeks": 0,
+      "delta": null,
+      "delta_lo": null,
+      "delta_hi": null,
+      "p": null,
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null,
+      "recommend": false
+    },
+    {
+      "market": "CORNER 10.5",
+      "weeks": 0,
+      "delta": null,
+      "delta_lo": null,
+      "delta_hi": null,
+      "p": null,
+      "n": 0,
+      "hits": 0,
+      "accuracy": null,
+      "lo": null,
+      "hi": null,
+      "loss": null,
+      "recommend": false
+    }
+  ],
+  "errors": []
+}
