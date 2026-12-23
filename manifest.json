@@ -1,26 +1,30 @@
 {
   ".github/workflows/main.yml": {
-    "rc10": "1bd5fdbff494a022e8b2b939d6f63521693c9ce5ef53fcf09042e00cef04d684",
-    "rc11": "f0f06f17d2ad15774e2ddfe0c5be35b807aa36776ca35b9af54fa424e663fcfc"
+    "rc11": "f0f06f17d2ad15774e2ddfe0c5be35b807aa36776ca35b9af54fa424e663fcfc",
+    "rc12": "4b23d168c33772de9ef9a818a481a7cca0a282ed084248de7ca6cbc2657856e8"
   },
-  "rc11_daily.py": {
-    "rc10": null,
-    "rc11": "cf9fd0f56fdea43b1d68cd64d76d283eee2980d166bd52ef1809fe3603734a70"
+  "rc12_daily.py": {
+    "rc11": null,
+    "rc12": "f4d1f094e09d0c10e92fa4141d5c05fa89915487ecb56b5244359b767f0eb383"
   },
-  "rc11_metrics.py": {
-    "rc10": null,
-    "rc11": "bcef973f789a4d71d7f9adf92cadc30d7460c19fdad06d81d0766d2af9eca44d"
+  "rc12_metrics.py": {
+    "rc11": null,
+    "rc12": "93af053ca030b715f77faf3fc30250b5a5cc982f9a5cf4b33ce168ecbff69e6d"
   },
-  "rc11_model.py": {
-    "rc10": null,
-    "rc11": "1328045ef9342793ca1744bc65418a5f2b6cd66d601681dde40aec04002ecb14"
+  "rc12_model.py": {
+    "rc11": null,
+    "rc12": "5abe27f9785fa42edfeae6a206a8605fd8202d3fe81418a42730fabd988dffd2"
   },
-  "rc11_page.py": {
-    "rc10": null,
-    "rc11": "1719f70bf0061d62ba12feef57d7cff8991e5e8ef3bca934ffe290d1d85450dd"
+  "rc12_page.py": {
+    "rc11": null,
+    "rc12": "1bcdd3db9e80bfc60c5159bc5687ca6fe94a74e61a21d87e265cbef8120ca9e6"
   },
-  "test_rc11.py": {
-    "rc10": null,
-    "rc11": "f37be5d9a1d997fb1c2b5362f113b59fc114a208de1ef89decc0428ea1dfc6ac"
+  "rc12_sources.py": {
+    "rc11": null,
+    "rc12": "7357892a1fc42a0f1a80cc672f1c5ebc9ca861b56d0f449f26049d8fbe6873da"
+  },
+  "test_rc12.py": {
+    "rc11": null,
+    "rc12": "b96d68252500254f256c3ab6704e15cb2493151755384865cc2df28de5282c3a"
   }
 }
