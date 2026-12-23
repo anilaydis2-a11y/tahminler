@@ -281,6 +281,22 @@ jobs:
           if compgen -G 'rc10_shadow/*.json' > /dev/null; then git add rc10_shadow; fi
           python -c "import json; d=json.load(open('docs/rc10-status.json')); print('### RC10'); print('Aktif',d['active'],'· Sonuç',d['settled'],'· İncelemeye uygun',d['gate']['review'])" >> "$GITHUB_STEP_SUMMARY"
 
+      - name: RC11 ortak maclar ve kayan sezon testi
+        id: rc11
+        if: steps.rc10.outcome == 'success'
+        continue-on-error: true
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python -m unittest test_rc11
+          python rc11_daily.py
+          for f in rc11.html rc11-status.json rc11-{scores,picks,shared,diff,curve,reliability,draw,audit,folds,components}.csv; do
+            test -s "docs/$f"
+          done
+          if compgen -G 'rc11_shadow/*.json' > /dev/null; then git add rc11_shadow; fi
+          python -c "import json; d=json.load(open('docs/rc11-status.json')); print('### RC11'); print('Aktif',d['active'],'· Canlı sonuç',d['settled'],'· Eksik',d['missing'])" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Raporlari depoya kaydet
         run: |
           git config user.name "rapor-bot"
@@ -289,12 +305,13 @@ jobs:
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
 
-      - name: RC10 daily artifact
-        if: steps.rc10.outcome == 'success'
+      - name: RC11 daily artifact
+        if: steps.rc11.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc10-p0-p1-p2
+          name: v40-rc11-p0-p1-p2
           path: |
+            docs/rc11*
             docs/rc10*
             docs/rc9*
             docs/rc8*
@@ -367,4 +384,10 @@ jobs:
         if: steps.rc10.outcome == 'failure'
         run: |
           echo "::error::RC10 tamamlanamadi. Package3 aktif kaldi."
+          exit 1
+
+      - name: RC11 deney durumunu bildir
+        if: steps.rc11.outcome == 'failure'
+        run: |
+          echo "::error::RC11 tamamlanamadi. Package3 aktif kaldi."
           exit 1
