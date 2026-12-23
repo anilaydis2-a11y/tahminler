@@ -206,6 +206,25 @@ jobs:
           done
           if compgen -G 'rc6_shadow/*.json' > /dev/null; then git add rc6_shadow; fi
 
+      - name: RC7 P0 P1 P2 hibrit model ve haftalik izleme
+        id: rc7
+        if: steps.rc6.outcome == 'success'
+        continue-on-error: true
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python -m unittest test_rc7
+          python rc7_daily.py
+          for f in rc7.html rc7-status.json rc7-models.csv rc7-policy.csv rc7-picks.csv rc7-weekly.csv rc7-legacy.csv; do
+            test -s "docs/$f"
+          done
+          cat >> "$GITHUB_STEP_SUMMARY" <<'SUMMARY'
+          ### RC7 haftalık değerlendirme
+          SUMMARY
+          python -c "import json; d=json.load(open('docs/rc7-status.json')); print('Aktif model',d['active'],'· Sonuç',d['settled'],'· Öneri',sum(r['recommend'] for r in d['comparison'])); print(); [print('-',r['start'],r['model'],r['hits'],'/',r['n']) for r in d['weekly'][:8]]" >> "$GITHUB_STEP_SUMMARY"
+          if compgen -G 'rc7_shadow/*.json' > /dev/null; then git add rc7_shadow; fi
+
       - name: Raporlari depoya kaydet
         run: |
           git config user.name "rapor-bot"
@@ -214,12 +233,13 @@ jobs:
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
 
-      - name: RC6 P0 P1 P2 daily artifact
-        if: steps.rc6.outcome == 'success'
+      - name: RC7 P0 P1 P2 daily artifact
+        if: steps.rc7.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc6-p0-p1-p2
+          name: v40-rc7-p0-p1-p2
           path: |
+            docs/rc7*
             docs/rc6*
             docs/rc5*
             docs/rc4*
@@ -264,4 +284,10 @@ jobs:
         if: steps.rc6.outcome == 'failure'
         run: |
           echo "::error::RC6 tamamlanamadi. RC5 ve aktif raporun kayit adimi korundu."
+          exit 1
+
+      - name: RC7 deney durumunu bildir
+        if: steps.rc7.outcome == 'failure'
+        run: |
+          echo "::error::RC7 tamamlanamadi. Aktif model degistirilmedi."
           exit 1
