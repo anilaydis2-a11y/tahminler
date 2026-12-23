@@ -1,65 +1,61 @@
-# Günlük Futbol Analizi · v4.0 RC6
+# Günlük Futbol Analizi · RC7
 
-**P0, P1 ve P2 tek pakette.** Bu güncelleme RC5 kurulu olan anilaydis2-a11y/tahminler deposu için hazırlanmıştır. Denenen temel sürüm 832f8592580e94c9a4d8dcf13eebfe52a7ada5eb. Package3 günlük tahminleri üretmeye devam eder. RC5 ve RC6 paralel çalışır. Otomatik model değişimi yoktur.
+P0, P1 ve P2 kapsamındaki 17 geliştirme RC6 üzerine kurulur. Denenen depo anilaydis2-a11y/tahminler, sürüm 60153ed6663f6209fb262ee5a3a6f2d292b20e93. Package3 aktif kalır. RC7 ayrı bir panelde öneri üretir. Otomatik geçiş yapılmaz.
 
-## Hızlı kurulum
+## Kurulum
 
-1. ZIP’i depo dışında bir dizine çıkarın. Önizleme için ornek/rc6.html dosyasını açın. Yanındaki CSV ve JSON dosyalarını aynı klasörde tutun.
-2. Python 3.12 ile kur.py dosyasının bulunduğu dizinde aşağıdaki iki komutu çalıştırın. ../tahminler yerine kendi depo yolunuzu yazın. Windows’ta python yerine py -3.12 kullanılabilir.
+1. ZIP dosyasını depo dışında bir klasöre çıkarın. Örnek raporu görmek için ornek/rc7.html dosyasını açın.
+2. RC6 kurulu depo kopyanız güncel olsun. kur.py dosyasının bulunduğu klasörde Python 3.12 ile aşağıdaki komutları çalıştırın. ../tahminler yerine kendi depo yolunuzu yazın. Windows’ta python yerine py -3.12 kullanılabilir.
 
 ```sh
 python kur.py ../tahminler --kontrol
 python kur.py ../tahminler
 ```
 
-3. İlk komut uyumluluğu denetler. İkincisi deponun üst klasörüne rc6-yedek-…zip kaydeder, beş Python dosyası ekler ve .github/workflows/main.yml dosyasını günceller. Değişiklikleri inceleyin ve bu altı dosyayı tek commit ile GitHub’a gönderin. Kurucu gönderim yapmaz.
-4. Elle kurulumda yalnızca **dosyalar/** içeriğini aynı yolları koruyarak depo köküne kopyalayın. Gizli **.github/workflows/main.yml** dosyasının da değiştiğini kontrol edin. Çalışma akışında yerel değişiklikleriniz varsa önce karşılaştırın. Kurucu, manifest ve örnek raporlar depoya eklenmez.
-5. GitHub → Actions → Gunluk futbol analizi → Run workflow yolunu izleyin. Yeni bir API anahtarı veya ek bağımlılık gerekmez. Takvim korunur. Başarılı çalışmanın çıktısı **v40-rc6-p0-p1-p2**, paneli **docs/rc6.html** olur. Ana sayfada “RC6 seçim ve performans” bağlantısı görünür.
+3. Kurucu dosyaları SHA-256 ile kontrol eder ve yerel değişiklikle karşılaşırsa durur. Üst klasörde rc7-yedek-…zip oluşur. Beş Python dosyası eklenir ve .github/workflows/main.yml güncellenir. Bu altı dosyayı inceleyip birlikte GitHub’a gönderin. Kurucu gönderim yapmaz.
+4. Elle kurulum için yalnızca **dosyalar/** klasörünün içindekileri aynı dizin yapısıyla depo köküne kopyalayın. Gizli **.github/workflows/main.yml** dosyasını mutlaka dahil edin. Önceki iş akışındaki yerel değişikliklerinizi koruyun. ornek/ içeriğini, kurucuyu veya manifestleri GitHub’a yüklemeyin.
+5. GitHub → Actions → Gunluk futbol analizi → Run workflow. Zamanlama, API anahtarları ve bağımlılıklar korunur. Beklenen çıktı **v40-rc7-p0-p1-p2**. Ana sayfadan **RC7 seçim ve izleme** bağlantısını açın. Rapor docs/rc7.html dosyasıdır.
+6. Başarı kontrolünde RC7 için 18 testin geçtiğini, logs bölümünde promotion=False satırını ve rc7-status.json içindeki example alanının false olduğunu doğrulayın. Yalnızca o günün maç öncesi kayıtları eklenir. Maç yoksa veya maçlar başlamışsa boş tablo normaldir.
 
-## Kapsam
+## P0 · Seçim motoru
 
-| Öncelik | Değişiklik | Nerede izlenir |
-| --- | --- | --- |
-| P0 | Dokuz markete ayrı güven eşiği | rc6-thresholds.csv |
-| P0 | Eşik altında veya yeterli örnek yoksa PAS | Günün kayıtları ve sonuç tablosu |
-| P0 | Lig ve markete göre olasılık kalibrasyonu | Eşikler bölümünde lig katsayıları |
-| P0 | Aynı geçmiş maçlarda Package3, RC5 ve RC6 | Ortak geçmiş ve rc6-results.csv |
-| P0 | Beraberlikte Elo güç farkı, son altı maçın puan ortalaması ve form dengesi | Beraberlik ve İY/MS |
-| P0 | İlk yarı durumuna göre maç sonucu geçişleri ve yeniden ayarlanmış İY/MS | Beraberlik ve İY/MS |
-| P0 | Kornerde son 12 maçlık şut, isabetli şut ve rakibe izin verilen şutlar | Üç korner çizgisi |
-| P1 | Modellerin aynı ve farklı ilk tercihlerindeki başarı | rc6-agreement.csv |
-| P1 | Yüksek güven grubunda ayrı performans ve kapsam | Her sonuç bloğundaki yüksek güven paneli |
-| P1 | Günlük, haftalık ve aylık isabet ve kapsam farkları | rc6-periods.csv |
-| P2 | Performans ve kapsam sapması uyarıları | rc6-drift.csv, panel ve Actions uyarıları |
+1. **Package3 filtresi.** Eski Package3 tahminlerinin tarih ve market bazında doğrulanmış sonuçlarından bağımsız seçim ve PAS kararı üretir. Üretim sayfasını değiştirmez.
+2. **Market bazlı hibrit.** Package3, RC6 ve Form7 aynı maçlarda değerlendirilir. En az 120 sonuç ve 10 farklı maç gününden sonra ortalama log loss değeri Package3’ten 0,01’den fazla düşük olan en iyi aday kullanılır. Başlangıç tercihi Package3’tür. Marketler birleştirilirken İY/MS sütunları, gol ve korner sırası ile KG Var sınırı korunur.
+3. **Beraberlik.** İkili lojistik regresyonun çıktısı ayrı dönemde kalibre edilir. En az 60 sinyal ve taban orana kıyasla en az iki puan isabet artışı veren aday eşikler arasında en yüksek F1 seçilir. Yetersiz kanıtta sinyal kapalıdır. X sinyali 1/X/2 tercihinden ayrı gösterilir.
+4. **İY/MS.** Dokuz sınıfın gözlenen ve beklenen sayıları 50 gözlemle yumuşatılır. 0,75–1,30 aralığında düzeltme uygulanır. Maç sonucu toplamları yeniden eşitlenir. Önceki ve sonraki log loss raporlanır.
+5. **Ayrışma.** Adayların ilk tercihleri farklıysa ayrışılan maçlarda 60 sonuç ve 8 maç günü aranır. Seçim eşiği 4 yüzde puan artar. Bu geçmiş yeterli olana kadar Package3 temel alınır.
+6. **Lig ve market eşiği.** Market tabanları 1/X/2 için %43, İY/MS için %28, KG için %55, gol çizgilerinde sırasıyla %70, %55, %67 ve kornerde %60, %56, %60’tır. En az 40 sonuçta beş yüzdelik eşik denenir. En az 20 kayıt, %15 kapsam ve iki puan isabet artışı aranır. Lig tahmini n/(n+80) ağırlığıyla genel eşiğe katılır. RC7 bu ayarı kendi ortak canlı kayıtlarıyla yapar.
+7. **Yüksek güven.** Aynı marketin 10 puanlık olasılık dilimindeki gerçek isabet 30 tahminlik ön ağırlıkla ham güvene yaklaştırılır. Yüksek güven için en az 40 benzer sonuç, %70 düzeltilmiş güven ve %95 Wilson aralığında en az %55 alt sınır aranır. Bu sınıfın canlı başarı garantisi yoktur.
+8. **Eski İY/MS.** Eski challenger modelinde bağımsız hesaplanan İY/MS sütunları kaynak maç sonucu olasılıklarına orantılanır. rc7-legacy.csv her kaynak dosyanın özetini, ilk ve son farkı ve dokuz düzeltilmiş olasılığı taşır. Dondurulmuş deneyler ve orijinal arşiv korunur. Eski denetim uyarılarının devam etmesi beklenir.
 
-## Deney düzeni
+## P1 · Form ve performans
 
-- 14 ligde 2022/23 ve 2023/24 verileriyle 10.756 maçta model eğitilir. 2024/25 sezonunda 1 Aralık öncesi 1.947 maç model ayarına, 1 Aralık–28 Şubat arasındaki 1.695 maç kalibrasyona, 1 Mart ve sonrasındaki 1.620 maç eşik seçimine ayrılır. 2025/26 dönemi 5.227 maçlık geçmiş testtir. Bu sezonun önceki RC5 raporları daha önce incelendiği için bağımsız doğrulama canlı arşivde yapılmalıdır.
-- Türkiye saatinde aynı günün karşılaşmaları topluca işlenir. O günün sonuçları ve şutları özelliklere ancak gün tamamlandıktan sonra girer. Eksik şut gözlemleri atlanır ve seyrek takım geçmişi genel ortalamaya yaklaştırılır. Örnekte 23.579 geçmiş maçtan 23.575’inde şut verisi kullanıma uygundu.
-- İlk yarı durumuna göre öğrenilen üç geçiş modeli, maç öncesi ilk yarı dağılımı üzerinden birleştirilir. Gerçek devre sonucu tahmine girdi olmaz. 1/X/2 ile İY/MS toplamları, gol ve korner eşiklerinin sırası ve KG Var olasılığının 1,5 Üst ile ilişkisi denetlenir.
-- Her marketin sıcaklık katsayısı olasılık kaybıyla seçilir. Lig verisi 40 maçtan azsa genel katsayı kullanılır. Daha büyük örnekte yerel katsayı n/(n+180) ağırlığıyla hesaba katılır. 1’den küçük değerler olasılıkları keskinleştirir. Pozitif kalibrasyon kazancı daha düşük log loss anlamına gelir.
-- Her çalışmada aynı sabit ayar döneminden güven dağılımının %25, 35, 45, 55, 65, 75, 85 ve 90 yüzdelikleri sırayla denenir. En az 80 gözlem ve %10 kapsam koşuluyla isabeti en az 2 yüzde puan artıran ilk eşik alınır. Uygun eşik yoksa tüm market PAS olur. Yüksek güven sınırı seçilen grubun 75. yüzdeliğidir. Bu göreli bir sınıftır. Özellikle İY/MS için mutlak olasılık düşük kalabilir.
-- Kapsam, seçilenlerin doğrulanmış toplam satırlara oranıdır. Yüksek güven, PAS sonrası grubun alt kümesidir. Karşılaştırma her grupta aynı maç ve marketler üzerinden yapılır. Uyum analizi PAS öncesi en yüksek olasılıklı seçimleri karşılaştırır. Dönemler maç gününe göre, haftalar pazartesi başlangıçlıdır. Sonucu olmayan önceki dönemin farkı boş kalır.
-- P2 yalnızca aynı deney sürümündeki doğrulanmış canlı kayıtları izler. Bugün hariç son 7 günün en az 3 gününde 40 tahmin, önceki 28 günün en az 10 gününde 120 tahmin gerekir. Market başına ortalama log loss artışı en az 0,10 veya mutlak kapsam değişimi en az 20 yüzde puan ise uyarı çıkar. Bunlar izleme amaçlı varsayılan eşiklerdir. Veri yetersizken “Veri bekleniyor” görünür. Otomatik yeniden eğitim veya dış bildirim yapılmaz.
+1. Form7 son 5, 10 ve 15 maçta puan ve gol ortalamalarını maç başına 0,88 azalan ağırlıkla hesaplar. Aynı günün verileri ancak günün tüm maçları işlendikten sonra güncellenir.
+2. İç saha ve deplasman verileri ayrı 15 maçlık pencerelerde tutulur.
+3. Şut, isabetli şut, korner, rakibin izin verdiği şutlar ve isabetsiz şutlar hücum baskısı ile savunma yoğunluğu için dolaylı göstergelerdir. Eksik şutlar için genel ön değerler kullanılır.
+4. Model bazlı isabette %95 Wilson aralığı verilir. Package3 ile isabet farkında en az 100 eşleşme ve 8 ISO haftası varsa 4.000 haftalık blok örneklemesi ile %95 aralık ve 9.999 haftalık işaret değişimiyle çift yönlü p değeri hesaplanır. Aynı maçtaki dokuz satır ilişkili olabilir.
+5. Günün yüksek güvenli seçimleri panelin başında ayrı gösterilir. Eşikler, model kaynağı ve PAS nedeni maç detaylarında bulunur.
 
-## Örnek sonuçlar · 22 Aralık 2026
+## P2 · Otomasyon
 
-| 2025/26 testi | Doğru / toplam | İsabet | Kapsam |
-| --- | --- | --- | --- |
-| RC5 tümü | 26.808 / 47.043 | %56,99 | %100 |
-| RC6 tümü | 26.949 / 47.043 | %57,29 | %100 |
-| RC6 PAS sonrası | 17.043 / 27.979 | %60,91 | %59,48 |
-| RC6 yüksek güven | 4.201 / 6.117 | %68,68 | %13,00 |
+1. **Sapma.** Bugün hariç son 7 gün önceki 28 günle karşılaştırılır. Market başına en az 40 ve 120 sonuç, sırasıyla 3 ve 10 farklı maç günü gerekir.
+2. **Geçici PAS.** RC7 isabeti 8 puan düşerse veya ortalama log loss 0,10 artarsa ilgili markette RC7 seçimi durur. Ham tahminler arşivlenir. Her çalışmada kayan pencere yeniden kontrol edilir. Aktif düşüş koşulu ortadan kalkınca geçici engel kalkar. Veri yetersizliği ayrıca gösterilir.
+3. **Model önerisi.** En az 300 eşleşme ve 8 hafta, pozitif fark alt sınırı, p < 0,05/27, daha iyi log loss ve normal sapma durumu gerekir. Rapor ve Actions yalnızca inceleme önerisi verir. Tekrarlanan günlük değerlendirmeler nedeniyle bulgular keşif amaçlıdır.
+4. **Haftalık rapor.** Pazartesi başlangıçlı haftalar otomatik güncellenir. Tamamlanan ve devam eden dönemler ayrılır. Actions özetinde son iki hafta, rc7-weekly.csv içinde tüm haftalar bulunur.
 
-Aynı maçtan dokuz satır gelebilir. Bu oranlar seçim filtresi ve farklı marketlerin karışımından etkilenir. Aynı 6.117 yüksek güven satırında RC5 de 4.200 doğru tahmin üretmiştir. Tek doğru farkı model üstünlüğü göstermez.
+Bu eşikler başlangıç ayarlarıdır. Model değişimi için bağımsız ileri dönem takibi gerekir.
 
-Package3, 31 Mayıs 2026’ya kadar eğitildiği için 2025/26 tablosuna dahil edilmez. Sonraki 118 ortak maçta Package3 arşivi 634/1.062, yeniden hesaplanan RC5 613/1.062 ve RC6 623/1.062 isabet verdi. Tarihsel CSV düzeltmeleri yeniden hesaplanan değerleri etkileyebilir. Bu örnekte üç maçın 27 tahmini sonuç bekliyor. Örnek dosyaları gerçek canlı arşive kopyalamayın.
+## Örnek sonuçlar ve sınırlar
 
-Ayrı beraberlik sınıflandırıcısı ayar döneminde sıfır ağırlık aldı. Güç ve form değişkenleri ana modelde de kullanılıyor. Testte 1.383 beraberlik gerçekleşti ancak X hiçbir maçta ilk seçim olmadı. İY/MS geçiş ağırlığı %25 oldu. Seyrek sınıflar zorla seçilmez. Aktif motoru değiştirmek için bu sonuçlar yeterli değildir.
+22 Aralık 2026 fikstüründen oluşturulmuş örnek üç maç içerir. Bu rapor sonradan hesaplanmıştır ve gerçek RC7 canlı tahmini sayılmaz. Eski 139 İY/MS tutarsızlığının tamamı türetilen tabloda giderildi.
 
-## Kontrol ve geri dönüş
+Package3 filtresinin tarih sıralı denemesinde önceki günlerin sonuçları kullanıldı. 118 maçtaki 1.062 tahminin 634’ü doğru çıktı. Filtre 493 tahmin seçti ve 322 doğru verdi. İsabet %65,31, kapsam %46,42 oldu. Yüksek güven grubunda sadece 5 tahmin vardı. Sonuçların kesin yayımlanma saatleri ve eski eğitim girdilerinin tüm anlık kopyaları bulunmadığı için bu bir simülasyondur.
 
-- Paket, RC5 dosyalarını ve mevcut veri arşivlerini değiştirmez. rc6_shadow/ altında yalnızca başlangıçtan önce mevcut Package3 ve RC5 kayıtlarıyla eşleşen ilk RC6 tahmini saklanır. Sonraki çalışmalarda kayıt yenilenmez. Önceki deney protokolüyle yazılmış dosyalar ayrı sayılır. Maç yoksa veya ilk çalışmada canlı sonuç tablosu boş kalabilir.
-- Yerel doğrulama için iş akışındaki bağımlılıklar kurulu ortamda depo kökünde `python -m unittest test_rc6 test_rc5_p0` çalıştırılabilir. `python rc6_daily.py` aynı gün üretilmiş RC5, fikstür ve üretim raporlarını gerektirir. Eski tarihli raporla tahmin yazımı durdurulur.
-- RC6 başarısız olursa normal raporları kaydetme adımı korunur, iş akışı hatayı bildirir. Yayındaki raporun tarihini kontrol edin. Geçmiş RC6 dosyaları kalabilir.
-- Geri almak için güncelleme commit’ini geri alın veya yedekteki iş akışını geri yükleyip yeni-dosyalar.txt listesindeki yeni kod dosyalarını kaldırın. Tahmin arşivlerini saklayın. Gunluk futbol analizi iş akışını yeniden çalıştırın.
+Form7 katsayıları 2022/23 ve 2023/24 sezonlarından öğrenilir. 2024/25 dönemi model ayarı, kalibrasyon ve eşik seçimi için üçe ayrılır. 2025/26 sezonundaki 5.227 maçta X sinyalinin 2.747 tahmininden 802’si doğru çıktı. İY/MS log loss 1,90397’den 1,90450’ye çıktı. Bu küçük gerileme ve düşük beraberlik isabeti nedeniyle aday bağımsız izlenir. Yüksek güven koşullarının canlı performansı henüz bilinmiyor.
+
+## Dosyalar ve geri dönüş
+
+- rc7-picks.csv günün kararlarını, rc7-policy.csv model tercihlerini ve sapmayı, rc7-models.csv karşılaştırmaları, rc7-status.json tüm raporu içerir.
+- rc7_shadow/ ilk maç öncesi kararları saklar. Package3 ve RC6 kaydıyla eşleştirilir. Başlamış maçlara kayıt eklenmez. Eski deney protokolleri ayrı sayılır. RC7 hata verirse aktif raporun kaydetme adımı korunur, hata iş akışında bildirilir.
+- Yerel test için bağımlılıkların kurulu olduğu depo kökünde `python -m unittest test_rc7 test_rc6` çalıştırılabilir. Günlük işlem aynı günün RC6 ve üretim raporlarını gerektirir.
+- Geri almak için kurulum commit’ini geri alın veya yedek iş akışını geri yükleyip yeni-dosyalar.txt listesindeki yeni kodları kaldırın. Maç arşivlerini koruyun ve günlük iş akışını yeniden çalıştırın.
