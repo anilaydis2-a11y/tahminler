@@ -67,6 +67,14 @@ jobs:
           python -m unittest test_result423
           python result423.py
 
+      - name: RC8 eksik devre sonuclarini denetle
+        id: rc8sources
+        continue-on-error: true
+        run: |
+          python -m unittest test_rc8
+          python rc8_results.py
+          test -s docs/rc8-sources.json
+
       - name: Sonuc kapsami ve yerel CSV tamamlama
         run: python result_coverage.py
 
@@ -225,6 +233,21 @@ jobs:
           python -c "import json; d=json.load(open('docs/rc7-status.json')); print('Aktif model',d['active'],'· Sonuç',d['settled'],'· Öneri',sum(r['recommend'] for r in d['comparison'])); print(); [print('-',r['start'],r['model'],r['hits'],'/',r['n']) for r in d['weekly'][:8]]" >> "$GITHUB_STEP_SUMMARY"
           if compgen -G 'rc7_shadow/*.json' > /dev/null; then git add rc7_shadow; fi
 
+      - name: RC8 P0 P1 P2 agirliklar ve ileri donem dogrulama
+        id: rc8
+        if: steps.rc7.outcome == 'success' && steps.rc8sources.outcome == 'success'
+        continue-on-error: true
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python rc8_daily.py
+          for f in rc8.html rc8-status.json rc8-sources.json rc8-matrix.csv rc8-favorites.csv rc8-weekly.csv rc8-rolling.csv rc8-validation.csv rc8-picks.csv rc8-errors.csv rc8-filter.csv; do
+            test -s "docs/$f"
+          done
+          if compgen -G 'rc8_shadow/*.json' > /dev/null; then git add rc8_shadow; fi
+          python -c "import json; d=json.load(open('docs/rc8-status.json')); print('### RC8'); print('Aktif model',d['active'],'· Sonuç',d['settled'],'· Takipteki devre skoru',d['health']['waiting']); print(); [print('-',r['week'],r['model'],r['hits'],'/',r['n']) for r in sorted(d['weekly'],key=lambda v:v['week'],reverse=True)[:10]]" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Raporlari depoya kaydet
         run: |
           git config user.name "rapor-bot"
@@ -233,12 +256,13 @@ jobs:
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
 
-      - name: RC7 P0 P1 P2 daily artifact
-        if: steps.rc7.outcome == 'success'
+      - name: RC8 P0 P1 P2 daily artifact
+        if: steps.rc8.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc7-p0-p1-p2
+          name: v40-rc8-p0-p1-p2
           path: |
+            docs/rc8*
             docs/rc7*
             docs/rc6*
             docs/rc5*
@@ -290,4 +314,10 @@ jobs:
         if: steps.rc7.outcome == 'failure'
         run: |
           echo "::error::RC7 tamamlanamadi. Aktif model degistirilmedi."
+          exit 1
+
+      - name: RC8 deney durumunu bildir
+        if: steps.rc8.outcome == 'failure' || steps.rc8sources.outcome == 'failure'
+        run: |
+          echo "::error::RC8 tamamlanamadi. Package3 aktif kaldi."
           exit 1
