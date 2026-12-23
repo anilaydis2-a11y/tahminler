@@ -248,6 +248,22 @@ jobs:
           if compgen -G 'rc8_shadow/*.json' > /dev/null; then git add rc8_shadow; fi
           python -c "import json; d=json.load(open('docs/rc8-status.json')); print('### RC8'); print('Aktif model',d['active'],'· Sonuç',d['settled'],'· Takipteki devre skoru',d['health']['waiting']); print(); [print('-',r['week'],r['model'],r['hits'],'/',r['n']) for r in sorted(d['weekly'],key=lambda v:v['week'],reverse=True)[:10]]" >> "$GITHUB_STEP_SUMMARY"
 
+      - name: RC9 yon cesitliligi, beraberlik ve IY-MS
+        id: rc9
+        if: steps.rc8.outcome == 'success'
+        continue-on-error: true
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python -m unittest test_rc9
+          python rc9_daily.py
+          for f in rc9.html rc9-status.json rc9-directions.csv rc9-classes.csv rc9-picks.csv rc9-paired.csv rc9-rules.csv; do
+            test -s "docs/$f"
+          done
+          if compgen -G 'rc9_shadow/*.json' > /dev/null; then git add rc9_shadow; fi
+          python -c "import json; d=json.load(open('docs/rc9-status.json')); print('### RC9'); print('Canlı sonuç',d['settled'],'· Arşivlenen maç',d['counts']['fixtures']); print(); [print('-',x['market'],x['hits'],'/',x['n'],'· Sabit tercih farkı',x['net']) for x in d['scores'] if x['scope']=='live' and x['mode']=='selection']" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Raporlari depoya kaydet
         run: |
           git config user.name "rapor-bot"
@@ -256,12 +272,13 @@ jobs:
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
 
-      - name: RC8 P0 P1 P2 daily artifact
-        if: steps.rc8.outcome == 'success'
+      - name: RC9 daily artifact
+        if: steps.rc9.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc8-p0-p1-p2
+          name: v40-rc9-yon-x-iyms
           path: |
+            docs/rc9*
             docs/rc8*
             docs/rc7*
             docs/rc6*
@@ -320,4 +337,10 @@ jobs:
         if: steps.rc8.outcome == 'failure' || steps.rc8sources.outcome == 'failure'
         run: |
           echo "::error::RC8 tamamlanamadi. Package3 aktif kaldi."
+          exit 1
+
+      - name: RC9 deney durumunu bildir
+        if: steps.rc9.outcome == 'failure'
+        run: |
+          echo "::error::RC9 tamamlanamadi. Package3 aktif kaldi."
           exit 1
