@@ -1,64 +1,70 @@
-# Günlük Futbol Analizi · RC9
+# Günlük Futbol Analizi · RC10
 
-Bu paket tahmin yönü çeşitliliği, beraberlik ve İY/MS üzerine hazırlanmıştır. RC8 kurulu anilaydis2-a11y/tahminler deposu için denenen temel sürüm b5c89e3b64110a8539f2e0caab7348f1bc5fe942. Package3 üretimde kalır. RC9 ayrı bir deney olarak çalışır ve ana sayfaya rapor bağlantısı ekler.
+RC9 üzerine kurulan P0, P1 ve P2 paketi. Package3 aktif kalır. RC10 tahminleri ayrı arşivlenir. Üretim modelini değiştiren otomatik geçiş yoktur. Denenen RC9 sürümü dc520e1a1732beefd941ce1cc641ee0ecf73d5ef.
 
 ## Kurulum
 
-1. ZIP dosyasını depo dışında bir klasöre çıkarın. Önizleme için ornek/rc9.html dosyasını açın. Yanındaki CSV ve JSON dosyaları aynı klasörde kalmalıdır.
-2. RC8 kurulu güncel depo kopyanız hazır olduğunda kur.py dosyasının bulunduğu dizinde aşağıdaki komutları çalıştırın. ../tahminler yerine depo yolunuzu yazın. Windows’ta python yerine py -3.12 kullanılabilir.
+1. ZIP’i deponun dışına çıkarın. Örnek panel için ornek/rc10.html dosyasını açın. CSV ve JSON dosyalarını aynı klasörde tutun.
+2. Güncel RC9 deposunun bir kopyasını alın. Kurulum dosyasının bulunduğu dizinde Python 3.12 ile çalıştırın. ../tahminler kısmına kendi depo yolunuzu yazın. Windows’ta python yerine py -3.12 kullanılabilir.
 
 ```sh
 python kur.py ../tahminler --kontrol
 python kur.py ../tahminler
 ```
 
-3. Kurucu dosyaların SHA-256 özetlerini kontrol eder. Uyumsuz değişiklik algılarsa kurulumu durdurur. Üst klasörde rc9-yedek-…zip kaydeder, beş Python dosyası ekler ve .github/workflows/main.yml dosyasını günceller. Bu altı dosyayı inceleyip birlikte GitHub’a gönderin. Kurucu gönderim yapmaz.
-4. Elle kurulum seçeneğinde yalnızca **dosyalar/** klasörünün içeriğini aynı yollarla depo köküne aktarın. Gizli **.github/workflows/main.yml** dosyası da kopyalanmalıdır. İş akışında kendi değişiklikleriniz varsa önce karşılaştırın. Paket kurucusu, manifestler ve örnek raporu depoya yüklemeyin.
-5. GitHub → Actions → Gunluk futbol analizi → Run workflow. Yeni API anahtarı veya paket kurulumu gerekmez. Mevcut çalışma saatleri değişmez.
-6. Çıktı **v40-rc9-yon-x-iyms**, rapor **docs/rc9.html** olur. Ana sayfada “RC9 yön, beraberlik ve İY/MS” bağlantısını ve çalışma günlüğünde 19 RC9 testini kontrol edin.
+3. Kurucu uyumluluk ve dosya özetlerini kontrol eder. Yerel değişiklik saptarsa durur. Deponun üst dizininde rc10-yedek-…zip oluşturur. Depodaki altı değişikliği kontrol edip GitHub’a birlikte gönderin. Kurucu gönderim yapmaz.
+4. Elle yüklemeyi tercih ederseniz yalnızca **dosyalar/** içeriğini aynı yollarla depo köküne kopyalayın. Beş Python dosyası ile gizli **.github/workflows/main.yml** birlikte gereklidir. Özel iş akışınız varsa farkları önce inceleyin. ZIP’in tamamını, kurucuyu veya örnek raporu depo içine koymayın.
+5. GitHub → Actions → Gunluk futbol analizi → Run workflow. Mevcut çalışma saatleri ve bağımlılıklar korunur. API anahtarı eklenmez.
+6. RC10 adımında 22 testin geçtiğini ve v40-rc10-p0-p1-p2 çıktısını doğrulayın. Ana sayfadaki RC10 bağlantısından docs/rc10.html dosyasına ulaşılır. Maç yoksa rapor yine üretilir. RC10 hata verirse ana raporun kayıt adımı korunur ve iş akışı sonunda hata bildirilir.
 
-## Paneli okuma
+## Geliştirmeler
 
-- **İlk tercih** modelin en yüksek olasılık verdiği sonuçtur.
-- **Göreli yön** o ligdeki tarihsel sıklığına göre oransal olarak en fazla yükselen sonuçtur. Nadir olaylar bu ölçümde öne çıkabilir. Göreli yönün kendi olasılığı da gösterilir.
-- **Yön sinyali** yeterli örnek ve ayrı doğrulama koşulunu geçen göreli yöndür. Sadece inceleme içindir.
-- **Seçim** yön sinyali ile ilk tercih aynı olduğunda ve hem sınıf hem market referans denetimini geçtiğinde üretilir. Diğer satırlar PAS kalır.
-- **X sinyali** bağımsız eşikle çalışan bir beraberlik göstergesidir. Göreli yön sinyalinden farklı bir değerlendirmedir. En olası maç sonucu değişmez. Olasılık ile gerçekleşen isabet farklı kavramlardır.
+### P0
 
-### 1 · Tahmin yönü çeşitliliği
+1. Bağımsız 1-X-2 lojistik sınıflandırıcısı ve skor dağılımı birlikte sınanır.
+2. Beraberlik için iki olasılık eşiği uygulanır. Ayrı doğrulamada en az 30 sinyal, RC9 ve doğal beraberlik oranından yüksek isabet ve RC9 sinyal ürettiğinde daha az yanlış aranır.
+3. Lig özelindeki X eşikleri, 150 maç ağırlıklı genel eşikle dengelenir. Yeni ligde genel eşik kullanılır.
+4. Mevcut Dixon–Coles işlevi yeni girdilerle yeniden eğitilir. 0-0, 0-1, 1-0, 1-1 kütleleri düzeltilir.
+5. Olası üç ilk yarı durumu üzerinden ikinci yarı golleri ve maç sonucu geçişleri hesaplanır.
+6. Devreyi berabere tamamlayan eğitim maçları X/1, X/X ve X/2 uzmanını eğitir. Tahminde gerçek devre sonucu kullanılamaz.
+7. İY/MS tablosunun sütun toplamları maç sonu olasılıklarına uymalıdır. 0,00000001 üzerindeki fark yeni kaydı durdurur. Geçmiş arşivler değiştirilmez.
+8. Sabit ve lig bazlı tercihlerle aynı maçlarda karşılaştırma yapılır. Doğrulamada tek sonuç üreten seçimler PAS kalır. Yön kotası yoktur.
 
-Dokuz markette en sık tercih, kullanılan sınıf sayısı, sınıf başına doğruluk, yakalama oranı, normalize edilmiş entropi ve sabit tercihe göre ek doğru sayısı izlenir. En az 30 tercihin %90’ı tek yöndeyse yoğunlaşma uyarısı üretilir. Bu durum tek başına model hatası anlamına gelmez.
+### P1
 
-Sabit tercih eğitim dönemindeki en sık sonuçtur. Lig referansında aynı ligdeki oranlara 160 maçlık genel ön ağırlık eklenir. Karşılaştırma yalnızca aynı satırlar üzerinden yapılır. Fark +10 ise model sabit tercihten 10 fazla doğru üretmiştir. Boş fark, değerlendirilebilecek seçim olmadığını gösterir.
+9. Lig ve takım düzeyinde olasılık hataları az örnek olduğunda sıfıra yaklaştırılır.
+10. Son 5, 10 ve 20 maçın ağırlıkları takım geçmişinin uzunluğuna göre değişir. Aynı takvim gününün maçları birbirini etkilemez.
+11. Maç kayıtlarında ilk ve ikinci yarı için ayrı beklenen gol sayıları saklanır. Bunlar şut konumu verisinden türetilmiş xG değerleri değildir.
+12. Güven etiketi seçimin lig sıklığına göre olasılık farkını ifade eder. 15 puan ve üzeri yüksek, 8–15 puan orta, daha düşükse sınırlı olarak gösterilir. Etiket başarı garantisi vermez.
+13. rc10_inputs/ altında tarihle ilişkilendirilmiş dosya özetleri, model girdileri ve sıkıştırılmış sezon kopyaları saklanır. Değişmeyen içerik tekrar yazılmaz. GitHub iş akışı bunları depoya kaydeder. Depo herkese açıksa bu veriler de görünür. Eski sürümlerde eksik olan kopyalar geriye dönük oluşturulmaz.
+14. Maç başlamadan önce RC8, RC9 ve Package3 ile eşleşen ilk RC10 kaydı rc10_shadow/ altında korunur. Sonuç geldikten sonra dört model aynı maçlarda ölçülür.
 
-Kalibrasyonda her market ve yön için oran eşikleri ayrı aranır. En az 40 gözlem, 6 doğru ve lig tabanına göre en az 1 puan artış gerekir. Ayrı doğrulamada en az 20 sinyal, 3 doğru ve taban üstünde isabet aranır. Ana seçim için aynı yönde en az 20 ilk tercih, sabit ve lig referanslarının gerisine düşmeme ve market genelinde iki referansa da pozitif net katkı koşulu vardır. İstatistiksel anlamlılık veya gelecek başarı garantisi vermez.
+### P2
 
-### 2 · Beraberlik
+15. 9 × 9 İY/MS hata matrisinde satır gerçekleşen sonuç, sütun ilk tercihtir.
+16. Beraberlik isabet ve yakalama grafikleri adayı ve onaylı sinyali ayırır.
+17. Dokuz marketin baskın yönü, payı, sabit ve lig farkı gösterilir. Sınıf dağılımları CSV’de yer alır.
+18. En az 8 ISO haftasında eşleşmiş log loss farkları haftalar halinde 2.000 kez yeniden örneklenir. İkinci hesap ham olasılıklardan ve aynı rastgele tohumdan başlayarak sonuçları denetler. Aralıklar tek tek karşılaştırmalar içindir.
+19. Haftalık tabloda dört modelin ortak sonuçları, isabeti ve kaybı gösterilir. CSV tüm marketleri içerir.
+20. İnceleme için belirlenen ihtiyatlı eşikler her iki ana markette en az 500 ortak maç, 12 hafta, doğrulama kabulü, tam kayıt ve her üç rakibe karşı pozitif %95 alt sınırdır. Koşullar sağlandığında yalnızca inceleme işareti oluşur. Model kendiliğinden değişmez.
 
-Takım ve saha bazında son 24 ve 16 karşılaşmada devre beraberliği, golsüz devre, 0-0, 1-1, tek farklı sonuç, devre üstünlüğünü kaybetme, geriden gelme, hücum ve güç dengesi özellikleri kullanılır. Skor dağılımı, lojistik regresyon ve gradyan artırmalı karar ağaçları birlikte değerlendirilir. Karışım yalnızca bağımsız kontrol döneminde log loss düşer ve Brier kötüleşmezse kabul edilir.
+## Sonuçları yorumlama
 
-X eşiği en az 60 sinyalle, en az %20 yakalama ve taban oranın iki puan üzerinde isabet koşuluyla F0,5 üzerinden seçilir. Son kontrol döneminde en az 30 sinyal ve gerçekleşen taban oranın üzerinde isabet aranır. X göstergesiyle maç sonucu ilk tercihinin performansı ayrı raporlanır.
+2022/23 ve 2023/24 sezonlarında 10.756 maçla eğitim yapıldı. 2024/25 döneminde sırasıyla 1.947, 1.695, 876 ve 744 maç model ayarı, karışım ve eşik seçimi, model kontrolü ve sinyal doğrulaması için ayrıldı. 2025/26 sezonundaki 5.227 maç önceki sürümlerde de incelendi. Sonuçlar yeni canlı maçlarla doğrulanmalıdır.
 
-### 3 · İY/MS
+| Ölçüm | RC9 | RC10 |
+|---|---:|---:|
+| 1-X-2 ilk tercih | 2.590 | 2.589 |
+| İY/MS ilk tercih | 1.571 | 1.564 |
+| İY/MS filtreli isabet | 380 / 948 | 390 / 968 |
+| Beraberlik aday sinyalinde doğru | 867 / 3.027 | 529 / 1.788 |
+| Beraberlik aday sinyalinde yanlış | 2.160 | 1.259 |
+| Beraberlik yakalama | %62,69 | %38,25 |
 
-Dokuz sınıfta temel model, ilk yarı durumuna bağlı ikinci yarı gol modeli, her olası maç sonucu için ilk yarı dağılımını hesaplayan ters koşullu model ve doğrudan dokuz sınıflı lojistik regresyon karşılaştırılır. Ters koşullu model tahmin sırasında olası üç maç sonucu üzerinden ortalama alır. Gerçek maç sonucu veya devre skoru maç öncesinde kullanılmaz.
+RC10 maç sonucu adayı model kontrolünü geçti. Yeni İY/MS karışımı geçemedi. RC9’un devre dağılımı RC10 maç sonucu olasılıklarına uyarlandı. Yeni X sinyali doğrulamada %23,85 isabet ile RC9’un %25,71 oranının altında kaldı. Bu yüzden aday yalnızca izlenir. İlk tercih olarak X yalnızca iki maçta öne çıktı. Filtrelenmiş İY/MS tercihleri iki sınıfta kaldı. RC10’un üstünlüğü doğrulanmadı.
 
-İY/MS olasılıkları maç sonucu olasılıklarıyla tutarlı tutulur. Her sınıf için gerçek ve beklenen sayı, tercih, doğru, yakalama ve Brier değeri izlenir. Kalibrasyon karışımı bağımsız kontrolü geçemezse temel devre modeli kullanılır.
+Örnek 23 Aralık 2026 raporunda canlı RC10 sonucu yoktur. Maçlı prova verisi örneğe katılmadı. Geçmişteki 139 karşılaşmaya ilişkin eski tutarlılık uyarısı bu paketle silinmez.
 
-## Deney düzeni ve örnek sonuçlar
+## Geri dönüş
 
-14 ligde aynı günkü sonuçlar o günün tahmin girdilerine katılmaz. 2022/23 ve 2023/24 sezonlarında 10.756 maç eğitim için kullanıldı. 2024/25 sezonunda sırasıyla 1.947 maç temel ayara, 1.695 maç karışım ve eşik seçimine, 876 maç model kontrolüne ve 744 maç sinyal doğrulamasına ayrıldı. 2025/26 tarihsel testinde 5.227 maç vardır. Önceki sürümlerde aynı sezon incelendiği için yeni canlı sonuçlar ayrıca değerlendirilmelidir.
-
-- Beraberlik sinyali 3.027 karşılaşmada verildi, 867 doğru çıktı. 1.383 beraberliğin %62,69’u yakalandı. İsabet %28,64 oldu. RC8’e göre daha fazla beraberlik yakalanırken yanlış sinyal sayısı 841’den 2.160’a yükseldi. X hâlâ ilk tercih olmadı.
-- İY/MS ilk tercihleri 5 sınıfa dağıldı. Tüm maçlarda 1.571 doğru ve %30,06 isabet görüldü. Seçilen 948 maçta 380 doğru elde edildi. İsabet %40,08, kapsam %18,14 oldu. Aynı 948 maçta sabit 1/1 tercihi 242 doğru verdi. Seçim filtresinden yalnızca 1/1 ve 2/2 geçti.
-- Beraberlik karışımı kontrolü geçti. İY/MS karışımı geçmedi. RC9 bu nedenle temel İY/MS dağılımını güncellenen maç sonucu olasılıklarıyla uzlaştırdı.
-- Bu eğitim verisiyle KG Var/Yok, 1,5 ve 2,5 gol ile 8,5 ve 10,5 korner marketlerinde seçim filtresi PAS kaldı. İlk tercih olasılıkları yine görünür. Bu filtre yalnızca RC9 deneyini etkiler.
-- Örnek raporda 23 Aralık 2026 için uygun yeni maç bulunmadığından canlı tablolar boştur. Önceki sürümlerin tahminleri RC9 canlı başarısına dahil edilmez.
-
-## Dosyalar, doğrulama ve geri dönüş
-
-rc9-directions.csv market dağılımlarını, rc9-classes.csv sınıf ayrıntılarını, rc9-rules.csv eşik ve kararları, rc9-picks.csv maç öncesi seçimleri, rc9-paired.csv ortak canlı sonuçları içerir. rc9-status.json tüm deney raporudur. CSV dosyalarında top ilk tercih, relative göreli yön, signal izleme sinyali ve selection filtreli seçim anlamına gelir.
-
-rc9_shadow/ yalnızca başlangıçtan önce RC8 ile eşleşen ilk kayıtları tutar. Kayıt zamanı, kaynak özeti ve sonuç bilgisi denetlenir. Aynı tahmin ikinci kez yazılmaz. Önceki protokoller ayrı sayılır. 19 yeni testi yerelde çalıştırmak için iş akışındaki bağımlılıklar kurulu ortamda depo kökünde `python -m unittest test_rc9` kullanılabilir.
-
-Geri almak için kurulum commit’ini geri alın veya yedek ZIP içindeki iş akışını geri yükleyip yeni-dosyalar.txt listesindeki yeni kodları kaldırın. Tahmin arşivlerini koruyun ve günlük iş akışını yeniden çalıştırın.
+Kurulum commit’ini geri alın veya yedek ZIP içindeki iş akışını geri yükleyip yeni-dosyalar.txt listesindeki yeni kod dosyalarını kaldırın. Tahmin arşivlerini ve veri kopyalarını koruyun. Günlük iş akışını tekrar çalıştırın. Daha önce üretilen docs/rc10* dosyaları varsa arşiv raporu olarak kalabilir.
