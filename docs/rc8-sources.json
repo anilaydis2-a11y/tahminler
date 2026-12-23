@@ -1,27 +1,6 @@
 {
   "day": "2026-12-23",
-  "requests": 3,
-  "rows": [
-    {
-      "key": "P1|2026-12-22|Sp Lisbon|Estoril",
-      "state": "filled",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885358",
-      "half": [
-        0,
-        1
-      ]
-    },
-    {
-      "key": "P1|2026-12-22|Sp Braga|Academico Viseu",
-      "state": "filled",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885363",
-      "half": [
-        1,
-        0
-      ]
-    }
-  ],
-  "states": {
-    "filled": 2
-  }
+  "requests": 0,
+  "rows": [],
+  "states": {}
 }
