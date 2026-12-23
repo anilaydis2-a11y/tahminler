@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-22",
+  "rows": [
+    {
+      "key": "E2|2026-12-22|Mansfield|Leyton Orient",
+      "fixture": {
+        "date": "2026-12-22",
+        "time": "22:45",
+        "home": "Mansfield",
+        "away": "Leyton Orient",
+        "league_code": "E2",
+        "source": "PitchAPI"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        7,
+        8
+      ],
+      "match_id": "m_4BgnxB",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 657125,
+        "SportAPI": 13594875
+      }
+    },
+    {
+      "key": "P1|2026-12-22|Sp Lisbon|Estoril",
+      "fixture": {
+        "date": "2026-12-22",
+        "time": "23:45",
+        "home": "Sp Lisbon",
+        "away": "Estoril",
+        "league_code": "P1",
+        "source": "PitchAPI"
+      },
+      "status": "finished",
+      "score": [
+        3,
+        1
+      ],
+      "half": null,
+      "corners": [
+        6,
+        5
+      ],
+      "match_id": "m_3DNHoi",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
+    },
+    {
+      "key": "P1|2026-12-22|Sp Braga|Academico Viseu",
+      "fixture": {
+        "date": "2026-12-22",
+        "time": "21:45",
+        "home": "Sp Braga",
+        "away": "Academico Viseu",
+        "league_code": "P1",
+        "source": "PitchAPI"
+      },
+      "status": "finished",
+      "score": [
+        3,
+        2
+      ],
+      "half": null,
+      "corners": [
+        10,
+        5
+      ],
+      "match_id": "m_4LWU5f",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
+    }
+  ]
+}
