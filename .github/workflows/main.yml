@@ -264,6 +264,23 @@ jobs:
           if compgen -G 'rc9_shadow/*.json' > /dev/null; then git add rc9_shadow; fi
           python -c "import json; d=json.load(open('docs/rc9-status.json')); print('### RC9'); print('Canlı sonuç',d['settled'],'· Arşivlenen maç',d['counts']['fixtures']); print(); [print('-',x['market'],x['hits'],'/',x['n'],'· Sabit tercih farkı',x['net']) for x in d['scores'] if x['scope']=='live' and x['mode']=='selection']" >> "$GITHUB_STEP_SUMMARY"
 
+      - name: RC10 model ve ileri donem dogrulamasi
+        id: rc10
+        if: steps.rc9.outcome == 'success'
+        continue-on-error: true
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python -m unittest test_rc10
+          python rc10_daily.py
+          for f in rc10.html rc10-status.json rc10-directions.csv rc10-classes.csv rc10-paired.csv rc10-weekly.csv rc10-picks.csv rc10-audit.csv; do
+            test -s "docs/$f"
+          done
+          git add -f rc10_inputs
+          if compgen -G 'rc10_shadow/*.json' > /dev/null; then git add rc10_shadow; fi
+          python -c "import json; d=json.load(open('docs/rc10-status.json')); print('### RC10'); print('Aktif',d['active'],'· Sonuç',d['settled'],'· İncelemeye uygun',d['gate']['review'])" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Raporlari depoya kaydet
         run: |
           git config user.name "rapor-bot"
@@ -272,12 +289,13 @@ jobs:
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
 
-      - name: RC9 daily artifact
-        if: steps.rc9.outcome == 'success'
+      - name: RC10 daily artifact
+        if: steps.rc10.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc9-yon-x-iyms
+          name: v40-rc10-p0-p1-p2
           path: |
+            docs/rc10*
             docs/rc9*
             docs/rc8*
             docs/rc7*
@@ -343,4 +361,10 @@ jobs:
         if: steps.rc9.outcome == 'failure'
         run: |
           echo "::error::RC9 tamamlanamadi. Package3 aktif kaldi."
+          exit 1
+
+      - name: RC10 deney durumunu bildir
+        if: steps.rc10.outcome == 'failure'
+        run: |
+          echo "::error::RC10 tamamlanamadi. Package3 aktif kaldi."
           exit 1
