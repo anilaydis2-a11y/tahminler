@@ -297,6 +297,22 @@ jobs:
           if compgen -G 'rc11_shadow/*.json' > /dev/null; then git add rc11_shadow; fi
           python -c "import json; d=json.load(open('docs/rc11-status.json')); print('### RC11'); print('Aktif',d['active'],'· Canlı sonuç',d['settled'],'· Eksik',d['missing'])" >> "$GITHUB_STEP_SUMMARY"
 
+      - name: RC12 dinamik model secimi ve gunluk siralama
+        id: rc12
+        if: steps.rc11.outcome == 'success'
+        continue-on-error: true
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python -m unittest test_rc12
+          python rc12_daily.py
+          for f in rc12.html rc12-status.json rc12-{scores,picks,delta,equal,curve,classes,audit,leaders,recent,checks}.csv; do
+            test -s "docs/$f"
+          done
+          if compgen -G 'rc12_shadow/*.json' > /dev/null; then git add rc12_shadow; fi
+          python -c "import json; d=json.load(open('docs/rc12-status.json')); print('### RC12'); print('Aktif',d['active'],'· Canlı sonuç',d['settled'],'· Günlük seçim',len(d['ranked']),'· Eksik',d['missing'])" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Raporlari depoya kaydet
         run: |
           git config user.name "rapor-bot"
@@ -305,12 +321,13 @@ jobs:
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
 
-      - name: RC11 daily artifact
-        if: steps.rc11.outcome == 'success'
+      - name: RC12 daily artifact
+        if: steps.rc12.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc11-p0-p1-p2
+          name: v40-rc12-p0-p1-p2
           path: |
+            docs/rc12*
             docs/rc11*
             docs/rc10*
             docs/rc9*
@@ -390,4 +407,10 @@ jobs:
         if: steps.rc11.outcome == 'failure'
         run: |
           echo "::error::RC11 tamamlanamadi. Package3 aktif kaldi."
+          exit 1
+
+      - name: RC12 deney durumunu bildir
+        if: steps.rc12.outcome == 'failure'
+        run: |
+          echo "::error::RC12 tamamlanamadi. Package3 aktif kaldi."
           exit 1
