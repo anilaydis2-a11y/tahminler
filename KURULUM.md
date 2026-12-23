@@ -1,70 +1,82 @@
-# Günlük Futbol Analizi · RC10
+# Günlük Futbol Analizi · RC11
 
-RC9 üzerine kurulan P0, P1 ve P2 paketi. Package3 aktif kalır. RC10 tahminleri ayrı arşivlenir. Üretim modelini değiştiren otomatik geçiş yoktur. Denenen RC9 sürümü dc520e1a1732beefd941ce1cc641ee0ecf73d5ef.
+RC10 üzerine kurulan P0, P1 ve P2 paketi. Package3 üretimde kalır. RC11 ayrı kayıt tutar ve otomatik geçiş yapmaz. Denenen RC10 sürümü d7739c3f87eacf9703cbb28125bca67ea5311d5d.
 
-## Kurulum
+## Kurulum ve ilk çalıştırma
 
-1. ZIP’i deponun dışına çıkarın. Örnek panel için ornek/rc10.html dosyasını açın. CSV ve JSON dosyalarını aynı klasörde tutun.
-2. Güncel RC9 deposunun bir kopyasını alın. Kurulum dosyasının bulunduğu dizinde Python 3.12 ile çalıştırın. ../tahminler kısmına kendi depo yolunuzu yazın. Windows’ta python yerine py -3.12 kullanılabilir.
+1. ZIP’i deponun dışında bir klasöre çıkarın. Örnek panel için ornek/rc11.html dosyasını açın. Yanındaki CSV ve JSON dosyalarını aynı klasörde bırakın.
+2. Güncel RC10 deposunun yerel kopyasını hazırlayın. Kurucunun bulunduğu dizinde Python 3.12 ile aşağıdaki komutları çalıştırın. ../tahminler yerine depo yolunuzu belirtin. Windows’ta python yerine py -3.12 kullanılabilir.
 
 ```sh
 python kur.py ../tahminler --kontrol
 python kur.py ../tahminler
 ```
 
-3. Kurucu uyumluluk ve dosya özetlerini kontrol eder. Yerel değişiklik saptarsa durur. Deponun üst dizininde rc10-yedek-…zip oluşturur. Depodaki altı değişikliği kontrol edip GitHub’a birlikte gönderin. Kurucu gönderim yapmaz.
-4. Elle yüklemeyi tercih ederseniz yalnızca **dosyalar/** içeriğini aynı yollarla depo köküne kopyalayın. Beş Python dosyası ile gizli **.github/workflows/main.yml** birlikte gereklidir. Özel iş akışınız varsa farkları önce inceleyin. ZIP’in tamamını, kurucuyu veya örnek raporu depo içine koymayın.
-5. GitHub → Actions → Gunluk futbol analizi → Run workflow. Mevcut çalışma saatleri ve bağımlılıklar korunur. API anahtarı eklenmez.
-6. RC10 adımında 22 testin geçtiğini ve v40-rc10-p0-p1-p2 çıktısını doğrulayın. Ana sayfadaki RC10 bağlantısından docs/rc10.html dosyasına ulaşılır. Maç yoksa rapor yine üretilir. RC10 hata verirse ana raporun kayıt adımı korunur ve iş akışı sonunda hata bildirilir.
+3. Kurucu bağımlı dosyaları ve SHA-256 özetlerini kontrol eder. Çakışma halinde durur. Deponun üst klasöründe rc11-yedek-…zip oluşturur. Beş Python dosyasını ve .github/workflows/main.yml değişikliğini inceleyip birlikte GitHub’a gönderin. Kurucu gönderim yapmaz.
+4. Elle kurulum için yalnızca **dosyalar/** içeriğini aynı yollarla depo köküne aktarın. Gizli **.github/workflows/main.yml** dahildir. Yerel düzenlemeleriniz varsa iş akışı farklarını kontrol edin. Kurucuyu, manifestleri veya örnek dosyaları yüklemeyin.
+5. GitHub → Actions → Gunluk futbol analizi → Run workflow. Yeni bağımlılık veya API anahtarı gerekmez. Model eğitimleri çalışma süresini artırır. RC11 adımında 26 test ve v40-rc11-p0-p1-p2 çıktısını kontrol edin. Ana sayfada RC11 ortak maç analizi bağlantısı görünür.
+6. Maç yoksa canlı tablolar boş kalır. Kaydı doğrulanmış RC10 maçları başlamadan önce rc11_shadow/ altına bir kez yazılır. Önceki kayıt, model protokolü ve RC10 veri kopyası denetlenir. Güncel bir kaynak doğrulanamazsa deney hata verir, önceki ana raporun kaydedilmesi için iş akışı devam eder. Hata günlüğü son adımda bildirilir.
 
-## Geliştirmeler
+**Geri alma** için kurulum commit’ini geri alın veya yedek ZIP’teki iş akışını geri yükleyip yeni-dosyalar.txt listesindeki yeni kod dosyalarını kaldırın. Tahmin arşivlerini ve veri kopyalarını koruyun. İş akışını yeniden çalıştırın.
 
-### P0
+## Panelde karşılaştırmalar
 
-1. Bağımsız 1-X-2 lojistik sınıflandırıcısı ve skor dağılımı birlikte sınanır.
-2. Beraberlik için iki olasılık eşiği uygulanır. Ayrı doğrulamada en az 30 sinyal, RC9 ve doğal beraberlik oranından yüksek isabet ve RC9 sinyal ürettiğinde daha az yanlış aranır.
-3. Lig özelindeki X eşikleri, 150 maç ağırlıklı genel eşikle dengelenir. Yeni ligde genel eşik kullanılır.
-4. Mevcut Dixon–Coles işlevi yeni girdilerle yeniden eğitilir. 0-0, 0-1, 1-0, 1-1 kütleleri düzeltilir.
-5. Olası üç ilk yarı durumu üzerinden ikinci yarı golleri ve maç sonucu geçişleri hesaplanır.
-6. Devreyi berabere tamamlayan eğitim maçları X/1, X/X ve X/2 uzmanını eğitir. Tahminde gerçek devre sonucu kullanılamaz.
-7. İY/MS tablosunun sütun toplamları maç sonu olasılıklarına uymalıdır. 0,00000001 üzerindeki fark yeni kaydı durdurur. Geçmiş arşivler değiştirilmez.
-8. Sabit ve lig bazlı tercihlerle aynı maçlarda karşılaştırma yapılır. Doğrulamada tek sonuç üreten seçimler PAS kalır. Yön kotası yoktur.
+- **Ortak** listede üç sürümün de seçtiği karşılaşmalar bulunur. Aynı maçta hangi tahminin değiştiğini görmek için değişim tablosuna bakın.
+- **Eşit sayı** listesinde her sürümün kendi filtresinden geçen seçimler olasılıklarına göre sıralanır. En küçük liste tüm sürümlere ortak sayı sınırı verir. Karşılaşmalar farklı olabilir. Bu geriye dönük değerlendirme canlı bir kota oluşturmaz.
+- **RC11 listesi** tablosunda her sürümün ilk tercihi yalnızca RC11’in seçtiği karşılaşmalarda ölçülür.
+- **Kapsam ve isabet** grafiği, filtre uygulanmadan olasılığa göre sıralanan tüm maçlardan oluşturulur. Oranlar %10, %20, %30, %50, %75 ve %100’dür. Eşit puanlarda girdi sırası korunur.
+- **İlk tercih** en yüksek olasılıklı sonuçtur. Seçim eşiği geçilmezse PAS gösterilir. Beraberlik sinyali ayrı bir izleme ölçüsüdür. Güvenilirlik puanı başarı garantisi vermez.
 
-### P1
+## 24 geliştirme
 
-9. Lig ve takım düzeyinde olasılık hataları az örnek olduğunda sıfıra yaklaştırılır.
-10. Son 5, 10 ve 20 maçın ağırlıkları takım geçmişinin uzunluğuna göre değişir. Aynı takvim gününün maçları birbirini etkilemez.
-11. Maç kayıtlarında ilk ve ikinci yarı için ayrı beklenen gol sayıları saklanır. Bunlar şut konumu verisinden türetilmiş xG değerleri değildir.
-12. Güven etiketi seçimin lig sıklığına göre olasılık farkını ifade eder. 15 puan ve üzeri yüksek, 8–15 puan orta, daha düşükse sınırlı olarak gösterilir. Etiket başarı garantisi vermez.
-13. rc10_inputs/ altında tarihle ilişkilendirilmiş dosya özetleri, model girdileri ve sıkıştırılmış sezon kopyaları saklanır. Değişmeyen içerik tekrar yazılmaz. GitHub iş akışı bunları depoya kaydeder. Depo herkese açıksa bu veriler de görünür. Eski sürümlerde eksik olan kopyalar geriye dönük oluşturulmaz.
-14. Maç başlamadan önce RC8, RC9 ve Package3 ile eşleşen ilk RC10 kaydı rc10_shadow/ altında korunur. Sonuç geldikten sonra dört model aynı maçlarda ölçülür.
+### P0 · Model ve kararlar
 
-### P2
+1. Genel 1-X-2 modeliyle lig modelleri kısmi havuzlama yoluyla birleştirilir. Az verili ligler genel modele daha fazla ağırlık verir.
+2. Beraberlik için önce bağımsız lojistik sınıflandırıcı, ardından ayrı zaman diliminde eğitilen ikinci sınıflandırıcı kullanılır. İkinci aşama skor dağılımı ve güç dengesini hesaba katar.
+3. Hücum ve savunma gücü geçmiş maçlardan güncellenir. Geçmiş gözlemlerin ağırlığı her 90 günde yarılanır.
+4. Çift değişkenli Poisson modeli ortak gol bileşenini tahmin eder. Ev ve deplasman hızları maçtan maça değişir.
+5. İlk yarı 1-X-2 sınıflandırıcısı ayrı eğitilir.
+6. İlk yarı durumundan maç sonuna bir adımlı Markov geçiş matrisi hesaplanır. Üç durum maç öncesinde olasılıklarıyla ağırlıklandırılır.
+7. Devre beraberliği görülen eğitim maçlarıyla X/1, X/X ve X/2 için üç ayrı ikili model eğitilir. Gerçek devre skoru tahmin girdisi olarak kullanılmaz.
+8. Dokuz marketin karışım ağırlığı ayrı belirlenir. Doğrulamada log loss düşmeli, Brier kötüleşmemelidir. İY/MS, maç sonucu olasılıklarına uyarlanır. Gol ve korner çizgilerinin sırası korunur.
+9. Aynı maçlarda değişen tahminler, kazanılan ve kaybedilen doğrular ve net fark ayrı hesaplanır.
+10. Seçim için ayar ve doğrulamada en az 30 gözlem, sabit ve lig referanslarının iyisine karşı en az iki ek doğru ve en az bir puan isabet katkısı aranır. Tek yön yoğunluğu %95’e ulaşırsa seçim engellenir. Yön kotası uygulanmaz.
 
-15. 9 × 9 İY/MS hata matrisinde satır gerçekleşen sonuç, sütun ilk tercihtir.
-16. Beraberlik isabet ve yakalama grafikleri adayı ve onaylı sinyali ayırır.
-17. Dokuz marketin baskın yönü, payı, sabit ve lig farkı gösterilir. Sınıf dağılımları CSV’de yer alır.
-18. En az 8 ISO haftasında eşleşmiş log loss farkları haftalar halinde 2.000 kez yeniden örneklenir. İkinci hesap ham olasılıklardan ve aynı rastgele tohumdan başlayarak sonuçları denetler. Aralıklar tek tek karşılaştırmalar içindir.
-19. Haftalık tabloda dört modelin ortak sonuçları, isabeti ve kaybı gösterilir. CSV tüm marketleri içerir.
-20. İnceleme için belirlenen ihtiyatlı eşikler her iki ana markette en az 500 ortak maç, 12 hafta, doğrulama kabulü, tam kayıt ve her üç rakibe karşı pozitif %95 alt sınırdır. Koşullar sağlandığında yalnızca inceleme işareti oluşur. Model kendiliğinden değişmez.
+### P1 · Girdiler ve zaman kontrolleri
 
-## Sonuçları yorumlama
+11. Geçmiş şut hacmi, isabetli şut oranı ve gol/şut oranı kullanılır. Bunlar konum tabanlı xG verisi değildir.
+12. Önceki maçtan beri geçen gün ve son 14 gündeki maç sayısı izlenir. Yalnızca veri kümesindeki karşılaşmalar sayılır. Dinlenme süresi 30 günde sınırlandırılır.
+13. Ev ve deplasman profilleri takım ortalamasına doğru dengelenir.
+14. Devre üstünlüğünü koruma ve geriden en az beraberliğe gelme sıklıkları eklenir.
+15. Devre beraberliği eğilimi ve iki takımın ortak profili kullanılır.
+16. İki takımın korner hızları ayrı tahmin edilir. Negatif binom dağılımları birleştirilir. Dağılımın ek saçılma parametreleri ev ve deplasman için ayrı tahmin edilir.
+17. Gol ve korner çizgileri dahil her market için seçim eşiği ayrı aranır. Olasılık modelinin kabulü seçim yapılmasını zorunlu kılmaz.
+18. Kayan pencerelerde ham aday 2023/24, 2024/25 ve 2025/26 sezonları öncesinde ayrı eğitilir. İlk pencerede bir, diğerlerinde iki önceki sezon kullanılır. Önceki verilerin son yaklaşık %18’i ikinci aşama ayarına ayrılır. Gün içi sonuçlar aynı günün girdilerine katılmaz.
 
-2022/23 ve 2023/24 sezonlarında 10.756 maçla eğitim yapıldı. 2024/25 döneminde sırasıyla 1.947, 1.695, 876 ve 744 maç model ayarı, karışım ve eşik seçimi, model kontrolü ve sinyal doğrulaması için ayrıldı. 2025/26 sezonundaki 5.227 maç önceki sürümlerde de incelendi. Sonuçlar yeni canlı maçlarla doğrulanmalıdır.
+### P2 · İzleme
 
-| Ölçüm | RC9 | RC10 |
-|---|---:|---:|
-| 1-X-2 ilk tercih | 2.590 | 2.589 |
-| İY/MS ilk tercih | 1.571 | 1.564 |
-| İY/MS filtreli isabet | 380 / 948 | 390 / 968 |
-| Beraberlik aday sinyalinde doğru | 867 / 3.027 | 529 / 1.788 |
-| Beraberlik aday sinyalinde yanlış | 2.160 | 1.259 |
-| Beraberlik yakalama | %62,69 | %38,25 |
+19. Eşit sayı ve eşit sayıda beraberlik olasılığı sıralamaları raporlanır.
+20. RC9, RC10 ve RC11 ortak maç karşılaştırmaları sezon ve canlı kayıtlar için ayrı tutulur.
+21. İsabet ve kapsam eğrileri çevrimdışı çalışır.
+22. Lig ve market puanı 100 × (1 − kalibrasyon hatası) × n / (n + 50) olarak hesaplanır. Kalibrasyon hatası en yüksek olasılığın on sabit aralıktaki ağırlıklı mutlak hata ortalamasıdır. 50’den az maç CSV’de işaretlenir.
+23. Genel ve lig modeli, ortak gollü model, X düzeltmesi öncesi, Markov ve uzmanlı geçişler ile son karışım ayrı ölçülür. Küçük log loss ve Brier daha iyidir. Bileşen karşılaştırmaları nedensel etki kanıtı sağlamaz.
+24. Eski arşiv uyarıları ve RC11’in kendi izleme uyarıları ayrı bölümlerde yer alır. Eski kayıtlar değiştirilmez.
 
-RC10 maç sonucu adayı model kontrolünü geçti. Yeni İY/MS karışımı geçemedi. RC9’un devre dağılımı RC10 maç sonucu olasılıklarına uyarlandı. Yeni X sinyali doğrulamada %23,85 isabet ile RC9’un %25,71 oranının altında kaldı. Bu yüzden aday yalnızca izlenir. İlk tercih olarak X yalnızca iki maçta öne çıktı. Filtrelenmiş İY/MS tercihleri iki sınıfta kaldı. RC10’un üstünlüğü doğrulanmadı.
+## Test sonuçları ve sınırlar
 
-Örnek 23 Aralık 2026 raporunda canlı RC10 sonucu yoktur. Maçlı prova verisi örneğe katılmadı. Geçmişteki 139 karşılaşmaya ilişkin eski tutarlılık uyarısı bu paketle silinmez.
+2025/26 döneminin 5.227 maçı üzerinde RC10 yeniden hesaplanmış, önceki sürümlerin seçim ve isabet sayıları raporlarla eşleştirilmiştir. İlk iki sezon eğitim, 2024/25 dönemi ikinci aşama, karışım, kontrol ve sinyal doğrulaması için kullanılmıştır. Bu sezon testi önceki sürümler için de incelendiğinden yeni canlı sonuçların ayrıca takip edilmesi gerekir.
 
-## Geri dönüş
+| Ölçüm | RC9 | RC10 | RC11 |
+|---|---:|---:|---:|
+| Maç sonucu, tüm maçlarda doğru | 2.590 | 2.589 | 2.587 |
+| İY/MS, tüm maçlarda doğru | 1.571 | 1.564 | 1.574 |
+| Maç sonucu, ortak 2.398 maç | 1.402 | 1.402 | 1.402 |
+| İY/MS, ortak 855 maç | 355 | 355 | 355 |
+| Maç sonucu, eşit 2.638 seçim | 1.511 | 1.514 | 1.537 |
+| İY/MS, eşit 948 seçim | 380 | 383 | 436 |
 
-Kurulum commit’ini geri alın veya yedek ZIP içindeki iş akışını geri yükleyip yeni-dosyalar.txt listesindeki yeni kod dosyalarını kaldırın. Tahmin arşivlerini ve veri kopyalarını koruyun. Günlük iş akışını tekrar çalıştırın. Daha önce üretilen docs/rc10* dosyaları varsa arşiv raporu olarak kalabilir.
+RC11’in kendi tam seçim listelerinde 4.025 maç sonucu tahmininin 2.142’si (%53,22), 3.869 İY/MS tahmininin 1.274’ü (%32,93) doğru çıktı. Yüksek olasılıklı alt kümeler tüm kullanıma genellenemez. X sinyali 2.938 maçta 833 beraberlik yakaladı. İsabet %28,35, yakalama %60,23. En yüksek olasılık olarak X yalnızca iki maçta görüldü.
+
+İY/MS yeni geçiş modelinin karışım ağırlığı sıfır kaldı. Devre dağılımında RC10 esas alındı. Yeni maç sonucu olasılıklarıyla uyarlama yapıldı. 3,5 gol adayı da kabul edilmedi. 44 haftalık yeniden örneklemede iki ana markette RC10’a göre kayıp kazancı için %95 aralığı sıfırı içeriyor. Üstünlük doğrulanmadı.
+
+23 Aralık 2026 örneğinde canlı RC11 sonucu yoktur. Bir maçlık teknik prova örnek rapora katılmadı. rc11-status.json tüm ölçümleri, rc11.html paneli, CSV dosyaları da panelin altındaki ayrıntıları içerir.
