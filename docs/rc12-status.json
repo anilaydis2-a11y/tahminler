@@ -1,0 +1,4279 @@
+{
+  "day": "2026-12-23",
+  "generated": "2026-12-23T17:50:06.304799+03:00",
+  "active": "Package3",
+  "promotion": false,
+  "protocol": "fce16420ce36b08f752e249e36c42d15afbc244dbabb3a3a5e8ba035525ea45e",
+  "inputs": "66cd1528aef9b04f73a9afc563124099adc4e73aee33e81ee70ee6d6a8000e69",
+  "snapshot": "8826a37a8e9cdf50e6d672caf74698c403eec5f443c59dcbdac3c98f121afb5b",
+  "health": {
+    "rows": 23612,
+    "priced": 23582,
+    "used_in_training": 0,
+    "latest": {
+      "D1": "2026-12-20",
+      "D2": "2026-12-20",
+      "E0": "2026-12-21",
+      "E1": "2026-12-19",
+      "E2": "2026-12-19",
+      "F1": "2026-12-13",
+      "F2": "2026-12-14",
+      "I1": "2026-12-20",
+      "I2": "2026-12-20",
+      "N1": "2026-12-20",
+      "P1": "2026-12-21",
+      "SP1": "2026-12-21",
+      "SP2": "2026-12-21",
+      "T1": "2026-12-21"
+    },
+    "rejected": {
+      "2223": 30,
+      "2324": 1,
+      "2425": 2,
+      "2526": 1
+    },
+    "shot_rows": 23575,
+    "history": 23579,
+    "csv_count": 70,
+    "downloads": {
+      "D1": "updated",
+      "D2": "updated",
+      "E0": "updated",
+      "E1": "updated",
+      "E2": "updated",
+      "F1": "updated",
+      "F2": "updated",
+      "I1": "updated",
+      "I2": "updated",
+      "N1": "updated",
+      "P1": "updated",
+      "SP1": "updated",
+      "SP2": "updated",
+      "T1": "updated",
+      "fixtures": "updated"
+    },
+    "updated": "2026-12-23T14:47:53.294512+00:00",
+    "price_rows": 10,
+    "absence_rows": 0,
+    "lineup_rows": 0
+  },
+  "counts": {
+    "fixtures": 0,
+    "pending": 0,
+    "other": 0
+  },
+  "settled": 0,
+  "missing": 0,
+  "today": [],
+  "ranked": [],
+  "recent": [],
+  "monitor": {
+    "1X2": {
+      "n": 0,
+      "net": 0,
+      "blocked": false
+    },
+    "HTFT": {
+      "n": 0,
+      "net": 0,
+      "blocked": false
+    },
+    "BTTS": {
+      "n": 0,
+      "net": 0,
+      "blocked": false
+    },
+    "OU 1.5": {
+      "n": 0,
+      "net": 0,
+      "blocked": false
+    },
+    "OU 2.5": {
+      "n": 0,
+      "net": 0,
+      "blocked": false
+    },
+    "OU 3.5": {
+      "n": 0,
+      "net": 0,
+      "blocked": false
+    },
+    "CORNER 8.5": {
+      "n": 0,
+      "net": 0,
+      "blocked": false
+    },
+    "CORNER 9.5": {
+      "n": 0,
+      "net": 0,
+      "blocked": false
+    },
+    "CORNER 10.5": {
+      "n": 0,
+      "net": 0,
+      "blocked": false
+    }
+  },
+  "routes": {
+    "1X2": {
+      "model": "RC10",
+      "validated": "RC10",
+      "checks": {
+        "RC9": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 7,
+              "loss": 0.0004326274641530681,
+              "brier": 0.0002753647781233992
+            },
+            {
+              "n": 2133,
+              "net": -9,
+              "loss": 0.0003430007504148236,
+              "brier": 0.00043534508591058785
+            }
+          ],
+          "ok": false,
+          "gain": 0.0007756282145678917
+        },
+        "RC11": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 6,
+              "loss": -0.0008523316746029685,
+              "brier": -0.000959581023179501
+            },
+            {
+              "n": 2133,
+              "net": -6,
+              "loss": 0.002349734931580638,
+              "brier": 0.001540691349303125
+            }
+          ],
+          "ok": false,
+          "gain": 0.0014974032569776696
+        },
+        "Uzman": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 0,
+              "loss": -0.001041439139751521,
+              "brier": -0.000546510874910755
+            },
+            {
+              "n": 2133,
+              "net": -7,
+              "loss": 0.0007985235313621164,
+              "brier": 0.0007649837172319929
+            }
+          ],
+          "ok": false,
+          "gain": -0.00024291560838940462
+        }
+      },
+      "rollback": false,
+      "constraint": false
+    },
+    "HTFT": {
+      "model": "RC10",
+      "validated": "RC10",
+      "checks": {
+        "RC9": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 0,
+              "loss": 0.0,
+              "brier": 0.0
+            },
+            {
+              "n": 2133,
+              "net": 0,
+              "loss": 0.0,
+              "brier": 0.0
+            }
+          ],
+          "ok": false,
+          "gain": 0.0
+        },
+        "RC11": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 0,
+              "loss": 0.0,
+              "brier": 0.0
+            },
+            {
+              "n": 2133,
+              "net": 0,
+              "loss": 0.0,
+              "brier": 0.0
+            }
+          ],
+          "ok": false,
+          "gain": 0.0
+        },
+        "Uzman": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 4,
+              "loss": -0.001074852510596358,
+              "brier": -0.0002335399748030209
+            },
+            {
+              "n": 2133,
+              "net": 5,
+              "loss": 0.0003807342696477978,
+              "brier": -3.444972751009967e-05
+            }
+          ],
+          "ok": false,
+          "gain": -0.0006941182409485602
+        }
+      },
+      "rollback": false,
+      "constraint": false
+    },
+    "BTTS": {
+      "model": "RC10",
+      "validated": "RC10",
+      "checks": {
+        "RC9": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 3,
+              "loss": -0.00019336024406901853,
+              "brier": -9.146060219908381e-05
+            },
+            {
+              "n": 2133,
+              "net": 4,
+              "loss": 0.00012350400231464498,
+              "brier": 6.518486779905075e-05
+            }
+          ],
+          "ok": false,
+          "gain": -6.985624175437355e-05
+        },
+        "RC11": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": -1,
+              "loss": -0.0005151338614410861,
+              "brier": -0.0002532670196662423
+            },
+            {
+              "n": 2133,
+              "net": -16,
+              "loss": 0.0007009032904303769,
+              "brier": 0.00035195910688731735
+            }
+          ],
+          "ok": false,
+          "gain": 0.00018576942898929083
+        }
+      },
+      "rollback": false,
+      "constraint": false
+    },
+    "OU 1.5": {
+      "model": "RC10",
+      "validated": "RC10",
+      "checks": {
+        "RC9": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 0,
+              "loss": 0.0002458905014444124,
+              "brier": 0.0001108491119558297
+            },
+            {
+              "n": 2133,
+              "net": 0,
+              "loss": -0.00029852667147078904,
+              "brier": -7.546039801820115e-05
+            }
+          ],
+          "ok": false,
+          "gain": -5.263617002637666e-05
+        },
+        "RC11": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 0,
+              "loss": -0.0004091348660412164,
+              "brier": -0.0001287004941213643
+            },
+            {
+              "n": 2133,
+              "net": 0,
+              "loss": -0.0009398064451086041,
+              "brier": -0.0003093343255028136
+            }
+          ],
+          "ok": false,
+          "gain": -0.0013489413111498205
+        }
+      },
+      "rollback": false,
+      "constraint": false
+    },
+    "OU 2.5": {
+      "model": "RC9",
+      "validated": "RC9",
+      "checks": {
+        "RC9": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 5,
+              "loss": 0.00014591025080945563,
+              "brier": 8.005714730408009e-05
+            },
+            {
+              "n": 2133,
+              "net": 6,
+              "loss": 0.00020704470782484385,
+              "brier": 0.00012527934075834413
+            }
+          ],
+          "ok": true,
+          "gain": 0.0003529549586342995
+        },
+        "RC11": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 6,
+              "loss": -2.1116231682216657e-05,
+              "brier": -1.2307250003007475e-05
+            },
+            {
+              "n": 2133,
+              "net": -10,
+              "loss": -0.0004008492334411917,
+              "brier": -0.0001783682255277197
+            }
+          ],
+          "ok": false,
+          "gain": -0.0004219654651234084
+        }
+      },
+      "rollback": false,
+      "constraint": false
+    },
+    "OU 3.5": {
+      "model": "RC10",
+      "validated": "RC10",
+      "checks": {
+        "RC9": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": -2,
+              "loss": -0.00018028456481578026,
+              "brier": -9.696424714172869e-05
+            },
+            {
+              "n": 2133,
+              "net": 2,
+              "loss": 0.0008658798702840809,
+              "brier": 0.00031932190652256276
+            }
+          ],
+          "ok": false,
+          "gain": 0.0006855953054683006
+        },
+        "RC11": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 0,
+              "loss": 0.0,
+              "brier": 0.0
+            },
+            {
+              "n": 2133,
+              "net": 0,
+              "loss": 0.0,
+              "brier": 0.0
+            }
+          ],
+          "ok": false,
+          "gain": 0.0
+        }
+      },
+      "rollback": false,
+      "constraint": false
+    },
+    "CORNER 8.5": {
+      "model": "RC10",
+      "validated": "RC10",
+      "checks": {
+        "RC9": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 0,
+              "loss": 0.0,
+              "brier": 0.0
+            },
+            {
+              "n": 2133,
+              "net": 0,
+              "loss": 0.0,
+              "brier": 0.0
+            }
+          ],
+          "ok": false,
+          "gain": 0.0
+        },
+        "RC11": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 2,
+              "loss": -0.0025238307478677724,
+              "brier": -0.001226540400074555
+            },
+            {
+              "n": 2133,
+              "net": 0,
+              "loss": 7.389800558943449e-05,
+              "brier": 6.267483220201431e-05
+            }
+          ],
+          "ok": false,
+          "gain": -0.002449932742278338
+        }
+      },
+      "rollback": false,
+      "constraint": false
+    },
+    "CORNER 9.5": {
+      "model": "RC10",
+      "validated": "RC10",
+      "checks": {
+        "RC9": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 0,
+              "loss": 0.0,
+              "brier": 0.0
+            },
+            {
+              "n": 2133,
+              "net": 0,
+              "loss": 0.0,
+              "brier": 0.0
+            }
+          ],
+          "ok": false,
+          "gain": 0.0
+        },
+        "RC11": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": -6,
+              "loss": -0.0014964010314841847,
+              "brier": -0.0007809478861993124
+            },
+            {
+              "n": 2133,
+              "net": -5,
+              "loss": -0.0006403288194558598,
+              "brier": -0.00031300440190054624
+            }
+          ],
+          "ok": false,
+          "gain": -0.0021367298509400445
+        }
+      },
+      "rollback": false,
+      "constraint": false
+    },
+    "CORNER 10.5": {
+      "model": "RC11",
+      "validated": "RC11",
+      "checks": {
+        "RC9": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 0,
+              "loss": 0.0,
+              "brier": 0.0
+            },
+            {
+              "n": 2133,
+              "net": 0,
+              "loss": 0.0,
+              "brier": 0.0
+            }
+          ],
+          "ok": false,
+          "gain": 0.0
+        },
+        "RC11": {
+          "blocks": [
+            {
+              "n": 1655,
+              "net": 6,
+              "loss": 3.005720249416033e-05,
+              "brier": 9.371107373451482e-06
+            },
+            {
+              "n": 2133,
+              "net": 3,
+              "loss": 5.183950162490625e-05,
+              "brier": 2.883920671084561e-05
+            }
+          ],
+          "ok": true,
+          "gain": 8.189670411906658e-05
+        }
+      },
+      "rollback": false,
+      "constraint": false
+    }
+  },
+  "rules": {
+    "1X2": {
+      "cut": 0.65975,
+      "enabled": true,
+      "labels": [
+        {
+          "n": 1173,
+          "hits": 598,
+          "lower": 0.48121023232852306,
+          "base": 0.4386095362022493,
+          "allowed": true
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "lower": 0.0,
+          "base": 0.2607119620782601,
+          "allowed": false
+        },
+        {
+          "n": 482,
+          "hits": 227,
+          "lower": 0.4267975630656193,
+          "base": 0.3006785017194907,
+          "allowed": true
+        }
+      ],
+      "fit": {
+        "n": 163,
+        "hits": 121,
+        "net": 18,
+        "accuracy": 0.7423312883435583,
+        "coverage": 0.09848942598187312,
+        "lower": 0.6701531860792918
+      },
+      "confirm": {
+        "n": 259,
+        "hits": 188,
+        "net": 21,
+        "accuracy": 0.7258687258687259,
+        "coverage": 0.12142522269104547,
+        "lower": 0.6685381834352481
+      }
+    },
+    "HTFT": {
+      "cut": 0.420525,
+      "enabled": true,
+      "labels": [
+        {
+          "n": 1134,
+          "hits": 363,
+          "lower": 0.2935993061199202,
+          "base": 0.258894565722248,
+          "allowed": true
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "lower": 0.0,
+          "base": 0.051463074779377616,
+          "allowed": false
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "lower": 0.0,
+          "base": 0.0234091964700418,
+          "allowed": false
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "lower": 0.0,
+          "base": 0.15206688341848584,
+          "allowed": false
+        },
+        {
+          "n": 44,
+          "hits": 8,
+          "lower": 0.09512692558258554,
+          "base": 0.15894101254064097,
+          "allowed": true
+        },
+        {
+          "n": 1,
+          "hits": 0,
+          "lower": 0.0,
+          "base": 0.107756618671621,
+          "allowed": false
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "lower": 0.0,
+          "base": 0.02758941012540641,
+          "allowed": false
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "lower": 0.0,
+          "base": 0.05034835113794705,
+          "allowed": false
+        },
+        {
+          "n": 476,
+          "hits": 124,
+          "lower": 0.22310288085013263,
+          "base": 0.1695308871342313,
+          "allowed": true
+        }
+      ],
+      "fit": {
+        "n": 168,
+        "hits": 90,
+        "net": 13,
+        "accuracy": 0.5357142857142857,
+        "coverage": 0.1015105740181269,
+        "lower": 0.4603438255306153
+      },
+      "confirm": {
+        "n": 252,
+        "hits": 131,
+        "net": 20,
+        "accuracy": 0.5198412698412699,
+        "coverage": 0.11814345991561181,
+        "lower": 0.4583219187475644
+      }
+    },
+    "BTTS": {
+      "cut": 0.500107,
+      "enabled": true,
+      "labels": [
+        {
+          "n": 551,
+          "hits": 280,
+          "lower": 0.46651131401663987,
+          "base": 0.47973601041085706,
+          "allowed": true
+        },
+        {
+          "n": 1104,
+          "hits": 623,
+          "lower": 0.5348889516035387,
+          "base": 0.520263989589143,
+          "allowed": true
+        }
+      ],
+      "fit": {
+        "n": 1650,
+        "hits": 901,
+        "net": 11,
+        "accuracy": 0.546060606060606,
+        "coverage": 0.9969788519637462,
+        "lower": 0.5219579497682324
+      },
+      "confirm": {
+        "n": 2130,
+        "hits": 1204,
+        "net": 3,
+        "accuracy": 0.5652582159624413,
+        "coverage": 0.9985935302390999,
+        "lower": 0.5441067776350359
+      }
+    },
+    "OU 1.5": {
+      "cut": null,
+      "enabled": false,
+      "labels": [
+        {
+          "n": 0,
+          "hits": 0,
+          "lower": 0.0,
+          "base": 0.25794757389849415,
+          "allowed": false
+        },
+        {
+          "n": 1655,
+          "hits": 1250,
+          "lower": 0.7339984268331381,
+          "base": 0.7420524261015059,
+          "allowed": true
+        }
+      ],
+      "fit": {
+        "n": 0,
+        "hits": 0,
+        "net": 0,
+        "accuracy": null,
+        "coverage": 0.0,
+        "lower": 0.0
+      },
+      "confirm": {
+        "n": 0,
+        "hits": 0,
+        "net": 0,
+        "accuracy": null,
+        "coverage": 0.0,
+        "lower": 0.0
+      }
+    },
+    "OU 2.5": {
+      "cut": 0.609348,
+      "enabled": false,
+      "labels": [
+        {
+          "n": 896,
+          "hits": 459,
+          "lower": 0.47956463930057797,
+          "base": 0.4953522959657929,
+          "allowed": true
+        },
+        {
+          "n": 759,
+          "hits": 428,
+          "lower": 0.5283854909662784,
+          "base": 0.5046477040342071,
+          "allowed": true
+        }
+      ],
+      "fit": {
+        "n": 224,
+        "hits": 139,
+        "net": 11,
+        "accuracy": 0.6205357142857143,
+        "coverage": 0.13534743202416918,
+        "lower": 0.5554607700584264
+      },
+      "confirm": {
+        "n": 282,
+        "hits": 174,
+        "net": -2,
+        "accuracy": 0.6170212765957447,
+        "coverage": 0.13220815752461323,
+        "lower": 0.5590718364637547
+      }
+    },
+    "OU 3.5": {
+      "cut": 0.655922,
+      "enabled": false,
+      "labels": [
+        {
+          "n": 1611,
+          "hits": 1164,
+          "lower": 0.7001581312904936,
+          "base": 0.7163041457519985,
+          "allowed": true
+        },
+        {
+          "n": 44,
+          "hits": 26,
+          "lower": 0.44409492646606574,
+          "base": 0.2836958542480015,
+          "allowed": true
+        }
+      ],
+      "fit": {
+        "n": 1312,
+        "hits": 973,
+        "net": 2,
+        "accuracy": 0.7416158536585366,
+        "coverage": 0.7927492447129909,
+        "lower": 0.7172474589093335
+      },
+      "confirm": {
+        "n": 1648,
+        "hits": 1207,
+        "net": 0,
+        "accuracy": 0.7324029126213593,
+        "coverage": 0.7726207219878106,
+        "lower": 0.7105060907342413
+      }
+    },
+    "CORNER 8.5": {
+      "cut": null,
+      "enabled": false,
+      "labels": [
+        {
+          "n": 32,
+          "hits": 13,
+          "lower": 0.25519402480313796,
+          "base": 0.3667968023796245,
+          "allowed": true
+        },
+        {
+          "n": 1623,
+          "hits": 1017,
+          "lower": 0.6028114027713619,
+          "base": 0.6332031976203756,
+          "allowed": false
+        }
+      ],
+      "fit": {
+        "n": 0,
+        "hits": 0,
+        "net": 0,
+        "accuracy": null,
+        "coverage": 0.0,
+        "lower": 0.0
+      },
+      "confirm": {
+        "n": 0,
+        "hits": 0,
+        "net": 0,
+        "accuracy": null,
+        "coverage": 0.0,
+        "lower": 0.0
+      }
+    },
+    "CORNER 9.5": {
+      "cut": 0.500049,
+      "enabled": true,
+      "labels": [
+        {
+          "n": 736,
+          "hits": 399,
+          "lower": 0.5059988859633828,
+          "base": 0.48531325525190555,
+          "allowed": true
+        },
+        {
+          "n": 919,
+          "hits": 514,
+          "lower": 0.5270236238751648,
+          "base": 0.5146867447480944,
+          "allowed": true
+        }
+      ],
+      "fit": {
+        "n": 1651,
+        "hits": 912,
+        "net": 62,
+        "accuracy": 0.5523924894003635,
+        "coverage": 0.997583081570997,
+        "lower": 0.5283125628184431
+      },
+      "confirm": {
+        "n": 2132,
+        "hits": 1172,
+        "net": 95,
+        "accuracy": 0.549718574108818,
+        "coverage": 0.9995311767463666,
+        "lower": 0.5285288950171588
+      }
+    },
+    "CORNER 10.5": {
+      "cut": null,
+      "enabled": false,
+      "labels": [
+        {
+          "n": 1591,
+          "hits": 967,
+          "lower": 0.5835702548346552,
+          "base": 0.6010410857036624,
+          "allowed": true
+        },
+        {
+          "n": 64,
+          "hits": 29,
+          "lower": 0.33729251486034373,
+          "base": 0.3989589142963376,
+          "allowed": true
+        }
+      ],
+      "fit": {
+        "n": 0,
+        "hits": 0,
+        "net": 0,
+        "accuracy": null,
+        "coverage": 0.0,
+        "lower": 0.0
+      },
+      "confirm": {
+        "n": 0,
+        "hits": 0,
+        "net": 0,
+        "accuracy": null,
+        "coverage": 0.0,
+        "lower": 0.0
+      }
+    }
+  },
+  "blocks": [
+    {
+      "n": 1439,
+      "start": "2025-08-01",
+      "end": "2025-10-31"
+    },
+    {
+      "n": 1655,
+      "start": "2025-11-01",
+      "end": "2026-01-31"
+    },
+    {
+      "n": 2133,
+      "start": "2026-02-01",
+      "end": "2026-05-31"
+    },
+    {
+      "n": 2334,
+      "start": "2026-08-07",
+      "end": "2026-12-21"
+    }
+  ],
+  "test": {
+    "scores": [
+      {
+        "market": "1X2",
+        "model": "RC9",
+        "n": 2334,
+        "logloss": 1.0119799688095186,
+        "brier": 0.6055730001944066,
+        "accuracy": 0.4910025706940874,
+        "auc": null,
+        "hits": 1146
+      },
+      {
+        "market": "1X2",
+        "model": "RC10",
+        "n": 2334,
+        "logloss": 1.0123982043232922,
+        "brier": 0.6059555752031167,
+        "accuracy": 0.4922879177377892,
+        "auc": null,
+        "hits": 1149
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "n": 2334,
+        "logloss": 1.0104992379103028,
+        "brier": 0.6045447589745632,
+        "accuracy": 0.4952870608397601,
+        "auc": null,
+        "hits": 1156
+      },
+      {
+        "market": "1X2",
+        "model": "RC12",
+        "n": 2334,
+        "logloss": 1.0123982043232922,
+        "brier": 0.6059555752031167,
+        "accuracy": 0.4922879177377892,
+        "auc": null,
+        "hits": 1149
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "n": 2334,
+        "logloss": 1.8981784166037787,
+        "brier": 0.8106271397546545,
+        "accuracy": 0.3029134532990574,
+        "auc": null,
+        "hits": 707
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "n": 2334,
+        "logloss": 1.8985966521175521,
+        "brier": 0.8106179904758574,
+        "accuracy": 0.3033419023136247,
+        "auc": null,
+        "hits": 708
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "n": 2334,
+        "logloss": 1.8966976857045625,
+        "brier": 0.8100611934670008,
+        "accuracy": 0.30719794344473006,
+        "auc": null,
+        "hits": 717
+      },
+      {
+        "market": "HTFT",
+        "model": "RC12",
+        "n": 2334,
+        "logloss": 1.8985966521175521,
+        "brier": 0.8106179904758574,
+        "accuracy": 0.3033419023136247,
+        "auc": null,
+        "hits": 708
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "n": 2334,
+        "logloss": 0.6790630319901789,
+        "brier": 0.24308012763313122,
+        "accuracy": 0.5668380462724936,
+        "auc": 0.5570729644074421,
+        "hits": 1323
+      },
+      {
+        "market": "BTTS",
+        "model": "RC10",
+        "n": 2334,
+        "logloss": 0.6791575752860112,
+        "brier": 0.2431184283813025,
+        "accuracy": 0.5702656383890317,
+        "auc": 0.5583822121653927,
+        "hits": 1331
+      },
+      {
+        "market": "BTTS",
+        "model": "RC11",
+        "n": 2334,
+        "logloss": 0.6794831483284939,
+        "brier": 0.24326938277819643,
+        "accuracy": 0.5621251071122536,
+        "auc": 0.5575998021182613,
+        "hits": 1312
+      },
+      {
+        "market": "BTTS",
+        "model": "RC12",
+        "n": 2334,
+        "logloss": 0.6791575752860112,
+        "brier": 0.2431184283813025,
+        "accuracy": 0.5702656383890317,
+        "auc": 0.5583822121653927,
+        "hits": 1331
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "n": 2334,
+        "logloss": 0.5104812401983712,
+        "brier": 0.16562217713785915,
+        "accuracy": 0.7840616966580977,
+        "auc": 0.6052975106253795,
+        "hits": 1830
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "n": 2334,
+        "logloss": 0.5107835781073402,
+        "brier": 0.1656702335312287,
+        "accuracy": 0.7840616966580977,
+        "auc": 0.604610113626507,
+        "hits": 1830
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "n": 2334,
+        "logloss": 0.5112947424813726,
+        "brier": 0.16588862518588132,
+        "accuracy": 0.7840616966580977,
+        "auc": 0.6046914303061844,
+        "hits": 1830
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC12",
+        "n": 2334,
+        "logloss": 0.5107835781073402,
+        "brier": 0.1656702335312287,
+        "accuracy": 0.7840616966580977,
+        "auc": 0.604610113626507,
+        "hits": 1830
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "n": 2334,
+        "logloss": 0.6689073918622969,
+        "brier": 0.23813418751257978,
+        "accuracy": 0.5814053127677806,
+        "auc": 0.6074527964738817,
+        "hits": 1357
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC10",
+        "n": 2334,
+        "logloss": 0.6700852315010011,
+        "brier": 0.2386482626069424,
+        "accuracy": 0.5754070265638389,
+        "auc": 0.6034069926737744,
+        "hits": 1343
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC11",
+        "n": 2334,
+        "logloss": 0.6695099898546932,
+        "brier": 0.2383961837814912,
+        "accuracy": 0.5818337617823479,
+        "auc": 0.6054916909881469,
+        "hits": 1358
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC12",
+        "n": 2334,
+        "logloss": 0.6689073918622969,
+        "brier": 0.23813418751257978,
+        "accuracy": 0.5814053127677806,
+        "auc": 0.6074527964738817,
+        "hits": 1357
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC9",
+        "n": 2334,
+        "logloss": 0.630422133287026,
+        "brier": 0.21970741019745701,
+        "accuracy": 0.662382176520994,
+        "auc": 0.6019204786093826,
+        "hits": 1546
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC10",
+        "n": 2334,
+        "logloss": 0.6315211333089406,
+        "brier": 0.2201959966365593,
+        "accuracy": 0.6615252784918595,
+        "auc": 0.599194685149338,
+        "hits": 1544
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC11",
+        "n": 2334,
+        "logloss": 0.6315211333089406,
+        "brier": 0.2201959966365593,
+        "accuracy": 0.6615252784918595,
+        "auc": 0.599194685149338,
+        "hits": 1544
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC12",
+        "n": 2334,
+        "logloss": 0.6315211333089406,
+        "brier": 0.2201959966365593,
+        "accuracy": 0.6615252784918595,
+        "auc": 0.599194685149338,
+        "hits": 1544
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC9",
+        "n": 2334,
+        "logloss": 0.6475045706501519,
+        "brier": 0.2275797645022051,
+        "accuracy": 0.6379605826906598,
+        "auc": 0.5719787372532003,
+        "hits": 1489
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC10",
+        "n": 2334,
+        "logloss": 0.6475045706501519,
+        "brier": 0.2275797645022051,
+        "accuracy": 0.6379605826906598,
+        "auc": 0.5719787372532003,
+        "hits": 1489
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC11",
+        "n": 2334,
+        "logloss": 0.6467307998903353,
+        "brier": 0.22742012276460916,
+        "accuracy": 0.6375321336760925,
+        "auc": 0.5710039819789925,
+        "hits": 1488
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC12",
+        "n": 2334,
+        "logloss": 0.6475045706501519,
+        "brier": 0.2275797645022051,
+        "accuracy": 0.6379605826906598,
+        "auc": 0.5719787372532003,
+        "hits": 1489
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "n": 2334,
+        "logloss": 0.6857350088646514,
+        "brier": 0.24626854195218673,
+        "accuracy": 0.5582690659811482,
+        "auc": 0.5683254650052885,
+        "hits": 1303
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "n": 2334,
+        "logloss": 0.6857350088646514,
+        "brier": 0.24626854195218673,
+        "accuracy": 0.5582690659811482,
+        "auc": 0.5683254650052885,
+        "hits": 1303
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "n": 2334,
+        "logloss": 0.6847758253296752,
+        "brier": 0.2458505311168598,
+        "accuracy": 0.5561268209083119,
+        "auc": 0.5687323331158948,
+        "hits": 1298
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC12",
+        "n": 2334,
+        "logloss": 0.6857350088646514,
+        "brier": 0.24626854195218673,
+        "accuracy": 0.5582690659811482,
+        "auc": 0.5683254650052885,
+        "hits": 1303
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC9",
+        "n": 2334,
+        "logloss": 0.6744578785433436,
+        "brier": 0.24071734124790356,
+        "accuracy": 0.5762639245929735,
+        "auc": 0.5696124923173334,
+        "hits": 1345
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC10",
+        "n": 2334,
+        "logloss": 0.6744578785433436,
+        "brier": 0.24071734124790356,
+        "accuracy": 0.5762639245929735,
+        "auc": 0.5696124923173334,
+        "hits": 1345
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC11",
+        "n": 2334,
+        "logloss": 0.6739643752210761,
+        "brier": 0.2404541440906952,
+        "accuracy": 0.5856898029134533,
+        "auc": 0.569873853625616,
+        "hits": 1367
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC12",
+        "n": 2334,
+        "logloss": 0.6739643752210761,
+        "brier": 0.2404541440906952,
+        "accuracy": 0.5856898029134533,
+        "auc": 0.569873853625616,
+        "hits": 1367
+      }
+    ],
+    "delta": [
+      {
+        "market": "1X2",
+        "against": "RC9",
+        "n": 2334,
+        "changed": 42,
+        "won": 15,
+        "lost": 12,
+        "net": 3
+      },
+      {
+        "market": "1X2",
+        "against": "RC10",
+        "n": 2334,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      },
+      {
+        "market": "1X2",
+        "against": "RC11",
+        "n": 2334,
+        "changed": 116,
+        "won": 37,
+        "lost": 44,
+        "net": -7
+      },
+      {
+        "market": "HTFT",
+        "against": "RC9",
+        "n": 2334,
+        "changed": 47,
+        "won": 10,
+        "lost": 9,
+        "net": 1
+      },
+      {
+        "market": "HTFT",
+        "against": "RC10",
+        "n": 2334,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      },
+      {
+        "market": "HTFT",
+        "against": "RC11",
+        "n": 2334,
+        "changed": 131,
+        "won": 20,
+        "lost": 29,
+        "net": -9
+      },
+      {
+        "market": "BTTS",
+        "against": "RC9",
+        "n": 2334,
+        "changed": 112,
+        "won": 60,
+        "lost": 52,
+        "net": 8
+      },
+      {
+        "market": "BTTS",
+        "against": "RC10",
+        "n": 2334,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      },
+      {
+        "market": "BTTS",
+        "against": "RC11",
+        "n": 2334,
+        "changed": 175,
+        "won": 97,
+        "lost": 78,
+        "net": 19
+      },
+      {
+        "market": "OU 1.5",
+        "against": "RC9",
+        "n": 2334,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      },
+      {
+        "market": "OU 1.5",
+        "against": "RC10",
+        "n": 2334,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      },
+      {
+        "market": "OU 1.5",
+        "against": "RC11",
+        "n": 2334,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      },
+      {
+        "market": "OU 2.5",
+        "against": "RC9",
+        "n": 2334,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      },
+      {
+        "market": "OU 2.5",
+        "against": "RC10",
+        "n": 2334,
+        "changed": 122,
+        "won": 68,
+        "lost": 54,
+        "net": 14
+      },
+      {
+        "market": "OU 2.5",
+        "against": "RC11",
+        "n": 2334,
+        "changed": 153,
+        "won": 76,
+        "lost": 77,
+        "net": -1
+      },
+      {
+        "market": "OU 3.5",
+        "against": "RC9",
+        "n": 2334,
+        "changed": 16,
+        "won": 7,
+        "lost": 9,
+        "net": -2
+      },
+      {
+        "market": "OU 3.5",
+        "against": "RC10",
+        "n": 2334,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      },
+      {
+        "market": "OU 3.5",
+        "against": "RC11",
+        "n": 2334,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      },
+      {
+        "market": "CORNER 8.5",
+        "against": "RC9",
+        "n": 2334,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      },
+      {
+        "market": "CORNER 8.5",
+        "against": "RC10",
+        "n": 2334,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      },
+      {
+        "market": "CORNER 8.5",
+        "against": "RC11",
+        "n": 2334,
+        "changed": 47,
+        "won": 24,
+        "lost": 23,
+        "net": 1
+      },
+      {
+        "market": "CORNER 9.5",
+        "against": "RC9",
+        "n": 2334,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      },
+      {
+        "market": "CORNER 9.5",
+        "against": "RC10",
+        "n": 2334,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      },
+      {
+        "market": "CORNER 9.5",
+        "against": "RC11",
+        "n": 2334,
+        "changed": 237,
+        "won": 121,
+        "lost": 116,
+        "net": 5
+      },
+      {
+        "market": "CORNER 10.5",
+        "against": "RC9",
+        "n": 2334,
+        "changed": 86,
+        "won": 54,
+        "lost": 32,
+        "net": 22
+      },
+      {
+        "market": "CORNER 10.5",
+        "against": "RC10",
+        "n": 2334,
+        "changed": 86,
+        "won": 54,
+        "lost": 32,
+        "net": 22
+      },
+      {
+        "market": "CORNER 10.5",
+        "against": "RC11",
+        "n": 2334,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      }
+    ],
+    "curve": [
+      {
+        "market": "1X2",
+        "model": "RC9",
+        "n": 233,
+        "hits": 178,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7639484978540773
+      },
+      {
+        "market": "1X2",
+        "model": "RC9",
+        "n": 466,
+        "hits": 325,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6974248927038627
+      },
+      {
+        "market": "1X2",
+        "model": "RC9",
+        "n": 700,
+        "hits": 460,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.6571428571428571
+      },
+      {
+        "market": "1X2",
+        "model": "RC9",
+        "n": 1167,
+        "hits": 687,
+        "coverage": 0.5,
+        "accuracy": 0.5886889460154242
+      },
+      {
+        "market": "1X2",
+        "model": "RC9",
+        "n": 1750,
+        "hits": 928,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.5302857142857142
+      },
+      {
+        "market": "1X2",
+        "model": "RC9",
+        "n": 2334,
+        "hits": 1146,
+        "coverage": 1.0,
+        "accuracy": 0.4910025706940874
+      },
+      {
+        "market": "1X2",
+        "model": "RC10",
+        "n": 233,
+        "hits": 178,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7639484978540773
+      },
+      {
+        "market": "1X2",
+        "model": "RC10",
+        "n": 466,
+        "hits": 325,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6974248927038627
+      },
+      {
+        "market": "1X2",
+        "model": "RC10",
+        "n": 700,
+        "hits": 459,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.6557142857142857
+      },
+      {
+        "market": "1X2",
+        "model": "RC10",
+        "n": 1167,
+        "hits": 689,
+        "coverage": 0.5,
+        "accuracy": 0.5904027420736933
+      },
+      {
+        "market": "1X2",
+        "model": "RC10",
+        "n": 1750,
+        "hits": 927,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.5297142857142857
+      },
+      {
+        "market": "1X2",
+        "model": "RC10",
+        "n": 2334,
+        "hits": 1149,
+        "coverage": 1.0,
+        "accuracy": 0.4922879177377892
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "n": 233,
+        "hits": 176,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7553648068669528
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "n": 466,
+        "hits": 337,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.723175965665236
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "n": 700,
+        "hits": 457,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.6528571428571428
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "n": 1167,
+        "hits": 691,
+        "coverage": 0.5,
+        "accuracy": 0.5921165381319623
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "n": 1750,
+        "hits": 925,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.5285714285714286
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "n": 2334,
+        "hits": 1156,
+        "coverage": 1.0,
+        "accuracy": 0.4952870608397601
+      },
+      {
+        "market": "1X2",
+        "model": "RC12",
+        "n": 233,
+        "hits": 178,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7639484978540773
+      },
+      {
+        "market": "1X2",
+        "model": "RC12",
+        "n": 466,
+        "hits": 325,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6974248927038627
+      },
+      {
+        "market": "1X2",
+        "model": "RC12",
+        "n": 700,
+        "hits": 459,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.6557142857142857
+      },
+      {
+        "market": "1X2",
+        "model": "RC12",
+        "n": 1167,
+        "hits": 689,
+        "coverage": 0.5,
+        "accuracy": 0.5904027420736933
+      },
+      {
+        "market": "1X2",
+        "model": "RC12",
+        "n": 1750,
+        "hits": 927,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.5297142857142857
+      },
+      {
+        "market": "1X2",
+        "model": "RC12",
+        "n": 2334,
+        "hits": 1149,
+        "coverage": 1.0,
+        "accuracy": 0.4922879177377892
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "n": 233,
+        "hits": 132,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.5665236051502146
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "n": 466,
+        "hits": 223,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.47854077253218885
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "n": 700,
+        "hits": 299,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.42714285714285716
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "n": 1167,
+        "hits": 435,
+        "coverage": 0.5,
+        "accuracy": 0.37275064267352187
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "n": 1750,
+        "hits": 583,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.33314285714285713
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "n": 2334,
+        "hits": 707,
+        "coverage": 1.0,
+        "accuracy": 0.3029134532990574
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "n": 233,
+        "hits": 138,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.592274678111588
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "n": 466,
+        "hits": 221,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.4742489270386266
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "n": 700,
+        "hits": 305,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.4357142857142857
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "n": 1167,
+        "hits": 440,
+        "coverage": 0.5,
+        "accuracy": 0.37703513281919454
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "n": 1750,
+        "hits": 584,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.33371428571428574
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "n": 2334,
+        "hits": 708,
+        "coverage": 1.0,
+        "accuracy": 0.3033419023136247
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "n": 233,
+        "hits": 127,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.5450643776824035
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "n": 466,
+        "hits": 226,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.48497854077253216
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "n": 700,
+        "hits": 301,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.43
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "n": 1167,
+        "hits": 441,
+        "coverage": 0.5,
+        "accuracy": 0.37789203084832906
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "n": 1750,
+        "hits": 584,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.33371428571428574
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "n": 2334,
+        "hits": 717,
+        "coverage": 1.0,
+        "accuracy": 0.30719794344473006
+      },
+      {
+        "market": "HTFT",
+        "model": "RC12",
+        "n": 233,
+        "hits": 138,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.592274678111588
+      },
+      {
+        "market": "HTFT",
+        "model": "RC12",
+        "n": 466,
+        "hits": 221,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.4742489270386266
+      },
+      {
+        "market": "HTFT",
+        "model": "RC12",
+        "n": 700,
+        "hits": 305,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.4357142857142857
+      },
+      {
+        "market": "HTFT",
+        "model": "RC12",
+        "n": 1167,
+        "hits": 440,
+        "coverage": 0.5,
+        "accuracy": 0.37703513281919454
+      },
+      {
+        "market": "HTFT",
+        "model": "RC12",
+        "n": 1750,
+        "hits": 584,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.33371428571428574
+      },
+      {
+        "market": "HTFT",
+        "model": "RC12",
+        "n": 2334,
+        "hits": 708,
+        "coverage": 1.0,
+        "accuracy": 0.3033419023136247
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "n": 233,
+        "hits": 163,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.6995708154506438
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "n": 466,
+        "hits": 299,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6416309012875536
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "n": 700,
+        "hits": 424,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.6057142857142858
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "n": 1167,
+        "hits": 711,
+        "coverage": 0.5,
+        "accuracy": 0.609254498714653
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "n": 1750,
+        "hits": 1022,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.584
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "n": 2334,
+        "hits": 1323,
+        "coverage": 1.0,
+        "accuracy": 0.5668380462724936
+      },
+      {
+        "market": "BTTS",
+        "model": "RC10",
+        "n": 233,
+        "hits": 160,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.6866952789699571
+      },
+      {
+        "market": "BTTS",
+        "model": "RC10",
+        "n": 466,
+        "hits": 289,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6201716738197425
+      },
+      {
+        "market": "BTTS",
+        "model": "RC10",
+        "n": 700,
+        "hits": 425,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.6071428571428571
+      },
+      {
+        "market": "BTTS",
+        "model": "RC10",
+        "n": 1167,
+        "hits": 706,
+        "coverage": 0.5,
+        "accuracy": 0.6049700085689803
+      },
+      {
+        "market": "BTTS",
+        "model": "RC10",
+        "n": 1750,
+        "hits": 1033,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.5902857142857143
+      },
+      {
+        "market": "BTTS",
+        "model": "RC10",
+        "n": 2334,
+        "hits": 1331,
+        "coverage": 1.0,
+        "accuracy": 0.5702656383890317
+      },
+      {
+        "market": "BTTS",
+        "model": "RC11",
+        "n": 233,
+        "hits": 160,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.6866952789699571
+      },
+      {
+        "market": "BTTS",
+        "model": "RC11",
+        "n": 466,
+        "hits": 297,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6373390557939914
+      },
+      {
+        "market": "BTTS",
+        "model": "RC11",
+        "n": 700,
+        "hits": 430,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.6142857142857143
+      },
+      {
+        "market": "BTTS",
+        "model": "RC11",
+        "n": 1167,
+        "hits": 708,
+        "coverage": 0.5,
+        "accuracy": 0.6066838046272494
+      },
+      {
+        "market": "BTTS",
+        "model": "RC11",
+        "n": 1750,
+        "hits": 1027,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.5868571428571429
+      },
+      {
+        "market": "BTTS",
+        "model": "RC11",
+        "n": 2334,
+        "hits": 1312,
+        "coverage": 1.0,
+        "accuracy": 0.5621251071122536
+      },
+      {
+        "market": "BTTS",
+        "model": "RC12",
+        "n": 233,
+        "hits": 160,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.6866952789699571
+      },
+      {
+        "market": "BTTS",
+        "model": "RC12",
+        "n": 466,
+        "hits": 289,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6201716738197425
+      },
+      {
+        "market": "BTTS",
+        "model": "RC12",
+        "n": 700,
+        "hits": 425,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.6071428571428571
+      },
+      {
+        "market": "BTTS",
+        "model": "RC12",
+        "n": 1167,
+        "hits": 706,
+        "coverage": 0.5,
+        "accuracy": 0.6049700085689803
+      },
+      {
+        "market": "BTTS",
+        "model": "RC12",
+        "n": 1750,
+        "hits": 1033,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.5902857142857143
+      },
+      {
+        "market": "BTTS",
+        "model": "RC12",
+        "n": 2334,
+        "hits": 1331,
+        "coverage": 1.0,
+        "accuracy": 0.5702656383890317
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "n": 233,
+        "hits": 211,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.9055793991416309
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "n": 466,
+        "hits": 408,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.8755364806866953
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "n": 700,
+        "hits": 598,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.8542857142857143
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "n": 1167,
+        "hits": 978,
+        "coverage": 0.5,
+        "accuracy": 0.8380462724935732
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "n": 1750,
+        "hits": 1421,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.812
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "n": 2334,
+        "hits": 1830,
+        "coverage": 1.0,
+        "accuracy": 0.7840616966580977
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "n": 233,
+        "hits": 212,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.9098712446351931
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "n": 466,
+        "hits": 400,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.8583690987124464
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "n": 700,
+        "hits": 595,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.85
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "n": 1167,
+        "hits": 972,
+        "coverage": 0.5,
+        "accuracy": 0.8329048843187661
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "n": 1750,
+        "hits": 1422,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.8125714285714286
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "n": 2334,
+        "hits": 1830,
+        "coverage": 1.0,
+        "accuracy": 0.7840616966580977
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "n": 233,
+        "hits": 211,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.9055793991416309
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "n": 466,
+        "hits": 407,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.8733905579399142
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "n": 700,
+        "hits": 594,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.8485714285714285
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "n": 1167,
+        "hits": 972,
+        "coverage": 0.5,
+        "accuracy": 0.8329048843187661
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "n": 1750,
+        "hits": 1418,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.8102857142857143
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "n": 2334,
+        "hits": 1830,
+        "coverage": 1.0,
+        "accuracy": 0.7840616966580977
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC12",
+        "n": 233,
+        "hits": 212,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.9098712446351931
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC12",
+        "n": 466,
+        "hits": 400,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.8583690987124464
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC12",
+        "n": 700,
+        "hits": 595,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.85
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC12",
+        "n": 1167,
+        "hits": 972,
+        "coverage": 0.5,
+        "accuracy": 0.8329048843187661
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC12",
+        "n": 1750,
+        "hits": 1422,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.8125714285714286
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC12",
+        "n": 2334,
+        "hits": 1830,
+        "coverage": 1.0,
+        "accuracy": 0.7840616966580977
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "n": 233,
+        "hits": 178,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7639484978540773
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "n": 466,
+        "hits": 327,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.7017167381974249
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "n": 700,
+        "hits": 475,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.6785714285714286
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "n": 1167,
+        "hits": 741,
+        "coverage": 0.5,
+        "accuracy": 0.6349614395886889
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "n": 1750,
+        "hits": 1068,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.6102857142857143
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "n": 2334,
+        "hits": 1357,
+        "coverage": 1.0,
+        "accuracy": 0.5814053127677806
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC10",
+        "n": 233,
+        "hits": 179,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7682403433476395
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC10",
+        "n": 466,
+        "hits": 320,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6866952789699571
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC10",
+        "n": 700,
+        "hits": 482,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.6885714285714286
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC10",
+        "n": 1167,
+        "hits": 749,
+        "coverage": 0.5,
+        "accuracy": 0.6418166238217652
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC10",
+        "n": 1750,
+        "hits": 1060,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.6057142857142858
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC10",
+        "n": 2334,
+        "hits": 1343,
+        "coverage": 1.0,
+        "accuracy": 0.5754070265638389
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC11",
+        "n": 233,
+        "hits": 176,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7553648068669528
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC11",
+        "n": 466,
+        "hits": 328,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.703862660944206
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC11",
+        "n": 700,
+        "hits": 483,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.69
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC11",
+        "n": 1167,
+        "hits": 743,
+        "coverage": 0.5,
+        "accuracy": 0.636675235646958
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC11",
+        "n": 1750,
+        "hits": 1057,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.604
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC11",
+        "n": 2334,
+        "hits": 1358,
+        "coverage": 1.0,
+        "accuracy": 0.5818337617823479
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC12",
+        "n": 233,
+        "hits": 178,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7639484978540773
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC12",
+        "n": 466,
+        "hits": 327,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.7017167381974249
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC12",
+        "n": 700,
+        "hits": 475,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.6785714285714286
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC12",
+        "n": 1167,
+        "hits": 741,
+        "coverage": 0.5,
+        "accuracy": 0.6349614395886889
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC12",
+        "n": 1750,
+        "hits": 1068,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.6102857142857143
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC12",
+        "n": 2334,
+        "hits": 1357,
+        "coverage": 1.0,
+        "accuracy": 0.5814053127677806
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC9",
+        "n": 233,
+        "hits": 186,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7982832618025751
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC9",
+        "n": 466,
+        "hits": 357,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.7660944206008584
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC9",
+        "n": 700,
+        "hits": 513,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.7328571428571429
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC9",
+        "n": 1167,
+        "hits": 842,
+        "coverage": 0.5,
+        "accuracy": 0.7215081405312768
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC9",
+        "n": 1750,
+        "hits": 1213,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.6931428571428572
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC9",
+        "n": 2334,
+        "hits": 1546,
+        "coverage": 1.0,
+        "accuracy": 0.662382176520994
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC10",
+        "n": 233,
+        "hits": 182,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7811158798283262
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC10",
+        "n": 466,
+        "hits": 355,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.7618025751072961
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC10",
+        "n": 700,
+        "hits": 515,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.7357142857142858
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC10",
+        "n": 1167,
+        "hits": 837,
+        "coverage": 0.5,
+        "accuracy": 0.7172236503856041
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC10",
+        "n": 1750,
+        "hits": 1213,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.6931428571428572
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC10",
+        "n": 2334,
+        "hits": 1544,
+        "coverage": 1.0,
+        "accuracy": 0.6615252784918595
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC11",
+        "n": 233,
+        "hits": 182,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7811158798283262
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC11",
+        "n": 466,
+        "hits": 355,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.7618025751072961
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC11",
+        "n": 700,
+        "hits": 515,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.7357142857142858
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC11",
+        "n": 1167,
+        "hits": 837,
+        "coverage": 0.5,
+        "accuracy": 0.7172236503856041
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC11",
+        "n": 1750,
+        "hits": 1213,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.6931428571428572
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC11",
+        "n": 2334,
+        "hits": 1544,
+        "coverage": 1.0,
+        "accuracy": 0.6615252784918595
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC12",
+        "n": 233,
+        "hits": 182,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7811158798283262
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC12",
+        "n": 466,
+        "hits": 355,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.7618025751072961
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC12",
+        "n": 700,
+        "hits": 515,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.7357142857142858
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC12",
+        "n": 1167,
+        "hits": 837,
+        "coverage": 0.5,
+        "accuracy": 0.7172236503856041
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC12",
+        "n": 1750,
+        "hits": 1213,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.6931428571428572
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC12",
+        "n": 2334,
+        "hits": 1544,
+        "coverage": 1.0,
+        "accuracy": 0.6615252784918595
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC9",
+        "n": 233,
+        "hits": 172,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7381974248927039
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC9",
+        "n": 466,
+        "hits": 332,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.7124463519313304
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC9",
+        "n": 700,
+        "hits": 497,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.71
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC9",
+        "n": 1167,
+        "hits": 798,
+        "coverage": 0.5,
+        "accuracy": 0.6838046272493573
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC9",
+        "n": 1750,
+        "hits": 1175,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.6714285714285714
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC9",
+        "n": 2334,
+        "hits": 1489,
+        "coverage": 1.0,
+        "accuracy": 0.6379605826906598
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC10",
+        "n": 233,
+        "hits": 172,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7381974248927039
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC10",
+        "n": 466,
+        "hits": 332,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.7124463519313304
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC10",
+        "n": 700,
+        "hits": 497,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.71
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC10",
+        "n": 1167,
+        "hits": 798,
+        "coverage": 0.5,
+        "accuracy": 0.6838046272493573
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC10",
+        "n": 1750,
+        "hits": 1175,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.6714285714285714
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC10",
+        "n": 2334,
+        "hits": 1489,
+        "coverage": 1.0,
+        "accuracy": 0.6379605826906598
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC11",
+        "n": 233,
+        "hits": 176,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7553648068669528
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC11",
+        "n": 466,
+        "hits": 337,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.723175965665236
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC11",
+        "n": 700,
+        "hits": 497,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.71
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC11",
+        "n": 1167,
+        "hits": 803,
+        "coverage": 0.5,
+        "accuracy": 0.68808911739503
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC11",
+        "n": 1750,
+        "hits": 1171,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.6691428571428572
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC11",
+        "n": 2334,
+        "hits": 1488,
+        "coverage": 1.0,
+        "accuracy": 0.6375321336760925
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC12",
+        "n": 233,
+        "hits": 172,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.7381974248927039
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC12",
+        "n": 466,
+        "hits": 332,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.7124463519313304
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC12",
+        "n": 700,
+        "hits": 497,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.71
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC12",
+        "n": 1167,
+        "hits": 798,
+        "coverage": 0.5,
+        "accuracy": 0.6838046272493573
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC12",
+        "n": 1750,
+        "hits": 1175,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.6714285714285714
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC12",
+        "n": 2334,
+        "hits": 1489,
+        "coverage": 1.0,
+        "accuracy": 0.6379605826906598
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "n": 233,
+        "hits": 141,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.6051502145922747
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "n": 466,
+        "hits": 280,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6008583690987125
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "n": 700,
+        "hits": 416,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.5942857142857143
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "n": 1167,
+        "hits": 683,
+        "coverage": 0.5,
+        "accuracy": 0.585261353898886
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "n": 1750,
+        "hits": 995,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.5685714285714286
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "n": 2334,
+        "hits": 1303,
+        "coverage": 1.0,
+        "accuracy": 0.5582690659811482
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "n": 233,
+        "hits": 141,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.6051502145922747
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "n": 466,
+        "hits": 280,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6008583690987125
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "n": 700,
+        "hits": 416,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.5942857142857143
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "n": 1167,
+        "hits": 683,
+        "coverage": 0.5,
+        "accuracy": 0.585261353898886
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "n": 1750,
+        "hits": 995,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.5685714285714286
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "n": 2334,
+        "hits": 1303,
+        "coverage": 1.0,
+        "accuracy": 0.5582690659811482
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "n": 233,
+        "hits": 149,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.6394849785407726
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "n": 466,
+        "hits": 285,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6115879828326181
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "n": 700,
+        "hits": 411,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.5871428571428572
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "n": 1167,
+        "hits": 683,
+        "coverage": 0.5,
+        "accuracy": 0.585261353898886
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "n": 1750,
+        "hits": 1000,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.5714285714285714
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "n": 2334,
+        "hits": 1298,
+        "coverage": 1.0,
+        "accuracy": 0.5561268209083119
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC12",
+        "n": 233,
+        "hits": 141,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.6051502145922747
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC12",
+        "n": 466,
+        "hits": 280,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6008583690987125
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC12",
+        "n": 700,
+        "hits": 416,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.5942857142857143
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC12",
+        "n": 1167,
+        "hits": 683,
+        "coverage": 0.5,
+        "accuracy": 0.585261353898886
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC12",
+        "n": 1750,
+        "hits": 995,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.5685714285714286
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC12",
+        "n": 2334,
+        "hits": 1303,
+        "coverage": 1.0,
+        "accuracy": 0.5582690659811482
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC9",
+        "n": 233,
+        "hits": 162,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.6952789699570815
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC9",
+        "n": 466,
+        "hits": 311,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6673819742489271
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC9",
+        "n": 700,
+        "hits": 452,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.6457142857142857
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC9",
+        "n": 1167,
+        "hits": 729,
+        "coverage": 0.5,
+        "accuracy": 0.6246786632390745
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC9",
+        "n": 1750,
+        "hits": 1059,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.6051428571428571
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC9",
+        "n": 2334,
+        "hits": 1345,
+        "coverage": 1.0,
+        "accuracy": 0.5762639245929735
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC10",
+        "n": 233,
+        "hits": 162,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.6952789699570815
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC10",
+        "n": 466,
+        "hits": 311,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6673819742489271
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC10",
+        "n": 700,
+        "hits": 452,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.6457142857142857
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC10",
+        "n": 1167,
+        "hits": 729,
+        "coverage": 0.5,
+        "accuracy": 0.6246786632390745
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC10",
+        "n": 1750,
+        "hits": 1059,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.6051428571428571
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC10",
+        "n": 2334,
+        "hits": 1345,
+        "coverage": 1.0,
+        "accuracy": 0.5762639245929735
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC11",
+        "n": 233,
+        "hits": 149,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.6394849785407726
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC11",
+        "n": 466,
+        "hits": 310,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6652360515021459
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC11",
+        "n": 700,
+        "hits": 453,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.6471428571428571
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC11",
+        "n": 1167,
+        "hits": 734,
+        "coverage": 0.5,
+        "accuracy": 0.6289631533847472
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC11",
+        "n": 1750,
+        "hits": 1063,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.6074285714285714
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC11",
+        "n": 2334,
+        "hits": 1367,
+        "coverage": 1.0,
+        "accuracy": 0.5856898029134533
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC12",
+        "n": 233,
+        "hits": 149,
+        "coverage": 0.09982862039417309,
+        "accuracy": 0.6394849785407726
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC12",
+        "n": 466,
+        "hits": 310,
+        "coverage": 0.19965724078834618,
+        "accuracy": 0.6652360515021459
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC12",
+        "n": 700,
+        "hits": 453,
+        "coverage": 0.29991431019708653,
+        "accuracy": 0.6471428571428571
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC12",
+        "n": 1167,
+        "hits": 734,
+        "coverage": 0.5,
+        "accuracy": 0.6289631533847472
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC12",
+        "n": 1750,
+        "hits": 1063,
+        "coverage": 0.7497857754927164,
+        "accuracy": 0.6074285714285714
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC12",
+        "n": 2334,
+        "hits": 1367,
+        "coverage": 1.0,
+        "accuracy": 0.5856898029134533
+      }
+    ],
+    "audit": [
+      {
+        "market": "1X2",
+        "against": "RC10",
+        "weeks": 21,
+        "gain": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "verified": true
+      },
+      {
+        "market": "HTFT",
+        "against": "RC10",
+        "weeks": 21,
+        "gain": 2.7113415768480685e-18,
+        "lo": -3.232361954228765e-18,
+        "hi": 8.620338306103102e-18,
+        "verified": true
+      }
+    ],
+    "classes": [
+      {
+        "market": "1X2",
+        "label": "1",
+        "n": 1590,
+        "hits": 800,
+        "selected": 232,
+        "actual": 1004,
+        "precision": 0.5031446540880503,
+        "lower": 0.47859027212455696
+      },
+      {
+        "market": "1X2",
+        "label": "X",
+        "n": 0,
+        "hits": 0,
+        "selected": 0,
+        "actual": 598,
+        "precision": null,
+        "lower": 0.0
+      },
+      {
+        "market": "1X2",
+        "label": "2",
+        "n": 744,
+        "hits": 349,
+        "selected": 56,
+        "actual": 732,
+        "precision": 0.46908602150537637,
+        "lower": 0.4334768890420989
+      },
+      {
+        "market": "HTFT",
+        "label": "1/1",
+        "n": 1556,
+        "hits": 485,
+        "selected": 227,
+        "actual": 613,
+        "precision": 0.3116966580976864,
+        "lower": 0.2891692902509149
+      },
+      {
+        "market": "HTFT",
+        "label": "1/X",
+        "n": 0,
+        "hits": 0,
+        "selected": 0,
+        "actual": 122,
+        "precision": null,
+        "lower": 0.0
+      },
+      {
+        "market": "HTFT",
+        "label": "1/2",
+        "n": 0,
+        "hits": 0,
+        "selected": 0,
+        "actual": 59,
+        "precision": null,
+        "lower": 0.0
+      },
+      {
+        "market": "HTFT",
+        "label": "X/1",
+        "n": 0,
+        "hits": 0,
+        "selected": 0,
+        "actual": 328,
+        "precision": null,
+        "lower": 0.0
+      },
+      {
+        "market": "HTFT",
+        "label": "X/X",
+        "n": 20,
+        "hits": 4,
+        "selected": 0,
+        "actual": 338,
+        "precision": 0.2,
+        "lower": 0.08065635327119998
+      },
+      {
+        "market": "HTFT",
+        "label": "X/2",
+        "n": 0,
+        "hits": 0,
+        "selected": 0,
+        "actual": 246,
+        "precision": null,
+        "lower": 0.0
+      },
+      {
+        "market": "HTFT",
+        "label": "2/1",
+        "n": 0,
+        "hits": 0,
+        "selected": 0,
+        "actual": 63,
+        "precision": null,
+        "lower": 0.0
+      },
+      {
+        "market": "HTFT",
+        "label": "2/X",
+        "n": 0,
+        "hits": 0,
+        "selected": 0,
+        "actual": 138,
+        "precision": null,
+        "lower": 0.0
+      },
+      {
+        "market": "HTFT",
+        "label": "2/2",
+        "n": 758,
+        "hits": 219,
+        "selected": 65,
+        "actual": 427,
+        "precision": 0.28891820580474936,
+        "lower": 0.2577787017962059
+      },
+      {
+        "market": "BTTS",
+        "label": "no",
+        "n": 382,
+        "hits": 196,
+        "selected": 380,
+        "actual": 1013,
+        "precision": 0.5130890052356021,
+        "lower": 0.4630846887405879
+      },
+      {
+        "market": "BTTS",
+        "label": "yes",
+        "n": 1952,
+        "hits": 1135,
+        "selected": 1947,
+        "actual": 1321,
+        "precision": 0.5814549180327869,
+        "lower": 0.5594309074889391
+      },
+      {
+        "market": "OU 1.5",
+        "label": "under",
+        "n": 0,
+        "hits": 0,
+        "selected": 0,
+        "actual": 504,
+        "precision": null,
+        "lower": 0.0
+      },
+      {
+        "market": "OU 1.5",
+        "label": "over",
+        "n": 2334,
+        "hits": 1830,
+        "selected": 0,
+        "actual": 1830,
+        "precision": 0.7840616966580977,
+        "lower": 0.7669086794577942
+      },
+      {
+        "market": "OU 2.5",
+        "label": "under",
+        "n": 833,
+        "hits": 443,
+        "selected": 0,
+        "actual": 1030,
+        "precision": 0.531812725090036,
+        "lower": 0.49785804915418136
+      },
+      {
+        "market": "OU 2.5",
+        "label": "over",
+        "n": 1501,
+        "hits": 914,
+        "selected": 0,
+        "actual": 1304,
+        "precision": 0.608927381745503,
+        "lower": 0.5839917686892468
+      },
+      {
+        "market": "OU 3.5",
+        "label": "under",
+        "n": 2210,
+        "hits": 1474,
+        "selected": 0,
+        "actual": 1528,
+        "precision": 0.6669683257918552,
+        "lower": 0.6470438377259994
+      },
+      {
+        "market": "OU 3.5",
+        "label": "over",
+        "n": 124,
+        "hits": 70,
+        "selected": 0,
+        "actual": 806,
+        "precision": 0.5645161290322581,
+        "lower": 0.4766059129009367
+      },
+      {
+        "market": "CORNER 8.5",
+        "label": "under",
+        "n": 25,
+        "hits": 9,
+        "selected": 0,
+        "actual": 838,
+        "precision": 0.36,
+        "lower": 0.20247656431735636
+      },
+      {
+        "market": "CORNER 8.5",
+        "label": "over",
+        "n": 2309,
+        "hits": 1480,
+        "selected": 0,
+        "actual": 1496,
+        "precision": 0.6409701169337375,
+        "lower": 0.6211836400110111
+      },
+      {
+        "market": "CORNER 9.5",
+        "label": "under",
+        "n": 748,
+        "hits": 406,
+        "selected": 748,
+        "actual": 1095,
+        "precision": 0.5427807486631016,
+        "lower": 0.5069518634888683
+      },
+      {
+        "market": "CORNER 9.5",
+        "label": "over",
+        "n": 1586,
+        "hits": 897,
+        "selected": 1586,
+        "actual": 1239,
+        "precision": 0.5655737704918032,
+        "lower": 0.5410489440030115
+      },
+      {
+        "market": "CORNER 10.5",
+        "label": "under",
+        "n": 2033,
+        "hits": 1209,
+        "selected": 0,
+        "actual": 1352,
+        "precision": 0.5946876537137236,
+        "lower": 0.5731868653225649
+      },
+      {
+        "market": "CORNER 10.5",
+        "label": "over",
+        "n": 301,
+        "hits": 158,
+        "selected": 0,
+        "actual": 982,
+        "precision": 0.5249169435215947,
+        "lower": 0.46854258751692185
+      }
+    ],
+    "equal": [
+      {
+        "market": "1X2",
+        "model": "RC9",
+        "mode": "RC12 seçimleri",
+        "n": 288,
+        "hits": 213,
+        "accuracy": 0.7395833333333334
+      },
+      {
+        "market": "1X2",
+        "model": "RC9",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 325,
+        "accuracy": 0.6974248927038627
+      },
+      {
+        "market": "1X2",
+        "model": "RC10",
+        "mode": "RC12 seçimleri",
+        "n": 288,
+        "hits": 213,
+        "accuracy": 0.7395833333333334
+      },
+      {
+        "market": "1X2",
+        "model": "RC10",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 325,
+        "accuracy": 0.6974248927038627
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "mode": "RC12 seçimleri",
+        "n": 288,
+        "hits": 213,
+        "accuracy": 0.7395833333333334
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 325,
+        "accuracy": 0.6974248927038627
+      },
+      {
+        "market": "1X2",
+        "model": "RC12",
+        "mode": "RC12 seçimleri",
+        "n": 288,
+        "hits": 213,
+        "accuracy": 0.7395833333333334
+      },
+      {
+        "market": "1X2",
+        "model": "RC12",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 325,
+        "accuracy": 0.6974248927038627
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "mode": "RC12 seçimleri",
+        "n": 292,
+        "hits": 158,
+        "accuracy": 0.541095890410959
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 221,
+        "accuracy": 0.4742489270386266
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "mode": "RC12 seçimleri",
+        "n": 292,
+        "hits": 158,
+        "accuracy": 0.541095890410959
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 221,
+        "accuracy": 0.4742489270386266
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "mode": "RC12 seçimleri",
+        "n": 292,
+        "hits": 158,
+        "accuracy": 0.541095890410959
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 221,
+        "accuracy": 0.4742489270386266
+      },
+      {
+        "market": "HTFT",
+        "model": "RC12",
+        "mode": "RC12 seçimleri",
+        "n": 292,
+        "hits": 158,
+        "accuracy": 0.541095890410959
+      },
+      {
+        "market": "HTFT",
+        "model": "RC12",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 221,
+        "accuracy": 0.4742489270386266
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "mode": "RC12 seçimleri",
+        "n": 2327,
+        "hits": 1320,
+        "accuracy": 0.5672539750752041
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 289,
+        "accuracy": 0.6201716738197425
+      },
+      {
+        "market": "BTTS",
+        "model": "RC10",
+        "mode": "RC12 seçimleri",
+        "n": 2327,
+        "hits": 1327,
+        "accuracy": 0.5702621400945423
+      },
+      {
+        "market": "BTTS",
+        "model": "RC10",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 289,
+        "accuracy": 0.6201716738197425
+      },
+      {
+        "market": "BTTS",
+        "model": "RC11",
+        "mode": "RC12 seçimleri",
+        "n": 2327,
+        "hits": 1309,
+        "accuracy": 0.5625268586162441
+      },
+      {
+        "market": "BTTS",
+        "model": "RC11",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 289,
+        "accuracy": 0.6201716738197425
+      },
+      {
+        "market": "BTTS",
+        "model": "RC12",
+        "mode": "RC12 seçimleri",
+        "n": 2327,
+        "hits": 1327,
+        "accuracy": 0.5702621400945423
+      },
+      {
+        "market": "BTTS",
+        "model": "RC12",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 289,
+        "accuracy": 0.6201716738197425
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 400,
+        "accuracy": 0.8583690987124464
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 400,
+        "accuracy": 0.8583690987124464
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 400,
+        "accuracy": 0.8583690987124464
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC12",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC12",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 400,
+        "accuracy": 0.8583690987124464
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 327,
+        "accuracy": 0.7017167381974249
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC10",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC10",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 327,
+        "accuracy": 0.7017167381974249
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC11",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC11",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 327,
+        "accuracy": 0.7017167381974249
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC12",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC12",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 327,
+        "accuracy": 0.7017167381974249
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC9",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC9",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 355,
+        "accuracy": 0.7618025751072961
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC10",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC10",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 355,
+        "accuracy": 0.7618025751072961
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC11",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC11",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 355,
+        "accuracy": 0.7618025751072961
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC12",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC12",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 355,
+        "accuracy": 0.7618025751072961
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC9",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC9",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 332,
+        "accuracy": 0.7124463519313304
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC10",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC10",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 332,
+        "accuracy": 0.7124463519313304
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC11",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC11",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 332,
+        "accuracy": 0.7124463519313304
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC12",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC12",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 332,
+        "accuracy": 0.7124463519313304
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "mode": "RC12 seçimleri",
+        "n": 2334,
+        "hits": 1303,
+        "accuracy": 0.5582690659811482
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 280,
+        "accuracy": 0.6008583690987125
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "mode": "RC12 seçimleri",
+        "n": 2334,
+        "hits": 1303,
+        "accuracy": 0.5582690659811482
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 280,
+        "accuracy": 0.6008583690987125
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "mode": "RC12 seçimleri",
+        "n": 2334,
+        "hits": 1298,
+        "accuracy": 0.5561268209083119
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 280,
+        "accuracy": 0.6008583690987125
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC12",
+        "mode": "RC12 seçimleri",
+        "n": 2334,
+        "hits": 1303,
+        "accuracy": 0.5582690659811482
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC12",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 280,
+        "accuracy": 0.6008583690987125
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC9",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC9",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 310,
+        "accuracy": 0.6652360515021459
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC10",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC10",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 310,
+        "accuracy": 0.6652360515021459
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC11",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC11",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 310,
+        "accuracy": 0.6652360515021459
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC12",
+        "mode": "RC12 seçimleri",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC12",
+        "mode": "RC12 ilk %20",
+        "n": 466,
+        "hits": 310,
+        "accuracy": 0.6652360515021459
+      }
+    ],
+    "leaders": [
+      {
+        "market": "1X2",
+        "loss": 1.0104992379103028,
+        "models": "RC11"
+      },
+      {
+        "market": "HTFT",
+        "loss": 1.8966976857045625,
+        "models": "RC11"
+      },
+      {
+        "market": "BTTS",
+        "loss": 0.6790630319901789,
+        "models": "RC9"
+      },
+      {
+        "market": "OU 1.5",
+        "loss": 0.5104812401983712,
+        "models": "RC9"
+      },
+      {
+        "market": "OU 2.5",
+        "loss": 0.6689073918622969,
+        "models": "RC9 · RC12"
+      },
+      {
+        "market": "OU 3.5",
+        "loss": 0.630422133287026,
+        "models": "RC9"
+      },
+      {
+        "market": "CORNER 8.5",
+        "loss": 0.6467307998903353,
+        "models": "RC11"
+      },
+      {
+        "market": "CORNER 9.5",
+        "loss": 0.6847758253296752,
+        "models": "RC11"
+      },
+      {
+        "market": "CORNER 10.5",
+        "loss": 0.6739643752210761,
+        "models": "RC11 · RC12"
+      }
+    ]
+  },
+  "draw": {
+    "cut": 0.271668,
+    "enabled": true,
+    "confirm": {
+      "n": 2133,
+      "observed": 570,
+      "signals": 941,
+      "hits": 272,
+      "precision": 0.28905419766206164,
+      "recall": 0.47719298245614034,
+      "f1": 0.3600264725347452,
+      "false": 669
+    },
+    "candidate": {
+      "n": 2334,
+      "observed": 598,
+      "signals": 998,
+      "hits": 299,
+      "precision": 0.2995991983967936,
+      "recall": 0.5,
+      "f1": 0.37468671679197996,
+      "false": 699
+    },
+    "active": {
+      "n": 2334,
+      "observed": 598,
+      "signals": 998,
+      "hits": 299,
+      "precision": 0.2995991983967936,
+      "recall": 0.5,
+      "f1": 0.37468671679197996,
+      "false": 699
+    }
+  },
+  "half": {
+    "cut": 0.410742,
+    "enabled": true,
+    "confirm": {
+      "n": 2133,
+      "observed": 876,
+      "signals": 701,
+      "hits": 310,
+      "precision": 0.442225392296719,
+      "recall": 0.3538812785388128,
+      "f1": 0.39315155358275206,
+      "false": 391
+    },
+    "candidate": {
+      "n": 2334,
+      "observed": 912,
+      "signals": 584,
+      "hits": 242,
+      "precision": 0.4143835616438356,
+      "recall": 0.26535087719298245,
+      "f1": 0.3235294117647059,
+      "false": 342
+    },
+    "active": {
+      "n": 2334,
+      "observed": 912,
+      "signals": 584,
+      "hits": 242,
+      "precision": 0.4143835616438356,
+      "recall": 0.26535087719298245,
+      "f1": 0.3235294117647059,
+      "false": 342
+    }
+  },
+  "conditional_weight": 0.0,
+  "adjusted": {
+    "BTTS": 0,
+    "OU 1.5": 0,
+    "OU 2.5": 0,
+    "OU 3.5": 0,
+    "CORNER 8.5": 0,
+    "CORNER 9.5": 0,
+    "CORNER 10.5": 0
+  }
+}
