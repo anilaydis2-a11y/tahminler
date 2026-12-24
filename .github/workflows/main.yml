@@ -313,6 +313,22 @@ jobs:
           if compgen -G 'rc12_shadow/*.json' > /dev/null; then git add rc12_shadow; fi
           python -c "import json; d=json.load(open('docs/rc12-status.json')); print('### RC12'); print('Aktif',d['active'],'· Canlı sonuç',d['settled'],'· Günlük seçim',len(d['ranked']),'· Eksik',d['missing'])" >> "$GITHUB_STEP_SUMMARY"
 
+      - name: RC13 mac analizi ve bagimsiz secim kontrolu
+        id: rc13
+        if: steps.rc12.outcome == 'success'
+        continue-on-error: true
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python -m unittest test_rc13
+          python rc13_daily.py
+          for f in rc13.html rc13-status.json rc13-{scores,classes,audit,checks,ranked,choices,candidates,recent}.csv; do
+            test -s "docs/$f"
+          done
+          if compgen -G 'rc13_shadow/*.json' > /dev/null; then git add rc13_shadow; fi
+          python -c "import json; d=json.load(open('docs/rc13-status.json')); print('### RC13'); print('Aktif',d['active'],'· Canlı sonuç',d['settled'],'· Günlük seçim',len(d['ranked']),'· Eksik',d['missing'])" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Raporlari depoya kaydet
         run: |
           git config user.name "rapor-bot"
@@ -321,12 +337,13 @@ jobs:
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
 
-      - name: RC12 daily artifact
-        if: steps.rc12.outcome == 'success'
+      - name: RC13 daily artifact
+        if: steps.rc13.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc12-p0-p1-p2
+          name: v40-rc13-p0-p1-p2
           path: |
+            docs/rc13*
             docs/rc12*
             docs/rc11*
             docs/rc10*
@@ -413,4 +430,10 @@ jobs:
         if: steps.rc12.outcome == 'failure'
         run: |
           echo "::error::RC12 tamamlanamadi. Package3 aktif kaldi."
+          exit 1
+
+      - name: RC13 deney durumunu bildir
+        if: steps.rc13.outcome == 'failure'
+        run: |
+          echo "::error::RC13 tamamlanamadi. Package3 aktif kaldi."
           exit 1
