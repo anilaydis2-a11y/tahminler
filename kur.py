@@ -12,18 +12,18 @@ def digest(data):
 
 
 def install():
-    parser = argparse.ArgumentParser(description="RC12 P0, P1 ve P2 kurulumu")
+    parser = argparse.ArgumentParser(description="RC13 P0, P1 ve P2 kurulumu")
     parser.add_argument("repo",type=Path)
     parser.add_argument("--kontrol",action="store_true")
     args = parser.parse_args()
     root = args.repo.resolve(strict=True)
     package = Path(__file__).resolve().parent
     manifest = json.loads((package/"manifest.json").read_text(encoding="utf8"))
-    if not all((root/x).is_file() for x in ("rc11_daily.py","production401.py","package4_archive/protocol.json")):
-        raise SystemExit("Hedef dizinde gerekli RC11 dosyaları bulunamadı.")
+    if not all((root/x).is_file() for x in ("rc12_daily.py","production401.py","package4_archive/protocol.json")):
+        raise SystemExit("Hedef dizinde gerekli RC12 dosyaları bulunamadı.")
     for name,h in json.loads((package/"uyumluluk.json").read_text(encoding="utf8")).items():
         if not (root/name).is_file() or digest((root/name).read_bytes())!=h:
-            raise SystemExit("RC11 bileşeni uyumsuz. Dosyalar korunuyor. "+name)
+            raise SystemExit("RC12 bileşeni uyumsuz. Dosyalar korunuyor. "+name)
     changes = {}
     for name,entry in manifest.items():
         path = root/name
@@ -32,21 +32,21 @@ def install():
             raise SystemExit("Geçersiz yol "+name)
         new = (package/"dosyalar"/name).read_bytes()
         old = path.read_bytes() if path.exists() else None
-        if digest(new)!=entry["rc12"]:
+        if digest(new)!=entry["rc13"]:
             raise SystemExit("Paket bütünlüğü hatası "+name)
         current = digest(old) if old is not None else None
-        if current==entry["rc12"]:
+        if current==entry["rc13"]:
             continue
-        if current!=entry["rc11"]:
+        if current!=entry["rc12"]:
             raise SystemExit("Yerel değişiklik veya farklı sürüm bulundu. Dosyalar korunuyor. "+name)
         changes[name] = old,new
     if not changes:
-        print("RC12 zaten kurulu.")
+        print("RC13 zaten kurulu.")
         return
     print("Uyumlu dosyalar",*changes,sep="\n")
     if args.kontrol:
         return
-    with tempfile.NamedTemporaryFile(dir=root.parent,prefix="rc12-yedek-",suffix=".zip",delete=False) as f:
+    with tempfile.NamedTemporaryFile(dir=root.parent,prefix="rc13-yedek-",suffix=".zip",delete=False) as f:
         with zipfile.ZipFile(f,"w",zipfile.ZIP_DEFLATED) as z:
             for name,(old,new) in changes.items():
                 if old is not None:
@@ -69,7 +69,7 @@ def install():
             else:
                 (root/name).write_bytes(old)
         raise
-    print("RC12 dosyaları yerleştirildi. GitHub'a gönderim yapılmadı.")
+    print("RC13 dosyaları yerleştirildi. GitHub'a gönderim yapılmadı.")
 
 
 if __name__=="__main__":

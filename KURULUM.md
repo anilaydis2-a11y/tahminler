@@ -1,75 +1,58 @@
-# Günlük Futbol Analizi · RC12
+# Günlük futbol analizi · v4.0 RC13
 
-Bu güncelleme RC11 üzerine kurulur. Denenen sürüm 45dc7ff69bbe0b3a7049bf91a7754da07f77090b. Package3 üretimde kalır. RC12 kendi tahminlerini kaydeder ve otomatik üretim geçişi yapmaz. Paket yeni bir API anahtarı veya Python bağımlılığı gerektirmez.
+RC12 yüklü günlük analiz deposu için gölge test güncellemesi. Package3 üretimde kalır. Kurucu GitHub’a bağlanmaz. Mevcut Python 3.12 ortamına yeni bağımlılık eklenmez.
 
-## Kurulum
+## Hızlı kurulum
 
-1. ZIP’i deponun dışına çıkarın. Örnek rapor için ornek/rc12.html dosyasını açın. CSV ve JSON dosyalarını yanında tutun.
-2. Kurucunun bulunduğu klasörde Python 3.12 ile aşağıdaki iki komutu çalıştırın. ../tahminler yerine güncel RC11 depo yolunuzu yazın. Windows’ta python yerine py -3.12 kullanılabilir.
+1. ZIP’i deponun dışına açın. Örnek ekran için `ornek/rc13.html` dosyasını açabilirsiniz.
+2. Paket klasöründe aşağıdaki komutları çalıştırın. `../tahminler` yerine RC12 deponuzun yolunu kullanın. Windows’ta `python` yerine `py -3.12` kullanılabilir.
 
 ```sh
 python kur.py ../tahminler --kontrol
 python kur.py ../tahminler
 ```
 
-3. Kurucu uyumluluk ve dosya bütünlüğünü denetler. Yerel değişiklik algılarsa durur. Üst klasörde rc12-yedek-…zip oluşturur ve yedi dosyayı yerleştirir. Değişiklikleri inceleyip tek commit ile GitHub’a gönderin. Kurucu gönderim yapmaz.
-4. **Elle yükleme** için yalnızca dosyalar/ klasörünün içeriğini depo köküne kopyalayın. Altı Python dosyasını ve gizli .github/workflows/main.yml dosyasını aynı yollarla yükleyin. Özel iş akışınız varsa farkları inceleyin. kur.py, ornek/ ve paket manifestlerini depoya kopyalamayın.
-5. GitHub → Actions → Gunluk futbol analizi → Run workflow. RC12 aşamasında 32 test, ardından v40-rc12-p0-p1-p2 çıktısı beklenir. Günlük saatler korunur. Sürümler aynı verilerle yeniden hesaplandığından süre uzayabilir.
-6. Ana sayfadaki RC12 günlük seçimler bağlantısı docs/rc12.html sayfasını açar. Maç kalmadığında seçim tablosunun boş olması normaldir. Panel oluşturulma anını gösterir. Bir sonraki çalıştırmada başlayan maçlar sıralamadan çıkar.
-7. Kurulumu geri almak için commit’i geri alın veya yedek ZIP içindeki iş akışını geri yükleyin ve yeni-dosyalar.txt içindeki yeni kodları kaldırın. rc12_shadow/ ile önceki tahmin arşivlerini saklayın. İş akışını yeniden çalıştırın.
+3. Kurucu 35 önkoşulun ve paketteki yedi dosyanın özetlerini denetler. Çakışma varsa durur. Deponun üst klasöründe `rc13-yedek-*.zip` oluşturur. Yeni altı Python dosyasını ve güncellenen iş akışını tek commit ile GitHub’a gönderin.
+4. Elle yüklemek için yalnızca `dosyalar/` içeriğini depo köküne aktarın. Gizli `.github/workflows/main.yml` mutlaka aynı yola gitmeli. Özel bir iş akışı kullanıyorsanız değişiklikleri karşılaştırıp RC13 adımlarını birleştirin. Kurucu, manifestler ve örnek rapor depo dışında kalır.
+5. GitHub → Actions → Gunluk futbol analizi → Run workflow. RC12 başarılı olduğunda RC13 aşaması 33 testi ve günlük hesabı çalıştırır. Zamanlama korunur. İş akışının GitHub’a yazma yetkisi önceki sürümle aynıdır.
+6. `v40-rc13-p0-p1-p2` çıktısında `docs/rc13.html`, `docs/rc13-status.json` ve sekiz CSV bulunur. Panel ana sayfadaki RC13 maç analizi bağlantısından da açılır. Geçerli maç yoksa günlük tablolar boş kalır. Paket içindeki örnek 23 Aralık 2026 çalışmasının yerel tekrarından alınmıştır.
+7. Geri dönüş için kurulum commit’ini geri alın veya yedekteki iş akışını geri yükleyip `yeni-dosyalar.txt` içindeki kurulum dosyalarını kaldırın. Geçmiş arşivleri ve `rc13_shadow/` klasörünü koruyun. İş akışını yeniden çalıştırın.
 
-## Dönemler ve değerlendirme
+## Kapsam ve uygulama
 
-Temel eğitim için 2022/23, 2023/24 ve 2024/25 maçları kullanılır. RC12’nin uzman modelleri 2025/26 sezonunun ilk bölümünde ayarlanır. Maçlar İstanbul tarihine göre gruplanır. Özellikler aynı günün sonuçları eklenmeden önce hesaplanır. Yeniden oynatmada skor alanı boş kopyalar kullanılır. Zamanı doğrulanamayan piyasa ve kadro verileri model girdilerine girmez.
+| Öncelik | Öneri | RC13 uygulaması |
+|---|---|---|
+| P0 | 1 | Ayrı ikili beraberlik modeli ve doğrulanmazsa RC12 sinyaline dönüş |
+| P0 | 2–3 | Dokuz sonuçlu İY/MS modeli ve üç olası devre durumuna göre maç sonu modeli. Ortak dağılım maç sonucu olasılıklarıyla uyumlu hale getirilir. |
+| P0 | 4–5 | Market eşiği, eşit seçimlerde RC10 ve RC12 net doğruları, sonuçlanan filtreli denemelerde 30 günlük durdurma kontrolü |
+| P0 | 6–7 | Her market için ayrı aday karşılaştırması ve günlük listede maç başına en fazla bir seçim |
+| P0 | 8 | Eski kayıtları değiştirmeyen tutarlılık denetimi, uygun gruplarda yeniden örnekleme ve yeni kayıtlarda girdi arşivi doğrulaması. Eski eksik girdiler geri getirilemedi. |
+| P1 | 9 | Lig örneklemine göre ağırlıklandırılan beraberlik düzeltmesi |
+| P1 | 10–13 | Devre bazında atılan ve yenilen goller, öne geçtiğinde kazanma, geriden puan alma, saha ve rakip gücüne göre performans |
+| P1 | 14–15 | 2,5 gol ve 10,5 korner dahil tüm marketlerde eşik taraması ve haftalık eşleştirilmiş güven aralıkları |
+| P1 | 16 | Mevcut ilk 11, sakat, cezalı ve kadro dışı bildirimlerinin kaynak ve zaman kontrolleri |
+| P2 | 17–21 | Günlük sıralama, yön dağılımı, PAS gerekçeleri, X adayları ve günlük İY/MS matrisi |
+| P2 | 22–24 | RC10–RC13 aynı maç karşılaştırması, 7/30/90 günlük sonuçlar, canlı ve geçmiş test ayrımı |
 
-| Aşama | Dönem | Maç |
-|---|---|---:|
-| Ayar | 1 Ağustos – 31 Ekim 2025 | 1.439 |
-| Kontrol 1 | 1 Kasım 2025 – 31 Ocak 2026 | 1.655 |
-| Kontrol 2 | 1 Şubat – 31 Mayıs 2026 | 2.133 |
-| Ayrı tarihsel test | 7 Ağustos – 21 Aralık 2026 | 2.334 |
+## Ölçüm ve sınırlar
 
-Bu test 2026/27 döneminin mevcut kısmını kullanır. İlk RC11 raporundaki 5.227 maç 2025/26 sezonuna aittir. Doğrudan karşılaştırma için RC12 raporunda aynı maçlarda yeniden hesaplanan RC9, RC10 ve RC11 satırları bulunur. Güncel arşivler geçmişte yapılmış düzeltmeleri içerebilir. Canlı sonuçlar yalnızca RC12 kurulumu sonrası maç öncesi arşivlerden gelir.
+- Eğitim 2022/23–2024/25 sezonlarını kapsar. Gün bazlı özellikler hesaplandıktan sonra aynı günün sonuçları eklenir. 2025/26 sezonunda ilk 1.439 maç kalibrasyon, sonraki 1.655 maç eşik seçimi, kalan 2.133 maç doğrulama için kullanılır. 2026/27 sonuçları günlük kodda eşik veya model seçiminde kullanılmaz. Bu dönem geliştirme sırasında incelendiği için gelecek canlı performansın bağımsız kanıtı sayılmaz.
+- Her iki kontrol döneminde de en az 40 seçim ve aynı maçlarda hem RC10 hem RC12 karşısında negatif olmayan net doğru farkı aranır. En sık sonuca göre en az iki ek doğru tercih edilir. İkili marketlerde aynı maçlarda geri kalmayan, Wilson alt sınırı dönem genelindeki sabit yön isabetini en az bir puandan fazla aşan gruplar da değerlendirilebilir. Bu gruplar yalnızca tek yön içerebilir. Yön kotası yoktur.
+- Adayların logaritmik kayıpları RC12 tabanına göre denetlenir. İkili marketlerde kötüleşme kabul edilmez. Çok sınıflı marketlerde dönem başına en fazla 0,002 tolerans vardır. İY/MS karşılaştırmasında tüm adaylar önce seçilen maç sonucu dağılımına uyarlanır. Net doğru koşulu filtreden geçen maçlara uygulanır.
+- Filtre ve liste ayrı sayılır. Günlük sıralama puanı doğrulama alt sınırının %60’ı ve tahmin olasılığının %40’ı toplamından sabit yön isabeti çıkarılarak hesaplanır. Negatif puanlar listeye girmez. Aynı maçın diğer seçimleri karar tablosunda görünür. Son 30 tamamlanmış takvim gününde en az 30 sonuçlanan filtre denemesi bulunan market RC10 karşısında geriye düşerse seçimleri askıya alınır. Yeni ham denemeler izlenir.
+- Haftalık %95 isabet farkı aralıkları 4.000, genel olasılık kaybı aralıkları 2.000 örneklem kullanır. Sekiz haftadan az veride aralık gösterilmez. Çoklu test düzeltmesi uygulanmadı.
+- Eski arşivde 139 uyumsuzluk saptandı. Yalnızca tanısal kopyada İY/MS toplamları maç sonucu dağılımına eşitlendi. Özgün kayıtlar ve dondurulmuş protokoller korunur. Eski eğitim anlık görüntüleri eksik. Yeniden hesaplanabilecek eski istatistik grubu henüz yok. Bu uyarılar önceki raporda görünmeye devam eder.
+- `rc12_lineups.json` ve `player_absences.json` isteğe bağlı mevcut kaynaklardır. İlk 11 için son altı saatte gözlenmiş, HTTPS kaynağı ve 11 farklı adı olan doğrulanmış takım kaydı gerekir. Eksikler için geçerli süreli doğrulanmış bildirim gerekir. Sıfır kayıt, eksik oyuncu bulunmadığını kanıtlamaz. Veri yoksa çıkarım yapılmaz. Olasılıklar bu verilerle değiştirilmez.
+- Canlı ölçüm ilk maç öncesi kaydı kullanır. Sonraki çalıştırmalar kaydı değiştirmez. Aynı gün yapılan ikinci çalıştırmada kadro ve tahmin verileri ilk kayıttaki haliyle kalır. Ayrı protokollerin sonuçları birleştirilmez. Veriler güncellendikçe rapor değişir.
 
-## P0 · Kararlar ve seçim filtresi
+## Yerel kontrol sonuçları
 
-1. Dokuz marketin her biri için RC9, RC10, RC11 ve uygun olduğunda uzman model karşılaştırılır. RC10 referanstır. Her iki kontrol bloğunu geçen adaylar arasından toplam log loss kazancı en yüksek olan seçilir.
-2. Her blokta log loss kazancı 0,0000001 üzerinde olmalı, Brier skoru ve isabet kötüleşmemelidir.
-3. Önceki 30 takvim gününde en az 30 karşılaştırılabilir canlı market sonucu birikirse adayın RC10 karşısında net doğrusu kontrol edilir. Negatifse ilgili market RC10’a döner ve seçim PAS olur. Asıl aday ayrıca izlenir. İzleme aralığı düzeldiğinde yeniden değerlendirilir. Bu işlem yalnızca RC12 deneyinde uygulanır.
-4. İki doğrulama bloğu ayrıdır. Sonraki test sonuçları karar eşiği seçmek için kullanılmaz.
-5. Günlük sıralamaya yalnızca kayıt anında başlamamış, kaynakları eşleşmiş karşılaşmaların onaylı seçimleri girer. Bir maç birden fazla markette görünebilir.
-6. Seçim eşiği, isabetin %95 Wilson alt sınırı ile kapsamın karekökünün 0,055 katının toplamını artıracak şekilde ilk kontrol döneminde seçilir. En az 40 seçim ve sabit tercihe göre iki ek doğru gerekir. İkinci kontrolde en az 30 seçim ve iki ek doğru aranır.
-7. Ayrı X modeli, uzman ve sürüm olasılıklarının birleşimini lojistik kalibrasyondan geçirir. Sinyal bağımsız izlenir.
-8. İlk yarı beraberliği için ayrı olasılık ve eşik vardır. İki sinyal için de ikinci kontrolde en az 30 sinyal, %20 yakalama ve taban oranın en az bir puan üzerinde isabet gerekir.
-9. X/1, X/X, X/2 için ilk yarının berabere bittiği geçmiş maçlardan koşullu model öğrenilir. Karışım ağırlığı ayar döneminde seçilir. Örnekte uzman ağırlığı sıfırdır. İY/MS toplamları seçili maç sonucu dağılımına uyarlanır.
-10. Yön bazında en az 20 örnek ve eğitim sıklığından yüksek isabet aranır. Her yön için tercih, doğru, seçim, gözlenen sayı ve alt sınır raporlanır. Çelişen gol veya korner çizgileri maç bazında referansa döner.
+23 Aralık RC12 çıktısı, eşleşen veri özetleri ve yerel RC12 koduyla 2.334 maç yeniden hesaplandı. Yüklenen gün için canlı RC13 kaydı yok. Ayrı testte bir yapay maç kaydı, dokuz sonuç ve tekrar kayıt engeli kontrol edildi. Yapay veriler pakete eklenmedi.
 
-## P1 · Veri ve kaynaklar
+| Kapsam | Tahmin | RC10 | RC11 | RC12 | RC13 |
+|---|---:|---:|---:|---:|---:|
+| Tüm marketler | 21.006 | 12.042 | 12.070 | 12.078 | 12.077 |
+| Aynı RC13 filtresi | 8.548 | 5.106 | 5.098 | 5.119 | 5.119 |
+| Maç başına tek seçim | 2.334 | 1.444 | 1.446 | 1.444 | 1.444 |
 
-11. Geçmiş CSV dosyalarında Avg, B365 ve PS 1-X-2 oranlarının varlığı denetlenir. Kapanış oranları kullanılmaz. Zamanı doğrulanamayan tarihsel oranlar eğitim ve seçimden çıkarılır.
-12. Günlük data/fixtures.csv oranları, indirme başarılıysa ve en fazla altı saat önce kaydedilmişse, takım adları, lig, tarih ve saat birebir eşleştiğinde maç öncesi kayda eklenir. Tekrarlı ya da skoru bulunan satır reddedilir. 1/oran değerleri toplamlarına bölünür. Doğrulanan zaman dosyanın uygulamada gözlendiği andır.
-13. Panel model ve marjı çıkarılmış piyasa olasılığı farkını yüzde puanla gösterir. Bu fark yatırım getirisi tahmini değildir. Veri eksikse olasılıklar değişmez.
-14. Geçmiş gol/şut ve gol/isabetli şut oranları küçük örneklerde başlangıç değerleriyle dengelenir.
-15. Rakibe göre beklenen Elo sonucu ile gerçekleşen sonuç arasındaki fark form göstergesine eklenir.
-16. Ligin son 380 maçına kadar gol, beraberlik ve devre beraberliği eğilimleri hesaplanır.
-17. Son dört karşılaşmanın düzeltilmiş formu önceki 16 karşılaşmayla karşılaştırılır.
-18. player_absences.json içindeki geçerli, kaynaklı, onaylı ve süresi dolmamış bildirimler sayılır. İsteğe bağlı rc12_lineups.json bir JSON dizisidir. Kaydın date, time, league_code, home, away, team, confirmed, observed_at, source ve players alanlarını içermesi gerekir. confirmed true olmalı, kaynak HTTPS, saat zaman dilimli ve en fazla altı saat önce olmalıdır. players listesinde 11 farklı isim aranır. Kadro bilgisi yoksa bilinmiyor kabul edilir. Kişi adları RC12 raporuna aktarılmaz. Girdi dosyaları herkese açık depoya konursa içerikleri görünür. Eksik oyuncu veya kadro etkisi için doğrulanmış katsayı bulunmadığından bunlar yalnızca izlenir.
-
-## P2 · Panel ve dosyalar
-
-19. Günün seçimleri rc12-picks.csv ve HTML panelinde sıralanır.
-20. Model olasılığı, yön bazlı isabet alt sınırı ve doğrulama alt sınırının en küçüğü kullanılır. Yüksek en az %60, orta en az %40, düşük %40 altıdır. Bu etiketler kesinlik belirtmez.
-21. Her seçimin modeli, eşik ve eğitim sıklığına göre farkı veya PAS gerekçesi gösterilir.
-22. En düşük geçmiş test kaybına sahip model ve eşitlikler rc12-leaders.csv içindedir. Test lideri otomatik model değişimi yapmaz.
-23. rc12-recent.csv sadece ortak ve sonuçlanmış maçlarda 7, 14 ve 30 günlük ilk tercih performansını gösterir. Bugün bu pencerelere dahildir.
-24. rc12-curve.csv ve grafiklerde tüm maçlar modelin kendi olasılık sırasıyla %10–100 kapsamda incelenir. rc12-equal.csv ise RC12’nin aynı maç listelerini tüm sürümlere uygular.
-25. rc12-delta.csv kazanılan, kaybedilen ve net doğru sayılarını gösterir. rc12-audit.csv haftalık yeniden örnekleme kontrolüdür.
-26. Kaynak panelinde son maç tarihi, indirme durumu, şut kapsamı, oran, kadro ve eksik oyuncu sayıları yer alır. rc12-status.json tüm deney kaydını, rc12-checks.csv iki kontrol dönemindeki katkıları içerir.
-
-## İlk testin sınırları
-
-RC12, 2,5 gol için RC9’u ve 10,5 korner için RC11’i kullandı. RC10’a göre bu marketlerde sırasıyla 14 ve 22 ek doğru elde edildi. Bu fark ilk tercihlerin toplamıdır. Her iki markette de seçim filtresi PAS kaldı. Diğer yedi markette RC10 korundu.
-
-Maç sonucu seçimlerinde 288 maçın 213’ü (%73,96), İY/MS seçimlerinde 292 maçın 158’i (%54,11) doğru çıktı. Kapsam sırasıyla %12,34 ve %12,51 oldu. Aynı seçilmiş karşılaşmalarda önceki üç sürüm de aynı sayıda doğru üretti. X sinyali 998 maçta 299 doğru (%29,96), devre beraberliği sinyali 584 maçta 242 doğru (%41,44) verdi. Maç sonucunda ilk tercih olarak X çıkmadı.
-
-23 Aralık 2026 örneğinde henüz canlı RC12 sonucu yoktur. Teknik provada kullanılan tek maç bu örneğe eklenmedi. Sonuçlar gelecek performansı garanti etmez.
+Sekiz market filtreyi geçti. 3,5 gol PAS kaldı. Filtreli maç sonucu 198/259 (%76,45), İY/MS 74/123 (%60,16). Kapsamalar %11,10 ve %5,27 ile %15 hedefinin altında. Aynı maçlarda RC12 de bu iki filtrede aynı sayıda doğru üretti. Genel İY/MS isabeti 11 azaldı ve logaritmik kayıp kötüleşti. Ana maç sonucu modelinde yedi X tahmininin biri doğru çıktı. Yeni X sinyali doğrulama koşulunu geçemedi. RC12 sinyali 299/998 (%29,96) ile korundu. Canlı sonuçlar birikene kadar Package3 ana model olarak kalır.
