@@ -329,6 +329,20 @@ jobs:
           if compgen -G 'rc13_shadow/*.json' > /dev/null; then git add rc13_shadow; fi
           python -c "import json; d=json.load(open('docs/rc13-status.json')); print('### RC13'); print('Aktif',d['active'],'· Canlı sonuç',d['settled'],'· Günlük seçim',len(d['ranked']),'· Eksik',d['missing'])" >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Piyasa Tahminleri
+        id: piyasa
+        if: steps.rc13.outcome == 'success'
+        continue-on-error: true
+        env:
+          PIYASA_OLEY_URL: ${{ secrets.PIYASA_OLEY_URL }}
+        run: |
+          python -m unittest test_piyasa
+          python piyasa.py
+          for f in piyasa.html piyasa.csv piyasa.json; do
+            test -s "docs/$f"
+          done
+          python -c "import json; d=json.load(open('docs/piyasa.json')); print('### Piyasa Tahminleri'); print('Maç',len(d['matches']),'· Veri bulunan',sum(bool(m['rows']) for m in d['matches'])); [print('-',k,v['status'],v['linked']) for k,v in d['sources'].items()]" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Raporlari depoya kaydet
         run: |
           git config user.name "rapor-bot"
@@ -341,8 +355,9 @@ jobs:
         if: steps.rc13.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc13-p0-p1-p2
+          name: v40-rc13-1-piyasa
           path: |
+            docs/piyasa.*
             docs/rc13*
             docs/rc12*
             docs/rc11*
@@ -436,4 +451,10 @@ jobs:
         if: steps.rc13.outcome == 'failure'
         run: |
           echo "::error::RC13 tamamlanamadi. Package3 aktif kaldi."
+          exit 1
+
+      - name: Piyasa raporu kontrolu
+        if: steps.piyasa.outcome == 'failure'
+        run: |
+          echo "::error::Piyasa raporu olusturulamadi. RC13 hesaplari korundu."
           exit 1
