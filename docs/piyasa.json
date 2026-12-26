@@ -1,44 +1,1456 @@
 {
-  "day": "2026-12-25",
-  "generated": "2026-12-25T22:55:28+03:00",
+  "day": "2026-12-26",
+  "generated": "2026-12-26T08:03:48+03:00",
   "preview": false,
-  "matches": [],
+  "matches": [
+    {
+      "date": "2026-12-26",
+      "time": "15:30",
+      "league_code": "E0",
+      "home": "Aston Villa",
+      "away": "Leeds",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 4234,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Bilyoner",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 1750,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "sıra",
+          "value": 1,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Nesine",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 11560,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Nesine",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "adet",
+          "value": 6185,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Nesine",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 5766,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "alt sınır",
+          "value": 8100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "alt sınır",
+          "value": 4600,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Karşılıklı Gol",
+          "option": "1 ve Var",
+          "unit": "alt sınır",
+          "value": 4200,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 3900,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Altı/Üstü 2.5 ve Karşılıklı Gol",
+          "option": "Üst ve Var",
+          "unit": "alt sınır",
+          "value": 1500,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Alt/Üst 1.5",
+          "option": "1 ve Üst",
+          "unit": "alt sınır",
+          "value": 1500,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Aston Villa 1+Gol, 5+Korner",
+          "unit": "alt sınır",
+          "value": 3500,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "İY/MS",
+          "option": "2/1",
+          "unit": "alt sınır",
+          "value": 1700,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "İki yarıda karşılıklı gol",
+          "option": "Evet / Evet",
+          "unit": "alt sınır",
+          "value": 800,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı / Maç Sonucu",
+          "option": "1/0",
+          "unit": "alt sınır",
+          "value": 500,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Oyuncu Şut Çeker (Uzt. Dahil)",
+          "option": "Boubacar Kamara 1+",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Aston Villa 2+Gol, 6+Korner",
+          "unit": "alt sınır",
+          "value": 1000,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Leeds United 1+Gol, 5+Korner",
+          "unit": "alt sınır",
+          "value": 600,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "2:1",
+          "unit": "alt sınır",
+          "value": 200,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı/Maç Sonucu Skorları",
+          "option": "1-0 2-1",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Skoru",
+          "option": "2:1",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Toplam Korner Sayısı Alt/Üst 8.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 200,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Toplam Korner Sayısı Alt/Üst 9.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "time": "15:30",
+      "league_code": "E1",
+      "home": "Bolton",
+      "away": "Burnley",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 1394,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Bilyoner",
+          "market": "Karşılıklı Gol ve 2,5 Gol Alt/Üst",
+          "option": "2,5 Üst ve KG Var",
+          "unit": "adet",
+          "value": 940,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "sıra",
+          "value": 12,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 1600,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "alt sınır",
+          "value": 700,
+          "observed": "2026-12-26T08:03:48+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "time": "15:30",
+      "league_code": "E1",
+      "home": "Sheffield United",
+      "away": "Middlesbrough",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Karşılıklı Gol ve 2,5 Gol Alt/Üst",
+          "option": "2,5 Üst ve KG Var",
+          "unit": "adet",
+          "value": 1126,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "adet",
+          "value": 1089,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "sıra",
+          "value": 10,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 1200,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "alt sınır",
+          "value": 1300,
+          "observed": "2026-12-26T08:03:48+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E0",
+      "home": "Everton",
+      "away": "Sunderland",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 2205,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Bilyoner",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 883,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "sıra",
+          "value": 9,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Nesine",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 6415,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "alt sınır",
+          "value": 3700,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "alt sınır",
+          "value": 2000,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Özel Bahisleri",
+          "option": "İki Takım da Her Yarı 2 Korner Kullanır",
+          "unit": "alt sınır",
+          "value": 400,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Sunderland 1+Gol, 5+Korner",
+          "unit": "alt sınır",
+          "value": 300,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Everton 2+Gol, 6+Korner",
+          "unit": "alt sınır",
+          "value": 200,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "2:1",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E0",
+      "home": "Fulham",
+      "away": "Brighton",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "adet",
+          "value": 2909,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Bilyoner",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 1187,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "sıra",
+          "value": 5,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Nesine",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "adet",
+          "value": 7749,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "alt sınır",
+          "value": 7900,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 3000,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "alt sınır",
+          "value": 2900,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Alt/Üst 1.5",
+          "option": "2 ve Üst",
+          "unit": "alt sınır",
+          "value": 2100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Deplasman Alt/Üst 1.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 1300,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Brighton 1+Gol, 5+Korner",
+          "unit": "alt sınır",
+          "value": 1900,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Karşılıklı Gol",
+          "option": "2 ve Var",
+          "unit": "alt sınır",
+          "value": 1400,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "İY/MS",
+          "option": "1/2",
+          "unit": "alt sınır",
+          "value": 1200,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Kaleci Kurtarışı (Uzt. Dahil)",
+          "option": "Bart Verbruggen 3+",
+          "unit": "alt sınır",
+          "value": 400,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Brighton 2+Gol, 6+Korner",
+          "unit": "alt sınır",
+          "value": 700,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Özel Bahisleri",
+          "option": "İki Takım da Her Yarı 2+ Korner Kullanır",
+          "unit": "alt sınır",
+          "value": 400,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "1:2",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "1:3",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Deplasman Toplam Korner Altı/Üstü 4.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 200,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Toplam Korner Sayısı Alt/Üst 9.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Toplam Korner Sayısı Alt/Üst 8.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E0",
+      "home": "Ipswich",
+      "away": "Brentford",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "adet",
+          "value": 3107,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Bilyoner",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 875,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "sıra",
+          "value": 8,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Nesine",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "adet",
+          "value": 8522,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "alt sınır",
+          "value": 9200,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 3000,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Alt/Üst 1.5",
+          "option": "2 ve Üst",
+          "unit": "alt sınır",
+          "value": 2200,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Deplasman Alt/Üst 1.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 1200,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Brentford 2+Gol, 6+Korner",
+          "unit": "alt sınır",
+          "value": 900,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "İY/MS",
+          "option": "1/2",
+          "unit": "alt sınır",
+          "value": 900,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "alt sınır",
+          "value": 800,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "3+Gol, 9+Korner",
+          "unit": "alt sınır",
+          "value": 600,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Özel Bahisleri",
+          "option": "İki Takım da Her Yarı 2+ Korner Kullanır",
+          "unit": "alt sınır",
+          "value": 200,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "1:2",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Skoru",
+          "option": "0:1",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "1:3",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E0",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 2215,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Bilyoner",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 1385,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "sıra",
+          "value": 3,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Nesine",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 5708,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "alt sınır",
+          "value": 4400,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "alt sınır",
+          "value": 2800,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 2000,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Altı/Üstü 2.5 ve Karşılıklı Gol",
+          "option": "Üst ve Var",
+          "unit": "alt sınır",
+          "value": 1300,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Bournemouth 1+Gol, 5+Korner",
+          "unit": "alt sınır",
+          "value": 1000,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Özel Bahisleri",
+          "option": "İki Takım da Her Yarı 2+ Korner Kullanır",
+          "unit": "alt sınır",
+          "value": 600,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "3+Gol, 9+Korner",
+          "unit": "alt sınır",
+          "value": 500,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "2:1",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Toplam Korner Sayısı Alt/Üst 9.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 300,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Deplasman Toplam Korner Altı/Üstü 4.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Toplam Korner Sayısı Alt/Üst 10.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E1",
+      "home": "Blackburn",
+      "away": "Birmingham",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E1",
+      "home": "Cardiff",
+      "away": "Millwall",
+      "started": false,
+      "rows": [
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "sıra",
+          "value": 17,
+          "observed": "2026-12-26T08:03:48+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E1",
+      "home": "Charlton",
+      "away": "Southampton",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E1",
+      "home": "Lincoln",
+      "away": "West Brom",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E1",
+      "home": "Portsmouth",
+      "away": "Watford",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E1",
+      "home": "Preston",
+      "away": "Derby",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E1",
+      "home": "QPR",
+      "away": "Bristol City",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E1",
+      "home": "Stoke",
+      "away": "Wrexham",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 910,
+          "observed": "2026-12-26T08:03:48+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E1",
+      "home": "West Ham",
+      "away": "Norwich",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E1",
+      "home": "Wolves",
+      "away": "Swansea",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E2",
+      "home": "Bradford",
+      "away": "Stockport",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E2",
+      "home": "Burton",
+      "away": "Sheffield Weds",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E2",
+      "home": "Doncaster",
+      "away": "Wigan",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E2",
+      "home": "Huddersfield",
+      "away": "Blackpool",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E2",
+      "home": "Leicester",
+      "away": "AFC Wimbledon",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E2",
+      "home": "Luton",
+      "away": "Bromley",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E2",
+      "home": "Mansfield",
+      "away": "Barnsley",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E2",
+      "home": "Milton Keynes Dons",
+      "away": "Leyton Orient",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E2",
+      "home": "Notts County",
+      "away": "Cambridge",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E2",
+      "home": "Oxford",
+      "away": "Plymouth",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E2",
+      "home": "Peterboro",
+      "away": "Wycombe",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "18:00",
+      "league_code": "E2",
+      "home": "Stevenage",
+      "away": "Reading",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "19:15",
+      "league_code": "I2",
+      "home": "Avellino",
+      "away": "Juve Stabia",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "20:30",
+      "league_code": "E0",
+      "home": "Hull",
+      "away": "Liverpool",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "adet",
+          "value": 1271,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Bilyoner",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 930,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "sıra",
+          "value": 4,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Karşılıklı Gol",
+          "option": "2 ve Var",
+          "unit": "alt sınır",
+          "value": 2700,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "alt sınır",
+          "value": 2500,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 1700,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Altı/Üstü 2.5 ve Karşılıklı Gol",
+          "option": "Üst ve Var",
+          "unit": "alt sınır",
+          "value": 1000,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "İY/MS",
+          "option": "1/2",
+          "unit": "alt sınır",
+          "value": 1000,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Kaleci Kurtarışı (Uzt. Dahil)",
+          "option": "Alisson 4+",
+          "unit": "alt sınır",
+          "value": 300,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Kaleci Kurtarışı (Uzt. Dahil)",
+          "option": "Konstantinos Tzolakis 4+",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Kaleci Kurtarışı (Uzt. Dahil)",
+          "option": "Alisson 3+",
+          "unit": "adet",
+          "value": 55,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "alt sınır",
+          "value": 2100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Özel Bahisleri",
+          "option": "İki Takım da Her Yarı 2+ Korner Kullanır",
+          "unit": "alt sınır",
+          "value": 300,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Özel Bahisleri",
+          "option": "İki Takım da Her Yarı Korner Kullanır",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Özel Bahisleri",
+          "option": "İki Takım da En Az 4 Korner Kullanır",
+          "unit": "adet",
+          "value": 89,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Ev Sahibi Toplam Korner Altı/Üstü 3.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 200,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Toplam Korner Sayısı Alt/Üst 11.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Toplam Korner Sayısı Alt/Üst 10.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "time": "23:00",
+      "league_code": "E0",
+      "home": "Newcastle",
+      "away": "Man City",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "adet",
+          "value": 1810,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Bilyoner",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 1050,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "sıra",
+          "value": 2,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Nesine",
+          "market": "İki yarıda karşılıklı gol",
+          "option": "Evet/Evet",
+          "unit": "adet",
+          "value": 8774,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "Nesine",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "adet",
+          "value": 8104,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "alt sınır",
+          "value": 6300,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Karşılıklı Gol",
+          "option": "2 ve Var",
+          "unit": "alt sınır",
+          "value": 4500,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 4000,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Altı/Üstü 2.5 ve Karşılıklı Gol",
+          "option": "Üst ve Var",
+          "unit": "alt sınır",
+          "value": 3000,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Alt/Üst 1.5",
+          "option": "2 ve Üst",
+          "unit": "alt sınır",
+          "value": 1300,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "İY/MS",
+          "option": "1/2",
+          "unit": "alt sınır",
+          "value": 1600,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "İki yarıda karşılıklı gol",
+          "option": "Evet / Evet",
+          "unit": "alt sınır",
+          "value": 1100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Kaleci Kurtarışı (Uzt. Dahil)",
+          "option": "Gianluigi Donnarumma 4+",
+          "unit": "alt sınır",
+          "value": 300,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Oyuncu Gol Atar",
+          "option": "Erling Haaland",
+          "unit": "adet",
+          "value": 92,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Kaleci Kurtarışı (Uzt. Dahil)",
+          "option": "Gianluigi Donnarumma 3+",
+          "unit": "adet",
+          "value": 75,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "alt sınır",
+          "value": 2400,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Özel Bahisleri",
+          "option": "00:00-25:00 Dakika Aralığında Gol Olur",
+          "unit": "adet",
+          "value": 83,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Özel Bahisleri",
+          "option": "İki Takım da En Az 2 Gol Atar",
+          "unit": "adet",
+          "value": 67,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "1:2",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "1:3",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "2:3",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Toplam Korner Sayısı Alt/Üst 9.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 200,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Toplam Korner Sayısı Alt/Üst 4.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Toplam Korner Sayısı Alt/Üst 10.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2026-12-26T08:03:48+03:00"
+        }
+      ]
+    }
+  ],
   "sources": {
     "Bilyoner": {
-      "mode": "—",
-      "status": "Bekleyen maç yok",
+      "mode": "Otomatik",
+      "status": "Alındı",
       "rejected": 0,
-      "read": 0,
-      "linked": 0,
+      "read": 21,
+      "linked": 19,
       "unverified": 0
     },
     "Misli": {
-      "mode": "—",
-      "status": "Bekleyen maç yok",
-      "rejected": 0,
-      "read": 0,
-      "linked": 0,
+      "mode": "Otomatik",
+      "status": "Alındı",
+      "rejected": 1,
+      "read": 19,
+      "linked": 10,
       "unverified": 0
     },
     "Nesine": {
-      "mode": "—",
-      "status": "Bekleyen maç yok",
+      "mode": "Otomatik",
+      "status": "Alındı",
       "rejected": 0,
-      "read": 0,
-      "linked": 0,
-      "unverified": 0
+      "read": 20,
+      "linked": 9,
+      "unverified": 1
     },
     "İddaa": {
-      "mode": "—",
-      "status": "Bekleyen maç yok",
+      "mode": "Otomatik",
+      "status": "Alındı",
       "rejected": 0,
-      "read": 0,
-      "linked": 0,
+      "read": 188,
+      "linked": 101,
       "unverified": 0
     },
     "Oley": {
-      "mode": "—",
-      "status": "Bekleyen maç yok",
+      "mode": "İsteğe bağlı",
+      "status": "JSON veya CSV bekleniyor",
       "rejected": 0,
       "read": 0,
       "linked": 0,

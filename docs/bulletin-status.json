@@ -1,139 +1,16 @@
 {
   "window": [
-    "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28"
   ],
   "counts": {
-    "2026-12-25": 0,
     "2026-12-26": 32,
     "2026-12-27": 13,
     "2026-12-28": 3
   },
   "external_completeness_verified": false,
   "notes": [
-    {
-      "date": "2026-12-26",
-      "sources": [
-        "2026-12-25: 2 API kaydi",
-        "2026-12-26: 59 API kaydi"
-      ],
-      "leagues": [
-        {
-          "league": "Türkiye Süper Lig",
-          "history": 1483,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "Almanya Bundesliga",
-          "history": 1349,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "Almanya Bundesliga 2",
-          "history": 1368,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "İtalya Serie A",
-          "history": 1680,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "İtalya Serie B",
-          "history": 1700,
-          "fixtures": 1,
-          "usable": 1,
-          "source_notes": "Kayitli API testi",
-          "status": "ok"
-        },
-        {
-          "league": "İngiltere Premier League",
-          "history": 1680,
-          "fixtures": 7,
-          "usable": 7,
-          "source_notes": "Kayitli API testi; Eslesmedi: Tottenham Hotspur - AFC Bournemouth; Eslesmedi: Fulham - Brighton & Hove Albion; Eslesmedi: Hull City - Liverpool",
-          "status": "ok"
-        },
-        {
-          "league": "İngiltere Championship",
-          "history": 2472,
-          "fixtures": 12,
-          "usable": 12,
-          "source_notes": "Kayitli API testi; Eslesmedi: Lincoln City - West Bromwich Albion; Eslesmedi: West Ham United - Norwich City",
-          "status": "ok"
-        },
-        {
-          "league": "İngiltere League One",
-          "history": 2440,
-          "fixtures": 12,
-          "usable": 12,
-          "source_notes": "Kayitli API testi",
-          "status": "ok"
-        },
-        {
-          "league": "İspanya La Liga",
-          "history": 1692,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "İspanya Segunda División",
-          "history": 2057,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "Fransa Ligue 1",
-          "history": 1424,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "Fransa Ligue 2",
-          "history": 1504,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "Portekiz Primeira Liga",
-          "history": 1358,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "Hollanda Eredivisie",
-          "history": 1375,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        }
-      ]
-    },
     {
       "date": "2026-12-27",
       "sources": [
@@ -259,7 +136,7 @@
       "date": "2026-12-28",
       "sources": [
         "2026-12-27: 27 API kaydi",
-        "2026-12-28: 11 API kaydi"
+        "2026-12-28: 10 API kaydi"
       ],
       "leagues": [
         {
