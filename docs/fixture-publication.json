@@ -3,21 +3,6 @@
   "matches": [
     [
       "E1",
-      "Bolton",
-      "Burnley"
-    ],
-    [
-      "E1",
-      "Sheffield United",
-      "Middlesbrough"
-    ],
-    [
-      "E0",
-      "Aston Villa",
-      "Leeds"
-    ],
-    [
-      "E1",
       "Blackburn",
       "Birmingham"
     ],
@@ -208,7 +193,7 @@
       "league": "İngiltere Premier League",
       "history": 1680,
       "fixtures": 7,
-      "usable": 7,
+      "usable": 6,
       "source_notes": "2026-12-25: 2 API kaydi; 2026-12-26: 59 API kaydi; Eslesmedi: Fulham - Brighton & Hove Albion; Eslesmedi: Tottenham Hotspur - AFC Bournemouth; Eslesmedi: Hull City - Liverpool",
       "status": "ok"
     },
@@ -216,7 +201,7 @@
       "league": "İngiltere Championship",
       "history": 2472,
       "fixtures": 12,
-      "usable": 12,
+      "usable": 10,
       "source_notes": "2026-12-25: 2 API kaydi; 2026-12-26: 59 API kaydi; Eslesmedi: Lincoln City - West Bromwich Albion; Eslesmedi: West Ham United - Norwich City",
       "status": "ok"
     },

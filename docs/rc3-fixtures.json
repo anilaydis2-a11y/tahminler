@@ -1,7 +1,7 @@
 {
-  "matched": 26,
-  "local": 32,
-  "external": 32,
+  "matched": 23,
+  "local": 29,
+  "external": 29,
   "errors": [
     [
       "local",
@@ -10,24 +10,6 @@
     ]
   ],
   "rows": [
-    {
-      "league": "E0",
-      "local": [
-        [
-          "Aston Villa",
-          "Leeds",
-          "15:30"
-        ]
-      ],
-      "espn": [
-        [
-          "Aston Villa",
-          "Leeds United",
-          "15:30"
-        ]
-      ],
-      "state": "matched"
-    },
     {
       "league": "E0",
       "local": [
@@ -176,24 +158,6 @@
       "league": "E1",
       "local": [
         [
-          "Bolton",
-          "Burnley",
-          "15:30"
-        ]
-      ],
-      "espn": [
-        [
-          "Bolton Wanderers",
-          "Burnley",
-          "15:30"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "E1",
-      "local": [
-        [
           "Cardiff",
           "Millwall",
           "18:00"
@@ -300,24 +264,6 @@
           "Queens Park Rangers",
           "Bristol City",
           "18:00"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "E1",
-      "local": [
-        [
-          "Sheffield United",
-          "Middlesbrough",
-          "15:30"
-        ]
-      ],
-      "espn": [
-        [
-          "Sheffield United",
-          "Middlesbrough",
-          "15:30"
         ]
       ],
       "state": "matched"
@@ -624,8 +570,8 @@
     }
   ],
   "all_agree": false,
-  "reference": "2026-12-26T13:41:30.237352+03:00",
+  "reference": "2026-12-26T16:49:34.696731+03:00",
   "provider": "ESPN",
   "leagues": 14,
-  "checked": "2026-12-26T13:47:57.933932+03:00"
+  "checked": "2026-12-26T16:53:34.302659+03:00"
 }
