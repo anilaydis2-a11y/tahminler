@@ -1,39 +1,9 @@
 {
   "matched": 1,
-  "local": 2,
-  "external": 2,
-  "errors": [
-    [
-      "local",
-      "2026-12-26",
-      "source_warning"
-    ]
-  ],
+  "local": 1,
+  "external": 1,
+  "errors": [],
   "rows": [
-    {
-      "league": "E0",
-      "local": [
-        [
-          "Hull",
-          "Liverpool",
-          "20:30"
-        ]
-      ],
-      "espn": [],
-      "state": "local_only"
-    },
-    {
-      "league": "E0",
-      "local": [],
-      "espn": [
-        [
-          "Hull City",
-          "Liverpool",
-          "20:30"
-        ]
-      ],
-      "state": "external_only"
-    },
     {
       "league": "E0",
       "local": [
@@ -53,9 +23,9 @@
       "state": "matched"
     }
   ],
-  "all_agree": false,
-  "reference": "2026-12-26T19:43:40.645227+03:00",
+  "all_agree": true,
+  "reference": "2026-12-26T22:42:57.682155+03:00",
   "provider": "ESPN",
   "leagues": 14,
-  "checked": "2026-12-26T19:50:52.947243+03:00"
+  "checked": "2026-12-26T22:48:33.983342+03:00"
 }

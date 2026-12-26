@@ -102,6 +102,837 @@
         "BSD": 209695,
         "SportAPI": 19415968
       }
+    },
+    {
+      "key": "E1|2026-12-26|Blackburn|Birmingham",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Blackburn",
+        "away": "Birmingham",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        0,
+        2
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        8,
+        4
+      ],
+      "match_id": "m_3BwqBJ",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214238,
+        "SportAPI": 19415977
+      }
+    },
+    {
+      "key": "E1|2026-12-26|Cardiff|Millwall",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Cardiff",
+        "away": "Millwall",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        0,
+        1
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        12,
+        4
+      ],
+      "match_id": "m_27DKdD",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214240,
+        "SportAPI": 19415978
+      }
+    },
+    {
+      "key": "E1|2026-12-26|Charlton|Southampton",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Charlton",
+        "away": "Southampton",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
+      "half": [
+        1,
+        1
+      ],
+      "corners": [
+        3,
+        7
+      ],
+      "match_id": "m_2kpgR5",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214241,
+        "SportAPI": 19415979
+      }
+    },
+    {
+      "key": "E1|2026-12-26|Lincoln|West Brom",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Lincoln",
+        "away": "West Brom",
+        "league_code": "E1",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
+    },
+    {
+      "key": "E1|2026-12-26|Portsmouth|Watford",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Portsmouth",
+        "away": "Watford",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        4,
+        4
+      ],
+      "half": [
+        3,
+        1
+      ],
+      "corners": [
+        4,
+        4
+      ],
+      "match_id": "m_1mCK8e",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214243,
+        "SportAPI": 19415981
+      }
+    },
+    {
+      "key": "E1|2026-12-26|Preston|Derby",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Preston",
+        "away": "Derby",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        6,
+        2
+      ],
+      "match_id": "m_0hbj3w",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214244,
+        "SportAPI": 19415982
+      }
+    },
+    {
+      "key": "E1|2026-12-26|QPR|Bristol City",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "QPR",
+        "away": "Bristol City",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        11,
+        10
+      ],
+      "match_id": "m_0mekgv",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214245,
+        "SportAPI": 19415983
+      }
+    },
+    {
+      "key": "E1|2026-12-26|Stoke|Wrexham",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Stoke",
+        "away": "Wrexham",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        2
+      ],
+      "half": [
+        0,
+        2
+      ],
+      "corners": [
+        7,
+        1
+      ],
+      "match_id": "m_2GaIyP",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214247,
+        "SportAPI": 19415984
+      }
+    },
+    {
+      "key": "E1|2026-12-26|West Ham|Norwich",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "West Ham",
+        "away": "Norwich",
+        "league_code": "E1",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
+    },
+    {
+      "key": "E1|2026-12-26|Wolves|Swansea",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Wolves",
+        "away": "Swansea",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        2,
+        2
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        4,
+        4
+      ],
+      "match_id": "m_4MdQXL",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "ESPN",
+      "rc8_event": "401879678"
+    },
+    {
+      "key": "E2|2026-12-26|Bradford|Stockport",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Bradford",
+        "away": "Stockport",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        0,
+        2
+      ],
+      "half": [
+        0,
+        2
+      ],
+      "corners": [
+        4,
+        4
+      ],
+      "match_id": "m_1Gl2m5",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224286,
+        "SportAPI": 19415987
+      }
+    },
+    {
+      "key": "E2|2026-12-26|Burton|Sheffield Weds",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Burton",
+        "away": "Sheffield Weds",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        8,
+        4
+      ],
+      "match_id": "m_3eEgk3",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224287,
+        "SportAPI": 19415988
+      }
+    },
+    {
+      "key": "E2|2026-12-26|Doncaster|Wigan",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Doncaster",
+        "away": "Wigan",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        1,
+        8
+      ],
+      "match_id": "m_1zmZkB",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224288,
+        "SportAPI": 19415989
+      }
+    },
+    {
+      "key": "E2|2026-12-26|Huddersfield|Blackpool",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Huddersfield",
+        "away": "Blackpool",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        15,
+        3
+      ],
+      "match_id": "m_30ADpP",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224289,
+        "SportAPI": 19415990
+      }
+    },
+    {
+      "key": "E2|2026-12-26|Leicester|AFC Wimbledon",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Leicester",
+        "away": "AFC Wimbledon",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        4,
+        1
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        8,
+        3
+      ],
+      "match_id": "m_45TruI",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224290,
+        "SportAPI": 19415991
+      }
+    },
+    {
+      "key": "E2|2026-12-26|Luton|Bromley",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Luton",
+        "away": "Bromley",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        5,
+        0
+      ],
+      "half": [
+        2,
+        0
+      ],
+      "corners": [
+        5,
+        5
+      ],
+      "match_id": "m_3587fo",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224291,
+        "SportAPI": 19415992
+      }
+    },
+    {
+      "key": "E2|2026-12-26|Mansfield|Barnsley",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Mansfield",
+        "away": "Barnsley",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        3
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        8,
+        4
+      ],
+      "match_id": "m_0234V1",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224292,
+        "SportAPI": 19415994
+      }
+    },
+    {
+      "key": "E2|2026-12-26|Milton Keynes Dons|Leyton Orient",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Milton Keynes Dons",
+        "away": "Leyton Orient",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        3,
+        1
+      ],
+      "half": [
+        1,
+        1
+      ],
+      "corners": [
+        3,
+        5
+      ],
+      "match_id": "m_1ck5C6",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224293,
+        "SportAPI": 19415993
+      }
+    },
+    {
+      "key": "E2|2026-12-26|Notts County|Cambridge",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Notts County",
+        "away": "Cambridge",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        3,
+        8
+      ],
+      "match_id": "m_0tcS9S",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224294,
+        "SportAPI": 19415995
+      }
+    },
+    {
+      "key": "E2|2026-12-26|Oxford|Plymouth",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Oxford",
+        "away": "Plymouth",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        0,
+        2
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        13,
+        3
+      ],
+      "match_id": "m_2LgRVo",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224295,
+        "SportAPI": 19415996
+      }
+    },
+    {
+      "key": "E2|2026-12-26|Peterboro|Wycombe",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Peterboro",
+        "away": "Wycombe",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
+      "half": [
+        2,
+        0
+      ],
+      "corners": [
+        2,
+        4
+      ],
+      "match_id": "m_3jfCjb",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224296,
+        "SportAPI": 19415997
+      }
+    },
+    {
+      "key": "E2|2026-12-26|Stevenage|Reading",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Stevenage",
+        "away": "Reading",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        0,
+        3
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        4,
+        3
+      ],
+      "match_id": "m_3KGOu6",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224297,
+        "SportAPI": 19415998
+      }
+    },
+    {
+      "key": "E0|2026-12-26|Everton|Sunderland",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Everton",
+        "away": "Sunderland",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        0,
+        2
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        11,
+        4
+      ],
+      "match_id": "m_2Pe5Oq",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 209698,
+        "SportAPI": 19415969
+      }
+    },
+    {
+      "key": "E0|2026-12-26|Fulham|Brighton",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Fulham",
+        "away": "Brighton",
+        "league_code": "E0",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
+    },
+    {
+      "key": "E0|2026-12-26|Ipswich|Brentford",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Ipswich",
+        "away": "Brentford",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        0,
+        0
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        2,
+        3
+      ],
+      "match_id": "m_1R9McR",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 209701,
+        "SportAPI": 19415971
+      }
+    },
+    {
+      "key": "E0|2026-12-26|Tottenham|Bournemouth",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "18:00",
+        "home": "Tottenham",
+        "away": "Bournemouth",
+        "league_code": "E0",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
+    },
+    {
+      "key": "I2|2026-12-26|Avellino|Juve Stabia",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "19:15",
+        "home": "Avellino",
+        "away": "Juve Stabia",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        6,
+        0
+      ],
+      "half": null,
+      "corners": [
+        3,
+        5
+      ],
+      "match_id": "m_2bevHh",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI"
     }
   ]
 }

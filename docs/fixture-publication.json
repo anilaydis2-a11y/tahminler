@@ -3,11 +3,6 @@
   "matches": [
     [
       "E0",
-      "Hull",
-      "Liverpool"
-    ],
-    [
-      "E0",
       "Newcastle",
       "Man City"
     ]
@@ -49,23 +44,23 @@
     {
       "league": "İtalya Serie B",
       "history": 1700,
-      "fixtures": 1,
+      "fixtures": 0,
       "usable": 0,
       "source_notes": "2026-12-25: 2 API kaydi; 2026-12-26: 59 API kaydi",
-      "status": "baslamis veya gecmis veri yetersiz"
+      "status": "gunluk fikstur yok"
     },
     {
       "league": "İngiltere Premier League",
       "history": 1680,
-      "fixtures": 6,
-      "usable": 2,
+      "fixtures": 4,
+      "usable": 1,
       "source_notes": "2026-12-25: 2 API kaydi; 2026-12-26: 59 API kaydi; Eslesmedi: Fulham - Brighton & Hove Albion; Eslesmedi: Tottenham Hotspur - AFC Bournemouth; Eslesmedi: Hull City - Liverpool",
       "status": "ok"
     },
     {
       "league": "İngiltere Championship",
       "history": 2472,
-      "fixtures": 10,
+      "fixtures": 2,
       "usable": 0,
       "source_notes": "2026-12-25: 2 API kaydi; 2026-12-26: 59 API kaydi; Eslesmedi: Lincoln City - West Bromwich Albion; Eslesmedi: West Ham United - Norwich City",
       "status": "baslamis veya gecmis veri yetersiz"
@@ -73,10 +68,10 @@
     {
       "league": "İngiltere League One",
       "history": 2440,
-      "fixtures": 12,
+      "fixtures": 0,
       "usable": 0,
       "source_notes": "2026-12-25: 2 API kaydi; 2026-12-26: 59 API kaydi",
-      "status": "baslamis veya gecmis veri yetersiz"
+      "status": "gunluk fikstur yok"
     },
     {
       "league": "İspanya La Liga",

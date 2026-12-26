@@ -53,19 +53,24 @@
     {
       "date": "2026-12-26",
       "status": "Bekleyen/eşleşmeyen",
-      "count": 261
+      "count": 54
     },
     {
       "date": "2026-12-26",
       "status": "Doğru",
-      "count": 16
+      "count": 135
+    },
+    {
+      "date": "2026-12-26",
+      "status": "Veri eksik",
+      "count": 1
     },
     {
       "date": "2026-12-26",
       "status": "Yanlış",
-      "count": 11
+      "count": 98
     }
   ],
-  "cache_incomplete_rows": 0,
+  "cache_incomplete_rows": 5,
   "note": "Cache and report have different coverage; local CSV may settle report independently. No result modified."
 }
