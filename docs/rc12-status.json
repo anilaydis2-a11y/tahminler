@@ -1,6 +1,6 @@
 {
   "day": "2026-12-26",
-  "generated": "2026-12-26T16:54:53.396404+03:00",
+  "generated": "2026-12-26T19:53:15.223244+03:00",
   "active": "Package3",
   "promotion": false,
   "protocol": "fce16420ce36b08f752e249e36c42d15afbc244dbabb3a3a5e8ba035525ea45e",
@@ -52,17 +52,17 @@
       "T1": "updated",
       "fixtures": "updated"
     },
-    "updated": "2026-12-26T13:49:34.695190+00:00",
+    "updated": "2026-12-26T16:43:40.643876+00:00",
     "price_rows": 96,
     "absence_rows": 0,
     "lineup_rows": 0
   },
   "counts": {
     "fixtures": 32,
-    "pending": 288,
+    "pending": 261,
     "other": 0
   },
-  "settled": 0,
+  "settled": 27,
   "missing": 0,
   "today": [
     {
@@ -7268,34 +7268,6 @@
   ],
   "ranked": [
     {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Charlton",
-      "away": "Southampton",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.6305707947589243,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +11.0 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "West Ham",
-      "away": "Norwich",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.6111542125790825,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +9.1 puan"
-    },
-    {
       "time": "23:00",
       "league": "E0",
       "home": "Newcastle",
@@ -7324,454 +7296,6 @@
       "reason": "RC10 · eşik %50.0 · ligler geneli fark +8.1 puan"
     },
     {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Cardiff",
-      "away": "Millwall",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5944994762380585,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +7.4 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Oxford",
-      "away": "Plymouth",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5876714101430719,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +6.7 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Preston",
-      "away": "Derby",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5868519533033839,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +6.7 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Peterboro",
-      "away": "Wycombe",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5841600656587264,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +6.4 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Mansfield",
-      "away": "Barnsley",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5732499463883272,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +5.3 puan"
-    },
-    {
-      "time": "19:15",
-      "league": "I2",
-      "home": "Avellino",
-      "away": "Juve Stabia",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.556502673925845,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +3.6 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Blackburn",
-      "away": "Birmingham",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5531449302066395,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +3.3 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Burton",
-      "away": "Sheffield Weds",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5475630891557512,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +2.7 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Bradford",
-      "away": "Stockport",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5423268350843448,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +2.2 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Doncaster",
-      "away": "Wigan",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5396739632079284,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +1.9 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E0",
-      "home": "Everton",
-      "away": "Sunderland",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5392498168934361,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +1.9 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Leicester",
-      "away": "AFC Wimbledon",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.539213133582604,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +1.9 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Wolves",
-      "away": "Swansea",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5374378925582906,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +1.7 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Milton Keynes Dons",
-      "away": "Leyton Orient",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5339067686084146,
-      "confidence": "Orta",
-      "rank": 0.5339067686084146,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +1.4 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E0",
-      "home": "Tottenham",
-      "away": "Bournemouth",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.532759099596302,
-      "confidence": "Orta",
-      "rank": 0.532759099596302,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +1.2 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Mansfield",
-      "away": "Barnsley",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.729002967909836,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +21.4 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Cardiff",
-      "away": "Millwall",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.7236610278898301,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +20.9 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Preston",
-      "away": "Derby",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.6968752394729439,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +18.2 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Luton",
-      "away": "Bromley",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.6849289249338578,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +17.0 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Charlton",
-      "away": "Southampton",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.6784506021718937,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +16.4 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Oxford",
-      "away": "Plymouth",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.6742502641135466,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +16.0 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Peterboro",
-      "away": "Wycombe",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.6709468124913744,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +15.6 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Leicester",
-      "away": "AFC Wimbledon",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.6410901625403269,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +12.6 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Huddersfield",
-      "away": "Blackpool",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.6243781609700902,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +11.0 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Lincoln",
-      "away": "West Brom",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.6232663332432121,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +10.9 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Portsmouth",
-      "away": "Watford",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.6165331086524811,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +10.2 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Wolves",
-      "away": "Swansea",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.6152085581514232,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +10.1 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "QPR",
-      "away": "Bristol City",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.6062026886489864,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +9.2 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Blackburn",
-      "away": "Birmingham",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5927439316933225,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +7.8 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Milton Keynes Dons",
-      "away": "Leyton Orient",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5912544513432915,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +7.7 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E0",
-      "home": "Everton",
-      "away": "Sunderland",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5781706753055622,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +6.3 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E0",
-      "home": "Ipswich",
-      "away": "Brentford",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5731482387935554,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +5.8 puan"
-    },
-    {
       "time": "20:30",
       "league": "E0",
       "home": "Hull",
@@ -7786,48 +7310,6 @@
       "reason": "RC10 · eşik %50.0 · ligler geneli fark +5.4 puan"
     },
     {
-      "time": "18:00",
-      "league": "E0",
-      "home": "Tottenham",
-      "away": "Bournemouth",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5687598606376336,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +5.4 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E0",
-      "home": "Fulham",
-      "away": "Brighton",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5680903212351122,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +5.3 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "West Ham",
-      "away": "Norwich",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5640394127923589,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +4.9 puan"
-    },
-    {
       "time": "23:00",
       "league": "E0",
       "home": "Newcastle",
@@ -7840,359 +7322,874 @@
       "confidence": "Orta",
       "rank": 0.5270236238751648,
       "reason": "RC10 · eşik %50.0 · ligler geneli fark +4.0 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E0",
-      "home": "Fulham",
-      "away": "Brighton",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5266448393650258,
-      "confidence": "Orta",
-      "rank": 0.5266448393650258,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +0.6 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E0",
-      "home": "Ipswich",
-      "away": "Brentford",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5255900375910774,
-      "confidence": "Orta",
-      "rank": 0.5255900375910774,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +0.5 puan"
-    },
-    {
-      "time": "19:15",
-      "league": "I2",
-      "home": "Avellino",
-      "away": "Juve Stabia",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5254346064002482,
-      "confidence": "Orta",
-      "rank": 0.5254346064002482,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +1.1 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Lincoln",
-      "away": "West Brom",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5178018104411507,
-      "confidence": "Orta",
-      "rank": 0.5178018104411507,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark -0.2 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Bradford",
-      "away": "Stockport",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5171056435136544,
-      "confidence": "Orta",
-      "rank": 0.5171056435136544,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +0.2 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Notts County",
-      "away": "Cambridge",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5158806406884736,
-      "confidence": "Orta",
-      "rank": 0.5158806406884736,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark -0.4 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Notts County",
-      "away": "Cambridge",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5143548573517953,
-      "confidence": "Orta",
-      "rank": 0.5143548573517953,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark -0.0 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Huddersfield",
-      "away": "Blackpool",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5097622128992428,
-      "confidence": "Orta",
-      "rank": 0.5097622128992428,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark -1.1 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Doncaster",
-      "away": "Wigan",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5066543570452887,
-      "confidence": "Orta",
-      "rank": 0.5066543570452887,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark -0.8 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Stoke",
-      "away": "Wrexham",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "under",
-      "top": "under",
-      "prob": 0.5300380546341936,
-      "confidence": "Orta",
-      "rank": 0.5059988859633828,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +4.5 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Stevenage",
-      "away": "Reading",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "under",
-      "top": "under",
-      "prob": 0.520442763328395,
-      "confidence": "Orta",
-      "rank": 0.5059988859633828,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +3.5 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "QPR",
-      "away": "Bristol City",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5047146074388295,
-      "confidence": "Orta",
-      "rank": 0.5047146074388295,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark -1.6 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Stoke",
-      "away": "Wrexham",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5044726380704125,
-      "confidence": "Orta",
-      "rank": 0.5044726380704125,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark -1.6 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Stevenage",
-      "away": "Reading",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5037770970096053,
-      "confidence": "Orta",
-      "rank": 0.5037770970096053,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark -1.6 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Burton",
-      "away": "Sheffield Weds",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "under",
-      "top": "under",
-      "prob": 0.5004160221371396,
-      "confidence": "Orta",
-      "rank": 0.5004160221371396,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +1.5 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Luton",
-      "away": "Bromley",
-      "market": "1X2",
-      "model": "RC10",
-      "pick": "1",
-      "top": "1",
-      "prob": 0.802598037903783,
-      "confidence": "Orta",
-      "rank": 0.48121023232852306,
-      "reason": "RC10 · eşik %66.0 · ligler geneli fark +36.4 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Huddersfield",
-      "away": "Blackpool",
-      "market": "1X2",
-      "model": "RC10",
-      "pick": "1",
-      "top": "1",
-      "prob": 0.7023003311279794,
-      "confidence": "Orta",
-      "rank": 0.48121023232852306,
-      "reason": "RC10 · eşik %66.0 · ligler geneli fark +26.4 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Wolves",
-      "away": "Swansea",
-      "market": "1X2",
-      "model": "RC10",
-      "pick": "1",
-      "top": "1",
-      "prob": 0.6847604398474504,
-      "confidence": "Orta",
-      "rank": 0.48121023232852306,
-      "reason": "RC10 · eşik %66.0 · ligler geneli fark +24.6 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Leicester",
-      "away": "AFC Wimbledon",
-      "market": "1X2",
-      "model": "RC10",
-      "pick": "1",
-      "top": "1",
-      "prob": 0.6692386987390508,
-      "confidence": "Orta",
-      "rank": 0.48121023232852306,
-      "reason": "RC10 · eşik %66.0 · ligler geneli fark +23.1 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Luton",
-      "away": "Bromley",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "no",
-      "top": "no",
-      "prob": 0.5187302368291974,
-      "confidence": "Orta",
-      "rank": 0.46651131401663987,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +3.9 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Portsmouth",
-      "away": "Watford",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "no",
-      "top": "no",
-      "prob": 0.5033808669294789,
-      "confidence": "Orta",
-      "rank": 0.46651131401663987,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +2.4 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Luton",
-      "away": "Bromley",
-      "market": "HTFT",
-      "model": "RC10",
-      "pick": "1/1",
-      "top": "1/1",
-      "prob": 0.5909513450856946,
-      "confidence": "Düşük",
-      "rank": 0.2935993061199202,
-      "reason": "RC10 · eşik %42.1 · ligler geneli fark +33.2 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Huddersfield",
-      "away": "Blackpool",
-      "market": "HTFT",
-      "model": "RC10",
-      "pick": "1/1",
-      "top": "1/1",
-      "prob": 0.4500129043499893,
-      "confidence": "Düşük",
-      "rank": 0.2935993061199202,
-      "reason": "RC10 · eşik %42.1 · ligler geneli fark +19.1 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E2",
-      "home": "Leicester",
-      "away": "AFC Wimbledon",
-      "market": "HTFT",
-      "model": "RC10",
-      "pick": "1/1",
-      "top": "1/1",
-      "prob": 0.4486111354509125,
-      "confidence": "Düşük",
-      "rank": 0.2935993061199202,
-      "reason": "RC10 · eşik %42.1 · ligler geneli fark +19.0 puan"
-    },
-    {
-      "time": "18:00",
-      "league": "E1",
-      "home": "Wolves",
-      "away": "Swansea",
-      "market": "HTFT",
-      "model": "RC10",
-      "pick": "1/1",
-      "top": "1/1",
-      "prob": 0.44360659687469967,
-      "confidence": "Düşük",
-      "rank": 0.2935993061199202,
-      "reason": "RC10 · eşik %42.1 · ligler geneli fark +18.5 puan"
     }
   ],
-  "recent": [],
+  "recent": [
+    {
+      "days": 7,
+      "market": "1X2",
+      "model": "RC9",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "model": "RC9",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "model": "RC10",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "model": "RC11",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "model": "RC12",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "model": "RC9",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "model": "RC10",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "model": "RC11",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "model": "RC12",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 0,
+      "accuracy": 0.0
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 0,
+      "accuracy": 0.0
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 0,
+      "accuracy": 0.0
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 0,
+      "accuracy": 0.0
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 14,
+      "market": "1X2",
+      "model": "RC9",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 14,
+      "market": "1X2",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 14,
+      "market": "1X2",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 14,
+      "market": "1X2",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 14,
+      "market": "HTFT",
+      "model": "RC9",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 14,
+      "market": "HTFT",
+      "model": "RC10",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 14,
+      "market": "HTFT",
+      "model": "RC11",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 14,
+      "market": "HTFT",
+      "model": "RC12",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 14,
+      "market": "BTTS",
+      "model": "RC9",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 14,
+      "market": "BTTS",
+      "model": "RC10",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 14,
+      "market": "BTTS",
+      "model": "RC11",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 14,
+      "market": "BTTS",
+      "model": "RC12",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 14,
+      "market": "OU 1.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 14,
+      "market": "OU 1.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 14,
+      "market": "OU 1.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 14,
+      "market": "OU 1.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 14,
+      "market": "OU 2.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 14,
+      "market": "OU 2.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 14,
+      "market": "OU 2.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 14,
+      "market": "OU 2.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 14,
+      "market": "OU 3.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 14,
+      "market": "OU 3.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 14,
+      "market": "OU 3.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 14,
+      "market": "OU 3.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 14,
+      "market": "CORNER 8.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 14,
+      "market": "CORNER 8.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 14,
+      "market": "CORNER 8.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 14,
+      "market": "CORNER 8.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 14,
+      "market": "CORNER 9.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 0,
+      "accuracy": 0.0
+    },
+    {
+      "days": 14,
+      "market": "CORNER 9.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 0,
+      "accuracy": 0.0
+    },
+    {
+      "days": 14,
+      "market": "CORNER 9.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 0,
+      "accuracy": 0.0
+    },
+    {
+      "days": 14,
+      "market": "CORNER 9.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 0,
+      "accuracy": 0.0
+    },
+    {
+      "days": 14,
+      "market": "CORNER 10.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 14,
+      "market": "CORNER 10.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 14,
+      "market": "CORNER 10.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 14,
+      "market": "CORNER 10.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "model": "RC9",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "model": "RC9",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "model": "RC10",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "model": "RC11",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "model": "RC12",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "model": "RC9",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "model": "RC10",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "model": "RC11",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "model": "RC12",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 0,
+      "accuracy": 0.0
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 0,
+      "accuracy": 0.0
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 0,
+      "accuracy": 0.0
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 0,
+      "accuracy": 0.0
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "model": "RC9",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "model": "RC10",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "model": "RC11",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "model": "RC12",
+      "n": 3,
+      "hits": 3,
+      "accuracy": 1.0
+    }
+  ],
   "monitor": {
     "1X2": {
       "n": 0,
@@ -8250,54 +8247,54 @@
             {
               "n": 1655,
               "net": 7,
-              "loss": 0.0004326274641530681,
-              "brier": 0.0002753647781233992
+              "loss": 0.0004326273254728896,
+              "brier": 0.0002753644510139486
             },
             {
               "n": 2133,
               "net": -9,
-              "loss": 0.0003430007504148236,
-              "brier": 0.00043534508591058785
+              "loss": 0.0003429965786998501,
+              "brier": 0.0004353413947204565
             }
           ],
           "ok": false,
-          "gain": 0.0007756282145678917
+          "gain": 0.0007756239041727397
         },
         "RC11": {
           "blocks": [
             {
               "n": 1655,
               "net": 6,
-              "loss": -0.0008523316746029685,
-              "brier": -0.000959581023179501
+              "loss": -0.0008523327118246105,
+              "brier": -0.0009595820706703728
             },
             {
               "n": 2133,
               "net": -6,
-              "loss": 0.002349734931580638,
-              "brier": 0.001540691349303125
+              "loss": 0.002349734132144121,
+              "brier": 0.001540689952214791
             }
           ],
           "ok": false,
-          "gain": 0.0014974032569776696
+          "gain": 0.0014974014203195107
         },
         "Uzman": {
           "blocks": [
             {
               "n": 1655,
               "net": 0,
-              "loss": -0.001041439139751521,
-              "brier": -0.000546510874910755
+              "loss": -0.0010414380876315743,
+              "brier": -0.0005465103107028524
             },
             {
               "n": 2133,
               "net": -7,
-              "loss": 0.0007985235313621164,
-              "brier": 0.0007649837172319929
+              "loss": 0.0007985241333892112,
+              "brier": 0.0007649838445068502
             }
           ],
           "ok": false,
-          "gain": -0.00024291560838940462
+          "gain": -0.00024291395424236306
         }
       },
       "rollback": false,
@@ -8319,7 +8316,7 @@
               "n": 2133,
               "net": 0,
               "loss": 0.0,
-              "brier": 0.0
+              "brier": -1.1102230246251565e-16
             }
           ],
           "ok": false,
@@ -8348,18 +8345,18 @@
             {
               "n": 1655,
               "net": 4,
-              "loss": -0.001074852510596358,
-              "brier": -0.0002335399748030209
+              "loss": -0.0010748516197576219,
+              "brier": -0.00023353995067609823
             },
             {
               "n": 2133,
               "net": 5,
-              "loss": 0.0003807342696477978,
-              "brier": -3.444972751009967e-05
+              "loss": 0.0003807349257018977,
+              "brier": -3.444978469491211e-05
             }
           ],
           "ok": false,
-          "gain": -0.0006941182409485602
+          "gain": -0.0006941166940557242
         }
       },
       "rollback": false,
@@ -8374,36 +8371,36 @@
             {
               "n": 1655,
               "net": 3,
-              "loss": -0.00019336024406901853,
-              "brier": -9.146060219908381e-05
+              "loss": -0.00019335953102528336,
+              "brier": -9.146023128717151e-05
             },
             {
               "n": 2133,
               "net": 4,
-              "loss": 0.00012350400231464498,
-              "brier": 6.518486779905075e-05
+              "loss": 0.00012350385483683723,
+              "brier": 6.518478698044894e-05
             }
           ],
           "ok": false,
-          "gain": -6.985624175437355e-05
+          "gain": -6.985567618844613e-05
         },
         "RC11": {
           "blocks": [
             {
               "n": 1655,
               "net": -1,
-              "loss": -0.0005151338614410861,
-              "brier": -0.0002532670196662423
+              "loss": -0.0005151331335111475,
+              "brier": -0.0002532666537018724
             },
             {
               "n": 2133,
               "net": -16,
-              "loss": 0.0007009032904303769,
-              "brier": 0.00035195910688731735
+              "loss": 0.0007009029458103777,
+              "brier": 0.0003519589315316429
             }
           ],
           "ok": false,
-          "gain": 0.00018576942898929083
+          "gain": 0.00018576981229923017
         }
       },
       "rollback": false,
@@ -8418,36 +8415,36 @@
             {
               "n": 1655,
               "net": 0,
-              "loss": 0.0002458905014444124,
-              "brier": 0.0001108491119558297
+              "loss": 0.00024589015130860314,
+              "brier": 0.00011084905943301027
             },
             {
               "n": 2133,
               "net": 0,
-              "loss": -0.00029852667147078904,
-              "brier": -7.546039801820115e-05
+              "loss": -0.0002985265632836631,
+              "brier": -7.546037915578951e-05
             }
           ],
           "ok": false,
-          "gain": -5.263617002637666e-05
+          "gain": -5.263641197505997e-05
         },
         "RC11": {
           "blocks": [
             {
               "n": 1655,
               "net": 0,
-              "loss": -0.0004091348660412164,
-              "brier": -0.0001287004941213643
+              "loss": -0.0004091347422126024,
+              "brier": -0.00012870047307747545
             },
             {
               "n": 2133,
               "net": 0,
-              "loss": -0.0009398064451086041,
-              "brier": -0.0003093343255028136
+              "loss": -0.0009398064380247151,
+              "brier": -0.0003093343044683339
             }
           ],
           "ok": false,
-          "gain": -0.0013489413111498205
+          "gain": -0.0013489411802373175
         }
       },
       "rollback": false,
@@ -8462,36 +8459,36 @@
             {
               "n": 1655,
               "net": 5,
-              "loss": 0.00014591025080945563,
-              "brier": 8.005714730408009e-05
+              "loss": 0.00014591050537293704,
+              "brier": 8.005730567850478e-05
             },
             {
               "n": 2133,
               "net": 6,
-              "loss": 0.00020704470782484385,
-              "brier": 0.00012527934075834413
+              "loss": 0.00020704419078887426,
+              "brier": 0.00012527914090065817
             }
           ],
           "ok": true,
-          "gain": 0.0003529549586342995
+          "gain": 0.0003529546961618113
         },
         "RC11": {
           "blocks": [
             {
               "n": 1655,
               "net": 6,
-              "loss": -2.1116231682216657e-05,
-              "brier": -1.2307250003007475e-05
+              "loss": -2.1115971501339814e-05,
+              "brier": -1.2307137544464997e-05
             },
             {
               "n": 2133,
               "net": -10,
-              "loss": -0.0004008492334411917,
-              "brier": -0.0001783682255277197
+              "loss": -0.00040084945321783305,
+              "brier": -0.00017836835367404658
             }
           ],
           "ok": false,
-          "gain": -0.0004219654651234084
+          "gain": -0.00042196542471917287
         }
       },
       "rollback": false,
@@ -8506,18 +8503,18 @@
             {
               "n": 1655,
               "net": -2,
-              "loss": -0.00018028456481578026,
-              "brier": -9.696424714172869e-05
+              "loss": -0.00018028423879157263,
+              "brier": -9.696409503567871e-05
             },
             {
               "n": 2133,
               "net": 2,
-              "loss": 0.0008658798702840809,
-              "brier": 0.00031932190652256276
+              "loss": 0.0008658805480826759,
+              "brier": 0.0003193222017476016
             }
           ],
           "ok": false,
-          "gain": 0.0006855953054683006
+          "gain": 0.0006855963092911033
         },
         "RC11": {
           "blocks": [
@@ -8568,18 +8565,18 @@
             {
               "n": 1655,
               "net": 2,
-              "loss": -0.0025238307478677724,
-              "brier": -0.001226540400074555
+              "loss": -0.0025238312410662544,
+              "brier": -0.0012265406281011526
             },
             {
               "n": 2133,
               "net": 0,
-              "loss": 7.389800558943449e-05,
-              "brier": 6.267483220201431e-05
+              "loss": 7.389798105206236e-05,
+              "brier": 6.267481192406832e-05
             }
           ],
           "ok": false,
-          "gain": -0.002449932742278338
+          "gain": -0.002449933260014192
         }
       },
       "rollback": false,
@@ -8612,18 +8609,18 @@
             {
               "n": 1655,
               "net": -6,
-              "loss": -0.0014964010314841847,
-              "brier": -0.0007809478861993124
+              "loss": -0.001496401465565178,
+              "brier": -0.0007809480710559424
             },
             {
               "n": 2133,
               "net": -5,
-              "loss": -0.0006403288194558598,
-              "brier": -0.00031300440190054624
+              "loss": -0.0006403283745592958,
+              "brier": -0.00031300418162255594
             }
           ],
           "ok": false,
-          "gain": -0.0021367298509400445
+          "gain": -0.002136729840124474
         }
       },
       "rollback": false,
@@ -8656,18 +8653,18 @@
             {
               "n": 1655,
               "net": 6,
-              "loss": 3.005720249416033e-05,
-              "brier": 9.371107373451482e-06
+              "loss": 3.0057086031320956e-05,
+              "brier": 9.37104650564069e-06
             },
             {
               "n": 2133,
               "net": 3,
-              "loss": 5.183950162490625e-05,
-              "brier": 2.883920671084561e-05
+              "loss": 5.183981484158107e-05,
+              "brier": 2.883935297329221e-05
             }
           ],
           "ok": true,
-          "gain": 8.189670411906658e-05
+          "gain": 8.189690087290202e-05
         }
       },
       "rollback": false,
@@ -9084,8 +9081,8 @@
         "market": "1X2",
         "model": "RC9",
         "n": 2337,
-        "logloss": 1.0115154905982653,
-        "brier": 0.6052556439824738,
+        "logloss": 1.0115154899931647,
+        "brier": 0.6052556435087837,
         "accuracy": 0.49122807017543857,
         "auc": null,
         "hits": 1148
@@ -9094,8 +9091,8 @@
         "market": "1X2",
         "model": "RC10",
         "n": 2337,
-        "logloss": 1.0119064562062363,
-        "brier": 0.6056236368746923,
+        "logloss": 1.0119064570036747,
+        "brier": 0.6056236368603551,
         "accuracy": 0.4925117672229354,
         "auc": null,
         "hits": 1151
@@ -9104,8 +9101,8 @@
         "market": "1X2",
         "model": "RC11",
         "n": 2337,
-        "logloss": 1.0100098321297946,
-        "brier": 0.604211985771348,
+        "logloss": 1.0100098322806905,
+        "brier": 0.6042119860497182,
         "accuracy": 0.49550706033376124,
         "auc": null,
         "hits": 1158
@@ -9114,8 +9111,8 @@
         "market": "1X2",
         "model": "RC12",
         "n": 2337,
-        "logloss": 1.0119064562062363,
-        "brier": 0.6056236368746923,
+        "logloss": 1.0119064570036747,
+        "brier": 0.6056236368603551,
         "accuracy": 0.4925117672229354,
         "auc": null,
         "hits": 1151
@@ -9124,8 +9121,8 @@
         "market": "HTFT",
         "model": "RC9",
         "n": 2337,
-        "logloss": 1.898673586658235,
-        "brier": 0.8107696741182673,
+        "logloss": 1.8986735860531891,
+        "brier": 0.8107696748674229,
         "accuracy": 0.3029525032092426,
         "auc": null,
         "hits": 708
@@ -9134,8 +9131,8 @@
         "market": "HTFT",
         "model": "RC10",
         "n": 2337,
-        "logloss": 1.8990645522662053,
-        "brier": 0.8107645015509783,
+        "logloss": 1.8990645530636996,
+        "brier": 0.8107645010675776,
         "accuracy": 0.3033804022250749,
         "auc": null,
         "hits": 709
@@ -9144,8 +9141,8 @@
         "market": "HTFT",
         "model": "RC11",
         "n": 2337,
-        "logloss": 1.8971679281897638,
-        "brier": 0.8101944428955796,
+        "logloss": 1.8971679283407155,
+        "brier": 0.8101944430806696,
         "accuracy": 0.3072314933675653,
         "auc": null,
         "hits": 718
@@ -9154,8 +9151,8 @@
         "market": "HTFT",
         "model": "RC12",
         "n": 2337,
-        "logloss": 1.8990645522662053,
-        "brier": 0.8107645015509783,
+        "logloss": 1.8990645530636996,
+        "brier": 0.8107645010675776,
         "accuracy": 0.3033804022250749,
         "auc": null,
         "hits": 709
@@ -9164,18 +9161,18 @@
         "market": "BTTS",
         "model": "RC9",
         "n": 2337,
-        "logloss": 0.6790556999375851,
-        "brier": 0.24307630915392048,
+        "logloss": 0.6790556990396532,
+        "brier": 0.2430763087385006,
         "accuracy": 0.5669661959777492,
-        "auc": 0.5563796029263084,
+        "auc": 0.5563788573320251,
         "hits": 1325
       },
       {
         "market": "BTTS",
         "model": "RC10",
         "n": 2337,
-        "logloss": 0.6791529539017762,
-        "brier": 0.24311598004497806,
+        "logloss": 0.67915295449811,
+        "brier": 0.24311598034558415,
         "accuracy": 0.5703893881044073,
         "auc": 0.5577410580877594,
         "hits": 1333
@@ -9184,8 +9181,8 @@
         "market": "BTTS",
         "model": "RC11",
         "n": 2337,
-        "logloss": 0.6795315387976703,
-        "brier": 0.24329343036087947,
+        "logloss": 0.6795315387980115,
+        "brier": 0.24329343036104542,
         "accuracy": 0.5618314077877621,
         "auc": 0.5566964804967447,
         "hits": 1313
@@ -9194,8 +9191,8 @@
         "market": "BTTS",
         "model": "RC12",
         "n": 2337,
-        "logloss": 0.6791529539017762,
-        "brier": 0.24311598004497806,
+        "logloss": 0.67915295449811,
+        "brier": 0.24311598034558415,
         "accuracy": 0.5703893881044073,
         "auc": 0.5577410580877594,
         "hits": 1333
@@ -9204,18 +9201,18 @@
         "market": "OU 1.5",
         "model": "RC9",
         "n": 2337,
-        "logloss": 0.5100910389188648,
-        "brier": 0.16545946137698028,
+        "logloss": 0.5100910385141167,
+        "brier": 0.16545946132304826,
         "accuracy": 0.7843388960205392,
-        "auc": 0.605449908641398,
+        "auc": 0.605448826193507,
         "hits": 1833
       },
       {
         "market": "OU 1.5",
         "model": "RC10",
         "n": 2337,
-        "logloss": 0.5103892273908526,
-        "brier": 0.1655068314037722,
+        "logloss": 0.5103892273662153,
+        "brier": 0.16550683137372693,
         "accuracy": 0.7843388960205392,
         "auc": 0.6047658015743123,
         "hits": 1833
@@ -9224,8 +9221,8 @@
         "market": "OU 1.5",
         "model": "RC11",
         "n": 2337,
-        "logloss": 0.510949116894687,
-        "brier": 0.16573980655963463,
+        "logloss": 0.510949116894895,
+        "brier": 0.16573980655968368,
         "accuracy": 0.7843388960205392,
         "auc": 0.604746317512275,
         "hits": 1833
@@ -9234,8 +9231,8 @@
         "market": "OU 1.5",
         "model": "RC12",
         "n": 2337,
-        "logloss": 0.5103892273908526,
-        "brier": 0.1655068314037722,
+        "logloss": 0.5103892273662153,
+        "brier": 0.16550683137372693,
         "accuracy": 0.7843388960205392,
         "auc": 0.6047658015743123,
         "hits": 1833
@@ -9244,8 +9241,8 @@
         "market": "OU 2.5",
         "model": "RC9",
         "n": 2337,
-        "logloss": 0.6686899228151272,
-        "brier": 0.23803267785600352,
+        "logloss": 0.6686899230843607,
+        "brier": 0.23803267811255951,
         "accuracy": 0.5819426615318785,
         "auc": 0.6080293445308751,
         "hits": 1360
@@ -9254,8 +9251,8 @@
         "market": "OU 2.5",
         "model": "RC10",
         "n": 2337,
-        "logloss": 0.6698441951057958,
-        "brier": 0.23853625613551685,
+        "logloss": 0.6698441941032461,
+        "brier": 0.23853625565051853,
         "accuracy": 0.5759520753102267,
         "auc": 0.6040352443322842,
         "hits": 1346
@@ -9264,8 +9261,8 @@
         "market": "OU 2.5",
         "model": "RC11",
         "n": 2337,
-        "logloss": 0.6693232811493743,
-        "brier": 0.2383080652319396,
+        "logloss": 0.6693232809064689,
+        "brier": 0.23830806511558977,
         "accuracy": 0.5823705605477107,
         "auc": 0.6060092715408849,
         "hits": 1361
@@ -9274,8 +9271,8 @@
         "market": "OU 2.5",
         "model": "RC12",
         "n": 2337,
-        "logloss": 0.6686899228151272,
-        "brier": 0.23803267785600352,
+        "logloss": 0.6686899230843607,
+        "brier": 0.23803267811255951,
         "accuracy": 0.5819426615318785,
         "auc": 0.6080293445308751,
         "hits": 1360
@@ -9284,8 +9281,8 @@
         "market": "OU 3.5",
         "model": "RC9",
         "n": 2337,
-        "logloss": 0.6304337466195991,
-        "brier": 0.21971491517434696,
+        "logloss": 0.6304337463970038,
+        "brier": 0.21971491510529814,
         "accuracy": 0.6623876765083441,
         "auc": 0.6026790628703158,
         "hits": 1548
@@ -9294,8 +9291,8 @@
         "market": "OU 3.5",
         "model": "RC10",
         "n": 2337,
-        "logloss": 0.6315077524947301,
-        "brier": 0.22019205049216012,
+        "logloss": 0.6315077525398685,
+        "brier": 0.22019205050825458,
         "accuracy": 0.6615318784766795,
         "auc": 0.6000135984821504,
         "hits": 1546
@@ -9304,8 +9301,8 @@
         "market": "OU 3.5",
         "model": "RC11",
         "n": 2337,
-        "logloss": 0.6315077524947301,
-        "brier": 0.22019205049216012,
+        "logloss": 0.6315077525398685,
+        "brier": 0.22019205050825458,
         "accuracy": 0.6615318784766795,
         "auc": 0.6000135984821504,
         "hits": 1546
@@ -9314,8 +9311,8 @@
         "market": "OU 3.5",
         "model": "RC12",
         "n": 2337,
-        "logloss": 0.6315077524947301,
-        "brier": 0.22019205049216012,
+        "logloss": 0.6315077525398685,
+        "brier": 0.22019205050825458,
         "accuracy": 0.6615318784766795,
         "auc": 0.6000135984821504,
         "hits": 1546
@@ -9324,8 +9321,8 @@
         "market": "CORNER 8.5",
         "model": "RC9",
         "n": 2337,
-        "logloss": 0.6471653338019677,
-        "brier": 0.22741960446816317,
+        "logloss": 0.647165334197293,
+        "brier": 0.22741960466992378,
         "accuracy": 0.6384253316217373,
         "auc": 0.5721069416205872,
         "hits": 1492
@@ -9334,8 +9331,8 @@
         "market": "CORNER 8.5",
         "model": "RC10",
         "n": 2337,
-        "logloss": 0.6471653338019677,
-        "brier": 0.22741960446816317,
+        "logloss": 0.647165334197293,
+        "brier": 0.22741960466992378,
         "accuracy": 0.6384253316217373,
         "auc": 0.5721069416205872,
         "hits": 1492
@@ -9344,8 +9341,8 @@
         "market": "CORNER 8.5",
         "model": "RC11",
         "n": 2337,
-        "logloss": 0.6464956756368377,
-        "brier": 0.2273051308843327,
+        "logloss": 0.646495675654829,
+        "brier": 0.22730513089149873,
         "accuracy": 0.637997432605905,
         "auc": 0.5711126431145028,
         "hits": 1491
@@ -9354,8 +9351,8 @@
         "market": "CORNER 8.5",
         "model": "RC12",
         "n": 2337,
-        "logloss": 0.6471653338019677,
-        "brier": 0.22741960446816317,
+        "logloss": 0.647165334197293,
+        "brier": 0.22741960466992378,
         "accuracy": 0.6384253316217373,
         "auc": 0.5721069416205872,
         "hits": 1492
@@ -9364,8 +9361,8 @@
         "market": "CORNER 9.5",
         "model": "RC9",
         "n": 2337,
-        "logloss": 0.6856017982874023,
-        "brier": 0.2462032619865417,
+        "logloss": 0.6856017991764216,
+        "brier": 0.24620326243924073,
         "accuracy": 0.558408215661104,
         "auc": 0.5684630034044368,
         "hits": 1305
@@ -9374,8 +9371,8 @@
         "market": "CORNER 9.5",
         "model": "RC10",
         "n": 2337,
-        "logloss": 0.6856017982874023,
-        "brier": 0.2462032619865417,
+        "logloss": 0.6856017991764216,
+        "brier": 0.24620326243924073,
         "accuracy": 0.558408215661104,
         "auc": 0.5684630034044368,
         "hits": 1305
@@ -9384,8 +9381,8 @@
         "market": "CORNER 9.5",
         "model": "RC11",
         "n": 2337,
-        "logloss": 0.6847032775252795,
-        "brier": 0.24581447029832293,
+        "logloss": 0.684703277928675,
+        "brier": 0.2458144704979632,
         "accuracy": 0.5562687205819427,
         "auc": 0.5688644769446833,
         "hits": 1300
@@ -9394,8 +9391,8 @@
         "market": "CORNER 9.5",
         "model": "RC12",
         "n": 2337,
-        "logloss": 0.6856017982874023,
-        "brier": 0.2462032619865417,
+        "logloss": 0.6856017991764216,
+        "brier": 0.24620326243924073,
         "accuracy": 0.558408215661104,
         "auc": 0.5684630034044368,
         "hits": 1305
@@ -9404,8 +9401,8 @@
         "market": "CORNER 10.5",
         "model": "RC9",
         "n": 2337,
-        "logloss": 0.6746628422785167,
-        "brier": 0.24081786491287246,
+        "logloss": 0.6746628436219173,
+        "brier": 0.24081786553313464,
         "accuracy": 0.5759520753102267,
         "auc": 0.5697556543417535,
         "hits": 1346
@@ -9414,8 +9411,8 @@
         "market": "CORNER 10.5",
         "model": "RC10",
         "n": 2337,
-        "logloss": 0.6746628422785167,
-        "brier": 0.24081786491287246,
+        "logloss": 0.6746628436219173,
+        "brier": 0.24081786553313464,
         "accuracy": 0.5759520753102267,
         "auc": 0.5697556543417535,
         "hits": 1346
@@ -9424,8 +9421,8 @@
         "market": "CORNER 10.5",
         "model": "RC11",
         "n": 2337,
-        "logloss": 0.6741846189554682,
-        "brier": 0.24056276473452015,
+        "logloss": 0.6741846197655113,
+        "brier": 0.24056276511641042,
         "accuracy": 0.5849379546427044,
         "auc": 0.5700274832547383,
         "hits": 1367
@@ -9434,8 +9431,8 @@
         "market": "CORNER 10.5",
         "model": "RC12",
         "n": 2337,
-        "logloss": 0.6741846189554682,
-        "brier": 0.24056276473452015,
+        "logloss": 0.6741846197655113,
+        "brier": 0.24056276511641042,
         "accuracy": 0.5849379546427044,
         "auc": 0.5700274832547383,
         "hits": 1367
@@ -11430,9 +11427,9 @@
         "market": "HTFT",
         "against": "RC10",
         "weeks": 21,
-        "gain": 2.7078610356711136e-18,
-        "lo": -3.2263682500215355e-18,
-        "hi": 8.609776022368465e-18,
+        "gain": -1.8052406904474092e-18,
+        "lo": -5.5715311635336215e-18,
+        "hi": 1.8490116790000067e-18,
         "verified": true
       }
     ],
@@ -12279,47 +12276,47 @@
     "leaders": [
       {
         "market": "1X2",
-        "loss": 1.0100098321297946,
+        "loss": 1.0100098322806905,
         "models": "RC11"
       },
       {
         "market": "HTFT",
-        "loss": 1.8971679281897638,
+        "loss": 1.8971679283407155,
         "models": "RC11"
       },
       {
         "market": "BTTS",
-        "loss": 0.6790556999375851,
+        "loss": 0.6790556990396532,
         "models": "RC9"
       },
       {
         "market": "OU 1.5",
-        "loss": 0.5100910389188648,
+        "loss": 0.5100910385141167,
         "models": "RC9"
       },
       {
         "market": "OU 2.5",
-        "loss": 0.6686899228151272,
+        "loss": 0.6686899230843607,
         "models": "RC9 · RC12"
       },
       {
         "market": "OU 3.5",
-        "loss": 0.6304337466195991,
+        "loss": 0.6304337463970038,
         "models": "RC9"
       },
       {
         "market": "CORNER 8.5",
-        "loss": 0.6464956756368377,
+        "loss": 0.646495675654829,
         "models": "RC11"
       },
       {
         "market": "CORNER 9.5",
-        "loss": 0.6847032775252795,
+        "loss": 0.684703277928675,
         "models": "RC11"
       },
       {
         "market": "CORNER 10.5",
-        "loss": 0.6741846189554682,
+        "loss": 0.6741846197655113,
         "models": "RC11 · RC12"
       }
     ]

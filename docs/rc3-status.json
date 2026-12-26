@@ -651,164 +651,164 @@
     {
       "league": "Tümü",
       "market": "1X2",
-      "n": 121,
-      "correct": 68,
-      "accuracy": 0.5619834710743802,
+      "n": 124,
+      "correct": 70,
+      "accuracy": 0.5645161290322581,
       "top": "1",
-      "share": 0.7107438016528925,
-      "selection_counts": "{\"1\": 86, \"2\": 35}",
-      "hindsight": 0.4214876033057851,
-      "paired": 110,
-      "model": 0.5545454545454546,
-      "reference": 0.4090909090909091,
-      "delta": 0.14545454545454545,
-      "brier": 0.5716219798798452,
-      "loss": 0.9610058493294804,
-      "ece": 0.06175255994090026
+      "share": 0.7096774193548387,
+      "selection_counts": "{\"1\": 88, \"2\": 36}",
+      "hindsight": 0.43548387096774194,
+      "paired": 113,
+      "model": 0.5575221238938053,
+      "reference": 0.4247787610619469,
+      "delta": 0.13274336283185842,
+      "brier": 0.5717984079314932,
+      "loss": 0.9612300237193266,
+      "ece": 0.059541032483557105
     },
     {
       "league": "Tümü",
       "market": "BTTS",
-      "n": 121,
-      "correct": 73,
-      "accuracy": 0.6033057851239669,
+      "n": 124,
+      "correct": 74,
+      "accuracy": 0.5967741935483871,
       "top": "yes",
-      "share": 0.9834710743801653,
-      "selection_counts": "{\"no\": 2, \"yes\": 119}",
-      "hindsight": 0.6033057851239669,
-      "paired": 110,
-      "model": 0.6272727272727273,
-      "reference": 0.45454545454545453,
-      "delta": 0.17272727272727273,
-      "brier": 0.23459465820818856,
-      "loss": 0.661860268472191,
-      "ece": 0.010046486036606773
+      "share": 0.9838709677419355,
+      "selection_counts": "{\"no\": 2, \"yes\": 122}",
+      "hindsight": 0.5967741935483871,
+      "paired": 113,
+      "model": 0.6194690265486725,
+      "reference": 0.45132743362831856,
+      "delta": 0.168141592920354,
+      "brier": 0.23555648378252367,
+      "loss": 0.663762343423006,
+      "ece": 0.012194505143184266
     },
     {
       "league": "Tümü",
       "market": "CORNER 10.5",
-      "n": 121,
-      "correct": 73,
-      "accuracy": 0.6033057851239669,
+      "n": 124,
+      "correct": 76,
+      "accuracy": 0.6129032258064516,
       "top": "under",
-      "share": 0.9008264462809917,
-      "selection_counts": "{\"over\": 12, \"under\": 109}",
-      "hindsight": 0.5702479338842975,
-      "paired": 110,
-      "model": 0.5909090909090909,
-      "reference": 0.5545454545454546,
-      "delta": 0.03636363636363636,
-      "brier": 0.24294546023555005,
-      "loss": 0.6789917433053588,
-      "ece": 0.06166045712503934
+      "share": 0.9032258064516129,
+      "selection_counts": "{\"over\": 12, \"under\": 112}",
+      "hindsight": 0.5806451612903226,
+      "paired": 113,
+      "model": 0.6017699115044248,
+      "reference": 0.5663716814159292,
+      "delta": 0.035398230088495575,
+      "brier": 0.24135135224529505,
+      "loss": 0.675763207812411,
+      "ece": 0.06400447446219497
     },
     {
       "league": "Tümü",
       "market": "CORNER 8.5",
-      "n": 121,
-      "correct": 80,
-      "accuracy": 0.6611570247933884,
+      "n": 124,
+      "correct": 82,
+      "accuracy": 0.6612903225806451,
       "top": "over",
       "share": 1.0,
-      "selection_counts": "{\"over\": 121}",
-      "hindsight": 0.6611570247933884,
-      "paired": 110,
-      "model": 0.6545454545454545,
-      "reference": 0.6545454545454545,
+      "selection_counts": "{\"over\": 124}",
+      "hindsight": 0.6612903225806451,
+      "paired": 113,
+      "model": 0.6548672566371682,
+      "reference": 0.6548672566371682,
       "delta": 0.0,
-      "brier": 0.2217255783238038,
-      "loss": 0.6344982256133478,
-      "ece": 0.017174500937694924
+      "brier": 0.22135750206377447,
+      "loss": 0.6337113867395104,
+      "ece": 0.016227255260004795
     },
     {
       "league": "Tümü",
       "market": "CORNER 9.5",
-      "n": 121,
-      "correct": 64,
-      "accuracy": 0.5289256198347108,
+      "n": 124,
+      "correct": 65,
+      "accuracy": 0.5241935483870968,
       "top": "over",
-      "share": 0.71900826446281,
-      "selection_counts": "{\"over\": 87, \"under\": 34}",
-      "hindsight": 0.5454545454545454,
-      "paired": 110,
-      "model": 0.5454545454545454,
-      "reference": 0.4818181818181818,
-      "delta": 0.06363636363636363,
-      "brier": 0.24954205734583662,
-      "loss": 0.6921690388810267,
-      "ece": 0.034773277652060744
+      "share": 0.7258064516129032,
+      "selection_counts": "{\"over\": 90, \"under\": 34}",
+      "hindsight": 0.5403225806451613,
+      "paired": 113,
+      "model": 0.5398230088495575,
+      "reference": 0.4778761061946903,
+      "delta": 0.061946902654867256,
+      "brier": 0.2501042727426585,
+      "loss": 0.6933050048607018,
+      "ece": 0.03871666035731067
     },
     {
       "league": "Tümü",
       "market": "HTFT",
-      "n": 121,
-      "correct": 40,
-      "accuracy": 0.3305785123966942,
+      "n": 124,
+      "correct": 41,
+      "accuracy": 0.33064516129032256,
       "top": "1/1",
-      "share": 0.7107438016528925,
-      "selection_counts": "{\"1/1\": 86, \"2/2\": 35}",
-      "hindsight": 0.23140495867768596,
-      "paired": 110,
-      "model": 0.3090909090909091,
-      "reference": 0.21818181818181817,
-      "delta": 0.09090909090909091,
-      "brier": 0.8191596356367595,
-      "loss": 1.9635675708342684,
-      "ece": 0.02981912422923749
+      "share": 0.7096774193548387,
+      "selection_counts": "{\"1/1\": 88, \"2/2\": 36}",
+      "hindsight": 0.24193548387096775,
+      "paired": 113,
+      "model": 0.30973451327433627,
+      "reference": 0.23008849557522124,
+      "delta": 0.07964601769911504,
+      "brier": 0.8186648316440429,
+      "loss": 1.958684106651836,
+      "ece": 0.03541402091831746
     },
     {
       "league": "Tümü",
       "market": "OU 1.5",
-      "n": 121,
-      "correct": 100,
-      "accuracy": 0.8264462809917356,
+      "n": 124,
+      "correct": 102,
+      "accuracy": 0.8225806451612904,
       "top": "over",
       "share": 1.0,
-      "selection_counts": "{\"over\": 121}",
-      "hindsight": 0.8264462809917356,
-      "paired": 110,
-      "model": 0.8363636363636363,
-      "reference": 0.8363636363636363,
+      "selection_counts": "{\"over\": 124}",
+      "hindsight": 0.8225806451612904,
+      "paired": 113,
+      "model": 0.831858407079646,
+      "reference": 0.831858407079646,
       "delta": 0.0,
-      "brier": 0.1395956674073143,
-      "loss": 0.44942094530617804,
-      "ece": 0.033674755888698234
+      "brier": 0.1420608344845069,
+      "loss": 0.4552020221882732,
+      "ece": 0.029390863257334553
     },
     {
       "league": "Tümü",
       "market": "OU 2.5",
-      "n": 121,
-      "correct": 75,
-      "accuracy": 0.6198347107438017,
+      "n": 124,
+      "correct": 76,
+      "accuracy": 0.6129032258064516,
       "top": "over",
-      "share": 0.7933884297520661,
-      "selection_counts": "{\"over\": 96, \"under\": 25}",
-      "hindsight": 0.5289256198347108,
-      "paired": 110,
-      "model": 0.6272727272727273,
-      "reference": 0.5272727272727272,
-      "delta": 0.1,
-      "brier": 0.23671530548865424,
-      "loss": 0.6663790664785741,
-      "ece": 0.02976515393368363
+      "share": 0.7983870967741935,
+      "selection_counts": "{\"over\": 99, \"under\": 25}",
+      "hindsight": 0.5241935483870968,
+      "paired": 113,
+      "model": 0.6194690265486725,
+      "reference": 0.5221238938053098,
+      "delta": 0.09734513274336283,
+      "brier": 0.2371190806945044,
+      "loss": 0.6671617285844559,
+      "ece": 0.022979558803249183
     },
     {
       "league": "Tümü",
       "market": "OU 3.5",
-      "n": 121,
-      "correct": 78,
-      "accuracy": 0.6446280991735537,
+      "n": 124,
+      "correct": 81,
+      "accuracy": 0.6532258064516129,
       "top": "under",
-      "share": 0.9752066115702479,
-      "selection_counts": "{\"over\": 3, \"under\": 118}",
-      "hindsight": 0.6528925619834711,
-      "paired": 110,
-      "model": 0.6545454545454545,
-      "reference": 0.6545454545454545,
+      "share": 0.9758064516129032,
+      "selection_counts": "{\"over\": 3, \"under\": 121}",
+      "hindsight": 0.6612903225806451,
+      "paired": 113,
+      "model": 0.6637168141592921,
+      "reference": 0.6637168141592921,
       "delta": 0.0,
-      "brier": 0.2120721073874634,
-      "loss": 0.6117546157111234,
-      "ece": 0.10412685724095233
+      "brier": 0.21002043694852052,
+      "loss": 0.6075935974173329,
+      "ece": 0.0930278367526761
     },
     {
       "league": "Türkiye Süper Lig",
@@ -975,164 +975,164 @@
     {
       "league": "İngiltere Championship",
       "market": "1X2",
-      "n": 12,
-      "correct": 6,
+      "n": 14,
+      "correct": 7,
       "accuracy": 0.5,
       "top": "1",
-      "share": 0.6666666666666666,
-      "selection_counts": "{\"1\": 8, \"2\": 4}",
-      "hindsight": 0.5,
-      "paired": 11,
-      "model": 0.45454545454545453,
-      "reference": 0.45454545454545453,
-      "delta": 0.0,
-      "brier": 0.6368182346382024,
-      "loss": 1.0486362064222663,
-      "ece": 0.1812681446079231
+      "share": 0.6428571428571429,
+      "selection_counts": "{\"1\": 9, \"2\": 5}",
+      "hindsight": 0.5714285714285714,
+      "paired": 13,
+      "model": 0.46153846153846156,
+      "reference": 0.5384615384615384,
+      "delta": -0.07692307692307693,
+      "brier": 0.643141243908706,
+      "loss": 1.057279834560443,
+      "ece": 0.14923860161680189
     },
     {
       "league": "İngiltere Championship",
       "market": "BTTS",
-      "n": 12,
-      "correct": 9,
-      "accuracy": 0.75,
+      "n": 14,
+      "correct": 10,
+      "accuracy": 0.7142857142857143,
       "top": "yes",
       "share": 1.0,
-      "selection_counts": "{\"yes\": 12}",
-      "hindsight": 0.75,
-      "paired": 11,
-      "model": 0.8181818181818182,
-      "reference": 0.18181818181818182,
-      "delta": 0.6363636363636364,
-      "brier": 0.2095296736332052,
-      "loss": 0.6117157146210942,
-      "ece": 0.15312332257087566
+      "selection_counts": "{\"yes\": 14}",
+      "hindsight": 0.7142857142857143,
+      "paired": 13,
+      "model": 0.7692307692307693,
+      "reference": 0.23076923076923078,
+      "delta": 0.5384615384615384,
+      "brier": 0.2143052604885533,
+      "loss": 0.6209301232045056,
+      "ece": 0.11095302376266354
     },
     {
       "league": "İngiltere Championship",
       "market": "CORNER 10.5",
-      "n": 12,
-      "correct": 6,
-      "accuracy": 0.5,
+      "n": 14,
+      "correct": 8,
+      "accuracy": 0.5714285714285714,
       "top": "under",
-      "share": 0.75,
-      "selection_counts": "{\"over\": 3, \"under\": 9}",
-      "hindsight": 0.5833333333333334,
-      "paired": 11,
-      "model": 0.45454545454545453,
-      "reference": 0.36363636363636365,
-      "delta": 0.09090909090909091,
-      "brier": 0.2563866639051154,
-      "loss": 0.7059996006304425,
-      "ece": 0.06663440274824672
+      "share": 0.7857142857142857,
+      "selection_counts": "{\"over\": 3, \"under\": 11}",
+      "hindsight": 0.5,
+      "paired": 13,
+      "model": 0.5384615384615384,
+      "reference": 0.3076923076923077,
+      "delta": 0.23076923076923078,
+      "brier": 0.2460654632663408,
+      "loss": 0.6851281078826431,
+      "ece": 0.011518286173367278
     },
     {
       "league": "İngiltere Championship",
       "market": "CORNER 8.5",
-      "n": 12,
-      "correct": 9,
-      "accuracy": 0.75,
+      "n": 14,
+      "correct": 10,
+      "accuracy": 0.7142857142857143,
       "top": "over",
       "share": 1.0,
-      "selection_counts": "{\"over\": 12}",
-      "hindsight": 0.75,
-      "paired": 11,
-      "model": 0.8181818181818182,
-      "reference": 0.18181818181818182,
-      "delta": 0.6363636363636364,
-      "brier": 0.1827823645104908,
-      "loss": 0.5518071193704107,
-      "ece": 0.11668655768874102
+      "selection_counts": "{\"over\": 14}",
+      "hindsight": 0.7142857142857143,
+      "paired": 13,
+      "model": 0.7692307692307693,
+      "reference": 0.23076923076923078,
+      "delta": 0.5384615384615384,
+      "brier": 0.19117249322816246,
+      "loss": 0.5690297224612447,
+      "ece": 0.07833591079769778
     },
     {
       "league": "İngiltere Championship",
       "market": "CORNER 9.5",
-      "n": 12,
+      "n": 14,
       "correct": 8,
-      "accuracy": 0.6666666666666666,
+      "accuracy": 0.5714285714285714,
       "top": "over",
-      "share": 0.8333333333333334,
-      "selection_counts": "{\"over\": 10, \"under\": 2}",
-      "hindsight": 0.6666666666666666,
-      "paired": 11,
-      "model": 0.7272727272727273,
-      "reference": 0.2727272727272727,
-      "delta": 0.45454545454545453,
-      "brier": 0.2345465223466785,
-      "loss": 0.6619863982625162,
-      "ece": 0.10532454070059862
+      "share": 0.8571428571428571,
+      "selection_counts": "{\"over\": 12, \"under\": 2}",
+      "hindsight": 0.5714285714285714,
+      "paired": 13,
+      "model": 0.6153846153846154,
+      "reference": 0.23076923076923078,
+      "delta": 0.38461538461538464,
+      "brier": 0.24271820922018025,
+      "loss": 0.6784555401760896,
+      "ece": 0.013284851097520542
     },
     {
       "league": "İngiltere Championship",
       "market": "HTFT",
-      "n": 12,
+      "n": 14,
       "correct": 2,
-      "accuracy": 0.16666666666666666,
+      "accuracy": 0.14285714285714285,
       "top": "1/1",
-      "share": 0.6666666666666666,
-      "selection_counts": "{\"1/1\": 8, \"2/2\": 4}",
-      "hindsight": 0.3333333333333333,
-      "paired": 11,
-      "model": 0.09090909090909091,
-      "reference": 0.09090909090909091,
-      "delta": 0.0,
-      "brier": 0.8683450813638345,
-      "loss": 1.9825215044055273,
-      "ece": 0.12585624467829049
+      "share": 0.6428571428571429,
+      "selection_counts": "{\"1/1\": 9, \"2/2\": 5}",
+      "hindsight": 0.35714285714285715,
+      "paired": 13,
+      "model": 0.07692307692307693,
+      "reference": 0.15384615384615385,
+      "delta": -0.07692307692307693,
+      "brier": 0.8729034290514205,
+      "loss": 1.9875012806291963,
+      "ece": 0.14009498961068467
     },
     {
       "league": "İngiltere Championship",
       "market": "OU 1.5",
-      "n": 12,
-      "correct": 11,
-      "accuracy": 0.9166666666666666,
+      "n": 14,
+      "correct": 12,
+      "accuracy": 0.8571428571428571,
       "top": "over",
       "share": 1.0,
-      "selection_counts": "{\"over\": 12}",
-      "hindsight": 0.9166666666666666,
-      "paired": 11,
-      "model": 0.9090909090909091,
-      "reference": 0.9090909090909091,
+      "selection_counts": "{\"over\": 14}",
+      "hindsight": 0.8571428571428571,
+      "paired": 13,
+      "model": 0.8461538461538461,
+      "reference": 0.8461538461538461,
       "delta": 0.0,
-      "brier": 0.09106011621283887,
-      "loss": 0.3388350067412084,
-      "ece": 0.123217602084149
+      "brier": 0.1263686167538595,
+      "loss": 0.4202685076138448,
+      "ece": 0.059234199791653085
     },
     {
       "league": "İngiltere Championship",
       "market": "OU 2.5",
-      "n": 12,
-      "correct": 5,
-      "accuracy": 0.4166666666666667,
+      "n": 14,
+      "correct": 6,
+      "accuracy": 0.42857142857142855,
       "top": "over",
-      "share": 0.9166666666666666,
-      "selection_counts": "{\"over\": 11, \"under\": 1}",
+      "share": 0.9285714285714286,
+      "selection_counts": "{\"over\": 13, \"under\": 1}",
       "hindsight": 0.5,
-      "paired": 11,
-      "model": 0.45454545454545453,
-      "reference": 0.45454545454545453,
+      "paired": 13,
+      "model": 0.46153846153846156,
+      "reference": 0.46153846153846156,
       "delta": 0.0,
-      "brier": 0.2644862310243981,
-      "loss": 0.7226618913875269,
-      "ece": 0.15350661387764789
+      "brier": 0.26019068203604256,
+      "loss": 0.7137175360824862,
+      "ece": 0.1467430087953599
     },
     {
       "league": "İngiltere Championship",
       "market": "OU 3.5",
-      "n": 12,
-      "correct": 7,
-      "accuracy": 0.5833333333333334,
+      "n": 14,
+      "correct": 9,
+      "accuracy": 0.6428571428571429,
       "top": "under",
       "share": 1.0,
-      "selection_counts": "{\"under\": 12}",
-      "hindsight": 0.5833333333333334,
-      "paired": 11,
-      "model": 0.5454545454545454,
-      "reference": 0.5454545454545454,
+      "selection_counts": "{\"under\": 14}",
+      "hindsight": 0.6428571428571429,
+      "paired": 13,
+      "model": 0.6153846153846154,
+      "reference": 0.6153846153846154,
       "delta": 0.0,
-      "brier": 0.24214333732146087,
-      "loss": 0.6756231400516959,
-      "ece": 0.08403270852531393
+      "brier": 0.22792661335812656,
+      "loss": 0.6467603456783675,
+      "ece": 0.050035416619450664
     },
     {
       "league": "İngiltere League One",
@@ -1299,164 +1299,164 @@
     {
       "league": "İngiltere Premier League",
       "market": "1X2",
-      "n": 10,
-      "correct": 6,
-      "accuracy": 0.6,
+      "n": 11,
+      "correct": 7,
+      "accuracy": 0.6363636363636364,
       "top": "1",
       "share": 1.0,
-      "selection_counts": "{\"1\": 10}",
-      "hindsight": 0.6,
-      "paired": 5,
-      "model": 0.6,
-      "reference": 0.6,
+      "selection_counts": "{\"1\": 11}",
+      "hindsight": 0.6363636363636364,
+      "paired": 6,
+      "model": 0.6666666666666666,
+      "reference": 0.6666666666666666,
       "delta": 0.0,
-      "brier": 0.521733126797941,
-      "loss": 0.8773040551978838,
-      "ece": 0.16464220487319434
+      "brier": 0.5083559715418035,
+      "loss": 0.8605065925026539,
+      "ece": 0.19510130423503308
     },
     {
       "league": "İngiltere Premier League",
       "market": "BTTS",
-      "n": 10,
+      "n": 11,
       "correct": 6,
-      "accuracy": 0.6,
+      "accuracy": 0.5454545454545454,
       "top": "yes",
-      "share": 0.9,
-      "selection_counts": "{\"no\": 1, \"yes\": 9}",
-      "hindsight": 0.7,
-      "paired": 5,
-      "model": 0.6,
-      "reference": 0.6,
+      "share": 0.9090909090909091,
+      "selection_counts": "{\"no\": 1, \"yes\": 10}",
+      "hindsight": 0.6363636363636364,
+      "paired": 6,
+      "model": 0.5,
+      "reference": 0.5,
       "delta": 0.0,
-      "brier": 0.23800111800783458,
-      "loss": 0.670706699865932,
-      "ece": 0.09311329794528274
+      "brier": 0.247013087516289,
+      "loss": 0.6887338135060902,
+      "ece": 0.03186378308674292
     },
     {
       "league": "İngiltere Premier League",
       "market": "CORNER 10.5",
-      "n": 10,
-      "correct": 6,
-      "accuracy": 0.6,
+      "n": 11,
+      "correct": 7,
+      "accuracy": 0.6363636363636364,
       "top": "under",
       "share": 1.0,
-      "selection_counts": "{\"under\": 10}",
-      "hindsight": 0.6,
-      "paired": 5,
-      "model": 0.8,
-      "reference": 0.4,
-      "delta": 0.4,
-      "brier": 0.23866461893476082,
-      "loss": 0.6700448832190253,
-      "ece": 0.12113086787611789
+      "selection_counts": "{\"under\": 11}",
+      "hindsight": 0.6363636363636364,
+      "paired": 6,
+      "model": 0.8333333333333334,
+      "reference": 0.5,
+      "delta": 0.3333333333333333,
+      "brier": 0.23177606003593193,
+      "loss": 0.6561170325626443,
+      "ece": 0.1468095995736282
     },
     {
       "league": "İngiltere Premier League",
       "market": "CORNER 8.5",
-      "n": 10,
-      "correct": 7,
-      "accuracy": 0.7,
+      "n": 11,
+      "correct": 8,
+      "accuracy": 0.7272727272727273,
       "top": "over",
       "share": 1.0,
-      "selection_counts": "{\"over\": 10}",
-      "hindsight": 0.7,
-      "paired": 5,
-      "model": 0.6,
-      "reference": 0.6,
+      "selection_counts": "{\"over\": 11}",
+      "hindsight": 0.7272727272727273,
+      "paired": 6,
+      "model": 0.6666666666666666,
+      "reference": 0.6666666666666666,
       "delta": 0.0,
-      "brier": 0.21408798791915054,
-      "loss": 0.6207950370175495,
-      "ece": 0.24944819647164373
+      "brier": 0.2070353297137176,
+      "loss": 0.6062860313315651,
+      "ece": 0.26035935154854967
     },
     {
       "league": "İngiltere Premier League",
       "market": "CORNER 9.5",
-      "n": 10,
-      "correct": 7,
-      "accuracy": 0.7,
+      "n": 11,
+      "correct": 8,
+      "accuracy": 0.7272727272727273,
       "top": "over",
-      "share": 0.8,
-      "selection_counts": "{\"over\": 8, \"under\": 2}",
-      "hindsight": 0.5,
-      "paired": 5,
-      "model": 0.6,
-      "reference": 0.4,
-      "delta": 0.2,
-      "brier": 0.25193874607211375,
-      "loss": 0.6972132717750118,
-      "ece": 0.2761396436374305
+      "share": 0.8181818181818182,
+      "selection_counts": "{\"over\": 9, \"under\": 2}",
+      "hindsight": 0.5454545454545454,
+      "paired": 6,
+      "model": 0.6666666666666666,
+      "reference": 0.5,
+      "delta": 0.16666666666666666,
+      "brier": 0.2503846982765621,
+      "loss": 0.6940871665961691,
+      "ece": 0.2950912473644578
     },
     {
       "league": "İngiltere Premier League",
       "market": "HTFT",
-      "n": 10,
-      "correct": 5,
-      "accuracy": 0.5,
+      "n": 11,
+      "correct": 6,
+      "accuracy": 0.5454545454545454,
       "top": "1/1",
       "share": 1.0,
-      "selection_counts": "{\"1/1\": 10}",
-      "hindsight": 0.5,
-      "paired": 5,
-      "model": 0.6,
-      "reference": 0.6,
+      "selection_counts": "{\"1/1\": 11}",
+      "hindsight": 0.5454545454545454,
+      "paired": 6,
+      "model": 0.6666666666666666,
+      "reference": 0.6666666666666666,
       "delta": 0.0,
-      "brier": 0.7075095604661884,
-      "loss": 1.672363425675946,
-      "ece": 0.15878765522429564
+      "brier": 0.6973374351019471,
+      "loss": 1.6340025031543823,
+      "ece": 0.20319724557441932
     },
     {
       "league": "İngiltere Premier League",
       "market": "OU 1.5",
-      "n": 10,
-      "correct": 10,
+      "n": 11,
+      "correct": 11,
       "accuracy": 1.0,
       "top": "over",
       "share": 1.0,
-      "selection_counts": "{\"over\": 10}",
+      "selection_counts": "{\"over\": 11}",
       "hindsight": 1.0,
-      "paired": 5,
+      "paired": 6,
       "model": 1.0,
       "reference": 1.0,
       "delta": 0.0,
-      "brier": 0.04520383362392731,
-      "loss": 0.23218083319738608,
-      "ece": 0.20523618091262003
+      "brier": 0.045460619639375775,
+      "loss": 0.23356233414298802,
+      "ece": 0.20650143803907656
     },
     {
       "league": "İngiltere Premier League",
       "market": "OU 2.5",
-      "n": 10,
+      "n": 11,
       "correct": 5,
-      "accuracy": 0.5,
+      "accuracy": 0.45454545454545453,
       "top": "over",
-      "share": 0.7,
-      "selection_counts": "{\"over\": 7, \"under\": 3}",
-      "hindsight": 0.8,
-      "paired": 5,
-      "model": 0.4,
-      "reference": 0.8,
-      "delta": -0.4,
-      "brier": 0.23539517946423344,
-      "loss": 0.6629571266643574,
-      "ece": 0.16099498596460643
+      "share": 0.7272727272727273,
+      "selection_counts": "{\"over\": 8, \"under\": 3}",
+      "hindsight": 0.7272727272727273,
+      "paired": 6,
+      "model": 0.3333333333333333,
+      "reference": 0.6666666666666666,
+      "delta": -0.3333333333333333,
+      "brier": 0.24048464185653629,
+      "loss": 0.673241432609468,
+      "ece": 0.19543140340141968
     },
     {
       "league": "İngiltere Premier League",
       "market": "OU 3.5",
-      "n": 10,
-      "correct": 6,
-      "accuracy": 0.6,
+      "n": 11,
+      "correct": 7,
+      "accuracy": 0.6363636363636364,
       "top": "under",
       "share": 1.0,
-      "selection_counts": "{\"under\": 10}",
-      "hindsight": 0.6,
-      "paired": 5,
-      "model": 0.4,
-      "reference": 0.4,
+      "selection_counts": "{\"under\": 11}",
+      "hindsight": 0.6363636363636364,
+      "paired": 6,
+      "model": 0.5,
+      "reference": 0.5,
       "delta": 0.0,
-      "brier": 0.24009299560291053,
-      "loss": 0.6716139128291353,
-      "ece": 0.058588768686954326
+      "brier": 0.2270442367823945,
+      "loss": 0.6443881407379901,
+      "ece": 0.07216710791317588
     },
     {
       "league": "İspanya La Liga",
@@ -2108,16 +2108,17 @@
     }
   ],
   "version": "v4-package3-integrated-production",
-  "games": 121,
+  "games": 124,
   "dates": [
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-26"
   ],
-  "settled": 1089,
-  "correct": 651,
+  "settled": 1116,
+  "correct": 667,
   "total": 1377,
   "pairs": [
     {
@@ -2222,9 +2223,9 @@
   },
   "bootstrap": [],
   "fixtures": {
-    "matched": 23,
-    "local": 29,
-    "external": 29,
+    "matched": 1,
+    "local": 2,
+    "external": 2,
     "errors": [
       [
         "local",
@@ -2233,48 +2234,6 @@
       ]
     ],
     "rows": [
-      {
-        "league": "E0",
-        "local": [
-          [
-            "Everton",
-            "Sunderland",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Everton",
-            "Sunderland",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E0",
-        "local": [
-          [
-            "Fulham",
-            "Brighton",
-            "18:00"
-          ]
-        ],
-        "espn": [],
-        "state": "local_only"
-      },
-      {
-        "league": "E0",
-        "local": [],
-        "espn": [
-          [
-            "Fulham",
-            "Brighton & Hove Albion",
-            "18:00"
-          ]
-        ],
-        "state": "external_only"
-      },
       {
         "league": "E0",
         "local": [
@@ -2303,24 +2262,6 @@
         "league": "E0",
         "local": [
           [
-            "Ipswich",
-            "Brentford",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Ipswich Town",
-            "Brentford",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E0",
-        "local": [
-          [
             "Newcastle",
             "Man City",
             "23:00"
@@ -2334,469 +2275,13 @@
           ]
         ],
         "state": "matched"
-      },
-      {
-        "league": "E0",
-        "local": [
-          [
-            "Tottenham",
-            "Bournemouth",
-            "18:00"
-          ]
-        ],
-        "espn": [],
-        "state": "local_only"
-      },
-      {
-        "league": "E0",
-        "local": [],
-        "espn": [
-          [
-            "Tottenham Hotspur",
-            "AFC Bournemouth",
-            "18:00"
-          ]
-        ],
-        "state": "external_only"
-      },
-      {
-        "league": "E1",
-        "local": [
-          [
-            "Blackburn",
-            "Birmingham",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Blackburn Rovers",
-            "Birmingham City",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E1",
-        "local": [
-          [
-            "Cardiff",
-            "Millwall",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Cardiff City",
-            "Millwall",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E1",
-        "local": [
-          [
-            "Charlton",
-            "Southampton",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Charlton Athletic",
-            "Southampton",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E1",
-        "local": [
-          [
-            "Lincoln",
-            "West Brom",
-            "18:00"
-          ]
-        ],
-        "espn": [],
-        "state": "local_only"
-      },
-      {
-        "league": "E1",
-        "local": [],
-        "espn": [
-          [
-            "Lincoln City",
-            "West Bromwich Albion",
-            "18:00"
-          ]
-        ],
-        "state": "external_only"
-      },
-      {
-        "league": "E1",
-        "local": [
-          [
-            "Portsmouth",
-            "Watford",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Portsmouth",
-            "Watford",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E1",
-        "local": [
-          [
-            "Preston",
-            "Derby",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Preston North End",
-            "Derby County",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E1",
-        "local": [
-          [
-            "QPR",
-            "Bristol City",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Queens Park Rangers",
-            "Bristol City",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E1",
-        "local": [
-          [
-            "Stoke",
-            "Wrexham",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Stoke City",
-            "Wrexham",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E1",
-        "local": [
-          [
-            "West Ham",
-            "Norwich",
-            "18:00"
-          ]
-        ],
-        "espn": [],
-        "state": "local_only"
-      },
-      {
-        "league": "E1",
-        "local": [],
-        "espn": [
-          [
-            "West Ham United",
-            "Norwich City",
-            "18:00"
-          ]
-        ],
-        "state": "external_only"
-      },
-      {
-        "league": "E1",
-        "local": [
-          [
-            "Wolves",
-            "Swansea",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Wolverhampton Wanderers",
-            "Swansea City",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E2",
-        "local": [
-          [
-            "Bradford",
-            "Stockport",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Bradford City",
-            "Stockport County",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E2",
-        "local": [
-          [
-            "Burton",
-            "Sheffield Weds",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Burton Albion",
-            "Sheffield Wednesday",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E2",
-        "local": [
-          [
-            "Doncaster",
-            "Wigan",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Doncaster Rovers",
-            "Wigan Athletic",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E2",
-        "local": [
-          [
-            "Huddersfield",
-            "Blackpool",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Huddersfield Town",
-            "Blackpool",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E2",
-        "local": [
-          [
-            "Leicester",
-            "AFC Wimbledon",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Leicester City",
-            "AFC Wimbledon",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E2",
-        "local": [
-          [
-            "Luton",
-            "Bromley",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Luton Town",
-            "Bromley",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E2",
-        "local": [
-          [
-            "Mansfield",
-            "Barnsley",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Mansfield Town",
-            "Barnsley",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E2",
-        "local": [
-          [
-            "Milton Keynes Dons",
-            "Leyton Orient",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Milton Keynes Dons",
-            "Leyton Orient",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E2",
-        "local": [
-          [
-            "Notts County",
-            "Cambridge",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Notts County",
-            "Cambridge United",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E2",
-        "local": [
-          [
-            "Oxford",
-            "Plymouth",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Oxford United",
-            "Plymouth Argyle",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E2",
-        "local": [
-          [
-            "Peterboro",
-            "Wycombe",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Peterborough United",
-            "Wycombe Wanderers",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E2",
-        "local": [
-          [
-            "Stevenage",
-            "Reading",
-            "18:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Stevenage",
-            "Reading",
-            "18:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "I2",
-        "local": [
-          [
-            "Avellino",
-            "Juve Stabia",
-            "19:15"
-          ]
-        ],
-        "espn": [],
-        "state": "local_only"
-      },
-      {
-        "league": "I2",
-        "local": [],
-        "espn": [
-          [
-            "US Avellino",
-            "Juve Stabia",
-            "19:15"
-          ]
-        ],
-        "state": "external_only"
       }
     ],
     "all_agree": false,
-    "reference": "2026-12-26T16:49:34.696731+03:00",
+    "reference": "2026-12-26T19:43:40.645227+03:00",
     "provider": "ESPN",
     "leagues": 14,
-    "checked": "2026-12-26T16:53:34.302659+03:00"
+    "checked": "2026-12-26T19:50:52.947243+03:00"
   },
   "results": [
     {

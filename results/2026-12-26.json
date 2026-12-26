@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-26",
+  "rows": [
+    {
+      "key": "E1|2026-12-26|Bolton|Burnley",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "15:30",
+        "home": "Bolton",
+        "away": "Burnley",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        6,
+        3
+      ],
+      "match_id": "m_02tXp3",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214239,
+        "SportAPI": 19415975
+      }
+    },
+    {
+      "key": "E1|2026-12-26|Sheffield United|Middlesbrough",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "15:30",
+        "home": "Sheffield United",
+        "away": "Middlesbrough",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        4,
+        3
+      ],
+      "match_id": "m_15cDyD",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214246,
+        "SportAPI": 19415976
+      }
+    },
+    {
+      "key": "E0|2026-12-26|Aston Villa|Leeds",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "15:30",
+        "home": "Aston Villa",
+        "away": "Leeds",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
+      "half": [
+        2,
+        0
+      ],
+      "corners": [
+        5,
+        5
+      ],
+      "match_id": "m_38RvUl",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 209695,
+        "SportAPI": 19415968
+      }
+    }
+  ]
+}

@@ -2,141 +2,6 @@
   "date": "2026-12-26",
   "matches": [
     [
-      "E1",
-      "Blackburn",
-      "Birmingham"
-    ],
-    [
-      "E1",
-      "Cardiff",
-      "Millwall"
-    ],
-    [
-      "E1",
-      "Charlton",
-      "Southampton"
-    ],
-    [
-      "E1",
-      "Lincoln",
-      "West Brom"
-    ],
-    [
-      "E1",
-      "Portsmouth",
-      "Watford"
-    ],
-    [
-      "E1",
-      "Preston",
-      "Derby"
-    ],
-    [
-      "E1",
-      "QPR",
-      "Bristol City"
-    ],
-    [
-      "E1",
-      "Stoke",
-      "Wrexham"
-    ],
-    [
-      "E1",
-      "West Ham",
-      "Norwich"
-    ],
-    [
-      "E1",
-      "Wolves",
-      "Swansea"
-    ],
-    [
-      "E2",
-      "Bradford",
-      "Stockport"
-    ],
-    [
-      "E2",
-      "Burton",
-      "Sheffield Weds"
-    ],
-    [
-      "E2",
-      "Doncaster",
-      "Wigan"
-    ],
-    [
-      "E2",
-      "Huddersfield",
-      "Blackpool"
-    ],
-    [
-      "E2",
-      "Leicester",
-      "AFC Wimbledon"
-    ],
-    [
-      "E2",
-      "Luton",
-      "Bromley"
-    ],
-    [
-      "E2",
-      "Mansfield",
-      "Barnsley"
-    ],
-    [
-      "E2",
-      "Milton Keynes Dons",
-      "Leyton Orient"
-    ],
-    [
-      "E2",
-      "Notts County",
-      "Cambridge"
-    ],
-    [
-      "E2",
-      "Oxford",
-      "Plymouth"
-    ],
-    [
-      "E2",
-      "Peterboro",
-      "Wycombe"
-    ],
-    [
-      "E2",
-      "Stevenage",
-      "Reading"
-    ],
-    [
-      "E0",
-      "Everton",
-      "Sunderland"
-    ],
-    [
-      "E0",
-      "Fulham",
-      "Brighton"
-    ],
-    [
-      "E0",
-      "Ipswich",
-      "Brentford"
-    ],
-    [
-      "E0",
-      "Tottenham",
-      "Bournemouth"
-    ],
-    [
-      "I2",
-      "Avellino",
-      "Juve Stabia"
-    ],
-    [
       "E0",
       "Hull",
       "Liverpool"
@@ -185,33 +50,33 @@
       "league": "İtalya Serie B",
       "history": 1700,
       "fixtures": 1,
-      "usable": 1,
+      "usable": 0,
       "source_notes": "2026-12-25: 2 API kaydi; 2026-12-26: 59 API kaydi",
-      "status": "ok"
+      "status": "baslamis veya gecmis veri yetersiz"
     },
     {
       "league": "İngiltere Premier League",
       "history": 1680,
-      "fixtures": 7,
-      "usable": 6,
+      "fixtures": 6,
+      "usable": 2,
       "source_notes": "2026-12-25: 2 API kaydi; 2026-12-26: 59 API kaydi; Eslesmedi: Fulham - Brighton & Hove Albion; Eslesmedi: Tottenham Hotspur - AFC Bournemouth; Eslesmedi: Hull City - Liverpool",
       "status": "ok"
     },
     {
       "league": "İngiltere Championship",
       "history": 2472,
-      "fixtures": 12,
-      "usable": 10,
+      "fixtures": 10,
+      "usable": 0,
       "source_notes": "2026-12-25: 2 API kaydi; 2026-12-26: 59 API kaydi; Eslesmedi: Lincoln City - West Bromwich Albion; Eslesmedi: West Ham United - Norwich City",
-      "status": "ok"
+      "status": "baslamis veya gecmis veri yetersiz"
     },
     {
       "league": "İngiltere League One",
       "history": 2440,
       "fixtures": 12,
-      "usable": 12,
+      "usable": 0,
       "source_notes": "2026-12-25: 2 API kaydi; 2026-12-26: 59 API kaydi",
-      "status": "ok"
+      "status": "baslamis veya gecmis veri yetersiz"
     },
     {
       "league": "İspanya La Liga",
