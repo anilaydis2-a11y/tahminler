@@ -1,17 +1,6 @@
 {
   "date": "2026-12-27",
-  "matches": [
-    [
-      "I2",
-      "Sampdoria",
-      "Verona"
-    ],
-    [
-      "E0",
-      "Crystal Palace",
-      "Arsenal"
-    ]
-  ],
+  "matches": [],
   "source_errors": [],
   "diagnostics": [
     {
@@ -49,18 +38,18 @@
     {
       "league": "İtalya Serie B",
       "history": 1700,
-      "fixtures": 2,
-      "usable": 1,
+      "fixtures": 1,
+      "usable": 0,
       "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi",
-      "status": "ok"
+      "status": "baslamis veya gecmis veri yetersiz"
     },
     {
       "league": "İngiltere Premier League",
       "history": 1680,
       "fixtures": 3,
-      "usable": 1,
+      "usable": 0,
       "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi; Eslesmedi: Coventry City - Chelsea; Eslesmedi: Manchester United - Nottingham Forest",
-      "status": "ok"
+      "status": "baslamis veya gecmis veri yetersiz"
     },
     {
       "league": "İngiltere Championship",

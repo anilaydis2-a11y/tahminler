@@ -34,6 +34,294 @@
         "BSD": 605785,
         "SportAPI": 19456575
       }
+    },
+    {
+      "key": "E0|2026-12-27|Coventry|Chelsea",
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "17:00",
+        "home": "Coventry",
+        "away": "Chelsea",
+        "league_code": "E0",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
+    },
+    {
+      "key": "I2|2026-12-27|Arezzo|Vicenza",
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "17:00",
+        "home": "Arezzo",
+        "away": "Vicenza",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        1,
+        1
+      ],
+      "corners": null,
+      "score_source": "BSD",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 605780,
+        "SportAPI": 19456576
+      }
+    },
+    {
+      "key": "I2|2026-12-27|Catanzaro|Empoli",
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "17:00",
+        "home": "Catanzaro",
+        "away": "Empoli",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        0,
+        0
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        7,
+        8
+      ],
+      "match_id": "m_1VlooI",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 605781,
+        "SportAPI": 19456577
+      }
+    },
+    {
+      "key": "I2|2026-12-27|Cremonese|Ascoli",
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "17:00",
+        "home": "Cremonese",
+        "away": "Ascoli",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        10,
+        5
+      ],
+      "match_id": "m_1FBeZI",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 605783,
+        "SportAPI": 19456578
+      }
+    },
+    {
+      "key": "I2|2026-12-27|Mantova|Padova",
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "17:00",
+        "home": "Mantova",
+        "away": "Padova",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        7,
+        4
+      ],
+      "match_id": "m_4XCklA",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 605784,
+        "SportAPI": 19456579
+      }
+    },
+    {
+      "key": "I2|2026-12-27|Sudtirol|Carrarese",
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "17:00",
+        "home": "Sudtirol",
+        "away": "Carrarese",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        0,
+        3
+      ],
+      "half": [
+        0,
+        2
+      ],
+      "corners": [
+        1,
+        4
+      ],
+      "match_id": "m_3WBOwR",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 605787,
+        "SportAPI": 19456580
+      }
+    },
+    {
+      "key": "I2|2026-12-27|Virtus Entella|Benevento",
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "17:00",
+        "home": "Virtus Entella",
+        "away": "Benevento",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        4,
+        5
+      ],
+      "match_id": "m_2zU4Pu",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 605789,
+        "SportAPI": 19456581
+      }
+    },
+    {
+      "key": "P1|2026-12-27|Santa Clara|Estrela",
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "18:30",
+        "home": "Santa Clara",
+        "away": "Estrela",
+        "league_code": "P1",
+        "source": "Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        4,
+        0
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": null,
+      "score_source": "SportAPI",
+      "supplementary_ids": {
+        "SportAPI": 19444059
+      },
+      "half_source": "ESPN",
+      "rc8_event": "401885351"
+    },
+    {
+      "key": "I2|2026-12-27|Cesena|Pisa",
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "19:15",
+        "home": "Cesena",
+        "away": "Pisa",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        4,
+        4
+      ],
+      "match_id": "m_27Uiij",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 605782,
+        "SportAPI": 19456582
+      }
+    },
+    {
+      "key": "E0|2026-12-27|Man United|Nott'm Forest",
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "19:30",
+        "home": "Man United",
+        "away": "Nott'm Forest",
+        "league_code": "E0",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
     }
   ]
 }

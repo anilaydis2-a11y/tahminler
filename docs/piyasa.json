@@ -1,6 +1,6 @@
 {
   "day": "2026-12-27",
-  "generated": "2026-12-27T19:48:18+03:00",
+  "generated": "2026-12-27T22:48:42+03:00",
   "preview": false,
   "matches": [
     {
@@ -108,7 +108,7 @@
       "league_code": "I2",
       "home": "Sampdoria",
       "away": "Verona",
-      "started": false,
+      "started": true,
       "rows": [
         {
           "site": "Bilyoner",
@@ -302,7 +302,7 @@
       "league_code": "E0",
       "home": "Crystal Palace",
       "away": "Arsenal",
-      "started": false,
+      "started": true,
       "rows": [
         {
           "site": "Bilyoner",
@@ -605,40 +605,40 @@
   ],
   "sources": {
     "Bilyoner": {
-      "mode": "Otomatik",
-      "status": "Alındı",
+      "mode": "—",
+      "status": "Bekleyen maç yok",
       "rejected": 0,
-      "read": 8,
-      "linked": 4,
+      "read": 0,
+      "linked": 0,
       "unverified": 0
     },
     "Misli": {
-      "mode": "Otomatik",
-      "status": "Alındı",
+      "mode": "—",
+      "status": "Bekleyen maç yok",
       "rejected": 0,
-      "read": 7,
-      "linked": 2,
+      "read": 0,
+      "linked": 0,
       "unverified": 0
     },
     "Nesine": {
-      "mode": "Otomatik",
-      "status": "Alındı",
+      "mode": "—",
+      "status": "Bekleyen maç yok",
       "rejected": 0,
-      "read": 20,
-      "linked": 11,
+      "read": 0,
+      "linked": 0,
       "unverified": 0
     },
     "İddaa": {
-      "mode": "Otomatik",
-      "status": "Alındı",
+      "mode": "—",
+      "status": "Bekleyen maç yok",
       "rejected": 0,
-      "read": 160,
-      "linked": 43,
+      "read": 0,
+      "linked": 0,
       "unverified": 0
     },
     "Oley": {
-      "mode": "İsteğe bağlı",
-      "status": "JSON veya CSV bekleniyor",
+      "mode": "—",
+      "status": "Bekleyen maç yok",
       "rejected": 0,
       "read": 0,
       "linked": 0,

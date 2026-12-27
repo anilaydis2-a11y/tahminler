@@ -1,6 +1,6 @@
 {
   "day": "2026-12-27",
-  "generated": "2026-12-27T19:47:52.918087+03:00",
+  "generated": "2026-12-27T22:48:06.461000+03:00",
   "active": "Package3",
   "promotion": false,
   "protocol": "fce16420ce36b08f752e249e36c42d15afbc244dbabb3a3a5e8ba035525ea45e",
@@ -52,17 +52,17 @@
       "T1": "updated",
       "fixtures": "updated"
     },
-    "updated": "2026-12-27T16:44:22.911049+00:00",
+    "updated": "2026-12-27T19:43:22.313096+00:00",
     "price_rows": 96,
     "absence_rows": 0,
     "lineup_rows": 0
   },
   "counts": {
     "fixtures": 45,
-    "pending": 154,
+    "pending": 88,
     "other": 0
   },
-  "settled": 251,
+  "settled": 317,
   "missing": 0,
   "today": [
     {
@@ -2991,928 +2991,871 @@
       "checksum": "e3aca91640e954e6580f1fc17fc7589cf2f03bce9fa1ee14d198b95a3e0462ed"
     }
   ],
-  "ranked": [
-    {
-      "time": "22:00",
-      "league": "E0",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5663767022422799,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +4.6 puan"
-    },
-    {
-      "time": "21:30",
-      "league": "I2",
-      "home": "Sampdoria",
-      "away": "Verona",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5595636354797573,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +3.9 puan"
-    },
-    {
-      "time": "21:30",
-      "league": "I2",
-      "home": "Sampdoria",
-      "away": "Verona",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5667986584412668,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +5.2 puan"
-    },
-    {
-      "time": "22:00",
-      "league": "E0",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.556744409956802,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +4.2 puan"
-    }
-  ],
+  "ranked": [],
   "recent": [
     {
       "days": 7,
       "market": "1X2",
       "model": "RC9",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
     },
     {
       "days": 7,
       "market": "1X2",
       "model": "RC10",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
     },
     {
       "days": 7,
       "market": "1X2",
       "model": "RC11",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
     },
     {
       "days": 7,
       "market": "1X2",
       "model": "RC12",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
     },
     {
       "days": 7,
       "market": "HTFT",
       "model": "RC9",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
+      "n": 35,
+      "hits": 9,
+      "accuracy": 0.2571428571428571
     },
     {
       "days": 7,
       "market": "HTFT",
       "model": "RC10",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
+      "n": 35,
+      "hits": 9,
+      "accuracy": 0.2571428571428571
     },
     {
       "days": 7,
       "market": "HTFT",
       "model": "RC11",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
+      "n": 35,
+      "hits": 8,
+      "accuracy": 0.22857142857142856
     },
     {
       "days": 7,
       "market": "HTFT",
       "model": "RC12",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
+      "n": 35,
+      "hits": 9,
+      "accuracy": 0.2571428571428571
     },
     {
       "days": 7,
       "market": "BTTS",
       "model": "RC9",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
     },
     {
       "days": 7,
       "market": "BTTS",
       "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
     },
     {
       "days": 7,
       "market": "BTTS",
       "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 7,
-      "market": "BTTS",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "model": "RC9",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "model": "RC10",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "model": "RC11",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "model": "RC12",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "model": "RC9",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "model": "RC10",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "model": "RC11",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "model": "RC12",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "model": "RC9",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "model": "RC10",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "model": "RC11",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "model": "RC12",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "model": "RC9",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "model": "RC10",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "model": "RC12",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 7,
-      "market": "CORNER 9.5",
-      "model": "RC9",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "CORNER 9.5",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 7,
-      "market": "CORNER 9.5",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "CORNER 10.5",
-      "model": "RC9",
-      "n": 28,
+      "n": 36,
       "hits": 19,
-      "accuracy": 0.6785714285714286
+      "accuracy": 0.5277777777777778
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "model": "RC12",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "model": "RC9",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "model": "RC10",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "model": "RC11",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "model": "RC12",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "model": "RC9",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "model": "RC10",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "model": "RC11",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "model": "RC12",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "model": "RC9",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "model": "RC10",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "model": "RC11",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "model": "RC12",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "model": "RC9",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "model": "RC10",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "model": "RC11",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "model": "RC12",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "model": "RC9",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "model": "RC10",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "model": "RC11",
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "model": "RC12",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "model": "RC9",
+      "n": 34,
+      "hits": 22,
+      "accuracy": 0.6470588235294118
     },
     {
       "days": 7,
       "market": "CORNER 10.5",
       "model": "RC10",
-      "n": 28,
-      "hits": 19,
-      "accuracy": 0.6785714285714286
+      "n": 34,
+      "hits": 22,
+      "accuracy": 0.6470588235294118
     },
     {
       "days": 7,
       "market": "CORNER 10.5",
       "model": "RC11",
-      "n": 28,
-      "hits": 18,
-      "accuracy": 0.6428571428571429
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
     },
     {
       "days": 7,
       "market": "CORNER 10.5",
       "model": "RC12",
-      "n": 28,
-      "hits": 18,
-      "accuracy": 0.6428571428571429
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
     },
     {
       "days": 14,
       "market": "1X2",
       "model": "RC9",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
     },
     {
       "days": 14,
       "market": "1X2",
       "model": "RC10",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
     },
     {
       "days": 14,
       "market": "1X2",
       "model": "RC11",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
     },
     {
       "days": 14,
       "market": "1X2",
       "model": "RC12",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
     },
     {
       "days": 14,
       "market": "HTFT",
       "model": "RC9",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
+      "n": 35,
+      "hits": 9,
+      "accuracy": 0.2571428571428571
     },
     {
       "days": 14,
       "market": "HTFT",
       "model": "RC10",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
+      "n": 35,
+      "hits": 9,
+      "accuracy": 0.2571428571428571
     },
     {
       "days": 14,
       "market": "HTFT",
       "model": "RC11",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
+      "n": 35,
+      "hits": 8,
+      "accuracy": 0.22857142857142856
     },
     {
       "days": 14,
       "market": "HTFT",
       "model": "RC12",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
+      "n": 35,
+      "hits": 9,
+      "accuracy": 0.2571428571428571
     },
     {
       "days": 14,
       "market": "BTTS",
       "model": "RC9",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
     },
     {
       "days": 14,
       "market": "BTTS",
       "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
     },
     {
       "days": 14,
       "market": "BTTS",
       "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 14,
-      "market": "BTTS",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 14,
-      "market": "OU 1.5",
-      "model": "RC9",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 14,
-      "market": "OU 1.5",
-      "model": "RC10",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 14,
-      "market": "OU 1.5",
-      "model": "RC11",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 14,
-      "market": "OU 1.5",
-      "model": "RC12",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 14,
-      "market": "OU 2.5",
-      "model": "RC9",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 14,
-      "market": "OU 2.5",
-      "model": "RC10",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 14,
-      "market": "OU 2.5",
-      "model": "RC11",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 14,
-      "market": "OU 2.5",
-      "model": "RC12",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 14,
-      "market": "OU 3.5",
-      "model": "RC9",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 14,
-      "market": "OU 3.5",
-      "model": "RC10",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 14,
-      "market": "OU 3.5",
-      "model": "RC11",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 14,
-      "market": "OU 3.5",
-      "model": "RC12",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 14,
-      "market": "CORNER 8.5",
-      "model": "RC9",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 14,
-      "market": "CORNER 8.5",
-      "model": "RC10",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 14,
-      "market": "CORNER 8.5",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 14,
-      "market": "CORNER 8.5",
-      "model": "RC12",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 14,
-      "market": "CORNER 9.5",
-      "model": "RC9",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 14,
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 14,
-      "market": "CORNER 9.5",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 14,
-      "market": "CORNER 9.5",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 14,
-      "market": "CORNER 10.5",
-      "model": "RC9",
-      "n": 28,
+      "n": 36,
       "hits": 19,
-      "accuracy": 0.6785714285714286
+      "accuracy": 0.5277777777777778
+    },
+    {
+      "days": 14,
+      "market": "BTTS",
+      "model": "RC12",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 14,
+      "market": "OU 1.5",
+      "model": "RC9",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 14,
+      "market": "OU 1.5",
+      "model": "RC10",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 14,
+      "market": "OU 1.5",
+      "model": "RC11",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 14,
+      "market": "OU 1.5",
+      "model": "RC12",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 14,
+      "market": "OU 2.5",
+      "model": "RC9",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 14,
+      "market": "OU 2.5",
+      "model": "RC10",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 14,
+      "market": "OU 2.5",
+      "model": "RC11",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 14,
+      "market": "OU 2.5",
+      "model": "RC12",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 14,
+      "market": "OU 3.5",
+      "model": "RC9",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 14,
+      "market": "OU 3.5",
+      "model": "RC10",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 14,
+      "market": "OU 3.5",
+      "model": "RC11",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 14,
+      "market": "OU 3.5",
+      "model": "RC12",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 14,
+      "market": "CORNER 8.5",
+      "model": "RC9",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 14,
+      "market": "CORNER 8.5",
+      "model": "RC10",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 14,
+      "market": "CORNER 8.5",
+      "model": "RC11",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 14,
+      "market": "CORNER 8.5",
+      "model": "RC12",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 14,
+      "market": "CORNER 9.5",
+      "model": "RC9",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 14,
+      "market": "CORNER 9.5",
+      "model": "RC10",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 14,
+      "market": "CORNER 9.5",
+      "model": "RC11",
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "days": 14,
+      "market": "CORNER 9.5",
+      "model": "RC12",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 14,
+      "market": "CORNER 10.5",
+      "model": "RC9",
+      "n": 34,
+      "hits": 22,
+      "accuracy": 0.6470588235294118
     },
     {
       "days": 14,
       "market": "CORNER 10.5",
       "model": "RC10",
-      "n": 28,
-      "hits": 19,
-      "accuracy": 0.6785714285714286
+      "n": 34,
+      "hits": 22,
+      "accuracy": 0.6470588235294118
     },
     {
       "days": 14,
       "market": "CORNER 10.5",
       "model": "RC11",
-      "n": 28,
-      "hits": 18,
-      "accuracy": 0.6428571428571429
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
     },
     {
       "days": 14,
       "market": "CORNER 10.5",
       "model": "RC12",
-      "n": 28,
-      "hits": 18,
-      "accuracy": 0.6428571428571429
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
     },
     {
       "days": 30,
       "market": "1X2",
       "model": "RC9",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
     },
     {
       "days": 30,
       "market": "1X2",
       "model": "RC10",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
     },
     {
       "days": 30,
       "market": "1X2",
       "model": "RC11",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
     },
     {
       "days": 30,
       "market": "1X2",
       "model": "RC12",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
     },
     {
       "days": 30,
       "market": "HTFT",
       "model": "RC9",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
+      "n": 35,
+      "hits": 9,
+      "accuracy": 0.2571428571428571
     },
     {
       "days": 30,
       "market": "HTFT",
       "model": "RC10",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
+      "n": 35,
+      "hits": 9,
+      "accuracy": 0.2571428571428571
     },
     {
       "days": 30,
       "market": "HTFT",
       "model": "RC11",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
+      "n": 35,
+      "hits": 8,
+      "accuracy": 0.22857142857142856
     },
     {
       "days": 30,
       "market": "HTFT",
       "model": "RC12",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
+      "n": 35,
+      "hits": 9,
+      "accuracy": 0.2571428571428571
     },
     {
       "days": 30,
       "market": "BTTS",
       "model": "RC9",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
     },
     {
       "days": 30,
       "market": "BTTS",
       "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
     },
     {
       "days": 30,
       "market": "BTTS",
       "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 30,
-      "market": "BTTS",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "model": "RC9",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "model": "RC10",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "model": "RC11",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "model": "RC12",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "model": "RC9",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "model": "RC10",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "model": "RC11",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "model": "RC12",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "model": "RC9",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "model": "RC10",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "model": "RC11",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "model": "RC12",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "model": "RC9",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "model": "RC10",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "model": "RC12",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "model": "RC9",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
-      "market": "CORNER 10.5",
-      "model": "RC9",
-      "n": 28,
+      "n": 36,
       "hits": 19,
-      "accuracy": 0.6785714285714286
+      "accuracy": 0.5277777777777778
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "model": "RC12",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "model": "RC9",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "model": "RC10",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "model": "RC11",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "model": "RC12",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "model": "RC9",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "model": "RC10",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "model": "RC11",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "model": "RC12",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "model": "RC9",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "model": "RC10",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "model": "RC11",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "model": "RC12",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "model": "RC9",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "model": "RC10",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "model": "RC11",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "model": "RC12",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "model": "RC9",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "model": "RC10",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "model": "RC11",
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "model": "RC12",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "model": "RC9",
+      "n": 34,
+      "hits": 22,
+      "accuracy": 0.6470588235294118
     },
     {
       "days": 30,
       "market": "CORNER 10.5",
       "model": "RC10",
-      "n": 28,
-      "hits": 19,
-      "accuracy": 0.6785714285714286
+      "n": 34,
+      "hits": 22,
+      "accuracy": 0.6470588235294118
     },
     {
       "days": 30,
       "market": "CORNER 10.5",
       "model": "RC11",
-      "n": 28,
-      "hits": 18,
-      "accuracy": 0.6428571428571429
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
     },
     {
       "days": 30,
       "market": "CORNER 10.5",
       "model": "RC12",
-      "n": 28,
-      "hits": 18,
-      "accuracy": 0.6428571428571429
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
     }
   ],
   "monitor": {

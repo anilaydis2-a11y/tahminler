@@ -1,49 +1,12 @@
 {
-  "matched": 2,
-  "local": 2,
-  "external": 2,
+  "matched": 0,
+  "local": 0,
+  "external": 0,
   "errors": [],
-  "rows": [
-    {
-      "league": "E0",
-      "local": [
-        [
-          "Crystal Palace",
-          "Arsenal",
-          "22:00"
-        ]
-      ],
-      "espn": [
-        [
-          "Crystal Palace",
-          "Arsenal",
-          "22:00"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "I2",
-      "local": [
-        [
-          "Sampdoria",
-          "Verona",
-          "21:30"
-        ]
-      ],
-      "espn": [
-        [
-          "Sampdoria",
-          "Hellas Verona",
-          "21:30"
-        ]
-      ],
-      "state": "matched"
-    }
-  ],
-  "all_agree": true,
-  "reference": "2026-12-27T19:44:22.912396+03:00",
+  "rows": [],
+  "all_agree": false,
+  "reference": "2026-12-27T22:43:22.314561+03:00",
   "provider": "ESPN",
   "leagues": 14,
-  "checked": "2026-12-27T19:46:31.464310+03:00"
+  "checked": "2026-12-27T22:46:21.038784+03:00"
 }

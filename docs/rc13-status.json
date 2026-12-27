@@ -1,6 +1,6 @@
 {
   "day": "2026-12-27",
-  "generated": "2026-12-27T19:48:18.259729+03:00",
+  "generated": "2026-12-27T22:48:41.778969+03:00",
   "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
   "active": "Package3",
   "promotion": false,
@@ -9,9 +9,9 @@
   "counts": {
     "fixtures": 45,
     "other": 0,
-    "pending": 154
+    "pending": 88
   },
-  "settled": 251,
+  "settled": 317,
   "monitor": {
     "1X2": {
       "n": 3,
@@ -2233,2535 +2233,300 @@
       "checksum": "9ed23896600ea8f8543b6b11320c021a3f110619f1f520e26920eaa2874229b1"
     }
   ],
-  "ranked": [
-    {
-      "time": "22:00",
-      "league": "E0",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "market": "1X2",
-      "model": "Geçiş",
-      "top": "2",
-      "prob": 0.6935749156275407,
-      "pick": "2",
-      "listed": true,
-      "rank": 0.23690967252859804,
-      "reason": "İki dönemde doğrulandı"
-    },
-    {
-      "time": "21:30",
-      "league": "I2",
-      "home": "Sampdoria",
-      "away": "Verona",
-      "market": "CORNER 9.5",
-      "model": "RC12",
-      "top": "over",
-      "prob": 0.5667986584412668,
-      "pick": "over",
-      "listed": true,
-      "rank": 0.04922826780358587,
-      "reason": "İki dönemde doğrulandı"
-    }
-  ],
-  "candidates": [
-    {
-      "time": "21:30",
-      "league": "I2",
-      "home": "Sampdoria",
-      "away": "Verona",
-      "prob": 0.29158943574276946,
-      "method": "RC12"
-    }
-  ],
-  "choices": [
-    {
-      "time": "21:30",
-      "league": "I2",
-      "home": "Sampdoria",
-      "away": "Verona",
-      "market": "1X2",
-      "model": "Geçiş",
-      "top": "2",
-      "prob": 0.36132169331100294,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Olasılık eşik altında"
-    },
-    {
-      "time": "21:30",
-      "league": "I2",
-      "home": "Sampdoria",
-      "away": "Verona",
-      "market": "HTFT",
-      "model": "Geçiş",
-      "top": "2/2",
-      "prob": 0.21779348061979537,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Olasılık eşik altında"
-    },
-    {
-      "time": "21:30",
-      "league": "I2",
-      "home": "Sampdoria",
-      "away": "Verona",
-      "market": "BTTS",
-      "model": "RC12",
-      "top": "yes",
-      "prob": 0.5595636354797573,
-      "pick": "yes",
-      "listed": false,
-      "rank": -0.013236030094398575,
-      "reason": "Aynı maçta daha yüksek puanlı seçim var"
-    },
-    {
-      "time": "21:30",
-      "league": "I2",
-      "home": "Sampdoria",
-      "away": "Verona",
-      "market": "OU 1.5",
-      "model": "RC12",
-      "top": "over",
-      "prob": 0.7603768049630426,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Olasılık eşik altında"
-    },
-    {
-      "time": "21:30",
-      "league": "I2",
-      "home": "Sampdoria",
-      "away": "Verona",
-      "market": "OU 2.5",
-      "model": "RC12",
-      "top": "over",
-      "prob": 0.5158455211463246,
-      "pick": "over",
-      "listed": false,
-      "rank": -0.0017240033578149964,
-      "reason": "Aynı maçta daha yüksek puanlı seçim var"
-    },
-    {
-      "time": "21:30",
-      "league": "I2",
-      "home": "Sampdoria",
-      "away": "Verona",
-      "market": "OU 3.5",
-      "model": "RC12",
-      "top": "under",
-      "prob": 0.707601578046714,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Doğrulama koşulları sağlanmadı"
-    },
-    {
-      "time": "21:30",
-      "league": "I2",
-      "home": "Sampdoria",
-      "away": "Verona",
-      "market": "CORNER 8.5",
-      "model": "RC12",
-      "top": "over",
-      "prob": 0.6892172843375681,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Olasılık eşik altında"
-    },
-    {
-      "time": "21:30",
-      "league": "I2",
-      "home": "Sampdoria",
-      "away": "Verona",
-      "market": "CORNER 9.5",
-      "model": "RC12",
-      "top": "over",
-      "prob": 0.5667986584412668,
-      "pick": "over",
-      "listed": true,
-      "rank": 0.04922826780358587,
-      "reason": "İki dönemde doğrulandı"
-    },
-    {
-      "time": "21:30",
-      "league": "I2",
-      "home": "Sampdoria",
-      "away": "Verona",
-      "market": "CORNER 10.5",
-      "model": "RC12",
-      "top": "under",
-      "prob": 0.5557281269962611,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Olasılık eşik altında"
-    },
-    {
-      "time": "22:00",
-      "league": "E0",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "market": "1X2",
-      "model": "Geçiş",
-      "top": "2",
-      "prob": 0.6935749156275407,
-      "pick": "2",
-      "listed": true,
-      "rank": 0.23690967252859804,
-      "reason": "İki dönemde doğrulandı"
-    },
-    {
-      "time": "22:00",
-      "league": "E0",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "market": "HTFT",
-      "model": "Geçiş",
-      "top": "2/2",
-      "prob": 0.4400055857950519,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Olasılık eşik altında"
-    },
-    {
-      "time": "22:00",
-      "league": "E0",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "market": "BTTS",
-      "model": "RC12",
-      "top": "yes",
-      "prob": 0.5663767022422799,
-      "pick": "yes",
-      "listed": false,
-      "rank": -0.010510803389389544,
-      "reason": "Aynı maçta daha yüksek puanlı seçim var"
-    },
-    {
-      "time": "22:00",
-      "league": "E0",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "market": "OU 1.5",
-      "model": "RC12",
-      "top": "over",
-      "prob": 0.8386892099180574,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Olasılık eşik altında"
-    },
-    {
-      "time": "22:00",
-      "league": "E0",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "market": "OU 2.5",
-      "model": "RC12",
-      "top": "over",
-      "prob": 0.6232152570336145,
-      "pick": "over",
-      "listed": false,
-      "rank": 0.041223890997100936,
-      "reason": "Aynı maçta daha yüksek puanlı seçim var"
-    },
-    {
-      "time": "22:00",
-      "league": "E0",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "market": "OU 3.5",
-      "model": "RC12",
-      "top": "under",
-      "prob": 0.5901702336839159,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Doğrulama koşulları sağlanmadı"
-    },
-    {
-      "time": "22:00",
-      "league": "E0",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "market": "CORNER 8.5",
-      "model": "RC12",
-      "top": "over",
-      "prob": 0.6803098757396917,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Olasılık eşik altında"
-    },
-    {
-      "time": "22:00",
-      "league": "E0",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "market": "CORNER 9.5",
-      "model": "RC12",
-      "top": "over",
-      "prob": 0.556744409956802,
-      "pick": "over",
-      "listed": false,
-      "rank": 0.045206568409799947,
-      "reason": "Aynı maçta daha yüksek puanlı seçim var"
-    },
-    {
-      "time": "22:00",
-      "league": "E0",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "market": "CORNER 10.5",
-      "model": "RC12",
-      "top": "under",
-      "prob": 0.5804381288640981,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Olasılık eşik altında"
-    }
-  ],
+  "ranked": [],
+  "candidates": [],
+  "choices": [],
   "recent": [
     {
       "days": 7,
       "market": "1X2",
       "mode": "Tümü",
       "model": "RC10",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
-    },
-    {
-      "days": 7,
-      "market": "1X2",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
-    },
-    {
-      "days": 7,
-      "market": "1X2",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
-    },
-    {
-      "days": 7,
-      "market": "1X2",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
-    },
-    {
-      "days": 7,
-      "market": "1X2",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 7,
-      "market": "1X2",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 7,
-      "market": "1X2",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 7,
-      "market": "1X2",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 7,
-      "market": "1X2",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 7,
-      "market": "1X2",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 7,
-      "market": "1X2",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 7,
-      "market": "1X2",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 7,
-      "market": "HTFT",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
-    },
-    {
-      "days": 7,
-      "market": "HTFT",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
-    },
-    {
-      "days": 7,
-      "market": "HTFT",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
-    },
-    {
-      "days": 7,
-      "market": "HTFT",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
-    },
-    {
-      "days": 7,
-      "market": "HTFT",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 7,
-      "market": "HTFT",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 7,
-      "market": "HTFT",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 7,
-      "market": "HTFT",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 7,
-      "market": "HTFT",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "HTFT",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "HTFT",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "HTFT",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "BTTS",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
+      "n": 36,
       "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "BTTS",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 7,
-      "market": "BTTS",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "BTTS",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "BTTS",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "BTTS",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 7,
-      "market": "BTTS",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "BTTS",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "BTTS",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "BTTS",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "BTTS",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "BTTS",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 1.5",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 2.5",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "OU 3.5",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 16,
-      "hits": 10,
-      "accuracy": 0.625
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 16,
-      "hits": 10,
-      "accuracy": 0.625
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 16,
-      "hits": 10,
-      "accuracy": 0.625
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 16,
-      "hits": 10,
-      "accuracy": 0.625
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 13,
-      "hits": 7,
-      "accuracy": 0.5384615384615384
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 13,
-      "hits": 7,
-      "accuracy": 0.5384615384615384
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 13,
-      "hits": 7,
-      "accuracy": 0.5384615384615384
-    },
-    {
-      "days": 7,
-      "market": "CORNER 8.5",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 13,
-      "hits": 7,
-      "accuracy": 0.5384615384615384
-    },
-    {
-      "days": 7,
-      "market": "CORNER 9.5",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "CORNER 9.5",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 7,
-      "market": "CORNER 9.5",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "CORNER 9.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "CORNER 9.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "CORNER 9.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 7,
-      "market": "CORNER 9.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "CORNER 9.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 7,
-      "market": "CORNER 9.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 12,
-      "hits": 5,
       "accuracy": 0.4166666666666667
     },
     {
       "days": 7,
-      "market": "CORNER 9.5",
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 36,
+      "hits": 14,
+      "accuracy": 0.3888888888888889
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "1X2",
       "mode": "Liste",
       "model": "RC11",
-      "n": 12,
-      "hits": 6,
-      "accuracy": 0.5
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
     },
     {
       "days": 7,
-      "market": "CORNER 9.5",
+      "market": "1X2",
       "mode": "Liste",
       "model": "RC12",
-      "n": 12,
-      "hits": 5,
-      "accuracy": 0.4166666666666667
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
     },
     {
       "days": 7,
-      "market": "CORNER 9.5",
+      "market": "1X2",
       "mode": "Liste",
       "model": "RC13",
-      "n": 12,
-      "hits": 5,
-      "accuracy": 0.4166666666666667
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
     },
     {
       "days": 7,
-      "market": "CORNER 10.5",
+      "market": "HTFT",
       "mode": "Tümü",
       "model": "RC10",
-      "n": 28,
+      "n": 35,
+      "hits": 9,
+      "accuracy": 0.2571428571428571
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 35,
+      "hits": 8,
+      "accuracy": 0.22857142857142856
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 35,
+      "hits": 9,
+      "accuracy": 0.2571428571428571
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 35,
+      "hits": 8,
+      "accuracy": 0.22857142857142856
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 36,
       "hits": 19,
-      "accuracy": 0.6785714285714286
+      "accuracy": 0.5277777777777778
     },
     {
       "days": 7,
-      "market": "CORNER 10.5",
+      "market": "BTTS",
       "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 18,
-      "accuracy": 0.6428571428571429
+      "model": "RC12",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
     },
     {
       "days": 7,
-      "market": "CORNER 10.5",
+      "market": "BTTS",
       "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 18,
-      "accuracy": 0.6428571428571429
+      "model": "RC13",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
     },
     {
       "days": 7,
-      "market": "CORNER 10.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 18,
-      "accuracy": 0.6428571428571429
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
     },
     {
       "days": 7,
-      "market": "CORNER 10.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "CORNER 10.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "CORNER 10.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "CORNER 10.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "CORNER 10.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "CORNER 10.5",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "CORNER 10.5",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 7,
-      "market": "CORNER 10.5",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "1X2",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
-    },
-    {
-      "days": 30,
-      "market": "1X2",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
-    },
-    {
-      "days": 30,
-      "market": "1X2",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
-    },
-    {
-      "days": 30,
-      "market": "1X2",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
-    },
-    {
-      "days": 30,
-      "market": "1X2",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 30,
-      "market": "1X2",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 30,
-      "market": "1X2",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 30,
-      "market": "1X2",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 30,
-      "market": "1X2",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 30,
-      "market": "1X2",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 30,
-      "market": "1X2",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 30,
-      "market": "1X2",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 30,
-      "market": "HTFT",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
-    },
-    {
-      "days": 30,
-      "market": "HTFT",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
-    },
-    {
-      "days": 30,
-      "market": "HTFT",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
-    },
-    {
-      "days": 30,
-      "market": "HTFT",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
-    },
-    {
-      "days": 30,
-      "market": "HTFT",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 30,
-      "market": "HTFT",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 30,
-      "market": "HTFT",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 30,
-      "market": "HTFT",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 30,
-      "market": "HTFT",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "HTFT",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "HTFT",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "HTFT",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "BTTS",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
-      "market": "BTTS",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 30,
-      "market": "BTTS",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
-      "market": "BTTS",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
-      "market": "BTTS",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
       "market": "BTTS",
       "mode": "Filtre",
       "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 30,
-      "market": "BTTS",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
-      "market": "BTTS",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
-      "market": "BTTS",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "BTTS",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "BTTS",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "BTTS",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 1.5",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 2.5",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "OU 3.5",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 16,
-      "hits": 10,
-      "accuracy": 0.625
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 16,
-      "hits": 10,
-      "accuracy": 0.625
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 16,
-      "hits": 10,
-      "accuracy": 0.625
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 16,
-      "hits": 10,
-      "accuracy": 0.625
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 13,
-      "hits": 7,
-      "accuracy": 0.5384615384615384
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 13,
-      "hits": 7,
-      "accuracy": 0.5384615384615384
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 13,
-      "hits": 7,
-      "accuracy": 0.5384615384615384
-    },
-    {
-      "days": 30,
-      "market": "CORNER 8.5",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 13,
-      "hits": 7,
-      "accuracy": 0.5384615384615384
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 12,
-      "hits": 5,
-      "accuracy": 0.4166666666666667
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 12,
-      "hits": 6,
-      "accuracy": 0.5
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 12,
-      "hits": 5,
-      "accuracy": 0.4166666666666667
-    },
-    {
-      "days": 30,
-      "market": "CORNER 9.5",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 12,
-      "hits": 5,
-      "accuracy": 0.4166666666666667
-    },
-    {
-      "days": 30,
-      "market": "CORNER 10.5",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
+      "n": 36,
       "hits": 19,
-      "accuracy": 0.6785714285714286
+      "accuracy": 0.5277777777777778
     },
     {
-      "days": 30,
-      "market": "CORNER 10.5",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 18,
-      "accuracy": 0.6428571428571429
-    },
-    {
-      "days": 30,
-      "market": "CORNER 10.5",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 18,
-      "accuracy": 0.6428571428571429
-    },
-    {
-      "days": 30,
-      "market": "CORNER 10.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 18,
-      "accuracy": 0.6428571428571429
-    },
-    {
-      "days": 30,
-      "market": "CORNER 10.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "CORNER 10.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "CORNER 10.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "CORNER 10.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "CORNER 10.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "CORNER 10.5",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "CORNER 10.5",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 30,
-      "market": "CORNER 10.5",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "1X2",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
-    },
-    {
-      "days": 90,
-      "market": "1X2",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
-    },
-    {
-      "days": 90,
-      "market": "1X2",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
-    },
-    {
-      "days": 90,
-      "market": "1X2",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 12,
-      "accuracy": 0.42857142857142855
-    },
-    {
-      "days": 90,
-      "market": "1X2",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 90,
-      "market": "1X2",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 90,
-      "market": "1X2",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 90,
-      "market": "1X2",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 90,
-      "market": "1X2",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 90,
-      "market": "1X2",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 90,
-      "market": "1X2",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 90,
-      "market": "1X2",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 3,
-      "hits": 2,
-      "accuracy": 0.6666666666666666
-    },
-    {
-      "days": 90,
-      "market": "HTFT",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
-    },
-    {
-      "days": 90,
-      "market": "HTFT",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
-    },
-    {
-      "days": 90,
-      "market": "HTFT",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
-    },
-    {
-      "days": 90,
-      "market": "HTFT",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 27,
-      "hits": 7,
-      "accuracy": 0.25925925925925924
-    },
-    {
-      "days": 90,
-      "market": "HTFT",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 90,
-      "market": "HTFT",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 90,
-      "market": "HTFT",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 90,
-      "market": "HTFT",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 1,
-      "hits": 1,
-      "accuracy": 1.0
-    },
-    {
-      "days": 90,
-      "market": "HTFT",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "HTFT",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "HTFT",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "HTFT",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "BTTS",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 90,
-      "market": "BTTS",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 90,
-      "market": "BTTS",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 90,
-      "market": "BTTS",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 90,
-      "market": "BTTS",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 90,
-      "market": "BTTS",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 90,
+      "days": 7,
       "market": "BTTS",
       "mode": "Filtre",
       "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "BTTS",
       "mode": "Filtre",
       "model": "RC13",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "BTTS",
       "mode": "Liste",
       "model": "RC10",
@@ -4770,7 +2535,7 @@
       "accuracy": null
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "BTTS",
       "mode": "Liste",
       "model": "RC11",
@@ -4779,7 +2544,7 @@
       "accuracy": null
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "BTTS",
       "mode": "Liste",
       "model": "RC12",
@@ -4788,7 +2553,7 @@
       "accuracy": null
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "BTTS",
       "mode": "Liste",
       "model": "RC13",
@@ -4797,43 +2562,43 @@
       "accuracy": null
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "OU 1.5",
       "mode": "Tümü",
       "model": "RC10",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "OU 1.5",
       "mode": "Tümü",
       "model": "RC11",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "OU 1.5",
       "mode": "Tümü",
       "model": "RC12",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "OU 1.5",
       "mode": "Tümü",
       "model": "RC13",
-      "n": 28,
-      "hits": 25,
-      "accuracy": 0.8928571428571429
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "OU 1.5",
       "mode": "Filtre",
       "model": "RC10",
@@ -4842,7 +2607,7 @@
       "accuracy": 1.0
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "OU 1.5",
       "mode": "Filtre",
       "model": "RC11",
@@ -4851,7 +2616,7 @@
       "accuracy": 1.0
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "OU 1.5",
       "mode": "Filtre",
       "model": "RC12",
@@ -4860,7 +2625,7 @@
       "accuracy": 1.0
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "OU 1.5",
       "mode": "Filtre",
       "model": "RC13",
@@ -4869,7 +2634,7 @@
       "accuracy": 1.0
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "OU 1.5",
       "mode": "Liste",
       "model": "RC10",
@@ -4878,7 +2643,7 @@
       "accuracy": null
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "OU 1.5",
       "mode": "Liste",
       "model": "RC11",
@@ -4887,7 +2652,7 @@
       "accuracy": null
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "OU 1.5",
       "mode": "Liste",
       "model": "RC12",
@@ -4896,7 +2661,7 @@
       "accuracy": null
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "OU 1.5",
       "mode": "Liste",
       "model": "RC13",
@@ -4905,472 +2670,2416 @@
       "accuracy": null
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "OU 2.5",
       "mode": "Tümü",
       "model": "RC10",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 90,
-      "market": "OU 2.5",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 90,
-      "market": "OU 2.5",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 90,
-      "market": "OU 2.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 90,
-      "market": "OU 2.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 90,
-      "market": "OU 2.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 28,
-      "hits": 13,
-      "accuracy": 0.4642857142857143
-    },
-    {
-      "days": 90,
-      "market": "OU 2.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 90,
-      "market": "OU 2.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 28,
-      "hits": 14,
-      "accuracy": 0.5
-    },
-    {
-      "days": 90,
-      "market": "OU 2.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "OU 2.5",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "OU 2.5",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "OU 2.5",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "OU 3.5",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 90,
-      "market": "OU 3.5",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 90,
-      "market": "OU 3.5",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 90,
-      "market": "OU 3.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 21,
-      "accuracy": 0.75
-    },
-    {
-      "days": 90,
-      "market": "OU 3.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "OU 3.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "OU 3.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "OU 3.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "OU 3.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "OU 3.5",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "OU 3.5",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "OU 3.5",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 0,
-      "hits": 0,
-      "accuracy": null
-    },
-    {
-      "days": 90,
-      "market": "CORNER 8.5",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
+      "n": 36,
       "hits": 16,
-      "accuracy": 0.5714285714285714
+      "accuracy": 0.4444444444444444
     },
     {
-      "days": 90,
-      "market": "CORNER 8.5",
+      "days": 7,
+      "market": "OU 2.5",
       "mode": "Tümü",
       "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 90,
-      "market": "CORNER 8.5",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 90,
-      "market": "CORNER 8.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 90,
-      "market": "CORNER 8.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 16,
-      "hits": 10,
-      "accuracy": 0.625
-    },
-    {
-      "days": 90,
-      "market": "CORNER 8.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 16,
-      "hits": 10,
-      "accuracy": 0.625
-    },
-    {
-      "days": 90,
-      "market": "CORNER 8.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 16,
-      "hits": 10,
-      "accuracy": 0.625
-    },
-    {
-      "days": 90,
-      "market": "CORNER 8.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 16,
-      "hits": 10,
-      "accuracy": 0.625
-    },
-    {
-      "days": 90,
-      "market": "CORNER 8.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 13,
-      "hits": 7,
-      "accuracy": 0.5384615384615384
-    },
-    {
-      "days": 90,
-      "market": "CORNER 8.5",
-      "mode": "Liste",
-      "model": "RC11",
-      "n": 13,
-      "hits": 7,
-      "accuracy": 0.5384615384615384
-    },
-    {
-      "days": 90,
-      "market": "CORNER 8.5",
-      "mode": "Liste",
-      "model": "RC12",
-      "n": 13,
-      "hits": 7,
-      "accuracy": 0.5384615384615384
-    },
-    {
-      "days": 90,
-      "market": "CORNER 8.5",
-      "mode": "Liste",
-      "model": "RC13",
-      "n": 13,
-      "hits": 7,
-      "accuracy": 0.5384615384615384
-    },
-    {
-      "days": 90,
-      "market": "CORNER 9.5",
-      "mode": "Tümü",
-      "model": "RC10",
-      "n": 28,
+      "n": 36,
       "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 90,
-      "market": "CORNER 9.5",
-      "mode": "Tümü",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 90,
-      "market": "CORNER 9.5",
-      "mode": "Tümü",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 90,
-      "market": "CORNER 9.5",
-      "mode": "Tümü",
-      "model": "RC13",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 90,
-      "market": "CORNER 9.5",
-      "mode": "Filtre",
-      "model": "RC10",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 90,
-      "market": "CORNER 9.5",
-      "mode": "Filtre",
-      "model": "RC11",
-      "n": 28,
-      "hits": 16,
-      "accuracy": 0.5714285714285714
-    },
-    {
-      "days": 90,
-      "market": "CORNER 9.5",
-      "mode": "Filtre",
-      "model": "RC12",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 90,
-      "market": "CORNER 9.5",
-      "mode": "Filtre",
-      "model": "RC13",
-      "n": 28,
-      "hits": 15,
-      "accuracy": 0.5357142857142857
-    },
-    {
-      "days": 90,
-      "market": "CORNER 9.5",
-      "mode": "Liste",
-      "model": "RC10",
-      "n": 12,
-      "hits": 5,
       "accuracy": 0.4166666666666667
     },
     {
-      "days": 90,
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 19,
+      "hits": 12,
+      "accuracy": 0.631578947368421
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 19,
+      "hits": 12,
+      "accuracy": 0.631578947368421
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 19,
+      "hits": 12,
+      "accuracy": 0.631578947368421
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 19,
+      "hits": 12,
+      "accuracy": 0.631578947368421
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 16,
+      "hits": 9,
+      "accuracy": 0.5625
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 16,
+      "hits": 9,
+      "accuracy": 0.5625
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 16,
+      "hits": 9,
+      "accuracy": 0.5625
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 16,
+      "hits": 9,
+      "accuracy": 0.5625
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 15,
+      "hits": 8,
+      "accuracy": 0.5333333333333333
+    },
+    {
+      "days": 7,
       "market": "CORNER 9.5",
       "mode": "Liste",
       "model": "RC11",
-      "n": 12,
-      "hits": 6,
-      "accuracy": 0.5
+      "n": 15,
+      "hits": 9,
+      "accuracy": 0.6
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "CORNER 9.5",
       "mode": "Liste",
       "model": "RC12",
-      "n": 12,
-      "hits": 5,
-      "accuracy": 0.4166666666666667
+      "n": 15,
+      "hits": 8,
+      "accuracy": 0.5333333333333333
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "CORNER 9.5",
       "mode": "Liste",
       "model": "RC13",
-      "n": 12,
-      "hits": 5,
-      "accuracy": 0.4166666666666667
+      "n": 15,
+      "hits": 8,
+      "accuracy": 0.5333333333333333
     },
     {
-      "days": 90,
+      "days": 7,
       "market": "CORNER 10.5",
       "mode": "Tümü",
       "model": "RC10",
-      "n": 28,
+      "n": 34,
+      "hits": 22,
+      "accuracy": 0.6470588235294118
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 36,
+      "hits": 14,
+      "accuracy": 0.3888888888888889
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 35,
+      "hits": 9,
+      "accuracy": 0.2571428571428571
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 35,
+      "hits": 8,
+      "accuracy": 0.22857142857142856
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 35,
+      "hits": 9,
+      "accuracy": 0.2571428571428571
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 35,
+      "hits": 8,
+      "accuracy": 0.22857142857142856
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 36,
       "hits": 19,
-      "accuracy": 0.6785714285714286
+      "accuracy": 0.5277777777777778
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 36,
+      "hits": 19,
+      "accuracy": 0.5277777777777778
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 19,
+      "hits": 12,
+      "accuracy": 0.631578947368421
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 19,
+      "hits": 12,
+      "accuracy": 0.631578947368421
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 19,
+      "hits": 12,
+      "accuracy": 0.631578947368421
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 19,
+      "hits": 12,
+      "accuracy": 0.631578947368421
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 16,
+      "hits": 9,
+      "accuracy": 0.5625
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 16,
+      "hits": 9,
+      "accuracy": 0.5625
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 16,
+      "hits": 9,
+      "accuracy": 0.5625
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 16,
+      "hits": 9,
+      "accuracy": 0.5625
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 15,
+      "hits": 8,
+      "accuracy": 0.5333333333333333
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 15,
+      "hits": 9,
+      "accuracy": 0.6
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 15,
+      "hits": 8,
+      "accuracy": 0.5333333333333333
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 15,
+      "hits": 8,
+      "accuracy": 0.5333333333333333
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 34,
+      "hits": 22,
+      "accuracy": 0.6470588235294118
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 36,
+      "hits": 14,
+      "accuracy": 0.3888888888888889
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 35,
+      "hits": 9,
+      "accuracy": 0.2571428571428571
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 35,
+      "hits": 8,
+      "accuracy": 0.22857142857142856
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 35,
+      "hits": 9,
+      "accuracy": 0.2571428571428571
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 35,
+      "hits": 8,
+      "accuracy": 0.22857142857142856
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 36,
+      "hits": 19,
+      "accuracy": 0.5277777777777778
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 36,
+      "hits": 19,
+      "accuracy": 0.5277777777777778
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 36,
+      "hits": 17,
+      "accuracy": 0.4722222222222222
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 36,
+      "hits": 30,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 36,
+      "hits": 15,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 36,
+      "hits": 16,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 36,
+      "hits": 28,
+      "accuracy": 0.7777777777777778
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 19,
+      "hits": 12,
+      "accuracy": 0.631578947368421
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 19,
+      "hits": 12,
+      "accuracy": 0.631578947368421
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 19,
+      "hits": 12,
+      "accuracy": 0.631578947368421
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 19,
+      "hits": 12,
+      "accuracy": 0.631578947368421
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 16,
+      "hits": 9,
+      "accuracy": 0.5625
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 16,
+      "hits": 9,
+      "accuracy": 0.5625
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 16,
+      "hits": 9,
+      "accuracy": 0.5625
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 16,
+      "hits": 9,
+      "accuracy": 0.5625
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 34,
+      "hits": 20,
+      "accuracy": 0.5882352941176471
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 15,
+      "hits": 8,
+      "accuracy": 0.5333333333333333
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 15,
+      "hits": 9,
+      "accuracy": 0.6
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 15,
+      "hits": 8,
+      "accuracy": 0.5333333333333333
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 15,
+      "hits": 8,
+      "accuracy": 0.5333333333333333
+    },
+    {
+      "days": 90,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 34,
+      "hits": 22,
+      "accuracy": 0.6470588235294118
     },
     {
       "days": 90,
       "market": "CORNER 10.5",
       "mode": "Tümü",
       "model": "RC11",
-      "n": 28,
-      "hits": 18,
-      "accuracy": 0.6428571428571429
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
     },
     {
       "days": 90,
       "market": "CORNER 10.5",
       "mode": "Tümü",
       "model": "RC12",
-      "n": 28,
-      "hits": 18,
-      "accuracy": 0.6428571428571429
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
     },
     {
       "days": 90,
       "market": "CORNER 10.5",
       "mode": "Tümü",
       "model": "RC13",
-      "n": 28,
-      "hits": 18,
-      "accuracy": 0.6428571428571429
+      "n": 34,
+      "hits": 21,
+      "accuracy": 0.6176470588235294
     },
     {
       "days": 90,
@@ -8743,6 +8452,21 @@
       "draw": true
     },
     {
+      "day": "2026-12-27",
+      "market": "1X2",
+      "actual": "2",
+      "models": {
+        "RC10": "2",
+        "RC11": "2",
+        "RC12": "2",
+        "RC13": "X"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    },
+    {
       "day": "2026-12-26",
       "market": "1X2",
       "actual": "2",
@@ -8826,6 +8550,36 @@
         "RC11": "1",
         "RC12": "1",
         "RC13": "1"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    },
+    {
+      "day": "2026-12-27",
+      "market": "1X2",
+      "actual": "X",
+      "models": {
+        "RC10": "1",
+        "RC11": "1",
+        "RC12": "1",
+        "RC13": "1"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    },
+    {
+      "day": "2026-12-27",
+      "market": "1X2",
+      "actual": "1",
+      "models": {
+        "RC10": "2",
+        "RC11": "2",
+        "RC12": "2",
+        "RC13": "2"
       },
       "listed": false,
       "pick": "PAS",

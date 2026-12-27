@@ -8,9 +8,9 @@
   "counts": {
     "fixtures": 45,
     "other": 0,
-    "pending": 154
+    "pending": 88
   },
-  "settled": 251,
+  "settled": 317,
   "missing": 0,
   "today": [
     {
@@ -1868,14 +1868,14 @@
     },
     "first": 2,
     "live": {
-      "n": 28,
-      "observed": 8,
-      "signals": 16,
-      "hits": 3,
-      "precision": 0.1875,
-      "recall": 0.375,
-      "f1": 0.25,
-      "false": 13
+      "n": 36,
+      "observed": 11,
+      "signals": 21,
+      "hits": 5,
+      "precision": 0.23809523809523808,
+      "recall": 0.45454545454545453,
+      "f1": 0.3125,
+      "false": 16
     }
   },
   "season": {
@@ -6386,184 +6386,184 @@
         "market": "1X2",
         "model": "RC9",
         "mode": "İlk",
-        "n": 28,
-        "hits": 12,
-        "accuracy": 0.42857142857142855,
+        "n": 36,
+        "hits": 15,
+        "accuracy": 0.4166666666666667,
         "coverage": 1.0,
         "dominant": "1",
-        "share": 0.6785714285714286,
-        "net": 1
+        "share": 0.6666666666666666,
+        "net": 0
       },
       {
         "market": "1X2",
         "model": "RC9",
         "mode": "Seçim",
-        "n": 18,
-        "hits": 7,
-        "accuracy": 0.3888888888888889,
-        "coverage": 0.6428571428571429,
+        "n": 25,
+        "hits": 10,
+        "accuracy": 0.4,
+        "coverage": 0.6944444444444444,
         "dominant": "1",
-        "share": 0.5,
-        "net": 1
+        "share": 0.52,
+        "net": 0
       },
       {
         "market": "1X2",
         "model": "RC10",
         "mode": "İlk",
-        "n": 28,
-        "hits": 12,
-        "accuracy": 0.42857142857142855,
+        "n": 36,
+        "hits": 15,
+        "accuracy": 0.4166666666666667,
         "coverage": 1.0,
         "dominant": "1",
-        "share": 0.6785714285714286,
-        "net": 1
+        "share": 0.6666666666666666,
+        "net": 0
       },
       {
         "market": "1X2",
         "model": "RC10",
         "mode": "Seçim",
-        "n": 12,
-        "hits": 4,
-        "accuracy": 0.3333333333333333,
-        "coverage": 0.42857142857142855,
+        "n": 19,
+        "hits": 6,
+        "accuracy": 0.3157894736842105,
+        "coverage": 0.5277777777777778,
         "dominant": "1",
-        "share": 0.75,
+        "share": 0.7368421052631579,
+        "net": -2
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "mode": "İlk",
+        "n": 36,
+        "hits": 15,
+        "accuracy": 0.4166666666666667,
+        "coverage": 1.0,
+        "dominant": "1",
+        "share": 0.6666666666666666,
         "net": 0
       },
       {
         "market": "1X2",
         "model": "RC11",
-        "mode": "İlk",
-        "n": 28,
-        "hits": 12,
-        "accuracy": 0.42857142857142855,
-        "coverage": 1.0,
-        "dominant": "1",
-        "share": 0.6785714285714286,
-        "net": 1
-      },
-      {
-        "market": "1X2",
-        "model": "RC11",
         "mode": "Seçim",
-        "n": 26,
-        "hits": 12,
-        "accuracy": 0.46153846153846156,
-        "coverage": 0.9285714285714286,
+        "n": 33,
+        "hits": 14,
+        "accuracy": 0.42424242424242425,
+        "coverage": 0.9166666666666666,
         "dominant": "1",
-        "share": 0.6923076923076923,
-        "net": 2
+        "share": 0.696969696969697,
+        "net": 0
       },
       {
         "market": "HTFT",
         "model": "RC9",
         "mode": "İlk",
-        "n": 27,
-        "hits": 7,
-        "accuracy": 0.25925925925925924,
+        "n": 35,
+        "hits": 9,
+        "accuracy": 0.2571428571428571,
         "coverage": 1.0,
         "dominant": "1/1",
-        "share": 0.6666666666666666,
-        "net": 1
+        "share": 0.6571428571428571,
+        "net": 0
       },
       {
         "market": "HTFT",
         "model": "RC9",
         "mode": "Seçim",
-        "n": 4,
+        "n": 7,
         "hits": 2,
-        "accuracy": 0.5,
-        "coverage": 0.14814814814814814,
-        "dominant": "1/1",
-        "share": 0.5,
-        "net": 1
+        "accuracy": 0.2857142857142857,
+        "coverage": 0.2,
+        "dominant": "2/2",
+        "share": 0.5714285714285714,
+        "net": -1
       },
       {
         "market": "HTFT",
         "model": "RC10",
         "mode": "İlk",
-        "n": 27,
-        "hits": 7,
-        "accuracy": 0.25925925925925924,
+        "n": 35,
+        "hits": 9,
+        "accuracy": 0.2571428571428571,
         "coverage": 1.0,
         "dominant": "1/1",
-        "share": 0.6666666666666666,
-        "net": 1
+        "share": 0.6571428571428571,
+        "net": 0
       },
       {
         "market": "HTFT",
         "model": "RC10",
         "mode": "Seçim",
-        "n": 4,
-        "hits": 2,
-        "accuracy": 0.5,
-        "coverage": 0.14814814814814814,
-        "dominant": "1/1",
-        "share": 0.5,
-        "net": 1
+        "n": 8,
+        "hits": 3,
+        "accuracy": 0.375,
+        "coverage": 0.22857142857142856,
+        "dominant": "2/2",
+        "share": 0.625,
+        "net": 0
       },
       {
         "market": "HTFT",
         "model": "RC11",
         "mode": "İlk",
-        "n": 27,
-        "hits": 7,
-        "accuracy": 0.25925925925925924,
+        "n": 35,
+        "hits": 8,
+        "accuracy": 0.22857142857142856,
         "coverage": 1.0,
         "dominant": "1/1",
-        "share": 0.6666666666666666,
-        "net": 1
+        "share": 0.6571428571428571,
+        "net": -1
       },
       {
         "market": "HTFT",
         "model": "RC11",
         "mode": "Seçim",
-        "n": 24,
-        "hits": 6,
-        "accuracy": 0.25,
-        "coverage": 0.8888888888888888,
+        "n": 31,
+        "hits": 7,
+        "accuracy": 0.22580645161290322,
+        "coverage": 0.8857142857142857,
         "dominant": "1/1",
-        "share": 0.6666666666666666,
-        "net": 2
+        "share": 0.6774193548387096,
+        "net": 0
       },
       {
         "market": "BTTS",
         "model": "RC9",
         "mode": "İlk",
-        "n": 28,
-        "hits": 14,
-        "accuracy": 0.5,
+        "n": 36,
+        "hits": 16,
+        "accuracy": 0.4444444444444444,
         "coverage": 1.0,
         "dominant": "yes",
-        "share": 0.9642857142857143,
+        "share": 0.9722222222222222,
+        "net": -2
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "mode": "Seçim",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0,
+        "dominant": null,
+        "share": null,
+        "net": null
+      },
+      {
+        "market": "BTTS",
+        "model": "RC10",
+        "mode": "İlk",
+        "n": 36,
+        "hits": 17,
+        "accuracy": 0.4722222222222222,
+        "coverage": 1.0,
+        "dominant": "yes",
+        "share": 0.9444444444444444,
         "net": -1
       },
       {
         "market": "BTTS",
-        "model": "RC9",
-        "mode": "Seçim",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0,
-        "dominant": null,
-        "share": null,
-        "net": null
-      },
-      {
-        "market": "BTTS",
-        "model": "RC10",
-        "mode": "İlk",
-        "n": 28,
-        "hits": 15,
-        "accuracy": 0.5357142857142857,
-        "coverage": 1.0,
-        "dominant": "yes",
-        "share": 0.9285714285714286,
-        "net": 0
-      },
-      {
-        "market": "BTTS",
         "model": "RC10",
         "mode": "Seçim",
         "n": 0,
@@ -6578,109 +6578,109 @@
         "market": "BTTS",
         "model": "RC11",
         "mode": "İlk",
-        "n": 28,
+        "n": 36,
+        "hits": 19,
+        "accuracy": 0.5277777777777778,
+        "coverage": 1.0,
+        "dominant": "yes",
+        "share": 0.9444444444444444,
+        "net": 1
+      },
+      {
+        "market": "BTTS",
+        "model": "RC11",
+        "mode": "Seçim",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0,
+        "dominant": null,
+        "share": null,
+        "net": null
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "mode": "İlk",
+        "n": 36,
+        "hits": 30,
+        "accuracy": 0.8333333333333334,
+        "coverage": 1.0,
+        "dominant": "over",
+        "share": 1.0,
+        "net": 0
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "mode": "Seçim",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0,
+        "dominant": null,
+        "share": null,
+        "net": null
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "mode": "İlk",
+        "n": 36,
+        "hits": 30,
+        "accuracy": 0.8333333333333334,
+        "coverage": 1.0,
+        "dominant": "over",
+        "share": 1.0,
+        "net": 0
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "mode": "Seçim",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0,
+        "dominant": null,
+        "share": null,
+        "net": null
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "mode": "İlk",
+        "n": 36,
+        "hits": 30,
+        "accuracy": 0.8333333333333334,
+        "coverage": 1.0,
+        "dominant": "over",
+        "share": 1.0,
+        "net": 0
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "mode": "Seçim",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0,
+        "dominant": null,
+        "share": null,
+        "net": null
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "mode": "İlk",
+        "n": 36,
         "hits": 16,
-        "accuracy": 0.5714285714285714,
-        "coverage": 1.0,
-        "dominant": "yes",
-        "share": 0.9642857142857143,
-        "net": 1
-      },
-      {
-        "market": "BTTS",
-        "model": "RC11",
-        "mode": "Seçim",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0,
-        "dominant": null,
-        "share": null,
-        "net": null
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC9",
-        "mode": "İlk",
-        "n": 28,
-        "hits": 25,
-        "accuracy": 0.8928571428571429,
+        "accuracy": 0.4444444444444444,
         "coverage": 1.0,
         "dominant": "over",
-        "share": 1.0,
-        "net": 0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC9",
-        "mode": "Seçim",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0,
-        "dominant": null,
-        "share": null,
-        "net": null
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC10",
-        "mode": "İlk",
-        "n": 28,
-        "hits": 25,
-        "accuracy": 0.8928571428571429,
-        "coverage": 1.0,
-        "dominant": "over",
-        "share": 1.0,
-        "net": 0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC10",
-        "mode": "Seçim",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0,
-        "dominant": null,
-        "share": null,
-        "net": null
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC11",
-        "mode": "İlk",
-        "n": 28,
-        "hits": 25,
-        "accuracy": 0.8928571428571429,
-        "coverage": 1.0,
-        "dominant": "over",
-        "share": 1.0,
-        "net": 0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC11",
-        "mode": "Seçim",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0,
-        "dominant": null,
-        "share": null,
-        "net": null
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC9",
-        "mode": "İlk",
-        "n": 28,
-        "hits": 14,
-        "accuracy": 0.5,
-        "coverage": 1.0,
-        "dominant": "over",
-        "share": 0.75,
-        "net": 1
+        "share": 0.6944444444444444,
+        "net": -4
       },
       {
         "market": "OU 2.5",
@@ -6698,13 +6698,13 @@
         "market": "OU 2.5",
         "model": "RC10",
         "mode": "İlk",
-        "n": 28,
-        "hits": 13,
-        "accuracy": 0.4642857142857143,
+        "n": 36,
+        "hits": 16,
+        "accuracy": 0.4444444444444444,
         "coverage": 1.0,
         "dominant": "over",
-        "share": 0.7142857142857143,
-        "net": 0
+        "share": 0.6944444444444444,
+        "net": -4
       },
       {
         "market": "OU 2.5",
@@ -6722,33 +6722,33 @@
         "market": "OU 2.5",
         "model": "RC11",
         "mode": "İlk",
-        "n": 28,
-        "hits": 13,
-        "accuracy": 0.4642857142857143,
+        "n": 36,
+        "hits": 15,
+        "accuracy": 0.4166666666666667,
         "coverage": 1.0,
         "dominant": "over",
-        "share": 0.7142857142857143,
-        "net": 0
+        "share": 0.7222222222222222,
+        "net": -5
       },
       {
         "market": "OU 2.5",
         "model": "RC11",
         "mode": "Seçim",
-        "n": 28,
-        "hits": 13,
-        "accuracy": 0.4642857142857143,
+        "n": 36,
+        "hits": 15,
+        "accuracy": 0.4166666666666667,
         "coverage": 1.0,
         "dominant": "over",
-        "share": 0.7142857142857143,
-        "net": 0
+        "share": 0.7222222222222222,
+        "net": -5
       },
       {
         "market": "OU 3.5",
         "model": "RC9",
         "mode": "İlk",
-        "n": 28,
-        "hits": 21,
-        "accuracy": 0.75,
+        "n": 36,
+        "hits": 28,
+        "accuracy": 0.7777777777777778,
         "coverage": 1.0,
         "dominant": "under",
         "share": 1.0,
@@ -6761,7 +6761,7 @@
         "n": 3,
         "hits": 3,
         "accuracy": 1.0,
-        "coverage": 0.10714285714285714,
+        "coverage": 0.08333333333333333,
         "dominant": "under",
         "share": 1.0,
         "net": 0
@@ -6770,9 +6770,9 @@
         "market": "OU 3.5",
         "model": "RC10",
         "mode": "İlk",
-        "n": 28,
-        "hits": 21,
-        "accuracy": 0.75,
+        "n": 36,
+        "hits": 28,
+        "accuracy": 0.7777777777777778,
         "coverage": 1.0,
         "dominant": "under",
         "share": 1.0,
@@ -6785,7 +6785,7 @@
         "n": 3,
         "hits": 3,
         "accuracy": 1.0,
-        "coverage": 0.10714285714285714,
+        "coverage": 0.08333333333333333,
         "dominant": "under",
         "share": 1.0,
         "net": 0
@@ -6794,9 +6794,9 @@
         "market": "OU 3.5",
         "model": "RC11",
         "mode": "İlk",
-        "n": 28,
-        "hits": 21,
-        "accuracy": 0.75,
+        "n": 36,
+        "hits": 28,
+        "accuracy": 0.7777777777777778,
         "coverage": 1.0,
         "dominant": "under",
         "share": 1.0,
@@ -6818,9 +6818,9 @@
         "market": "CORNER 8.5",
         "model": "RC9",
         "mode": "İlk",
-        "n": 28,
-        "hits": 16,
-        "accuracy": 0.5714285714285714,
+        "n": 34,
+        "hits": 20,
+        "accuracy": 0.5882352941176471,
         "coverage": 1.0,
         "dominant": "over",
         "share": 1.0,
@@ -6842,9 +6842,9 @@
         "market": "CORNER 8.5",
         "model": "RC10",
         "mode": "İlk",
-        "n": 28,
-        "hits": 16,
-        "accuracy": 0.5714285714285714,
+        "n": 34,
+        "hits": 20,
+        "accuracy": 0.5882352941176471,
         "coverage": 1.0,
         "dominant": "over",
         "share": 1.0,
@@ -6866,9 +6866,9 @@
         "market": "CORNER 8.5",
         "model": "RC11",
         "mode": "İlk",
-        "n": 28,
-        "hits": 16,
-        "accuracy": 0.5714285714285714,
+        "n": 34,
+        "hits": 20,
+        "accuracy": 0.5882352941176471,
         "coverage": 1.0,
         "dominant": "over",
         "share": 1.0,
@@ -6890,84 +6890,84 @@
         "market": "CORNER 9.5",
         "model": "RC9",
         "mode": "İlk",
-        "n": 28,
-        "hits": 15,
-        "accuracy": 0.5357142857142857,
+        "n": 34,
+        "hits": 20,
+        "accuracy": 0.5882352941176471,
         "coverage": 1.0,
         "dominant": "over",
-        "share": 0.8214285714285714,
-        "net": 1
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC9",
-        "mode": "Seçim",
-        "n": 5,
-        "hits": 3,
-        "accuracy": 0.6,
-        "coverage": 0.17857142857142858,
-        "dominant": "under",
-        "share": 1.0,
-        "net": 1
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC10",
-        "mode": "İlk",
-        "n": 28,
-        "hits": 15,
-        "accuracy": 0.5357142857142857,
-        "coverage": 1.0,
-        "dominant": "over",
-        "share": 0.8214285714285714,
-        "net": 1
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC10",
-        "mode": "Seçim",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0,
-        "dominant": null,
-        "share": null,
-        "net": null
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC11",
-        "mode": "İlk",
-        "n": 28,
-        "hits": 16,
-        "accuracy": 0.5714285714285714,
-        "coverage": 1.0,
-        "dominant": "over",
-        "share": 0.7857142857142857,
-        "net": 2
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC11",
-        "mode": "Seçim",
-        "n": 22,
-        "hits": 14,
-        "accuracy": 0.6363636363636364,
-        "coverage": 0.7857142857142857,
-        "dominant": "over",
-        "share": 0.8636363636363636,
+        "share": 0.7941176470588235,
         "net": 3
       },
       {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "mode": "Seçim",
+        "n": 7,
+        "hits": 5,
+        "accuracy": 0.7142857142857143,
+        "coverage": 0.20588235294117646,
+        "dominant": "under",
+        "share": 1.0,
+        "net": 3
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "mode": "İlk",
+        "n": 34,
+        "hits": 20,
+        "accuracy": 0.5882352941176471,
+        "coverage": 1.0,
+        "dominant": "over",
+        "share": 0.7941176470588235,
+        "net": 3
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "mode": "Seçim",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0,
+        "dominant": null,
+        "share": null,
+        "net": null
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "mode": "İlk",
+        "n": 34,
+        "hits": 21,
+        "accuracy": 0.6176470588235294,
+        "coverage": 1.0,
+        "dominant": "over",
+        "share": 0.7647058823529411,
+        "net": 4
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "mode": "Seçim",
+        "n": 27,
+        "hits": 18,
+        "accuracy": 0.6666666666666666,
+        "coverage": 0.7941176470588235,
+        "dominant": "over",
+        "share": 0.8148148148148148,
+        "net": 5
+      },
+      {
         "market": "CORNER 10.5",
         "model": "RC9",
         "mode": "İlk",
-        "n": 28,
-        "hits": 19,
-        "accuracy": 0.6785714285714286,
+        "n": 34,
+        "hits": 22,
+        "accuracy": 0.6470588235294118,
         "coverage": 1.0,
         "dominant": "under",
-        "share": 0.6785714285714286,
+        "share": 0.7352941176470589,
         "net": 1
       },
       {
@@ -6986,12 +6986,12 @@
         "market": "CORNER 10.5",
         "model": "RC10",
         "mode": "İlk",
-        "n": 28,
-        "hits": 19,
-        "accuracy": 0.6785714285714286,
+        "n": 34,
+        "hits": 22,
+        "accuracy": 0.6470588235294118,
         "coverage": 1.0,
         "dominant": "under",
-        "share": 0.6785714285714286,
+        "share": 0.7352941176470589,
         "net": 1
       },
       {
@@ -7010,12 +7010,12 @@
         "market": "CORNER 10.5",
         "model": "RC11",
         "mode": "İlk",
-        "n": 28,
-        "hits": 18,
-        "accuracy": 0.6428571428571429,
+        "n": 34,
+        "hits": 21,
+        "accuracy": 0.6176470588235294,
         "coverage": 1.0,
         "dominant": "under",
-        "share": 0.7142857142857143,
+        "share": 0.7647058823529411,
         "net": 0
       },
       {
@@ -7036,342 +7036,342 @@
         "market": "1X2",
         "model": "RC9",
         "mode": "Ortak",
-        "n": 12,
-        "hits": 4,
-        "accuracy": 0.3333333333333333,
-        "coverage": 0.42857142857142855
-      },
-      {
-        "market": "1X2",
-        "model": "RC9",
-        "mode": "RC11 listesi",
-        "n": 26,
-        "hits": 12,
-        "accuracy": 0.46153846153846156,
-        "coverage": 0.9285714285714286
-      },
-      {
-        "market": "1X2",
-        "model": "RC9",
-        "mode": "Eşit sayı",
-        "n": 12,
-        "hits": 4,
-        "accuracy": 0.3333333333333333,
-        "coverage": 0.42857142857142855
-      },
-      {
-        "market": "1X2",
-        "model": "RC10",
-        "mode": "Ortak",
-        "n": 12,
-        "hits": 4,
-        "accuracy": 0.3333333333333333,
-        "coverage": 0.42857142857142855
-      },
-      {
-        "market": "1X2",
-        "model": "RC10",
-        "mode": "RC11 listesi",
-        "n": 26,
-        "hits": 12,
-        "accuracy": 0.46153846153846156,
-        "coverage": 0.9285714285714286
-      },
-      {
-        "market": "1X2",
-        "model": "RC10",
-        "mode": "Eşit sayı",
-        "n": 12,
-        "hits": 4,
-        "accuracy": 0.3333333333333333,
-        "coverage": 0.42857142857142855
-      },
-      {
-        "market": "1X2",
-        "model": "RC11",
-        "mode": "Ortak",
-        "n": 12,
-        "hits": 4,
-        "accuracy": 0.3333333333333333,
-        "coverage": 0.42857142857142855
-      },
-      {
-        "market": "1X2",
-        "model": "RC11",
-        "mode": "RC11 listesi",
-        "n": 26,
-        "hits": 12,
-        "accuracy": 0.46153846153846156,
-        "coverage": 0.9285714285714286
-      },
-      {
-        "market": "1X2",
-        "model": "RC11",
-        "mode": "Eşit sayı",
-        "n": 12,
-        "hits": 3,
-        "accuracy": 0.25,
-        "coverage": 0.42857142857142855
-      },
-      {
-        "market": "HTFT",
-        "model": "RC9",
-        "mode": "Ortak",
-        "n": 4,
-        "hits": 2,
-        "accuracy": 0.5,
-        "coverage": 0.14814814814814814
-      },
-      {
-        "market": "HTFT",
-        "model": "RC9",
-        "mode": "RC11 listesi",
-        "n": 24,
+        "n": 18,
         "hits": 6,
-        "accuracy": 0.25,
-        "coverage": 0.8888888888888888
+        "accuracy": 0.3333333333333333,
+        "coverage": 0.5
       },
       {
-        "market": "HTFT",
-        "model": "RC9",
-        "mode": "Eşit sayı",
-        "n": 4,
-        "hits": 2,
-        "accuracy": 0.5,
-        "coverage": 0.14814814814814814
-      },
-      {
-        "market": "HTFT",
-        "model": "RC10",
-        "mode": "Ortak",
-        "n": 4,
-        "hits": 2,
-        "accuracy": 0.5,
-        "coverage": 0.14814814814814814
-      },
-      {
-        "market": "HTFT",
-        "model": "RC10",
-        "mode": "RC11 listesi",
-        "n": 24,
-        "hits": 6,
-        "accuracy": 0.25,
-        "coverage": 0.8888888888888888
-      },
-      {
-        "market": "HTFT",
-        "model": "RC10",
-        "mode": "Eşit sayı",
-        "n": 4,
-        "hits": 2,
-        "accuracy": 0.5,
-        "coverage": 0.14814814814814814
-      },
-      {
-        "market": "HTFT",
-        "model": "RC11",
-        "mode": "Ortak",
-        "n": 4,
-        "hits": 2,
-        "accuracy": 0.5,
-        "coverage": 0.14814814814814814
-      },
-      {
-        "market": "HTFT",
-        "model": "RC11",
-        "mode": "RC11 listesi",
-        "n": 24,
-        "hits": 6,
-        "accuracy": 0.25,
-        "coverage": 0.8888888888888888
-      },
-      {
-        "market": "HTFT",
-        "model": "RC11",
-        "mode": "Eşit sayı",
-        "n": 4,
-        "hits": 1,
-        "accuracy": 0.25,
-        "coverage": 0.14814814814814814
-      },
-      {
-        "market": "BTTS",
-        "model": "RC9",
-        "mode": "Ortak",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "BTTS",
+        "market": "1X2",
         "model": "RC9",
         "mode": "RC11 listesi",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "BTTS",
-        "model": "RC9",
-        "mode": "Eşit sayı",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "BTTS",
-        "model": "RC10",
-        "mode": "Ortak",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "BTTS",
-        "model": "RC10",
-        "mode": "RC11 listesi",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "BTTS",
-        "model": "RC10",
-        "mode": "Eşit sayı",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "BTTS",
-        "model": "RC11",
-        "mode": "Ortak",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "BTTS",
-        "model": "RC11",
-        "mode": "RC11 listesi",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "BTTS",
-        "model": "RC11",
-        "mode": "Eşit sayı",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC9",
-        "mode": "Ortak",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC9",
-        "mode": "RC11 listesi",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC9",
-        "mode": "Eşit sayı",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC10",
-        "mode": "Ortak",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC10",
-        "mode": "RC11 listesi",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC10",
-        "mode": "Eşit sayı",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC11",
-        "mode": "Ortak",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC11",
-        "mode": "RC11 listesi",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC11",
-        "mode": "Eşit sayı",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC9",
-        "mode": "Ortak",
-        "n": 0,
-        "hits": 0,
-        "accuracy": null,
-        "coverage": 0.0
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC9",
-        "mode": "RC11 listesi",
-        "n": 28,
+        "n": 33,
         "hits": 14,
-        "accuracy": 0.5,
+        "accuracy": 0.42424242424242425,
+        "coverage": 0.9166666666666666
+      },
+      {
+        "market": "1X2",
+        "model": "RC9",
+        "mode": "Eşit sayı",
+        "n": 19,
+        "hits": 6,
+        "accuracy": 0.3157894736842105,
+        "coverage": 0.5277777777777778
+      },
+      {
+        "market": "1X2",
+        "model": "RC10",
+        "mode": "Ortak",
+        "n": 18,
+        "hits": 6,
+        "accuracy": 0.3333333333333333,
+        "coverage": 0.5
+      },
+      {
+        "market": "1X2",
+        "model": "RC10",
+        "mode": "RC11 listesi",
+        "n": 33,
+        "hits": 14,
+        "accuracy": 0.42424242424242425,
+        "coverage": 0.9166666666666666
+      },
+      {
+        "market": "1X2",
+        "model": "RC10",
+        "mode": "Eşit sayı",
+        "n": 19,
+        "hits": 6,
+        "accuracy": 0.3157894736842105,
+        "coverage": 0.5277777777777778
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "mode": "Ortak",
+        "n": 18,
+        "hits": 6,
+        "accuracy": 0.3333333333333333,
+        "coverage": 0.5
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "mode": "RC11 listesi",
+        "n": 33,
+        "hits": 14,
+        "accuracy": 0.42424242424242425,
+        "coverage": 0.9166666666666666
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "mode": "Eşit sayı",
+        "n": 19,
+        "hits": 8,
+        "accuracy": 0.42105263157894735,
+        "coverage": 0.5277777777777778
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "mode": "Ortak",
+        "n": 7,
+        "hits": 2,
+        "accuracy": 0.2857142857142857,
+        "coverage": 0.2
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "mode": "RC11 listesi",
+        "n": 31,
+        "hits": 7,
+        "accuracy": 0.22580645161290322,
+        "coverage": 0.8857142857142857
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "mode": "Eşit sayı",
+        "n": 7,
+        "hits": 2,
+        "accuracy": 0.2857142857142857,
+        "coverage": 0.2
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "mode": "Ortak",
+        "n": 7,
+        "hits": 2,
+        "accuracy": 0.2857142857142857,
+        "coverage": 0.2
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "mode": "RC11 listesi",
+        "n": 31,
+        "hits": 7,
+        "accuracy": 0.22580645161290322,
+        "coverage": 0.8857142857142857
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "mode": "Eşit sayı",
+        "n": 7,
+        "hits": 2,
+        "accuracy": 0.2857142857142857,
+        "coverage": 0.2
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "mode": "Ortak",
+        "n": 7,
+        "hits": 2,
+        "accuracy": 0.2857142857142857,
+        "coverage": 0.2
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "mode": "RC11 listesi",
+        "n": 31,
+        "hits": 7,
+        "accuracy": 0.22580645161290322,
+        "coverage": 0.8857142857142857
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "mode": "Eşit sayı",
+        "n": 7,
+        "hits": 2,
+        "accuracy": 0.2857142857142857,
+        "coverage": 0.2
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "mode": "Ortak",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "mode": "RC11 listesi",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "mode": "Eşit sayı",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "BTTS",
+        "model": "RC10",
+        "mode": "Ortak",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "BTTS",
+        "model": "RC10",
+        "mode": "RC11 listesi",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "BTTS",
+        "model": "RC10",
+        "mode": "Eşit sayı",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "BTTS",
+        "model": "RC11",
+        "mode": "Ortak",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "BTTS",
+        "model": "RC11",
+        "mode": "RC11 listesi",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "BTTS",
+        "model": "RC11",
+        "mode": "Eşit sayı",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "mode": "Ortak",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "mode": "RC11 listesi",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "mode": "Eşit sayı",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "mode": "Ortak",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "mode": "RC11 listesi",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "mode": "Eşit sayı",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "mode": "Ortak",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "mode": "RC11 listesi",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "mode": "Eşit sayı",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "mode": "Ortak",
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "coverage": 0.0
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "mode": "RC11 listesi",
+        "n": 36,
+        "hits": 16,
+        "accuracy": 0.4444444444444444,
         "coverage": 1.0
       },
       {
@@ -7396,9 +7396,9 @@
         "market": "OU 2.5",
         "model": "RC10",
         "mode": "RC11 listesi",
-        "n": 28,
-        "hits": 13,
-        "accuracy": 0.4642857142857143,
+        "n": 36,
+        "hits": 16,
+        "accuracy": 0.4444444444444444,
         "coverage": 1.0
       },
       {
@@ -7423,9 +7423,9 @@
         "market": "OU 2.5",
         "model": "RC11",
         "mode": "RC11 listesi",
-        "n": 28,
-        "hits": 13,
-        "accuracy": 0.4642857142857143,
+        "n": 36,
+        "hits": 15,
+        "accuracy": 0.4166666666666667,
         "coverage": 1.0
       },
       {
@@ -7612,10 +7612,10 @@
         "market": "CORNER 9.5",
         "model": "RC9",
         "mode": "RC11 listesi",
-        "n": 22,
-        "hits": 14,
-        "accuracy": 0.6363636363636364,
-        "coverage": 0.7857142857142857
+        "n": 27,
+        "hits": 18,
+        "accuracy": 0.6666666666666666,
+        "coverage": 0.7941176470588235
       },
       {
         "market": "CORNER 9.5",
@@ -7639,10 +7639,10 @@
         "market": "CORNER 9.5",
         "model": "RC10",
         "mode": "RC11 listesi",
-        "n": 22,
-        "hits": 14,
-        "accuracy": 0.6363636363636364,
-        "coverage": 0.7857142857142857
+        "n": 27,
+        "hits": 18,
+        "accuracy": 0.6666666666666666,
+        "coverage": 0.7941176470588235
       },
       {
         "market": "CORNER 9.5",
@@ -7666,10 +7666,10 @@
         "market": "CORNER 9.5",
         "model": "RC11",
         "mode": "RC11 listesi",
-        "n": 22,
-        "hits": 14,
-        "accuracy": 0.6363636363636364,
-        "coverage": 0.7857142857142857
+        "n": 27,
+        "hits": 18,
+        "accuracy": 0.6666666666666666,
+        "coverage": 0.7941176470588235
       },
       {
         "market": "CORNER 9.5",
@@ -7767,7 +7767,7 @@
         "market": "1X2",
         "against": "RC9",
         "mode": "Tümü",
-        "n": 28,
+        "n": 36,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -7777,7 +7777,7 @@
         "market": "1X2",
         "against": "RC9",
         "mode": "Ortak",
-        "n": 12,
+        "n": 18,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -7787,7 +7787,7 @@
         "market": "1X2",
         "against": "RC9",
         "mode": "RC11 listesi",
-        "n": 26,
+        "n": 33,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -7797,7 +7797,7 @@
         "market": "1X2",
         "against": "RC10",
         "mode": "Tümü",
-        "n": 28,
+        "n": 36,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -7807,7 +7807,7 @@
         "market": "1X2",
         "against": "RC10",
         "mode": "Ortak",
-        "n": 12,
+        "n": 18,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -7817,7 +7817,7 @@
         "market": "1X2",
         "against": "RC10",
         "mode": "RC11 listesi",
-        "n": 26,
+        "n": 33,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -7827,17 +7827,17 @@
         "market": "HTFT",
         "against": "RC9",
         "mode": "Tümü",
-        "n": 27,
-        "changed": 0,
+        "n": 35,
+        "changed": 1,
         "won": 0,
-        "lost": 0,
-        "net": 0
+        "lost": 1,
+        "net": -1
       },
       {
         "market": "HTFT",
         "against": "RC9",
         "mode": "Ortak",
-        "n": 4,
+        "n": 7,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -7847,7 +7847,7 @@
         "market": "HTFT",
         "against": "RC9",
         "mode": "RC11 listesi",
-        "n": 24,
+        "n": 31,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -7857,17 +7857,17 @@
         "market": "HTFT",
         "against": "RC10",
         "mode": "Tümü",
-        "n": 27,
-        "changed": 0,
+        "n": 35,
+        "changed": 1,
         "won": 0,
-        "lost": 0,
-        "net": 0
+        "lost": 1,
+        "net": -1
       },
       {
         "market": "HTFT",
         "against": "RC10",
         "mode": "Ortak",
-        "n": 4,
+        "n": 7,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -7877,7 +7877,7 @@
         "market": "HTFT",
         "against": "RC10",
         "mode": "RC11 listesi",
-        "n": 24,
+        "n": 31,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -7887,7 +7887,37 @@
         "market": "BTTS",
         "against": "RC9",
         "mode": "Tümü",
-        "n": 28,
+        "n": 36,
+        "changed": 3,
+        "won": 3,
+        "lost": 0,
+        "net": 3
+      },
+      {
+        "market": "BTTS",
+        "against": "RC9",
+        "mode": "Ortak",
+        "n": 0,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      },
+      {
+        "market": "BTTS",
+        "against": "RC9",
+        "mode": "RC11 listesi",
+        "n": 0,
+        "changed": 0,
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      },
+      {
+        "market": "BTTS",
+        "against": "RC10",
+        "mode": "Tümü",
+        "n": 36,
         "changed": 2,
         "won": 2,
         "lost": 0,
@@ -7895,36 +7925,6 @@
       },
       {
         "market": "BTTS",
-        "against": "RC9",
-        "mode": "Ortak",
-        "n": 0,
-        "changed": 0,
-        "won": 0,
-        "lost": 0,
-        "net": 0
-      },
-      {
-        "market": "BTTS",
-        "against": "RC9",
-        "mode": "RC11 listesi",
-        "n": 0,
-        "changed": 0,
-        "won": 0,
-        "lost": 0,
-        "net": 0
-      },
-      {
-        "market": "BTTS",
-        "against": "RC10",
-        "mode": "Tümü",
-        "n": 28,
-        "changed": 1,
-        "won": 1,
-        "lost": 0,
-        "net": 1
-      },
-      {
-        "market": "BTTS",
         "against": "RC10",
         "mode": "Ortak",
         "n": 0,
@@ -7947,7 +7947,7 @@
         "market": "OU 1.5",
         "against": "RC9",
         "mode": "Tümü",
-        "n": 28,
+        "n": 36,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -7977,7 +7977,7 @@
         "market": "OU 1.5",
         "against": "RC10",
         "mode": "Tümü",
-        "n": 28,
+        "n": 36,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -8007,10 +8007,10 @@
         "market": "OU 2.5",
         "against": "RC9",
         "mode": "Tümü",
-        "n": 28,
-        "changed": 3,
-        "won": 1,
-        "lost": 2,
+        "n": 36,
+        "changed": 5,
+        "won": 2,
+        "lost": 3,
         "net": -1
       },
       {
@@ -8027,7 +8027,17 @@
         "market": "OU 2.5",
         "against": "RC9",
         "mode": "RC11 listesi",
-        "n": 28,
+        "n": 36,
+        "changed": 5,
+        "won": 2,
+        "lost": 3,
+        "net": -1
+      },
+      {
+        "market": "OU 2.5",
+        "against": "RC10",
+        "mode": "Tümü",
+        "n": 36,
         "changed": 3,
         "won": 1,
         "lost": 2,
@@ -8036,16 +8046,6 @@
       {
         "market": "OU 2.5",
         "against": "RC10",
-        "mode": "Tümü",
-        "n": 28,
-        "changed": 2,
-        "won": 1,
-        "lost": 1,
-        "net": 0
-      },
-      {
-        "market": "OU 2.5",
-        "against": "RC10",
         "mode": "Ortak",
         "n": 0,
         "changed": 0,
@@ -8057,17 +8057,17 @@
         "market": "OU 2.5",
         "against": "RC10",
         "mode": "RC11 listesi",
-        "n": 28,
-        "changed": 2,
+        "n": 36,
+        "changed": 3,
         "won": 1,
-        "lost": 1,
-        "net": 0
+        "lost": 2,
+        "net": -1
       },
       {
         "market": "OU 3.5",
         "against": "RC9",
         "mode": "Tümü",
-        "n": 28,
+        "n": 36,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -8097,7 +8097,7 @@
         "market": "OU 3.5",
         "against": "RC10",
         "mode": "Tümü",
-        "n": 28,
+        "n": 36,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -8127,7 +8127,7 @@
         "market": "CORNER 8.5",
         "against": "RC9",
         "mode": "Tümü",
-        "n": 28,
+        "n": 34,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -8157,7 +8157,7 @@
         "market": "CORNER 8.5",
         "against": "RC10",
         "mode": "Tümü",
-        "n": 28,
+        "n": 34,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -8187,7 +8187,7 @@
         "market": "CORNER 9.5",
         "against": "RC9",
         "mode": "Tümü",
-        "n": 28,
+        "n": 34,
         "changed": 1,
         "won": 1,
         "lost": 0,
@@ -8207,7 +8207,7 @@
         "market": "CORNER 9.5",
         "against": "RC9",
         "mode": "RC11 listesi",
-        "n": 22,
+        "n": 27,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -8217,7 +8217,7 @@
         "market": "CORNER 9.5",
         "against": "RC10",
         "mode": "Tümü",
-        "n": 28,
+        "n": 34,
         "changed": 1,
         "won": 1,
         "lost": 0,
@@ -8237,7 +8237,7 @@
         "market": "CORNER 9.5",
         "against": "RC10",
         "mode": "RC11 listesi",
-        "n": 22,
+        "n": 27,
         "changed": 0,
         "won": 0,
         "lost": 0,
@@ -8247,7 +8247,7 @@
         "market": "CORNER 10.5",
         "against": "RC9",
         "mode": "Tümü",
-        "n": 28,
+        "n": 34,
         "changed": 1,
         "won": 0,
         "lost": 1,
@@ -8277,7 +8277,7 @@
         "market": "CORNER 10.5",
         "against": "RC10",
         "mode": "Tümü",
-        "n": 28,
+        "n": 34,
         "changed": 1,
         "won": 0,
         "lost": 1,
@@ -8308,1298 +8308,1298 @@
       {
         "market": "1X2",
         "model": "RC9",
-        "n": 2,
-        "hits": 2,
-        "coverage": 0.07142857142857142,
+        "n": 3,
+        "hits": 3,
+        "coverage": 0.08333333333333333,
         "accuracy": 1.0
       },
       {
         "market": "1X2",
         "model": "RC9",
-        "n": 5,
-        "hits": 2,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.4
+        "n": 7,
+        "hits": 3,
+        "coverage": 0.19444444444444445,
+        "accuracy": 0.42857142857142855
       },
       {
         "market": "1X2",
         "model": "RC9",
-        "n": 8,
-        "hits": 2,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.25
-      },
-      {
-        "market": "1X2",
-        "model": "RC9",
-        "n": 14,
+        "n": 10,
         "hits": 4,
+        "coverage": 0.2777777777777778,
+        "accuracy": 0.4
+      },
+      {
+        "market": "1X2",
+        "model": "RC9",
+        "n": 18,
+        "hits": 6,
         "coverage": 0.5,
-        "accuracy": 0.2857142857142857
+        "accuracy": 0.3333333333333333
       },
       {
         "market": "1X2",
         "model": "RC9",
-        "n": 21,
-        "hits": 8,
+        "n": 27,
+        "hits": 10,
         "coverage": 0.75,
-        "accuracy": 0.38095238095238093
+        "accuracy": 0.37037037037037035
       },
       {
         "market": "1X2",
         "model": "RC9",
-        "n": 28,
-        "hits": 12,
+        "n": 36,
+        "hits": 15,
         "coverage": 1.0,
+        "accuracy": 0.4166666666666667
+      },
+      {
+        "market": "1X2",
+        "model": "RC10",
+        "n": 3,
+        "hits": 2,
+        "coverage": 0.08333333333333333,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "market": "1X2",
+        "model": "RC10",
+        "n": 7,
+        "hits": 3,
+        "coverage": 0.19444444444444445,
         "accuracy": 0.42857142857142855
       },
       {
         "market": "1X2",
         "model": "RC10",
-        "n": 2,
-        "hits": 1,
-        "coverage": 0.07142857142857142,
-        "accuracy": 0.5
-      },
-      {
-        "market": "1X2",
-        "model": "RC10",
-        "n": 5,
-        "hits": 2,
-        "coverage": 0.17857142857142858,
+        "n": 10,
+        "hits": 4,
+        "coverage": 0.2777777777777778,
         "accuracy": 0.4
       },
       {
         "market": "1X2",
         "model": "RC10",
-        "n": 8,
-        "hits": 2,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.25
-      },
-      {
-        "market": "1X2",
-        "model": "RC10",
-        "n": 14,
-        "hits": 5,
+        "n": 18,
+        "hits": 6,
         "coverage": 0.5,
-        "accuracy": 0.35714285714285715
+        "accuracy": 0.3333333333333333
       },
       {
         "market": "1X2",
         "model": "RC10",
-        "n": 21,
-        "hits": 9,
+        "n": 27,
+        "hits": 11,
         "coverage": 0.75,
-        "accuracy": 0.42857142857142855
+        "accuracy": 0.4074074074074074
       },
       {
         "market": "1X2",
         "model": "RC10",
-        "n": 28,
-        "hits": 12,
+        "n": 36,
+        "hits": 15,
         "coverage": 1.0,
-        "accuracy": 0.42857142857142855
+        "accuracy": 0.4166666666666667
       },
       {
         "market": "1X2",
         "model": "RC11",
-        "n": 2,
-        "hits": 1,
-        "coverage": 0.07142857142857142,
-        "accuracy": 0.5
-      },
-      {
-        "market": "1X2",
-        "model": "RC11",
-        "n": 5,
+        "n": 3,
         "hits": 2,
-        "coverage": 0.17857142857142858,
+        "coverage": 0.08333333333333333,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "n": 7,
+        "hits": 4,
+        "coverage": 0.19444444444444445,
+        "accuracy": 0.5714285714285714
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "n": 10,
+        "hits": 4,
+        "coverage": 0.2777777777777778,
         "accuracy": 0.4
       },
       {
         "market": "1X2",
         "model": "RC11",
-        "n": 8,
-        "hits": 2,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.25
-      },
-      {
-        "market": "1X2",
-        "model": "RC11",
-        "n": 14,
-        "hits": 5,
-        "coverage": 0.5,
-        "accuracy": 0.35714285714285715
-      },
-      {
-        "market": "1X2",
-        "model": "RC11",
-        "n": 21,
+        "n": 18,
         "hits": 7,
+        "coverage": 0.5,
+        "accuracy": 0.3888888888888889
+      },
+      {
+        "market": "1X2",
+        "model": "RC11",
+        "n": 27,
+        "hits": 9,
         "coverage": 0.75,
         "accuracy": 0.3333333333333333
       },
       {
         "market": "1X2",
         "model": "RC11",
-        "n": 28,
-        "hits": 12,
+        "n": 36,
+        "hits": 15,
         "coverage": 1.0,
+        "accuracy": 0.4166666666666667
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "n": 3,
+        "hits": 1,
+        "coverage": 0.08571428571428572,
+        "accuracy": 0.3333333333333333
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "n": 7,
+        "hits": 1,
+        "coverage": 0.2,
+        "accuracy": 0.14285714285714285
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "n": 10,
+        "hits": 2,
+        "coverage": 0.2857142857142857,
+        "accuracy": 0.2
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "n": 17,
+        "hits": 3,
+        "coverage": 0.4857142857142857,
+        "accuracy": 0.17647058823529413
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "n": 26,
+        "hits": 5,
+        "coverage": 0.7428571428571429,
+        "accuracy": 0.19230769230769232
+      },
+      {
+        "market": "HTFT",
+        "model": "RC9",
+        "n": 35,
+        "hits": 9,
+        "coverage": 1.0,
+        "accuracy": 0.2571428571428571
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "n": 3,
+        "hits": 1,
+        "coverage": 0.08571428571428572,
+        "accuracy": 0.3333333333333333
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "n": 7,
+        "hits": 1,
+        "coverage": 0.2,
+        "accuracy": 0.14285714285714285
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "n": 10,
+        "hits": 3,
+        "coverage": 0.2857142857142857,
+        "accuracy": 0.3
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "n": 17,
+        "hits": 3,
+        "coverage": 0.4857142857142857,
+        "accuracy": 0.17647058823529413
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "n": 26,
+        "hits": 6,
+        "coverage": 0.7428571428571429,
+        "accuracy": 0.23076923076923078
+      },
+      {
+        "market": "HTFT",
+        "model": "RC10",
+        "n": 35,
+        "hits": 9,
+        "coverage": 1.0,
+        "accuracy": 0.2571428571428571
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "n": 3,
+        "hits": 1,
+        "coverage": 0.08571428571428572,
+        "accuracy": 0.3333333333333333
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "n": 7,
+        "hits": 2,
+        "coverage": 0.2,
+        "accuracy": 0.2857142857142857
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "n": 10,
+        "hits": 2,
+        "coverage": 0.2857142857142857,
+        "accuracy": 0.2
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "n": 17,
+        "hits": 3,
+        "coverage": 0.4857142857142857,
+        "accuracy": 0.17647058823529413
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "n": 26,
+        "hits": 6,
+        "coverage": 0.7428571428571429,
+        "accuracy": 0.23076923076923078
+      },
+      {
+        "market": "HTFT",
+        "model": "RC11",
+        "n": 35,
+        "hits": 8,
+        "coverage": 1.0,
+        "accuracy": 0.22857142857142856
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "n": 3,
+        "hits": 1,
+        "coverage": 0.08333333333333333,
+        "accuracy": 0.3333333333333333
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "n": 7,
+        "hits": 4,
+        "coverage": 0.19444444444444445,
+        "accuracy": 0.5714285714285714
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "n": 10,
+        "hits": 6,
+        "coverage": 0.2777777777777778,
+        "accuracy": 0.6
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "n": 18,
+        "hits": 10,
+        "coverage": 0.5,
+        "accuracy": 0.5555555555555556
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "n": 27,
+        "hits": 14,
+        "coverage": 0.75,
+        "accuracy": 0.5185185185185185
+      },
+      {
+        "market": "BTTS",
+        "model": "RC9",
+        "n": 36,
+        "hits": 16,
+        "coverage": 1.0,
+        "accuracy": 0.4444444444444444
+      },
+      {
+        "market": "BTTS",
+        "model": "RC10",
+        "n": 3,
+        "hits": 2,
+        "coverage": 0.08333333333333333,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "market": "BTTS",
+        "model": "RC10",
+        "n": 7,
+        "hits": 3,
+        "coverage": 0.19444444444444445,
         "accuracy": 0.42857142857142855
       },
       {
-        "market": "HTFT",
-        "model": "RC9",
-        "n": 2,
-        "hits": 1,
-        "coverage": 0.07407407407407407,
-        "accuracy": 0.5
-      },
-      {
-        "market": "HTFT",
-        "model": "RC9",
-        "n": 5,
-        "hits": 1,
-        "coverage": 0.18518518518518517,
-        "accuracy": 0.2
-      },
-      {
-        "market": "HTFT",
-        "model": "RC9",
-        "n": 8,
-        "hits": 2,
-        "coverage": 0.2962962962962963,
-        "accuracy": 0.25
-      },
-      {
-        "market": "HTFT",
-        "model": "RC9",
-        "n": 13,
-        "hits": 2,
-        "coverage": 0.48148148148148145,
-        "accuracy": 0.15384615384615385
-      },
-      {
-        "market": "HTFT",
-        "model": "RC9",
-        "n": 20,
-        "hits": 4,
-        "coverage": 0.7407407407407407,
-        "accuracy": 0.2
-      },
-      {
-        "market": "HTFT",
-        "model": "RC9",
-        "n": 27,
-        "hits": 7,
-        "coverage": 1.0,
-        "accuracy": 0.25925925925925924
-      },
-      {
-        "market": "HTFT",
-        "model": "RC10",
-        "n": 2,
-        "hits": 1,
-        "coverage": 0.07407407407407407,
-        "accuracy": 0.5
-      },
-      {
-        "market": "HTFT",
-        "model": "RC10",
-        "n": 5,
-        "hits": 1,
-        "coverage": 0.18518518518518517,
-        "accuracy": 0.2
-      },
-      {
-        "market": "HTFT",
-        "model": "RC10",
-        "n": 8,
-        "hits": 2,
-        "coverage": 0.2962962962962963,
-        "accuracy": 0.25
-      },
-      {
-        "market": "HTFT",
-        "model": "RC10",
-        "n": 13,
-        "hits": 2,
-        "coverage": 0.48148148148148145,
-        "accuracy": 0.15384615384615385
-      },
-      {
-        "market": "HTFT",
-        "model": "RC10",
-        "n": 20,
-        "hits": 4,
-        "coverage": 0.7407407407407407,
-        "accuracy": 0.2
-      },
-      {
-        "market": "HTFT",
-        "model": "RC10",
-        "n": 27,
-        "hits": 7,
-        "coverage": 1.0,
-        "accuracy": 0.25925925925925924
-      },
-      {
-        "market": "HTFT",
-        "model": "RC11",
-        "n": 2,
-        "hits": 1,
-        "coverage": 0.07407407407407407,
-        "accuracy": 0.5
-      },
-      {
-        "market": "HTFT",
-        "model": "RC11",
-        "n": 5,
-        "hits": 1,
-        "coverage": 0.18518518518518517,
-        "accuracy": 0.2
-      },
-      {
-        "market": "HTFT",
-        "model": "RC11",
-        "n": 8,
-        "hits": 2,
-        "coverage": 0.2962962962962963,
-        "accuracy": 0.25
-      },
-      {
-        "market": "HTFT",
-        "model": "RC11",
-        "n": 13,
-        "hits": 2,
-        "coverage": 0.48148148148148145,
-        "accuracy": 0.15384615384615385
-      },
-      {
-        "market": "HTFT",
-        "model": "RC11",
-        "n": 20,
-        "hits": 5,
-        "coverage": 0.7407407407407407,
-        "accuracy": 0.25
-      },
-      {
-        "market": "HTFT",
-        "model": "RC11",
-        "n": 27,
-        "hits": 7,
-        "coverage": 1.0,
-        "accuracy": 0.25925925925925924
-      },
-      {
         "market": "BTTS",
-        "model": "RC9",
-        "n": 2,
-        "hits": 1,
-        "coverage": 0.07142857142857142,
-        "accuracy": 0.5
-      },
-      {
-        "market": "BTTS",
-        "model": "RC9",
-        "n": 5,
-        "hits": 3,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.6
-      },
-      {
-        "market": "BTTS",
-        "model": "RC9",
-        "n": 8,
+        "model": "RC10",
+        "n": 10,
         "hits": 6,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.75
-      },
-      {
-        "market": "BTTS",
-        "model": "RC9",
-        "n": 14,
-        "hits": 8,
-        "coverage": 0.5,
-        "accuracy": 0.5714285714285714
-      },
-      {
-        "market": "BTTS",
-        "model": "RC9",
-        "n": 21,
-        "hits": 12,
-        "coverage": 0.75,
-        "accuracy": 0.5714285714285714
-      },
-      {
-        "market": "BTTS",
-        "model": "RC9",
-        "n": 28,
-        "hits": 14,
-        "coverage": 1.0,
-        "accuracy": 0.5
-      },
-      {
-        "market": "BTTS",
-        "model": "RC10",
-        "n": 2,
-        "hits": 2,
-        "coverage": 0.07142857142857142,
-        "accuracy": 1.0
-      },
-      {
-        "market": "BTTS",
-        "model": "RC10",
-        "n": 5,
-        "hits": 3,
-        "coverage": 0.17857142857142858,
+        "coverage": 0.2777777777777778,
         "accuracy": 0.6
       },
       {
         "market": "BTTS",
         "model": "RC10",
-        "n": 8,
-        "hits": 6,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.75
-      },
-      {
-        "market": "BTTS",
-        "model": "RC10",
-        "n": 14,
-        "hits": 8,
-        "coverage": 0.5,
-        "accuracy": 0.5714285714285714
-      },
-      {
-        "market": "BTTS",
-        "model": "RC10",
-        "n": 21,
-        "hits": 11,
-        "coverage": 0.75,
-        "accuracy": 0.5238095238095238
-      },
-      {
-        "market": "BTTS",
-        "model": "RC10",
-        "n": 28,
-        "hits": 15,
-        "coverage": 1.0,
-        "accuracy": 0.5357142857142857
-      },
-      {
-        "market": "BTTS",
-        "model": "RC11",
-        "n": 2,
-        "hits": 2,
-        "coverage": 0.07142857142857142,
-        "accuracy": 1.0
-      },
-      {
-        "market": "BTTS",
-        "model": "RC11",
-        "n": 5,
-        "hits": 3,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.6
-      },
-      {
-        "market": "BTTS",
-        "model": "RC11",
-        "n": 8,
-        "hits": 5,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.625
-      },
-      {
-        "market": "BTTS",
-        "model": "RC11",
-        "n": 14,
-        "hits": 7,
-        "coverage": 0.5,
-        "accuracy": 0.5
-      },
-      {
-        "market": "BTTS",
-        "model": "RC11",
-        "n": 21,
-        "hits": 12,
-        "coverage": 0.75,
-        "accuracy": 0.5714285714285714
-      },
-      {
-        "market": "BTTS",
-        "model": "RC11",
-        "n": 28,
-        "hits": 16,
-        "coverage": 1.0,
-        "accuracy": 0.5714285714285714
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC9",
-        "n": 2,
-        "hits": 2,
-        "coverage": 0.07142857142857142,
-        "accuracy": 1.0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC9",
-        "n": 5,
-        "hits": 5,
-        "coverage": 0.17857142857142858,
-        "accuracy": 1.0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC9",
-        "n": 8,
-        "hits": 7,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.875
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC9",
-        "n": 14,
-        "hits": 12,
-        "coverage": 0.5,
-        "accuracy": 0.8571428571428571
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC9",
-        "n": 21,
-        "hits": 18,
-        "coverage": 0.75,
-        "accuracy": 0.8571428571428571
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC9",
-        "n": 28,
-        "hits": 25,
-        "coverage": 1.0,
-        "accuracy": 0.8928571428571429
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC10",
-        "n": 2,
-        "hits": 2,
-        "coverage": 0.07142857142857142,
-        "accuracy": 1.0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC10",
-        "n": 5,
-        "hits": 5,
-        "coverage": 0.17857142857142858,
-        "accuracy": 1.0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC10",
-        "n": 8,
-        "hits": 7,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.875
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC10",
-        "n": 14,
-        "hits": 13,
-        "coverage": 0.5,
-        "accuracy": 0.9285714285714286
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC10",
-        "n": 21,
-        "hits": 18,
-        "coverage": 0.75,
-        "accuracy": 0.8571428571428571
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC10",
-        "n": 28,
-        "hits": 25,
-        "coverage": 1.0,
-        "accuracy": 0.8928571428571429
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC11",
-        "n": 2,
-        "hits": 2,
-        "coverage": 0.07142857142857142,
-        "accuracy": 1.0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC11",
-        "n": 5,
-        "hits": 5,
-        "coverage": 0.17857142857142858,
-        "accuracy": 1.0
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC11",
-        "n": 8,
-        "hits": 7,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.875
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC11",
-        "n": 14,
-        "hits": 12,
-        "coverage": 0.5,
-        "accuracy": 0.8571428571428571
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC11",
-        "n": 21,
-        "hits": 18,
-        "coverage": 0.75,
-        "accuracy": 0.8571428571428571
-      },
-      {
-        "market": "OU 1.5",
-        "model": "RC11",
-        "n": 28,
-        "hits": 25,
-        "coverage": 1.0,
-        "accuracy": 0.8928571428571429
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC9",
-        "n": 2,
-        "hits": 1,
-        "coverage": 0.07142857142857142,
-        "accuracy": 0.5
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC9",
-        "n": 5,
-        "hits": 4,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.8
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC9",
-        "n": 8,
-        "hits": 5,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.625
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC9",
-        "n": 14,
-        "hits": 8,
-        "coverage": 0.5,
-        "accuracy": 0.5714285714285714
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC9",
-        "n": 21,
+        "n": 18,
         "hits": 10,
-        "coverage": 0.75,
-        "accuracy": 0.47619047619047616
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC9",
-        "n": 28,
-        "hits": 14,
-        "coverage": 1.0,
-        "accuracy": 0.5
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC10",
-        "n": 2,
-        "hits": 1,
-        "coverage": 0.07142857142857142,
-        "accuracy": 0.5
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC10",
-        "n": 5,
-        "hits": 4,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.8
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC10",
-        "n": 8,
-        "hits": 6,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.75
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC10",
-        "n": 14,
-        "hits": 8,
         "coverage": 0.5,
-        "accuracy": 0.5714285714285714
+        "accuracy": 0.5555555555555556
       },
       {
-        "market": "OU 2.5",
+        "market": "BTTS",
         "model": "RC10",
-        "n": 21,
-        "hits": 11,
-        "coverage": 0.75,
-        "accuracy": 0.5238095238095238
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC10",
-        "n": 28,
+        "n": 27,
         "hits": 13,
-        "coverage": 1.0,
-        "accuracy": 0.4642857142857143
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC11",
-        "n": 2,
-        "hits": 1,
-        "coverage": 0.07142857142857142,
-        "accuracy": 0.5
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC11",
-        "n": 5,
-        "hits": 3,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.6
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC11",
-        "n": 8,
-        "hits": 5,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.625
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC11",
-        "n": 14,
-        "hits": 7,
-        "coverage": 0.5,
-        "accuracy": 0.5
-      },
-      {
-        "market": "OU 2.5",
-        "model": "RC11",
-        "n": 21,
-        "hits": 10,
         "coverage": 0.75,
-        "accuracy": 0.47619047619047616
+        "accuracy": 0.48148148148148145
       },
       {
-        "market": "OU 2.5",
-        "model": "RC11",
-        "n": 28,
-        "hits": 13,
-        "coverage": 1.0,
-        "accuracy": 0.4642857142857143
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC9",
-        "n": 2,
-        "hits": 2,
-        "coverage": 0.07142857142857142,
-        "accuracy": 1.0
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC9",
-        "n": 5,
-        "hits": 4,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.8
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC9",
-        "n": 8,
-        "hits": 6,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.75
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC9",
-        "n": 14,
-        "hits": 11,
-        "coverage": 0.5,
-        "accuracy": 0.7857142857142857
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC9",
-        "n": 21,
+        "market": "BTTS",
+        "model": "RC10",
+        "n": 36,
         "hits": 17,
-        "coverage": 0.75,
-        "accuracy": 0.8095238095238095
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC9",
-        "n": 28,
-        "hits": 21,
         "coverage": 1.0,
-        "accuracy": 0.75
+        "accuracy": 0.4722222222222222
       },
       {
-        "market": "OU 3.5",
-        "model": "RC10",
-        "n": 2,
-        "hits": 1,
-        "coverage": 0.07142857142857142,
-        "accuracy": 0.5
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC10",
-        "n": 5,
-        "hits": 4,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.8
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC10",
-        "n": 8,
-        "hits": 6,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.75
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC10",
-        "n": 14,
-        "hits": 12,
-        "coverage": 0.5,
-        "accuracy": 0.8571428571428571
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC10",
-        "n": 21,
-        "hits": 17,
-        "coverage": 0.75,
-        "accuracy": 0.8095238095238095
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC10",
-        "n": 28,
-        "hits": 21,
-        "coverage": 1.0,
-        "accuracy": 0.75
-      },
-      {
-        "market": "OU 3.5",
+        "market": "BTTS",
         "model": "RC11",
-        "n": 2,
-        "hits": 1,
-        "coverage": 0.07142857142857142,
-        "accuracy": 0.5
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC11",
-        "n": 5,
-        "hits": 4,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.8
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC11",
-        "n": 8,
-        "hits": 6,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.75
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC11",
-        "n": 14,
-        "hits": 12,
-        "coverage": 0.5,
-        "accuracy": 0.8571428571428571
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC11",
-        "n": 21,
-        "hits": 17,
-        "coverage": 0.75,
-        "accuracy": 0.8095238095238095
-      },
-      {
-        "market": "OU 3.5",
-        "model": "RC11",
-        "n": 28,
-        "hits": 21,
-        "coverage": 1.0,
-        "accuracy": 0.75
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC9",
-        "n": 2,
+        "n": 3,
         "hits": 2,
-        "coverage": 0.07142857142857142,
-        "accuracy": 1.0
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC9",
-        "n": 5,
-        "hits": 4,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.8
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC9",
-        "n": 8,
-        "hits": 6,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.75
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC9",
-        "n": 14,
-        "hits": 9,
-        "coverage": 0.5,
-        "accuracy": 0.6428571428571429
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC9",
-        "n": 21,
-        "hits": 12,
-        "coverage": 0.75,
-        "accuracy": 0.5714285714285714
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC9",
-        "n": 28,
-        "hits": 16,
-        "coverage": 1.0,
-        "accuracy": 0.5714285714285714
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC10",
-        "n": 2,
-        "hits": 2,
-        "coverage": 0.07142857142857142,
-        "accuracy": 1.0
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC10",
-        "n": 5,
-        "hits": 4,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.8
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC10",
-        "n": 8,
-        "hits": 6,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.75
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC10",
-        "n": 14,
-        "hits": 9,
-        "coverage": 0.5,
-        "accuracy": 0.6428571428571429
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC10",
-        "n": 21,
-        "hits": 12,
-        "coverage": 0.75,
-        "accuracy": 0.5714285714285714
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC10",
-        "n": 28,
-        "hits": 16,
-        "coverage": 1.0,
-        "accuracy": 0.5714285714285714
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC11",
-        "n": 2,
-        "hits": 1,
-        "coverage": 0.07142857142857142,
-        "accuracy": 0.5
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC11",
-        "n": 5,
-        "hits": 4,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.8
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC11",
-        "n": 8,
-        "hits": 6,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.75
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC11",
-        "n": 14,
-        "hits": 9,
-        "coverage": 0.5,
-        "accuracy": 0.6428571428571429
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC11",
-        "n": 21,
-        "hits": 13,
-        "coverage": 0.75,
-        "accuracy": 0.6190476190476191
-      },
-      {
-        "market": "CORNER 8.5",
-        "model": "RC11",
-        "n": 28,
-        "hits": 16,
-        "coverage": 1.0,
-        "accuracy": 0.5714285714285714
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC9",
-        "n": 2,
-        "hits": 2,
-        "coverage": 0.07142857142857142,
-        "accuracy": 1.0
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC9",
-        "n": 5,
-        "hits": 4,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.8
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC9",
-        "n": 8,
-        "hits": 6,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.75
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC9",
-        "n": 14,
-        "hits": 9,
-        "coverage": 0.5,
-        "accuracy": 0.6428571428571429
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC9",
-        "n": 21,
-        "hits": 13,
-        "coverage": 0.75,
-        "accuracy": 0.6190476190476191
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC9",
-        "n": 28,
-        "hits": 15,
-        "coverage": 1.0,
-        "accuracy": 0.5357142857142857
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC10",
-        "n": 2,
-        "hits": 2,
-        "coverage": 0.07142857142857142,
-        "accuracy": 1.0
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC10",
-        "n": 5,
-        "hits": 4,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.8
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC10",
-        "n": 8,
-        "hits": 6,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.75
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC10",
-        "n": 14,
-        "hits": 9,
-        "coverage": 0.5,
-        "accuracy": 0.6428571428571429
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC10",
-        "n": 21,
-        "hits": 13,
-        "coverage": 0.75,
-        "accuracy": 0.6190476190476191
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC10",
-        "n": 28,
-        "hits": 15,
-        "coverage": 1.0,
-        "accuracy": 0.5357142857142857
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC11",
-        "n": 2,
-        "hits": 1,
-        "coverage": 0.07142857142857142,
-        "accuracy": 0.5
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC11",
-        "n": 5,
-        "hits": 4,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.8
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC11",
-        "n": 8,
-        "hits": 6,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.75
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC11",
-        "n": 14,
-        "hits": 9,
-        "coverage": 0.5,
-        "accuracy": 0.6428571428571429
-      },
-      {
-        "market": "CORNER 9.5",
-        "model": "RC11",
-        "n": 21,
-        "hits": 14,
-        "coverage": 0.75,
+        "coverage": 0.08333333333333333,
         "accuracy": 0.6666666666666666
       },
       {
-        "market": "CORNER 9.5",
+        "market": "BTTS",
         "model": "RC11",
-        "n": 28,
-        "hits": 16,
-        "coverage": 1.0,
+        "n": 7,
+        "hits": 4,
+        "coverage": 0.19444444444444445,
         "accuracy": 0.5714285714285714
       },
       {
-        "market": "CORNER 10.5",
-        "model": "RC9",
-        "n": 2,
-        "hits": 2,
-        "coverage": 0.07142857142857142,
-        "accuracy": 1.0
+        "market": "BTTS",
+        "model": "RC11",
+        "n": 10,
+        "hits": 6,
+        "coverage": 0.2777777777777778,
+        "accuracy": 0.6
       },
       {
-        "market": "CORNER 10.5",
-        "model": "RC9",
-        "n": 5,
-        "hits": 4,
-        "coverage": 0.17857142857142858,
-        "accuracy": 0.8
-      },
-      {
-        "market": "CORNER 10.5",
-        "model": "RC9",
-        "n": 8,
-        "hits": 7,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.875
-      },
-      {
-        "market": "CORNER 10.5",
-        "model": "RC9",
-        "n": 14,
-        "hits": 10,
+        "market": "BTTS",
+        "model": "RC11",
+        "n": 18,
+        "hits": 9,
         "coverage": 0.5,
-        "accuracy": 0.7142857142857143
+        "accuracy": 0.5
       },
       {
-        "market": "CORNER 10.5",
-        "model": "RC9",
-        "n": 21,
-        "hits": 14,
+        "market": "BTTS",
+        "model": "RC11",
+        "n": 27,
+        "hits": 15,
         "coverage": 0.75,
-        "accuracy": 0.6666666666666666
+        "accuracy": 0.5555555555555556
       },
       {
-        "market": "CORNER 10.5",
-        "model": "RC9",
-        "n": 28,
+        "market": "BTTS",
+        "model": "RC11",
+        "n": 36,
         "hits": 19,
         "coverage": 1.0,
-        "accuracy": 0.6785714285714286
+        "accuracy": 0.5277777777777778
       },
       {
-        "market": "CORNER 10.5",
-        "model": "RC10",
-        "n": 2,
-        "hits": 2,
-        "coverage": 0.07142857142857142,
+        "market": "OU 1.5",
+        "model": "RC9",
+        "n": 3,
+        "hits": 3,
+        "coverage": 0.08333333333333333,
         "accuracy": 1.0
       },
       {
-        "market": "CORNER 10.5",
-        "model": "RC10",
-        "n": 5,
-        "hits": 4,
-        "coverage": 0.17857142857142858,
+        "market": "OU 1.5",
+        "model": "RC9",
+        "n": 7,
+        "hits": 7,
+        "coverage": 0.19444444444444445,
+        "accuracy": 1.0
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "n": 10,
+        "hits": 8,
+        "coverage": 0.2777777777777778,
         "accuracy": 0.8
       },
       {
-        "market": "CORNER 10.5",
-        "model": "RC10",
-        "n": 8,
-        "hits": 7,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.875
-      },
-      {
-        "market": "CORNER 10.5",
-        "model": "RC10",
-        "n": 14,
-        "hits": 10,
-        "coverage": 0.5,
-        "accuracy": 0.7142857142857143
-      },
-      {
-        "market": "CORNER 10.5",
-        "model": "RC10",
-        "n": 21,
+        "market": "OU 1.5",
+        "model": "RC9",
+        "n": 18,
         "hits": 14,
+        "coverage": 0.5,
+        "accuracy": 0.7777777777777778
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "n": 27,
+        "hits": 22,
         "coverage": 0.75,
+        "accuracy": 0.8148148148148148
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC9",
+        "n": 36,
+        "hits": 30,
+        "coverage": 1.0,
+        "accuracy": 0.8333333333333334
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "n": 3,
+        "hits": 3,
+        "coverage": 0.08333333333333333,
+        "accuracy": 1.0
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "n": 7,
+        "hits": 6,
+        "coverage": 0.19444444444444445,
+        "accuracy": 0.8571428571428571
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "n": 10,
+        "hits": 8,
+        "coverage": 0.2777777777777778,
+        "accuracy": 0.8
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "n": 18,
+        "hits": 15,
+        "coverage": 0.5,
+        "accuracy": 0.8333333333333334
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "n": 27,
+        "hits": 22,
+        "coverage": 0.75,
+        "accuracy": 0.8148148148148148
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC10",
+        "n": 36,
+        "hits": 30,
+        "coverage": 1.0,
+        "accuracy": 0.8333333333333334
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "n": 3,
+        "hits": 3,
+        "coverage": 0.08333333333333333,
+        "accuracy": 1.0
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "n": 7,
+        "hits": 6,
+        "coverage": 0.19444444444444445,
+        "accuracy": 0.8571428571428571
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "n": 10,
+        "hits": 8,
+        "coverage": 0.2777777777777778,
+        "accuracy": 0.8
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "n": 18,
+        "hits": 14,
+        "coverage": 0.5,
+        "accuracy": 0.7777777777777778
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "n": 27,
+        "hits": 22,
+        "coverage": 0.75,
+        "accuracy": 0.8148148148148148
+      },
+      {
+        "market": "OU 1.5",
+        "model": "RC11",
+        "n": 36,
+        "hits": 30,
+        "coverage": 1.0,
+        "accuracy": 0.8333333333333334
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "n": 3,
+        "hits": 2,
+        "coverage": 0.08333333333333333,
         "accuracy": 0.6666666666666666
       },
       {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "n": 7,
+        "hits": 4,
+        "coverage": 0.19444444444444445,
+        "accuracy": 0.5714285714285714
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "n": 10,
+        "hits": 5,
+        "coverage": 0.2777777777777778,
+        "accuracy": 0.5
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "n": 18,
+        "hits": 8,
+        "coverage": 0.5,
+        "accuracy": 0.4444444444444444
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "n": 27,
+        "hits": 11,
+        "coverage": 0.75,
+        "accuracy": 0.4074074074074074
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC9",
+        "n": 36,
+        "hits": 16,
+        "coverage": 1.0,
+        "accuracy": 0.4444444444444444
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC10",
+        "n": 3,
+        "hits": 2,
+        "coverage": 0.08333333333333333,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC10",
+        "n": 7,
+        "hits": 4,
+        "coverage": 0.19444444444444445,
+        "accuracy": 0.5714285714285714
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC10",
+        "n": 10,
+        "hits": 5,
+        "coverage": 0.2777777777777778,
+        "accuracy": 0.5
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC10",
+        "n": 18,
+        "hits": 8,
+        "coverage": 0.5,
+        "accuracy": 0.4444444444444444
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC10",
+        "n": 27,
+        "hits": 12,
+        "coverage": 0.75,
+        "accuracy": 0.4444444444444444
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC10",
+        "n": 36,
+        "hits": 16,
+        "coverage": 1.0,
+        "accuracy": 0.4444444444444444
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC11",
+        "n": 3,
+        "hits": 1,
+        "coverage": 0.08333333333333333,
+        "accuracy": 0.3333333333333333
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC11",
+        "n": 7,
+        "hits": 3,
+        "coverage": 0.19444444444444445,
+        "accuracy": 0.42857142857142855
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC11",
+        "n": 10,
+        "hits": 5,
+        "coverage": 0.2777777777777778,
+        "accuracy": 0.5
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC11",
+        "n": 18,
+        "hits": 7,
+        "coverage": 0.5,
+        "accuracy": 0.3888888888888889
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC11",
+        "n": 27,
+        "hits": 11,
+        "coverage": 0.75,
+        "accuracy": 0.4074074074074074
+      },
+      {
+        "market": "OU 2.5",
+        "model": "RC11",
+        "n": 36,
+        "hits": 15,
+        "coverage": 1.0,
+        "accuracy": 0.4166666666666667
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC9",
+        "n": 3,
+        "hits": 3,
+        "coverage": 0.08333333333333333,
+        "accuracy": 1.0
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC9",
+        "n": 7,
+        "hits": 6,
+        "coverage": 0.19444444444444445,
+        "accuracy": 0.8571428571428571
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC9",
+        "n": 10,
+        "hits": 9,
+        "coverage": 0.2777777777777778,
+        "accuracy": 0.9
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC9",
+        "n": 18,
+        "hits": 14,
+        "coverage": 0.5,
+        "accuracy": 0.7777777777777778
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC9",
+        "n": 27,
+        "hits": 22,
+        "coverage": 0.75,
+        "accuracy": 0.8148148148148148
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC9",
+        "n": 36,
+        "hits": 28,
+        "coverage": 1.0,
+        "accuracy": 0.7777777777777778
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC10",
+        "n": 3,
+        "hits": 2,
+        "coverage": 0.08333333333333333,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC10",
+        "n": 7,
+        "hits": 6,
+        "coverage": 0.19444444444444445,
+        "accuracy": 0.8571428571428571
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC10",
+        "n": 10,
+        "hits": 8,
+        "coverage": 0.2777777777777778,
+        "accuracy": 0.8
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC10",
+        "n": 18,
+        "hits": 15,
+        "coverage": 0.5,
+        "accuracy": 0.8333333333333334
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC10",
+        "n": 27,
+        "hits": 22,
+        "coverage": 0.75,
+        "accuracy": 0.8148148148148148
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC10",
+        "n": 36,
+        "hits": 28,
+        "coverage": 1.0,
+        "accuracy": 0.7777777777777778
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC11",
+        "n": 3,
+        "hits": 2,
+        "coverage": 0.08333333333333333,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC11",
+        "n": 7,
+        "hits": 6,
+        "coverage": 0.19444444444444445,
+        "accuracy": 0.8571428571428571
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC11",
+        "n": 10,
+        "hits": 8,
+        "coverage": 0.2777777777777778,
+        "accuracy": 0.8
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC11",
+        "n": 18,
+        "hits": 15,
+        "coverage": 0.5,
+        "accuracy": 0.8333333333333334
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC11",
+        "n": 27,
+        "hits": 22,
+        "coverage": 0.75,
+        "accuracy": 0.8148148148148148
+      },
+      {
+        "market": "OU 3.5",
+        "model": "RC11",
+        "n": 36,
+        "hits": 28,
+        "coverage": 1.0,
+        "accuracy": 0.7777777777777778
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC9",
+        "n": 3,
+        "hits": 2,
+        "coverage": 0.08823529411764706,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC9",
+        "n": 6,
+        "hits": 5,
+        "coverage": 0.17647058823529413,
+        "accuracy": 0.8333333333333334
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC9",
+        "n": 10,
+        "hits": 7,
+        "coverage": 0.29411764705882354,
+        "accuracy": 0.7
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC9",
+        "n": 17,
+        "hits": 11,
+        "coverage": 0.5,
+        "accuracy": 0.6470588235294118
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC9",
+        "n": 25,
+        "hits": 15,
+        "coverage": 0.7352941176470589,
+        "accuracy": 0.6
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC9",
+        "n": 34,
+        "hits": 20,
+        "coverage": 1.0,
+        "accuracy": 0.5882352941176471
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC10",
+        "n": 3,
+        "hits": 2,
+        "coverage": 0.08823529411764706,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC10",
+        "n": 6,
+        "hits": 5,
+        "coverage": 0.17647058823529413,
+        "accuracy": 0.8333333333333334
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC10",
+        "n": 10,
+        "hits": 7,
+        "coverage": 0.29411764705882354,
+        "accuracy": 0.7
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC10",
+        "n": 17,
+        "hits": 11,
+        "coverage": 0.5,
+        "accuracy": 0.6470588235294118
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC10",
+        "n": 25,
+        "hits": 15,
+        "coverage": 0.7352941176470589,
+        "accuracy": 0.6
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC10",
+        "n": 34,
+        "hits": 20,
+        "coverage": 1.0,
+        "accuracy": 0.5882352941176471
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC11",
+        "n": 3,
+        "hits": 2,
+        "coverage": 0.08823529411764706,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC11",
+        "n": 6,
+        "hits": 4,
+        "coverage": 0.17647058823529413,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC11",
+        "n": 10,
+        "hits": 7,
+        "coverage": 0.29411764705882354,
+        "accuracy": 0.7
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC11",
+        "n": 17,
+        "hits": 11,
+        "coverage": 0.5,
+        "accuracy": 0.6470588235294118
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC11",
+        "n": 25,
+        "hits": 16,
+        "coverage": 0.7352941176470589,
+        "accuracy": 0.64
+      },
+      {
+        "market": "CORNER 8.5",
+        "model": "RC11",
+        "n": 34,
+        "hits": 20,
+        "coverage": 1.0,
+        "accuracy": 0.5882352941176471
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "n": 3,
+        "hits": 2,
+        "coverage": 0.08823529411764706,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "n": 6,
+        "hits": 5,
+        "coverage": 0.17647058823529413,
+        "accuracy": 0.8333333333333334
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "n": 10,
+        "hits": 7,
+        "coverage": 0.29411764705882354,
+        "accuracy": 0.7
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "n": 17,
+        "hits": 11,
+        "coverage": 0.5,
+        "accuracy": 0.6470588235294118
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "n": 25,
+        "hits": 16,
+        "coverage": 0.7352941176470589,
+        "accuracy": 0.64
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC9",
+        "n": 34,
+        "hits": 20,
+        "coverage": 1.0,
+        "accuracy": 0.5882352941176471
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "n": 3,
+        "hits": 2,
+        "coverage": 0.08823529411764706,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "n": 6,
+        "hits": 5,
+        "coverage": 0.17647058823529413,
+        "accuracy": 0.8333333333333334
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "n": 10,
+        "hits": 7,
+        "coverage": 0.29411764705882354,
+        "accuracy": 0.7
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "n": 17,
+        "hits": 11,
+        "coverage": 0.5,
+        "accuracy": 0.6470588235294118
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "n": 25,
+        "hits": 16,
+        "coverage": 0.7352941176470589,
+        "accuracy": 0.64
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC10",
+        "n": 34,
+        "hits": 20,
+        "coverage": 1.0,
+        "accuracy": 0.5882352941176471
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "n": 3,
+        "hits": 2,
+        "coverage": 0.08823529411764706,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "n": 6,
+        "hits": 5,
+        "coverage": 0.17647058823529413,
+        "accuracy": 0.8333333333333334
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "n": 10,
+        "hits": 7,
+        "coverage": 0.29411764705882354,
+        "accuracy": 0.7
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "n": 17,
+        "hits": 12,
+        "coverage": 0.5,
+        "accuracy": 0.7058823529411765
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "n": 25,
+        "hits": 17,
+        "coverage": 0.7352941176470589,
+        "accuracy": 0.68
+      },
+      {
+        "market": "CORNER 9.5",
+        "model": "RC11",
+        "n": 34,
+        "hits": 21,
+        "coverage": 1.0,
+        "accuracy": 0.6176470588235294
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC9",
+        "n": 3,
+        "hits": 3,
+        "coverage": 0.08823529411764706,
+        "accuracy": 1.0
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC9",
+        "n": 6,
+        "hits": 6,
+        "coverage": 0.17647058823529413,
+        "accuracy": 1.0
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC9",
+        "n": 10,
+        "hits": 8,
+        "coverage": 0.29411764705882354,
+        "accuracy": 0.8
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC9",
+        "n": 17,
+        "hits": 12,
+        "coverage": 0.5,
+        "accuracy": 0.7058823529411765
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC9",
+        "n": 25,
+        "hits": 16,
+        "coverage": 0.7352941176470589,
+        "accuracy": 0.64
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC9",
+        "n": 34,
+        "hits": 22,
+        "coverage": 1.0,
+        "accuracy": 0.6470588235294118
+      },
+      {
         "market": "CORNER 10.5",
         "model": "RC10",
-        "n": 28,
-        "hits": 19,
+        "n": 3,
+        "hits": 3,
+        "coverage": 0.08823529411764706,
+        "accuracy": 1.0
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC10",
+        "n": 6,
+        "hits": 6,
+        "coverage": 0.17647058823529413,
+        "accuracy": 1.0
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC10",
+        "n": 10,
+        "hits": 8,
+        "coverage": 0.29411764705882354,
+        "accuracy": 0.8
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC10",
+        "n": 17,
+        "hits": 12,
+        "coverage": 0.5,
+        "accuracy": 0.7058823529411765
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC10",
+        "n": 25,
+        "hits": 16,
+        "coverage": 0.7352941176470589,
+        "accuracy": 0.64
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC10",
+        "n": 34,
+        "hits": 22,
         "coverage": 1.0,
-        "accuracy": 0.6785714285714286
+        "accuracy": 0.6470588235294118
       },
       {
         "market": "CORNER 10.5",
         "model": "RC11",
-        "n": 2,
-        "hits": 2,
-        "coverage": 0.07142857142857142,
+        "n": 3,
+        "hits": 3,
+        "coverage": 0.08823529411764706,
         "accuracy": 1.0
       },
       {
         "market": "CORNER 10.5",
         "model": "RC11",
-        "n": 5,
-        "hits": 4,
-        "coverage": 0.17857142857142858,
+        "n": 6,
+        "hits": 6,
+        "coverage": 0.17647058823529413,
+        "accuracy": 1.0
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC11",
+        "n": 10,
+        "hits": 8,
+        "coverage": 0.29411764705882354,
         "accuracy": 0.8
       },
       {
         "market": "CORNER 10.5",
         "model": "RC11",
-        "n": 8,
-        "hits": 6,
-        "coverage": 0.2857142857142857,
-        "accuracy": 0.75
-      },
-      {
-        "market": "CORNER 10.5",
-        "model": "RC11",
-        "n": 14,
-        "hits": 11,
+        "n": 17,
+        "hits": 13,
         "coverage": 0.5,
-        "accuracy": 0.7857142857142857
+        "accuracy": 0.7647058823529411
       },
       {
         "market": "CORNER 10.5",
         "model": "RC11",
-        "n": 21,
-        "hits": 15,
-        "coverage": 0.75,
-        "accuracy": 0.7142857142857143
-      },
-      {
-        "market": "CORNER 10.5",
-        "model": "RC11",
-        "n": 28,
+        "n": 25,
         "hits": 18,
+        "coverage": 0.7352941176470589,
+        "accuracy": 0.72
+      },
+      {
+        "market": "CORNER 10.5",
+        "model": "RC11",
+        "n": 34,
+        "hits": 21,
         "coverage": 1.0,
-        "accuracy": 0.6428571428571429
+        "accuracy": 0.6176470588235294
       }
     ],
     "reliability": [
@@ -9633,10 +9633,19 @@
       {
         "league": "I2",
         "market": "1X2",
-        "n": 2,
-        "accuracy": 0.5,
-        "ece": 0.028516488248168964,
-        "score": 3.7,
+        "n": 9,
+        "accuracy": 0.3333333333333333,
+        "ece": 0.3596396326196982,
+        "score": 9.8,
+        "limited": true
+      },
+      {
+        "league": "P1",
+        "market": "1X2",
+        "n": 1,
+        "accuracy": 1.0,
+        "ece": 0.4367530566988249,
+        "score": 1.1,
         "limited": true
       },
       {
@@ -9669,10 +9678,19 @@
       {
         "league": "I2",
         "market": "HTFT",
-        "n": 1,
+        "n": 8,
         "accuracy": 0.0,
-        "ece": 0.2629439105675637,
-        "score": 1.4,
+        "ece": 0.30162676298310365,
+        "score": 9.6,
+        "limited": true
+      },
+      {
+        "league": "P1",
+        "market": "HTFT",
+        "n": 1,
+        "accuracy": 1.0,
+        "ece": 0.6553495605420876,
+        "score": 0.7,
         "limited": true
       },
       {
@@ -9705,10 +9723,19 @@
       {
         "league": "I2",
         "market": "BTTS",
-        "n": 2,
-        "accuracy": 0.5,
-        "ece": 0.06590613997536604,
-        "score": 3.6,
+        "n": 9,
+        "accuracy": 0.4444444444444444,
+        "ece": 0.1165205168930362,
+        "score": 13.5,
+        "limited": true
+      },
+      {
+        "league": "P1",
+        "market": "BTTS",
+        "n": 1,
+        "accuracy": 0.0,
+        "ece": 0.511058219308556,
+        "score": 1.0,
         "limited": true
       },
       {
@@ -9741,10 +9768,19 @@
       {
         "league": "I2",
         "market": "OU 1.5",
-        "n": 2,
+        "n": 9,
+        "accuracy": 0.6666666666666666,
+        "ece": 0.21914202578525918,
+        "score": 11.9,
+        "limited": true
+      },
+      {
+        "league": "P1",
+        "market": "OU 1.5",
+        "n": 1,
         "accuracy": 1.0,
-        "ece": 0.2312766304021272,
-        "score": 3.0,
+        "ece": 0.259327368063876,
+        "score": 1.5,
         "limited": true
       },
       {
@@ -9777,10 +9813,19 @@
       {
         "league": "I2",
         "market": "OU 2.5",
-        "n": 2,
-        "accuracy": 0.5,
-        "ece": 0.03075978744114699,
-        "score": 3.7,
+        "n": 9,
+        "accuracy": 0.2222222222222222,
+        "ece": 0.33590033955773246,
+        "score": 10.1,
+        "limited": true
+      },
+      {
+        "league": "P1",
+        "market": "OU 2.5",
+        "n": 1,
+        "accuracy": 1.0,
+        "ece": 0.49997605984964333,
+        "score": 1.0,
         "limited": true
       },
       {
@@ -9813,10 +9858,19 @@
       {
         "league": "I2",
         "market": "OU 3.5",
-        "n": 2,
-        "accuracy": 0.5,
-        "ece": 0.4930273214157783,
-        "score": 1.9,
+        "n": 9,
+        "accuracy": 0.8888888888888888,
+        "ece": 0.20845958975872517,
+        "score": 12.1,
+        "limited": true
+      },
+      {
+        "league": "P1",
+        "market": "OU 3.5",
+        "n": 1,
+        "accuracy": 0.0,
+        "ece": 0.7137326740910048,
+        "score": 0.6,
         "limited": true
       },
       {
@@ -9849,10 +9903,10 @@
       {
         "league": "I2",
         "market": "CORNER 8.5",
-        "n": 2,
-        "accuracy": 0.0,
-        "ece": 0.5786462020308225,
-        "score": 1.6,
+        "n": 8,
+        "accuracy": 0.5,
+        "ece": 0.10861635641744205,
+        "score": 12.3,
         "limited": true
       },
       {
@@ -9885,10 +9939,10 @@
       {
         "league": "I2",
         "market": "CORNER 9.5",
-        "n": 2,
-        "accuracy": 0.5,
-        "ece": 0.04759882347057198,
-        "score": 3.7,
+        "n": 8,
+        "accuracy": 0.75,
+        "ece": 0.1992858364508226,
+        "score": 11.0,
         "limited": true
       },
       {
@@ -9921,121 +9975,121 @@
       {
         "league": "I2",
         "market": "CORNER 10.5",
-        "n": 2,
-        "accuracy": 1.0,
-        "ece": 0.3661663202156224,
-        "score": 2.4,
+        "n": 8,
+        "accuracy": 0.625,
+        "ece": 0.22661461570106223,
+        "score": 10.7,
         "limited": true
       }
     ],
     "draw": [
       {
         "model": "RC9",
-        "n": 28,
-        "observed": 8,
-        "signals": 5,
-        "hits": 2,
-        "precision": 0.4,
-        "recall": 0.25,
-        "f1": 0.3076923076923077,
-        "false": 3
-      },
-      {
-        "model": "RC9",
-        "n": 28,
-        "observed": 8,
-        "signals": 9,
-        "hits": 2,
-        "precision": 0.2222222222222222,
-        "recall": 0.25,
-        "f1": 0.23529411764705882,
-        "false": 7
-      },
-      {
-        "model": "RC9",
-        "n": 28,
-        "observed": 8,
-        "signals": 14,
+        "n": 36,
+        "observed": 11,
+        "signals": 7,
         "hits": 3,
-        "precision": 0.21428571428571427,
-        "recall": 0.375,
-        "f1": 0.2727272727272727,
-        "false": 11
-      },
-      {
-        "model": "RC10",
-        "n": 28,
-        "observed": 8,
-        "signals": 5,
-        "hits": 2,
-        "precision": 0.4,
-        "recall": 0.25,
-        "f1": 0.3076923076923077,
-        "false": 3
-      },
-      {
-        "model": "RC10",
-        "n": 28,
-        "observed": 8,
-        "signals": 9,
-        "hits": 2,
-        "precision": 0.2222222222222222,
-        "recall": 0.25,
-        "f1": 0.23529411764705882,
-        "false": 7
-      },
-      {
-        "model": "RC10",
-        "n": 28,
-        "observed": 8,
-        "signals": 14,
-        "hits": 3,
-        "precision": 0.21428571428571427,
-        "recall": 0.375,
-        "f1": 0.2727272727272727,
-        "false": 11
-      },
-      {
-        "model": "RC11",
-        "n": 28,
-        "observed": 8,
-        "signals": 5,
-        "hits": 1,
-        "precision": 0.2,
-        "recall": 0.125,
-        "f1": 0.15384615384615385,
+        "precision": 0.42857142857142855,
+        "recall": 0.2727272727272727,
+        "f1": 0.3333333333333333,
         "false": 4
       },
       {
-        "model": "RC11",
-        "n": 28,
-        "observed": 8,
-        "signals": 9,
-        "hits": 2,
-        "precision": 0.2222222222222222,
-        "recall": 0.25,
-        "f1": 0.23529411764705882,
-        "false": 7
+        "model": "RC9",
+        "n": 36,
+        "observed": 11,
+        "signals": 12,
+        "hits": 4,
+        "precision": 0.3333333333333333,
+        "recall": 0.36363636363636365,
+        "f1": 0.34782608695652173,
+        "false": 8
+      },
+      {
+        "model": "RC9",
+        "n": 36,
+        "observed": 11,
+        "signals": 18,
+        "hits": 5,
+        "precision": 0.2777777777777778,
+        "recall": 0.45454545454545453,
+        "f1": 0.3448275862068966,
+        "false": 13
+      },
+      {
+        "model": "RC10",
+        "n": 36,
+        "observed": 11,
+        "signals": 7,
+        "hits": 3,
+        "precision": 0.42857142857142855,
+        "recall": 0.2727272727272727,
+        "f1": 0.3333333333333333,
+        "false": 4
+      },
+      {
+        "model": "RC10",
+        "n": 36,
+        "observed": 11,
+        "signals": 12,
+        "hits": 3,
+        "precision": 0.25,
+        "recall": 0.2727272727272727,
+        "f1": 0.2608695652173913,
+        "false": 9
+      },
+      {
+        "model": "RC10",
+        "n": 36,
+        "observed": 11,
+        "signals": 18,
+        "hits": 5,
+        "precision": 0.2777777777777778,
+        "recall": 0.45454545454545453,
+        "f1": 0.3448275862068966,
+        "false": 13
       },
       {
         "model": "RC11",
-        "n": 28,
-        "observed": 8,
-        "signals": 14,
-        "hits": 3,
-        "precision": 0.21428571428571427,
-        "recall": 0.375,
-        "f1": 0.2727272727272727,
-        "false": 11
+        "n": 36,
+        "observed": 11,
+        "signals": 7,
+        "hits": 2,
+        "precision": 0.2857142857142857,
+        "recall": 0.18181818181818182,
+        "f1": 0.2222222222222222,
+        "false": 5
+      },
+      {
+        "model": "RC11",
+        "n": 36,
+        "observed": 11,
+        "signals": 12,
+        "hits": 4,
+        "precision": 0.3333333333333333,
+        "recall": 0.36363636363636365,
+        "f1": 0.34782608695652173,
+        "false": 8
+      },
+      {
+        "model": "RC11",
+        "n": 36,
+        "observed": 11,
+        "signals": 18,
+        "hits": 5,
+        "precision": 0.2777777777777778,
+        "recall": 0.45454545454545453,
+        "f1": 0.3448275862068966,
+        "false": 13
       }
     ],
     "audit": [
       {
         "market": "1X2",
         "against": "RC9",
-        "n": 28,
+        "n": 36,
         "weeks": 1,
-        "gain": 0.0021205999238155964,
+        "gain": 0.00018556462689386162,
         "lo": null,
         "hi": null,
         "verified": false
@@ -10043,9 +10097,9 @@
       {
         "market": "1X2",
         "against": "RC10",
-        "n": 28,
+        "n": 36,
         "weeks": 1,
-        "gain": 0.0028658891304258116,
+        "gain": 0.001584504743108919,
         "lo": null,
         "hi": null,
         "verified": false
@@ -10053,9 +10107,9 @@
       {
         "market": "HTFT",
         "against": "RC9",
-        "n": 27,
+        "n": 35,
         "weeks": 1,
-        "gain": 0.003481920709709516,
+        "gain": 0.0011804396532428152,
         "lo": null,
         "hi": null,
         "verified": false
@@ -10063,9 +10117,9 @@
       {
         "market": "HTFT",
         "against": "RC10",
-        "n": 27,
+        "n": 35,
         "weeks": 1,
-        "gain": 0.003175004490638143,
+        "gain": 0.001786354181349343,
         "lo": null,
         "hi": null,
         "verified": false
@@ -10089,5 +10143,9 @@
       "detail": "Bounds and eligibility checked; independent resampling not implemented"
     }
   ],
-  "alerts": []
+  "alerts": [
+    "1X2 · Yön yoğunluğu veya düşük katkı",
+    "HTFT · Yön yoğunluğu veya düşük katkı",
+    "OU 2.5 · Yön yoğunluğu veya düşük katkı"
+  ]
 }
