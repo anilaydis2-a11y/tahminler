@@ -933,6 +933,55 @@
       "source": "PitchAPI",
       "score_source": "PitchAPI",
       "corners_source": "PitchAPI"
+    },
+    {
+      "key": "E0|2026-12-26|Hull|Liverpool",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "20:30",
+        "home": "Hull",
+        "away": "Liverpool",
+        "league_code": "E0",
+        "source": "Football-data.co.uk"
+      },
+      "status": "unmatched",
+      "score": null,
+      "half": null,
+      "corners": null
+    },
+    {
+      "key": "E0|2026-12-26|Newcastle|Man City",
+      "fixture": {
+        "date": "2026-12-26",
+        "time": "23:00",
+        "home": "Newcastle",
+        "away": "Man City",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        2
+      ],
+      "half": [
+        1,
+        2
+      ],
+      "corners": [
+        6,
+        4
+      ],
+      "match_id": "m_393ypd",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 209703,
+        "SportAPI": 19415974
+      }
     }
   ]
 }

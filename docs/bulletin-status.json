@@ -1,137 +1,14 @@
 {
   "window": [
-    "2026-12-26",
     "2026-12-27",
     "2026-12-28"
   ],
   "counts": {
-    "2026-12-26": 1,
     "2026-12-27": 13,
     "2026-12-28": 3
   },
   "external_completeness_verified": false,
   "notes": [
-    {
-      "date": "2026-12-27",
-      "sources": [
-        "2026-12-26: 59 API kaydi",
-        "2026-12-27: 27 API kaydi"
-      ],
-      "leagues": [
-        {
-          "league": "Türkiye Süper Lig",
-          "history": 1483,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "Almanya Bundesliga",
-          "history": 1349,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "Almanya Bundesliga 2",
-          "history": 1368,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "İtalya Serie A",
-          "history": 1680,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "İtalya Serie B",
-          "history": 1700,
-          "fixtures": 9,
-          "usable": 9,
-          "source_notes": "Kayitli API testi",
-          "status": "ok"
-        },
-        {
-          "league": "İngiltere Premier League",
-          "history": 1680,
-          "fixtures": 3,
-          "usable": 3,
-          "source_notes": "Kayitli API testi; Eslesmedi: Coventry City - Chelsea; Eslesmedi: Manchester United - Nottingham Forest",
-          "status": "ok"
-        },
-        {
-          "league": "İngiltere Championship",
-          "history": 2472,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "İngiltere League One",
-          "history": 2440,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "İspanya La Liga",
-          "history": 1692,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "İspanya Segunda División",
-          "history": 2057,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "Fransa Ligue 1",
-          "history": 1424,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "Fransa Ligue 2",
-          "history": 1504,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "Portekiz Primeira Liga",
-          "history": 1358,
-          "fixtures": 1,
-          "usable": 1,
-          "source_notes": "Kayitli API testi; Eslesmedi: Santa Clara - Estrela da Amadora",
-          "status": "ok"
-        },
-        {
-          "league": "Hollanda Eredivisie",
-          "history": 1375,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        }
-      ]
-    },
     {
       "date": "2026-12-28",
       "sources": [

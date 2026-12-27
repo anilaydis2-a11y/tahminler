@@ -1,14 +1,144 @@
 ﻿date,time,league,home,away,market,prediction,probability,actual,status,score,half,corners,captured_at,version
-2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,1X2,2,0.5103946191594732,,Bekleyen/eşleşmeyen,,,,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
-2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,BTTS,yes,0.5850981437967379,,Bekleyen/eşleşmeyen,,,,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
-2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,HTFT,2/2,0.3099376366261236,,Bekleyen/eşleşmeyen,,,,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
-2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,AH -0.5,away_plus_0_5,0.7423002506761353,,Bekleyen/eşleşmeyen,,,,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
-2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,OU 1.5,over,0.8013661350986199,,Bekleyen/eşleşmeyen,,,,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
-2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,OU 2.5,over,0.5775819749808563,,Bekleyen/eşleşmeyen,,,,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
-2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,OU 3.5,under,0.6464593890823784,,Bekleyen/eşleşmeyen,,,,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
-2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,CORNER 8.5,over,0.764294104015532,,Bekleyen/eşleşmeyen,,,,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
-2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,CORNER 9.5,over,0.654950387642257,,Bekleyen/eşleşmeyen,,,,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
-2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,CORNER 10.5,over,0.5351278984498765,,Bekleyen/eşleşmeyen,,,,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
+2026-12-27,22:00,İngiltere Premier League,Crystal Palace,Arsenal,1X2,2,0.5274403364341143,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220615+03:00,poisson-baseline-v3.0
+2026-12-27,22:00,İngiltere Premier League,Crystal Palace,Arsenal,BTTS,no,0.5341532222279054,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220615+03:00,poisson-baseline-v3.0
+2026-12-27,22:00,İngiltere Premier League,Crystal Palace,Arsenal,HTFT,2/2,0.3137433496981322,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220615+03:00,poisson-baseline-v3.0
+2026-12-27,22:00,İngiltere Premier League,Crystal Palace,Arsenal,AH -0.5,away_plus_0_5,0.783022542578343,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220615+03:00,poisson-baseline-v3.0
+2026-12-27,22:00,İngiltere Premier League,Crystal Palace,Arsenal,OU 1.5,over,0.701452513833311,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220615+03:00,poisson-baseline-v3.0
+2026-12-27,22:00,İngiltere Premier League,Crystal Palace,Arsenal,OU 2.5,under,0.5577230774627515,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220615+03:00,poisson-baseline-v3.0
+2026-12-27,22:00,İngiltere Premier League,Crystal Palace,Arsenal,OU 3.5,under,0.7690424950984206,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220615+03:00,poisson-baseline-v3.0
+2026-12-27,22:00,İngiltere Premier League,Crystal Palace,Arsenal,CORNER 8.5,over,0.5873859922766017,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220615+03:00,poisson-baseline-v3.0
+2026-12-27,22:00,İngiltere Premier League,Crystal Palace,Arsenal,CORNER 9.5,under,0.5435782674065783,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220615+03:00,poisson-baseline-v3.0
+2026-12-27,22:00,İngiltere Premier League,Crystal Palace,Arsenal,CORNER 10.5,under,0.665811576444213,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220615+03:00,poisson-baseline-v3.0
+2026-12-27,21:30,İtalya Serie B,Sampdoria,Verona,1X2,1,0.48061531531511414,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220613+03:00,poisson-baseline-v3.0
+2026-12-27,21:30,İtalya Serie B,Sampdoria,Verona,BTTS,no,0.5058270798877391,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220613+03:00,poisson-baseline-v3.0
+2026-12-27,21:30,İtalya Serie B,Sampdoria,Verona,HTFT,1/1,0.2820884224904173,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220613+03:00,poisson-baseline-v3.0
+2026-12-27,21:30,İtalya Serie B,Sampdoria,Verona,AH -0.5,away_plus_0_5,0.5193846846848859,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220613+03:00,poisson-baseline-v3.0
+2026-12-27,21:30,İtalya Serie B,Sampdoria,Verona,OU 1.5,over,0.713697092652678,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220613+03:00,poisson-baseline-v3.0
+2026-12-27,21:30,İtalya Serie B,Sampdoria,Verona,OU 2.5,under,0.5425686748193628,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220613+03:00,poisson-baseline-v3.0
+2026-12-27,21:30,İtalya Serie B,Sampdoria,Verona,OU 3.5,under,0.7565380923885301,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220613+03:00,poisson-baseline-v3.0
+2026-12-27,21:30,İtalya Serie B,Sampdoria,Verona,CORNER 8.5,over,0.6833593346690923,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220613+03:00,poisson-baseline-v3.0
+2026-12-27,21:30,İtalya Serie B,Sampdoria,Verona,CORNER 9.5,over,0.5601773915039578,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220613+03:00,poisson-baseline-v3.0
+2026-12-27,21:30,İtalya Serie B,Sampdoria,Verona,CORNER 10.5,under,0.5648009549990015,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220613+03:00,poisson-baseline-v3.0
+2026-12-27,19:30,İngiltere Premier League,Man United,Nott'm Forest,1X2,2,0.494259414688935,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220611+03:00,poisson-baseline-v3.0
+2026-12-27,19:30,İngiltere Premier League,Man United,Nott'm Forest,BTTS,yes,0.7644331190264421,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220611+03:00,poisson-baseline-v3.0
+2026-12-27,19:30,İngiltere Premier League,Man United,Nott'm Forest,HTFT,2/2,0.3104535706222185,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220611+03:00,poisson-baseline-v3.0
+2026-12-27,19:30,İngiltere Premier League,Man United,Nott'm Forest,AH -0.5,away_plus_0_5,0.6903731435466776,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220611+03:00,poisson-baseline-v3.0
+2026-12-27,19:30,İngiltere Premier League,Man United,Nott'm Forest,OU 1.5,over,0.9230766469650791,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220611+03:00,poisson-baseline-v3.0
+2026-12-27,19:30,İngiltere Premier League,Man United,Nott'm Forest,OU 2.5,over,0.7919790960716626,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220611+03:00,poisson-baseline-v3.0
+2026-12-27,19:30,İngiltere Premier League,Man United,Nott'm Forest,OU 3.5,over,0.6077067590950894,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220611+03:00,poisson-baseline-v3.0
+2026-12-27,19:30,İngiltere Premier League,Man United,Nott'm Forest,CORNER 8.5,over,0.6856307769917018,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220611+03:00,poisson-baseline-v3.0
+2026-12-27,19:30,İngiltere Premier League,Man United,Nott'm Forest,CORNER 9.5,over,0.5627406491313737,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220611+03:00,poisson-baseline-v3.0
+2026-12-27,19:30,İngiltere Premier League,Man United,Nott'm Forest,CORNER 10.5,under,0.5621976475266266,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220611+03:00,poisson-baseline-v3.0
+2026-12-27,19:15,İtalya Serie B,Cesena,Pisa,1X2,2,0.38741902085775615,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220609+03:00,poisson-baseline-v3.0
+2026-12-27,19:15,İtalya Serie B,Cesena,Pisa,BTTS,yes,0.5230244940583069,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220609+03:00,poisson-baseline-v3.0
+2026-12-27,19:15,İtalya Serie B,Cesena,Pisa,HTFT,2/2,0.2208218974121946,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220609+03:00,poisson-baseline-v3.0
+2026-12-27,19:15,İtalya Serie B,Cesena,Pisa,AH -0.5,away_plus_0_5,0.6527497866214311,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220609+03:00,poisson-baseline-v3.0
+2026-12-27,19:15,İtalya Serie B,Cesena,Pisa,OU 1.5,over,0.7270565754937662,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220609+03:00,poisson-baseline-v3.0
+2026-12-27,19:15,İtalya Serie B,Cesena,Pisa,OU 2.5,under,0.5256159159848557,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220609+03:00,poisson-baseline-v3.0
+2026-12-27,19:15,İtalya Serie B,Cesena,Pisa,OU 3.5,under,0.742195594603084,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220609+03:00,poisson-baseline-v3.0
+2026-12-27,19:15,İtalya Serie B,Cesena,Pisa,CORNER 8.5,over,0.8029237839704446,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220609+03:00,poisson-baseline-v3.0
+2026-12-27,19:15,İtalya Serie B,Cesena,Pisa,CORNER 9.5,over,0.7029478380162919,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220609+03:00,poisson-baseline-v3.0
+2026-12-27,19:15,İtalya Serie B,Cesena,Pisa,CORNER 10.5,over,0.5888086330519676,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220609+03:00,poisson-baseline-v3.0
+2026-12-27,18:30,Portekiz Primeira Liga,Santa Clara,Estrela,1X2,1,0.520969769452938,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220607+03:00,poisson-baseline-v3.0
+2026-12-27,18:30,Portekiz Primeira Liga,Santa Clara,Estrela,BTTS,yes,0.5833594313874705,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220607+03:00,poisson-baseline-v3.0
+2026-12-27,18:30,Portekiz Primeira Liga,Santa Clara,Estrela,HTFT,1/1,0.31765517620831846,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220607+03:00,poisson-baseline-v3.0
+2026-12-27,18:30,Portekiz Primeira Liga,Santa Clara,Estrela,AH -0.5,home_minus_0_5,0.520969769452938,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220607+03:00,poisson-baseline-v3.0
+2026-12-27,18:30,Portekiz Primeira Liga,Santa Clara,Estrela,OU 1.5,over,0.8025075912077578,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220607+03:00,poisson-baseline-v3.0
+2026-12-27,18:30,Portekiz Primeira Liga,Santa Clara,Estrela,OU 2.5,over,0.5792983166031156,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220607+03:00,poisson-baseline-v3.0
+2026-12-27,18:30,Portekiz Primeira Liga,Santa Clara,Estrela,OU 3.5,under,0.6447388789716336,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220607+03:00,poisson-baseline-v3.0
+2026-12-27,18:30,Portekiz Primeira Liga,Santa Clara,Estrela,CORNER 8.5,over,0.5660947839131591,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220607+03:00,poisson-baseline-v3.0
+2026-12-27,18:30,Portekiz Primeira Liga,Santa Clara,Estrela,CORNER 9.5,under,0.5654601583536658,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220607+03:00,poisson-baseline-v3.0
+2026-12-27,18:30,Portekiz Primeira Liga,Santa Clara,Estrela,CORNER 10.5,under,0.686052188764922,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220607+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İngiltere Premier League,Coventry,Chelsea,1X2,2,0.4209072022684859,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220592+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İngiltere Premier League,Coventry,Chelsea,BTTS,yes,0.7181836247270953,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220592+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İngiltere Premier League,Coventry,Chelsea,HTFT,2/2,0.25458224630701476,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220592+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İngiltere Premier League,Coventry,Chelsea,AH -0.5,away_plus_0_5,0.6343798070409412,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220592+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İngiltere Premier League,Coventry,Chelsea,OU 1.5,over,0.8897241530282679,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220592+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İngiltere Premier League,Coventry,Chelsea,OU 2.5,over,0.7256251156103499,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220592+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İngiltere Premier League,Coventry,Chelsea,OU 3.5,over,0.519606898418297,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220592+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İngiltere Premier League,Coventry,Chelsea,CORNER 8.5,over,0.6456774230633096,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220592+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İngiltere Premier League,Coventry,Chelsea,CORNER 9.5,over,0.5184035116304008,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220592+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İngiltere Premier League,Coventry,Chelsea,CORNER 10.5,under,0.606484013963141,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220592+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Arezzo,Vicenza,1X2,2,0.4324832334555546,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220595+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Arezzo,Vicenza,BTTS,yes,0.5763853900547626,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220595+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Arezzo,Vicenza,HTFT,2/2,0.254031901499215,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220595+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Arezzo,Vicenza,AH -0.5,away_plus_0_5,0.6796402851172172,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220595+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Arezzo,Vicenza,OU 1.5,over,0.7802709119977158,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220595+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Arezzo,Vicenza,OU 2.5,over,0.5466270146444261,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220595+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Arezzo,Vicenza,OU 3.5,under,0.6767467908862597,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220595+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Arezzo,Vicenza,CORNER 8.5,over,0.5452620117674338,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220595+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Arezzo,Vicenza,CORNER 9.5,under,0.5864932754264612,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220595+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Arezzo,Vicenza,CORNER 10.5,under,0.7051645306281848,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220595+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Catanzaro,Empoli,1X2,1,0.545458620254492,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220597+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Catanzaro,Empoli,BTTS,yes,0.7275781036690023,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220597+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Catanzaro,Empoli,HTFT,1/1,0.3468929716328485,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220597+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Catanzaro,Empoli,AH -0.5,home_minus_0_5,0.545458620254492,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220597+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Catanzaro,Empoli,OU 1.5,over,0.9080606793356485,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220597+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Catanzaro,Empoli,OU 2.5,over,0.7611748864741414,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220597+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Catanzaro,Empoli,OU 3.5,over,0.565568061142821,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220597+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Catanzaro,Empoli,CORNER 8.5,over,0.6284273148605937,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220597+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Catanzaro,Empoli,CORNER 9.5,under,0.5002635335430871,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220597+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Catanzaro,Empoli,CORNER 10.5,under,0.6246646869999783,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220597+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Cremonese,Ascoli,1X2,2,0.4041687455008336,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220599+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Cremonese,Ascoli,BTTS,yes,0.536690840140224,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220599+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Cremonese,Ascoli,HTFT,2/2,0.23259934685673742,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220599+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Cremonese,Ascoli,AH -0.5,away_plus_0_5,0.6645890713698998,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220599+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Cremonese,Ascoli,OU 1.5,over,0.7412637806972584,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220599+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Cremonese,Ascoli,OU 2.5,under,0.5070885759274396,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220599+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Cremonese,Ascoli,OU 3.5,under,0.7260870863968023,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220599+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Cremonese,Ascoli,CORNER 8.5,over,0.5165983164827788,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220599+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Cremonese,Ascoli,CORNER 9.5,under,0.6148350310679116,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220599+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Cremonese,Ascoli,CORNER 10.5,under,0.7303868491228934,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220599+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Mantova,Padova,1X2,1,0.5193806529606618,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220601+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Mantova,Padova,BTTS,yes,0.5343951906374255,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220601+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Mantova,Padova,HTFT,1/1,0.31290940270923256,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220601+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Mantova,Padova,AH -0.5,home_minus_0_5,0.5193806529606618,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220601+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Mantova,Padova,OU 1.5,over,0.7610258284861726,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220601+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Mantova,Padova,OU 2.5,over,0.5195826558129099,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220601+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Mantova,Padova,OU 3.5,under,0.702086502200818,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220601+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Mantova,Padova,CORNER 8.5,over,0.6901434430998685,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220601+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Mantova,Padova,CORNER 9.5,over,0.5678487208858726,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220601+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Mantova,Padova,CORNER 10.5,under,0.556993808040915,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220601+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Sudtirol,Carrarese,1X2,1,0.35338492587650916,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220603+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Sudtirol,Carrarese,BTTS,no,0.6409616893482414,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220603+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Sudtirol,Carrarese,HTFT,X/X,0.2403280433383892,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220603+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Sudtirol,Carrarese,AH -0.5,away_plus_0_5,0.6466150741234908,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220603+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Sudtirol,Carrarese,OU 1.5,over,0.546040537989488,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220603+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Sudtirol,Carrarese,OU 2.5,under,0.7225648899272452,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220603+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Sudtirol,Carrarese,OU 3.5,under,0.8864175361080993,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220603+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Sudtirol,Carrarese,CORNER 8.5,over,0.7034376086137842,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220603+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Sudtirol,Carrarese,CORNER 9.5,over,0.5830196465985439,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220603+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Sudtirol,Carrarese,CORNER 10.5,under,0.5414122474838712,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220603+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Virtus Entella,Benevento,1X2,1,0.4376411164117979,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220605+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Virtus Entella,Benevento,BTTS,no,0.5375265398228253,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220605+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Virtus Entella,Benevento,HTFT,1/1,0.2504155659593258,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220605+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Virtus Entella,Benevento,AH -0.5,away_plus_0_5,0.5623588835882021,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220605+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Virtus Entella,Benevento,OU 1.5,over,0.672545712759025,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220605+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Virtus Entella,Benevento,OU 2.5,under,0.5921163773118487,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220605+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Virtus Entella,Benevento,OU 3.5,under,0.7963301645519867,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220605+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Virtus Entella,Benevento,CORNER 8.5,over,0.5714621849590482,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220605+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Virtus Entella,Benevento,CORNER 9.5,under,0.5599809476045439,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220605+03:00,poisson-baseline-v3.0
+2026-12-27,17:00,İtalya Serie B,Virtus Entella,Benevento,CORNER 10.5,under,0.6810181655068516,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220605+03:00,poisson-baseline-v3.0
+2026-12-27,14:30,İtalya Serie B,Modena,Palermo,1X2,1,0.5467557753229726,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220586+03:00,poisson-baseline-v3.0
+2026-12-27,14:30,İtalya Serie B,Modena,Palermo,BTTS,yes,0.582065241733365,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220586+03:00,poisson-baseline-v3.0
+2026-12-27,14:30,İtalya Serie B,Modena,Palermo,HTFT,1/1,0.3370427479875529,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220586+03:00,poisson-baseline-v3.0
+2026-12-27,14:30,İtalya Serie B,Modena,Palermo,AH -0.5,home_minus_0_5,0.5467557753229726,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220586+03:00,poisson-baseline-v3.0
+2026-12-27,14:30,İtalya Serie B,Modena,Palermo,OU 1.5,over,0.8083688435612485,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220586+03:00,poisson-baseline-v3.0
+2026-12-27,14:30,İtalya Serie B,Modena,Palermo,OU 2.5,over,0.5881812538506037,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220586+03:00,poisson-baseline-v3.0
+2026-12-27,14:30,İtalya Serie B,Modena,Palermo,OU 3.5,under,0.635763809216986,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220586+03:00,poisson-baseline-v3.0
+2026-12-27,14:30,İtalya Serie B,Modena,Palermo,CORNER 8.5,under,0.5519053596606934,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220586+03:00,poisson-baseline-v3.0
+2026-12-27,14:30,İtalya Serie B,Modena,Palermo,CORNER 9.5,under,0.6798400729821864,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220586+03:00,poisson-baseline-v3.0
+2026-12-27,14:30,İtalya Serie B,Modena,Palermo,CORNER 10.5,under,0.7859192727779243,,Bekleyen/eşleşmeyen,,,,2026-12-27T07:55:57.220586+03:00,poisson-baseline-v3.0
+2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,1X2,2,0.5103946191594732,2,Doğru,1–2,1–2,10,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
+2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,BTTS,yes,0.5850981437967379,yes,Doğru,1–2,1–2,10,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
+2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,HTFT,2/2,0.3099376366261236,2/2,Doğru,1–2,1–2,10,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
+2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,AH -0.5,away_plus_0_5,0.7423002506761353,away_plus_0_5,Doğru,1–2,1–2,10,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
+2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,OU 1.5,over,0.8013661350986199,over,Doğru,1–2,1–2,10,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
+2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,OU 2.5,over,0.5775819749808563,over,Doğru,1–2,1–2,10,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
+2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,OU 3.5,under,0.6464593890823784,under,Doğru,1–2,1–2,10,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
+2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,CORNER 8.5,over,0.764294104015532,over,Doğru,1–2,1–2,10,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
+2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,CORNER 9.5,over,0.654950387642257,over,Doğru,1–2,1–2,10,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
+2026-12-26,23:00,İngiltere Premier League,Newcastle,Man City,CORNER 10.5,over,0.5351278984498765,under,Yanlış,1–2,1–2,10,2026-12-26T07:53:27.798798+03:00,poisson-baseline-v3.0
 2026-12-26,20:30,İngiltere Premier League,Hull,Liverpool,1X2,1,0.48838611186339637,,Bekleyen/eşleşmeyen,,,,2026-12-26T07:53:27.798796+03:00,poisson-baseline-v3.0
 2026-12-26,20:30,İngiltere Premier League,Hull,Liverpool,BTTS,yes,0.5234007837465008,,Bekleyen/eşleşmeyen,,,,2026-12-26T07:53:27.798796+03:00,poisson-baseline-v3.0
 2026-12-26,20:30,İngiltere Premier League,Hull,Liverpool,HTFT,1/1,0.28962383645892126,,Bekleyen/eşleşmeyen,,,,2026-12-26T07:53:27.798796+03:00,poisson-baseline-v3.0

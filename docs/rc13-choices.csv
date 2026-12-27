@@ -1,10 +1,118 @@
 ﻿time,league,home,away,market,model,top,prob,pick,listed,rank,reason
-23:00,E0,Newcastle,Man City,1X2,Geçiş,2,0.4944267366115209,PAS,False,-1.0,Olasılık eşik altında
-23:00,E0,Newcastle,Man City,HTFT,Geçiş,2/2,0.29027852304802954,PAS,False,-1.0,Olasılık eşik altında
-23:00,E0,Newcastle,Man City,BTTS,RC12,yes,0.6079122792402168,yes,False,0.0061034274097852455,Aynı maçta daha yüksek puanlı seçim var
-23:00,E0,Newcastle,Man City,OU 1.5,RC12,over,0.814399627316554,PAS,False,-1.0,Olasılık eşik altında
-23:00,E0,Newcastle,Man City,OU 2.5,RC12,over,0.579697456688386,over,False,0.023816770859009552,Aynı maçta daha yüksek puanlı seçim var
-23:00,E0,Newcastle,Man City,OU 3.5,RC12,under,0.6314707076314744,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-23:00,E0,Newcastle,Man City,CORNER 8.5,RC12,over,0.6780755852458967,PAS,False,-1.0,Olasılık eşik altında
-23:00,E0,Newcastle,Man City,CORNER 9.5,RC12,over,0.554235088744395,over,True,0.04420283992483716,İki dönemde doğrulandı
-23:00,E0,Newcastle,Man City,CORNER 10.5,RC12,under,0.5701633512065042,PAS,False,-1.0,Olasılık eşik altında
+14:30,I2,Modena,Palermo,1X2,Geçiş,1,0.4001466445854348,PAS,False,-1.0,Olasılık eşik altında
+14:30,I2,Modena,Palermo,HTFT,Geçiş,1/1,0.2129396231484877,PAS,False,-1.0,Olasılık eşik altında
+14:30,I2,Modena,Palermo,BTTS,RC12,yes,0.5596801083266523,yes,False,-0.013189440955640584,Aynı maçta daha yüksek puanlı seçim var
+14:30,I2,Modena,Palermo,OU 1.5,RC12,over,0.7603188551712063,PAS,False,-1.0,Olasılık eşik altında
+14:30,I2,Modena,Palermo,OU 2.5,RC12,over,0.5239829273281611,over,False,0.0015309591149195827,Aynı maçta daha yüksek puanlı seçim var
+14:30,I2,Modena,Palermo,OU 3.5,RC12,under,0.7076553584584273,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+14:30,I2,Modena,Palermo,CORNER 8.5,RC12,over,0.576314322320767,PAS,False,-1.0,Olasılık eşik altında
+14:30,I2,Modena,Palermo,CORNER 9.5,RC12,under,0.5550062941819311,under,True,0.04451132209985162,İki dönemde doğrulandı
+14:30,I2,Modena,Palermo,CORNER 10.5,RC12,under,0.6772217945726411,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Catanzaro,Empoli,1X2,Geçiş,1,0.549097746622499,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Catanzaro,Empoli,HTFT,Geçiş,1/1,0.36921426715237526,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Catanzaro,Empoli,BTTS,RC12,yes,0.5984954150506043,yes,False,0.0023366817339402386,Aynı maçta daha yüksek puanlı seçim var
+17:00,I2,Catanzaro,Empoli,OU 1.5,RC12,over,0.8201887084470393,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Catanzaro,Empoli,OU 2.5,RC12,over,0.5742859837556695,over,False,0.021652181685922957,Aynı maçta daha yüksek puanlı seçim var
+17:00,I2,Catanzaro,Empoli,OU 3.5,RC12,under,0.6220374769192099,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+17:00,I2,Catanzaro,Empoli,CORNER 8.5,RC12,over,0.7135008052026868,over,True,0.07193848022396529,İki dönemde doğrulandı
+17:00,I2,Catanzaro,Empoli,CORNER 9.5,RC12,over,0.5946277240864555,over,False,0.060359894061661354,Aynı maçta daha yüksek puanlı seçim var
+17:00,I2,Catanzaro,Empoli,CORNER 10.5,RC12,under,0.530096401528332,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Cremonese,Ascoli,1X2,Geçiş,1,0.48057070268583885,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Cremonese,Ascoli,HTFT,Geçiş,1/1,0.29728180149035427,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Cremonese,Ascoli,BTTS,RC12,yes,0.5790789175928664,yes,False,-0.005429917249154913,Aynı maçta daha yüksek puanlı seçim var
+17:00,I2,Cremonese,Ascoli,OU 1.5,RC12,over,0.7884802087044,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Cremonese,Ascoli,OU 2.5,RC12,over,0.5304215834312082,over,False,0.004106421556138406,Aynı maçta daha yüksek puanlı seçim var
+17:00,I2,Cremonese,Ascoli,OU 3.5,RC12,under,0.6702025126073853,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+17:00,I2,Cremonese,Ascoli,CORNER 8.5,RC12,over,0.6363151585223401,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Cremonese,Ascoli,CORNER 9.5,RC12,over,0.5082375545053262,over,True,0.025803826229209625,İki dönemde doğrulandı
+17:00,I2,Cremonese,Ascoli,CORNER 10.5,RC12,under,0.5994178580958935,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Sudtirol,Carrarese,1X2,Geçiş,X,0.35316032997820296,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Sudtirol,Carrarese,HTFT,Geçiş,X/X,0.22960962269840693,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Sudtirol,Carrarese,BTTS,RC12,yes,0.5335375136883533,yes,False,-0.02364647881096016,Aynı maçta daha yüksek puanlı seçim var
+17:00,I2,Sudtirol,Carrarese,OU 1.5,RC12,over,0.7322182887626362,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Sudtirol,Carrarese,OU 2.5,RC12,under,0.5535376123212886,under,False,0.013352833112170592,Aynı maçta daha yüksek puanlı seçim var
+17:00,I2,Sudtirol,Carrarese,OU 3.5,RC12,under,0.7408139757320875,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+17:00,I2,Sudtirol,Carrarese,CORNER 8.5,RC12,over,0.5915515568254743,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Sudtirol,Carrarese,CORNER 9.5,RC12,under,0.5392507772302721,under,True,0.038209115319188025,İki dönemde doğrulandı
+17:00,I2,Sudtirol,Carrarese,CORNER 10.5,RC12,under,0.6559692526998403,PAS,False,-1.0,Olasılık eşik altında
+17:00,E0,Coventry,Chelsea,1X2,Geçiş,2,0.49017258307040723,PAS,False,-1.0,Olasılık eşik altında
+17:00,E0,Coventry,Chelsea,HTFT,Geçiş,2/2,0.26604962885771016,PAS,False,-1.0,Olasılık eşik altında
+17:00,E0,Coventry,Chelsea,BTTS,RC12,yes,0.576632581184334,yes,False,-0.006408451812567883,Aynı maçta daha yüksek puanlı seçim var
+17:00,E0,Coventry,Chelsea,OU 1.5,RC12,over,0.8026868349250721,PAS,False,-1.0,Olasılık eşik altında
+17:00,E0,Coventry,Chelsea,OU 2.5,RC12,over,0.5641000757079099,over,False,0.017577818466819096,Aynı maçta daha yüksek puanlı seçim var
+17:00,E0,Coventry,Chelsea,OU 3.5,RC12,under,0.6495548505630543,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+17:00,E0,Coventry,Chelsea,CORNER 8.5,RC12,over,0.6436544798325894,PAS,False,-1.0,Olasılık eşik altında
+17:00,E0,Coventry,Chelsea,CORNER 9.5,RC12,over,0.516199887077679,over,True,0.028988759258150785,İki dönemde doğrulandı
+17:00,E0,Coventry,Chelsea,CORNER 10.5,RC12,under,0.6046055972120921,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Mantova,Padova,1X2,Geçiş,1,0.6318236609916117,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Mantova,Padova,HTFT,Geçiş,1/1,0.39477037345726257,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Mantova,Padova,BTTS,RC12,yes,0.508352573693615,yes,False,-0.03372045480885551,Aynı maçta daha yüksek puanlı seçim var
+17:00,I2,Mantova,Padova,OU 1.5,RC12,over,0.8169269300950868,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Mantova,Padova,OU 2.5,RC12,over,0.5828404734064702,over,False,0.025073977546243208,Aynı maçta daha yüksek puanlı seçim var
+17:00,I2,Mantova,Padova,OU 3.5,RC12,under,0.6264264858725712,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+17:00,I2,Mantova,Padova,CORNER 8.5,RC12,over,0.7050602106822782,over,True,0.06856224241580186,İki dönemde doğrulandı
+17:00,I2,Mantova,Padova,CORNER 9.5,RC12,over,0.5848840304150535,over,False,0.056462416593100584,Aynı maçta daha yüksek puanlı seçim var
+17:00,I2,Mantova,Padova,CORNER 10.5,RC12,under,0.5431519124374673,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Arezzo,Vicenza,1X2,Geçiş,1,0.4269874167885466,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Arezzo,Vicenza,HTFT,Geçiş,1/1,0.2271121630709652,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Arezzo,Vicenza,BTTS,RC12,yes,0.5418630573286379,yes,False,-0.02031626135484632,Aynı maçta daha yüksek puanlı seçim var
+17:00,I2,Arezzo,Vicenza,OU 1.5,RC12,over,0.7507111755517739,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Arezzo,Vicenza,OU 2.5,RC12,under,0.510399584806475,under,False,-0.0039023778937548725,Aynı maçta daha yüksek puanlı seçim var
+17:00,I2,Arezzo,Vicenza,OU 3.5,RC12,under,0.7193870301910802,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+17:00,I2,Arezzo,Vicenza,CORNER 8.5,RC12,over,0.6455045212874787,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Arezzo,Vicenza,CORNER 9.5,RC12,over,0.518215014892532,over,True,0.02979481038409195,İki dönemde doğrulandı
+17:00,I2,Arezzo,Vicenza,CORNER 10.5,RC12,under,0.6064446353204294,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Virtus Entella,Benevento,1X2,Geçiş,2,0.38752053578804324,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Virtus Entella,Benevento,HTFT,Geçiş,2/2,0.2521676554489514,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Virtus Entella,Benevento,BTTS,RC12,yes,0.5203396741596287,yes,False,-0.028925614622450024,Aynı maçta daha yüksek puanlı seçim var
+17:00,I2,Virtus Entella,Benevento,OU 1.5,RC12,over,0.7245538258838712,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Virtus Entella,Benevento,OU 2.5,RC12,under,0.5305836763121244,under,False,0.004171258708504921,Aynı maçta daha yüksek puanlı seçim var
+17:00,I2,Virtus Entella,Benevento,OU 3.5,RC12,under,0.7491238447869116,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+17:00,I2,Virtus Entella,Benevento,CORNER 8.5,RC12,over,0.6031226681899908,PAS,False,-1.0,Olasılık eşik altında
+17:00,I2,Virtus Entella,Benevento,CORNER 9.5,RC12,under,0.5271491442704245,under,True,0.03336846213524895,İki dönemde doğrulandı
+17:00,I2,Virtus Entella,Benevento,CORNER 10.5,RC12,under,0.6548956638900932,PAS,False,-1.0,Olasılık eşik altında
+18:30,P1,Santa Clara,Estrela,1X2,Geçiş,1,0.5464576032245304,PAS,False,-1.0,Olasılık eşik altında
+18:30,P1,Santa Clara,Estrela,HTFT,Geçiş,1/1,0.29770800505249095,PAS,False,-1.0,Olasılık eşik altında
+18:30,P1,Santa Clara,Estrela,BTTS,RC12,yes,0.5134717989148159,yes,False,-0.03167276472037515,Aynı maçta daha yüksek puanlı seçim var
+18:30,P1,Santa Clara,Estrela,OU 1.5,RC12,over,0.7553887344601522,PAS,False,-1.0,Olasılık eşik altında
+18:30,P1,Santa Clara,Estrela,OU 2.5,RC12,under,0.5001437345448696,under,False,-0.008004717998397018,Aynı maçta daha yüksek puanlı seçim var
+18:30,P1,Santa Clara,Estrela,OU 3.5,RC12,under,0.7137326740910048,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+18:30,P1,Santa Clara,Estrela,CORNER 8.5,RC12,over,0.6308234549071661,PAS,False,-1.0,Olasılık eşik altında
+18:30,P1,Santa Clara,Estrela,CORNER 9.5,RC12,over,0.5023127636178597,over,True,0.023433909874223044,İki dönemde doğrulandı
+18:30,P1,Santa Clara,Estrela,CORNER 10.5,RC12,under,0.6147658472396167,PAS,False,-1.0,Olasılık eşik altında
+19:15,I2,Cesena,Pisa,1X2,Geçiş,2,0.45347039738653405,PAS,False,-1.0,Olasılık eşik altında
+19:15,I2,Cesena,Pisa,HTFT,Geçiş,2/2,0.2696486022799028,PAS,False,-1.0,Olasılık eşik altında
+19:15,I2,Cesena,Pisa,BTTS,RC12,yes,0.6311166042265948,yes,False,0.015385157404336415,Aynı maçta daha yüksek puanlı seçim var
+19:15,I2,Cesena,Pisa,OU 1.5,RC12,over,0.8366112023975583,PAS,False,-1.0,Olasılık eşik altında
+19:15,I2,Cesena,Pisa,OU 2.5,RC12,over,0.6031594679884333,over,False,0.03320157537902848,Aynı maçta daha yüksek puanlı seçim var
+19:15,I2,Cesena,Pisa,OU 3.5,RC12,under,0.5945070063138165,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+19:15,I2,Cesena,Pisa,CORNER 8.5,RC12,over,0.7255246299187592,over,True,0.07674801011039428,İki dönemde doğrulandı
+19:15,I2,Cesena,Pisa,CORNER 9.5,RC12,over,0.6086415010315304,over,False,0.06596540483969131,Aynı maçta daha yüksek puanlı seçim var
+19:15,I2,Cesena,Pisa,CORNER 10.5,RC12,under,0.5378918997132653,PAS,False,-1.0,Olasılık eşik altında
+19:30,E0,Man United,Nott'm Forest,1X2,Geçiş,1,0.397221032727789,PAS,False,-1.0,Olasılık eşik altında
+19:30,E0,Man United,Nott'm Forest,HTFT,Geçiş,1/1,0.24334275024202767,PAS,False,-1.0,Olasılık eşik altında
+19:30,E0,Man United,Nott'm Forest,BTTS,RC12,yes,0.5474992214051777,yes,False,-0.01806179572423041,Aynı maçta daha yüksek puanlı seçim var
+19:30,E0,Man United,Nott'm Forest,OU 1.5,RC12,over,0.7481577246905725,PAS,False,-1.0,Olasılık eşik altında
+19:30,E0,Man United,Nott'm Forest,OU 2.5,RC12,over,0.5213804978617378,over,False,0.0004899873283502601,Aynı maçta daha yüksek puanlı seçim var
+19:30,E0,Man United,Nott'm Forest,OU 3.5,RC12,under,0.7224881569471722,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+19:30,E0,Man United,Nott'm Forest,CORNER 8.5,RC12,over,0.6789286464227431,PAS,False,-1.0,Olasılık eşik altında
+19:30,E0,Man United,Nott'm Forest,CORNER 9.5,RC12,over,0.5551925635612951,over,True,0.0445858298515972,İki dönemde doğrulandı
+19:30,E0,Man United,Nott'm Forest,CORNER 10.5,RC12,under,0.6002002201867929,PAS,False,-1.0,Olasılık eşik altında
+21:30,I2,Sampdoria,Verona,1X2,Geçiş,2,0.36132169331100294,PAS,False,-1.0,Olasılık eşik altında
+21:30,I2,Sampdoria,Verona,HTFT,Geçiş,2/2,0.21779348061979537,PAS,False,-1.0,Olasılık eşik altında
+21:30,I2,Sampdoria,Verona,BTTS,RC12,yes,0.5595636354797573,yes,False,-0.013236030094398575,Aynı maçta daha yüksek puanlı seçim var
+21:30,I2,Sampdoria,Verona,OU 1.5,RC12,over,0.7603768049630426,PAS,False,-1.0,Olasılık eşik altında
+21:30,I2,Sampdoria,Verona,OU 2.5,RC12,over,0.5158455211463246,over,False,-0.0017240033578149964,Aynı maçta daha yüksek puanlı seçim var
+21:30,I2,Sampdoria,Verona,OU 3.5,RC12,under,0.707601578046714,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+21:30,I2,Sampdoria,Verona,CORNER 8.5,RC12,over,0.6892172843375681,PAS,False,-1.0,Olasılık eşik altında
+21:30,I2,Sampdoria,Verona,CORNER 9.5,RC12,over,0.5667986584412668,over,True,0.04922826780358587,İki dönemde doğrulandı
+21:30,I2,Sampdoria,Verona,CORNER 10.5,RC12,under,0.5557281269962611,PAS,False,-1.0,Olasılık eşik altında
+22:00,E0,Crystal Palace,Arsenal,1X2,Geçiş,2,0.6935749156275407,2,True,0.23690967252859804,İki dönemde doğrulandı
+22:00,E0,Crystal Palace,Arsenal,HTFT,Geçiş,2/2,0.4400055857950519,PAS,False,-1.0,Olasılık eşik altında
+22:00,E0,Crystal Palace,Arsenal,BTTS,RC12,yes,0.5663767022422799,yes,False,-0.010510803389389544,Aynı maçta daha yüksek puanlı seçim var
+22:00,E0,Crystal Palace,Arsenal,OU 1.5,RC12,over,0.8386892099180574,PAS,False,-1.0,Olasılık eşik altında
+22:00,E0,Crystal Palace,Arsenal,OU 2.5,RC12,over,0.6232152570336145,over,False,0.041223890997100936,Aynı maçta daha yüksek puanlı seçim var
+22:00,E0,Crystal Palace,Arsenal,OU 3.5,RC12,under,0.5901702336839159,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+22:00,E0,Crystal Palace,Arsenal,CORNER 8.5,RC12,over,0.6803098757396917,PAS,False,-1.0,Olasılık eşik altında
+22:00,E0,Crystal Palace,Arsenal,CORNER 9.5,RC12,over,0.556744409956802,over,False,0.045206568409799947,Aynı maçta daha yüksek puanlı seçim var
+22:00,E0,Crystal Palace,Arsenal,CORNER 10.5,RC12,under,0.5804381288640981,PAS,False,-1.0,Olasılık eşik altında
