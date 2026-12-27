@@ -651,164 +651,164 @@
     {
       "league": "Tümü",
       "market": "1X2",
-      "n": 148,
+      "n": 149,
       "correct": 80,
-      "accuracy": 0.5405405405405406,
+      "accuracy": 0.5369127516778524,
       "top": "1",
-      "share": 0.6959459459459459,
-      "selection_counts": "{\"1\": 103, \"2\": 45}",
-      "hindsight": 0.4189189189189189,
-      "paired": 137,
-      "model": 0.5328467153284672,
-      "reference": 0.40875912408759124,
-      "delta": 0.12408759124087591,
-      "brier": 0.5889885357227517,
-      "loss": 0.9842489610561262,
-      "ece": 0.05886657508436469
+      "share": 0.697986577181208,
+      "selection_counts": "{\"1\": 104, \"2\": 45}",
+      "hindsight": 0.4161073825503356,
+      "paired": 138,
+      "model": 0.5289855072463768,
+      "reference": 0.4057971014492754,
+      "delta": 0.12318840579710146,
+      "brier": 0.5906279561626577,
+      "loss": 0.9868201340534908,
+      "ece": 0.05589823602781041
     },
     {
       "league": "Tümü",
       "market": "BTTS",
-      "n": 148,
-      "correct": 87,
-      "accuracy": 0.5878378378378378,
+      "n": 149,
+      "correct": 88,
+      "accuracy": 0.5906040268456376,
       "top": "yes",
-      "share": 0.9864864864864865,
-      "selection_counts": "{\"no\": 2, \"yes\": 146}",
-      "hindsight": 0.5878378378378378,
-      "paired": 137,
-      "model": 0.6058394160583942,
-      "reference": 0.46715328467153283,
-      "delta": 0.1386861313868613,
-      "brier": 0.2386720782463935,
-      "loss": 0.6702517350047666,
-      "ece": 0.010337387926192727
+      "share": 0.9865771812080537,
+      "selection_counts": "{\"no\": 2, \"yes\": 147}",
+      "hindsight": 0.5906040268456376,
+      "paired": 138,
+      "model": 0.6086956521739131,
+      "reference": 0.47101449275362317,
+      "delta": 0.13768115942028986,
+      "brier": 0.23793641595728415,
+      "loss": 0.6687407247722654,
+      "ece": 0.00785695588437372
     },
     {
       "league": "Tümü",
       "market": "CORNER 10.5",
-      "n": 148,
-      "correct": 93,
-      "accuracy": 0.6283783783783784,
+      "n": 149,
+      "correct": 94,
+      "accuracy": 0.6308724832214765,
       "top": "under",
-      "share": 0.8986486486486487,
-      "selection_counts": "{\"over\": 15, \"under\": 133}",
-      "hindsight": 0.581081081081081,
-      "paired": 137,
-      "model": 0.6204379562043796,
-      "reference": 0.5693430656934306,
-      "delta": 0.051094890510948905,
-      "brier": 0.23821434037270206,
-      "loss": 0.6693606397900115,
-      "ece": 0.05737549779375866
+      "share": 0.8993288590604027,
+      "selection_counts": "{\"over\": 15, \"under\": 134}",
+      "hindsight": 0.5838926174496645,
+      "paired": 138,
+      "model": 0.6231884057971014,
+      "reference": 0.572463768115942,
+      "delta": 0.050724637681159424,
+      "brier": 0.2374860912501686,
+      "loss": 0.6678650343336862,
+      "ece": 0.05457333934690593
     },
     {
       "league": "Tümü",
       "market": "CORNER 8.5",
-      "n": 148,
+      "n": 149,
       "correct": 96,
-      "accuracy": 0.6486486486486487,
+      "accuracy": 0.6442953020134228,
       "top": "over",
       "share": 1.0,
-      "selection_counts": "{\"over\": 148}",
-      "hindsight": 0.6486486486486487,
-      "paired": 137,
-      "model": 0.6423357664233577,
-      "reference": 0.6423357664233577,
+      "selection_counts": "{\"over\": 149}",
+      "hindsight": 0.6442953020134228,
+      "paired": 138,
+      "model": 0.6376811594202898,
+      "reference": 0.6376811594202898,
       "delta": 0.0,
-      "brier": 0.22318205739737615,
-      "loss": 0.6372571935235638,
-      "ece": 0.03634580192752814
+      "brier": 0.2240089970103811,
+      "loss": 0.6389405546975455,
+      "ece": 0.0400518986352741
     },
     {
       "league": "Tümü",
       "market": "CORNER 9.5",
-      "n": 148,
-      "correct": 82,
-      "accuracy": 0.5540540540540541,
+      "n": 149,
+      "correct": 83,
+      "accuracy": 0.5570469798657718,
       "top": "over",
-      "share": 0.7432432432432432,
-      "selection_counts": "{\"over\": 110, \"under\": 38}",
-      "hindsight": 0.5405405405405406,
-      "paired": 137,
-      "model": 0.5693430656934306,
-      "reference": 0.48905109489051096,
-      "delta": 0.08029197080291971,
-      "brier": 0.24616933151328207,
-      "loss": 0.6853057048981216,
-      "ece": 0.034175046615435786
+      "share": 0.738255033557047,
+      "selection_counts": "{\"over\": 110, \"under\": 39}",
+      "hindsight": 0.5369127516778524,
+      "paired": 138,
+      "model": 0.572463768115942,
+      "reference": 0.4855072463768116,
+      "delta": 0.08695652173913043,
+      "brier": 0.24600498276075466,
+      "loss": 0.6849777907574108,
+      "ece": 0.030785747590293226
     },
     {
       "league": "Tümü",
       "market": "HTFT",
-      "n": 147,
+      "n": 148,
       "correct": 47,
-      "accuracy": 0.3197278911564626,
+      "accuracy": 0.31756756756756754,
       "top": "1/1",
-      "share": 0.6938775510204082,
-      "selection_counts": "{\"1/1\": 102, \"2/2\": 45}",
-      "hindsight": 0.23129251700680273,
-      "paired": 136,
-      "model": 0.3014705882352941,
-      "reference": 0.22058823529411764,
-      "delta": 0.08088235294117647,
-      "brier": 0.8207401621389138,
-      "loss": 1.9491230608869696,
-      "ece": 0.039492908850004796
+      "share": 0.6959459459459459,
+      "selection_counts": "{\"1/1\": 103, \"2/2\": 45}",
+      "hindsight": 0.22972972972972974,
+      "paired": 137,
+      "model": 0.29927007299270075,
+      "reference": 0.21897810218978103,
+      "delta": 0.08029197080291971,
+      "brier": 0.8220843211021636,
+      "loss": 1.9546939209180465,
+      "ece": 0.037840586075796705
     },
     {
       "league": "Tümü",
       "market": "OU 1.5",
-      "n": 148,
-      "correct": 124,
-      "accuracy": 0.8378378378378378,
+      "n": 149,
+      "correct": 125,
+      "accuracy": 0.8389261744966443,
       "top": "over",
       "share": 1.0,
-      "selection_counts": "{\"over\": 148}",
-      "hindsight": 0.8378378378378378,
-      "paired": 137,
-      "model": 0.8467153284671532,
-      "reference": 0.8467153284671532,
+      "selection_counts": "{\"over\": 149}",
+      "hindsight": 0.8389261744966443,
+      "paired": 138,
+      "model": 0.8478260869565217,
+      "reference": 0.8478260869565217,
       "delta": 0.0,
-      "brier": 0.13538964142095472,
-      "loss": 0.4418213838824714,
-      "ece": 0.04459395873095941
+      "brier": 0.13470716600020655,
+      "loss": 0.44021737217479584,
+      "ece": 0.045526736099144455
     },
     {
       "league": "Tümü",
       "market": "OU 2.5",
-      "n": 148,
+      "n": 149,
       "correct": 88,
-      "accuracy": 0.5945945945945946,
+      "accuracy": 0.5906040268456376,
       "top": "over",
-      "share": 0.8040540540540541,
-      "selection_counts": "{\"over\": 119, \"under\": 29}",
-      "hindsight": 0.5202702702702703,
-      "paired": 137,
-      "model": 0.5985401459854015,
-      "reference": 0.5182481751824818,
-      "delta": 0.08029197080291971,
-      "brier": 0.2394279971256945,
-      "loss": 0.6718964408353358,
-      "ece": 0.008339559937377911
+      "share": 0.8053691275167785,
+      "selection_counts": "{\"over\": 120, \"under\": 29}",
+      "hindsight": 0.5167785234899329,
+      "paired": 138,
+      "model": 0.5942028985507246,
+      "reference": 0.5144927536231884,
+      "delta": 0.07971014492753623,
+      "brier": 0.24017644863936155,
+      "loss": 0.6734104826802433,
+      "ece": 0.004307696925290635
     },
     {
       "league": "Tümü",
       "market": "OU 3.5",
-      "n": 148,
-      "correct": 98,
-      "accuracy": 0.6621621621621622,
+      "n": 149,
+      "correct": 99,
+      "accuracy": 0.6644295302013423,
       "top": "under",
-      "share": 0.9797297297297297,
-      "selection_counts": "{\"over\": 3, \"under\": 145}",
-      "hindsight": 0.668918918918919,
-      "paired": 137,
-      "model": 0.6715328467153284,
-      "reference": 0.6715328467153284,
+      "share": 0.9798657718120806,
+      "selection_counts": "{\"over\": 3, \"under\": 146}",
+      "hindsight": 0.6711409395973155,
+      "paired": 138,
+      "model": 0.6739130434782609,
+      "reference": 0.6739130434782609,
       "delta": 0.0,
-      "brier": 0.20850085493890508,
-      "loss": 0.6046849678146945,
-      "ece": 0.0831639667127624
+      "brier": 0.20797925867413655,
+      "loss": 0.603639108003414,
+      "ece": 0.08017870962766427
     },
     {
       "league": "Türkiye Süper Lig",
@@ -1947,178 +1947,179 @@
     {
       "league": "İtalya Serie B",
       "market": "1X2",
-      "n": 11,
+      "n": 12,
       "correct": 5,
-      "accuracy": 0.45454545454545453,
+      "accuracy": 0.4166666666666667,
       "top": "1",
-      "share": 0.6363636363636364,
-      "selection_counts": "{\"1\": 7, \"2\": 4}",
-      "hindsight": 0.45454545454545453,
-      "paired": 10,
-      "model": 0.5,
-      "reference": 0.3,
-      "delta": 0.2,
-      "brier": 0.6269344863178401,
-      "loss": 1.0364472524510235,
-      "ece": 0.15357072600311847
+      "share": 0.6666666666666666,
+      "selection_counts": "{\"1\": 8, \"2\": 4}",
+      "hindsight": 0.4166666666666667,
+      "paired": 11,
+      "model": 0.45454545454545453,
+      "reference": 0.2727272727272727,
+      "delta": 0.18181818181818182,
+      "brier": 0.6441284608970841,
+      "loss": 1.064022792885391,
+      "ece": 0.10882183680767328
     },
     {
       "league": "İtalya Serie B",
       "market": "BTTS",
-      "n": 11,
-      "correct": 5,
-      "accuracy": 0.45454545454545453,
+      "n": 12,
+      "correct": 6,
+      "accuracy": 0.5,
       "top": "yes",
       "share": 1.0,
-      "selection_counts": "{\"yes\": 11}",
-      "hindsight": 0.5454545454545454,
-      "paired": 10,
-      "model": 0.4,
-      "reference": 0.5,
-      "delta": -0.1,
-      "brier": 0.2546087425466454,
-      "loss": 0.7020916581091184,
-      "ece": 0.3018498609891136
+      "selection_counts": "{\"yes\": 12}",
+      "hindsight": 0.5,
+      "paired": 11,
+      "model": 0.45454545454545453,
+      "reference": 0.45454545454545453,
+      "delta": 0.0,
+      "brier": 0.24414621376518364,
+      "loss": 0.6806766207968669,
+      "ece": 0.30663295476542346
     },
     {
       "league": "İtalya Serie B",
       "market": "CORNER 10.5",
-      "n": 11,
-      "correct": 7,
-      "accuracy": 0.6363636363636364,
+      "n": 12,
+      "correct": 8,
+      "accuracy": 0.6666666666666666,
       "top": "under",
       "share": 1.0,
-      "selection_counts": "{\"under\": 11}",
-      "hindsight": 0.6363636363636364,
-      "paired": 10,
-      "model": 0.7,
-      "reference": 0.4,
-      "delta": 0.3,
-      "brier": 0.23919890803829172,
-      "loss": 0.6715295978140241,
-      "ece": 0.16633513181604578
+      "selection_counts": "{\"under\": 12}",
+      "hindsight": 0.6666666666666666,
+      "paired": 11,
+      "model": 0.7272727272727273,
+      "reference": 0.45454545454545453,
+      "delta": 0.2727272727272727,
+      "brier": 0.23007443412803552,
+      "loss": 0.6527784168959848,
+      "ece": 0.12246169493243379
     },
     {
       "league": "İtalya Serie B",
       "market": "CORNER 8.5",
-      "n": 11,
+      "n": 12,
       "correct": 6,
-      "accuracy": 0.5454545454545454,
+      "accuracy": 0.5,
       "top": "over",
       "share": 1.0,
-      "selection_counts": "{\"over\": 11}",
-      "hindsight": 0.5454545454545454,
-      "paired": 10,
-      "model": 0.5,
-      "reference": 0.5,
+      "selection_counts": "{\"over\": 12}",
+      "hindsight": 0.5,
+      "paired": 11,
+      "model": 0.45454545454545453,
+      "reference": 0.45454545454545453,
       "delta": 0.0,
-      "brier": 0.2701249916711127,
-      "loss": 0.736373823780932,
-      "ece": 0.15455218425079964
+      "brier": 0.276480914009779,
+      "loss": 0.7490158391697571,
+      "ece": 0.12288861099791316
     },
     {
       "league": "İtalya Serie B",
       "market": "CORNER 9.5",
-      "n": 11,
-      "correct": 4,
-      "accuracy": 0.36363636363636365,
+      "n": 12,
+      "correct": 5,
+      "accuracy": 0.4166666666666667,
       "top": "over",
-      "share": 0.6363636363636364,
-      "selection_counts": "{\"over\": 7, \"under\": 4}",
-      "hindsight": 0.5454545454545454,
-      "paired": 10,
-      "model": 0.3,
-      "reference": 0.5,
-      "delta": -0.2,
-      "brier": 0.2661164642716117,
-      "loss": 0.7254556480616686,
-      "ece": 0.1576095933004411
+      "share": 0.5833333333333334,
+      "selection_counts": "{\"over\": 7, \"under\": 5}",
+      "hindsight": 0.5,
+      "paired": 11,
+      "model": 0.36363636363636365,
+      "reference": 0.45454545454545453,
+      "delta": -0.09090909090909091,
+      "brier": 0.26241353953120244,
+      "loss": 0.7180382188842148,
+      "ece": 0.10523958484783819
     },
     {
       "league": "İtalya Serie B",
       "market": "HTFT",
-      "n": 10,
+      "n": 11,
       "correct": 3,
-      "accuracy": 0.3,
+      "accuracy": 0.2727272727272727,
       "top": "1/1",
-      "share": 0.6,
-      "selection_counts": "{\"1/1\": 6, \"2/2\": 4}",
-      "hindsight": 0.4,
-      "paired": 9,
-      "model": 0.3333333333333333,
-      "reference": 0.1111111111111111,
-      "delta": 0.2222222222222222,
-      "brier": 0.8678156743491023,
-      "loss": 2.2002350286017434,
-      "ece": 0.03960548365753126
+      "share": 0.6363636363636364,
+      "selection_counts": "{\"1/1\": 7, \"2/2\": 4}",
+      "hindsight": 0.36363636363636365,
+      "paired": 10,
+      "model": 0.3,
+      "reference": 0.1,
+      "delta": 0.2,
+      "brier": 0.8816211301991733,
+      "loss": 2.2523600574094376,
+      "ece": 0.01736399771295617
     },
     {
       "league": "İtalya Serie B",
       "market": "OU 1.5",
-      "n": 11,
-      "correct": 10,
-      "accuracy": 0.9090909090909091,
+      "n": 12,
+      "correct": 11,
+      "accuracy": 0.9166666666666666,
       "top": "over",
       "share": 1.0,
-      "selection_counts": "{\"over\": 11}",
-      "hindsight": 0.9090909090909091,
-      "paired": 10,
-      "model": 0.9,
-      "reference": 0.9,
+      "selection_counts": "{\"over\": 12}",
+      "hindsight": 0.9166666666666666,
+      "paired": 11,
+      "model": 0.9090909090909091,
+      "reference": 0.9090909090909091,
       "delta": 0.0,
-      "brier": 0.08867495432636803,
-      "loss": 0.33210033758166857,
-      "ece": 0.12388052368203369
+      "brier": 0.08409377510996056,
+      "loss": 0.32132727940309724,
+      "ece": 0.12885529559107517
     },
     {
       "league": "İtalya Serie B",
       "market": "OU 2.5",
-      "n": 11,
+      "n": 12,
       "correct": 9,
-      "accuracy": 0.8181818181818182,
+      "accuracy": 0.75,
       "top": "over",
-      "share": 0.6363636363636364,
-      "selection_counts": "{\"over\": 7, \"under\": 4}",
-      "hindsight": 0.5454545454545454,
-      "paired": 10,
-      "model": 0.8,
-      "reference": 0.3,
-      "delta": 0.5,
-      "brier": 0.22538133112714984,
-      "loss": 0.6433594147149823,
-      "ece": 0.26147088293444914
+      "share": 0.6666666666666666,
+      "selection_counts": "{\"over\": 8, \"under\": 4}",
+      "hindsight": 0.5833333333333334,
+      "paired": 11,
+      "model": 0.7272727272727273,
+      "reference": 0.36363636363636365,
+      "delta": 0.36363636363636365,
+      "brier": 0.23584515958839425,
+      "loss": 0.6645368531326129,
+      "ece": 0.19031430695127638
     },
     {
       "league": "İtalya Serie B",
       "market": "OU 3.5",
-      "n": 11,
-      "correct": 7,
-      "accuracy": 0.6363636363636364,
+      "n": 12,
+      "correct": 8,
+      "accuracy": 0.6666666666666666,
       "top": "under",
       "share": 1.0,
-      "selection_counts": "{\"under\": 11}",
-      "hindsight": 0.6363636363636364,
-      "paired": 10,
-      "model": 0.7,
-      "reference": 0.2,
-      "delta": 0.5,
-      "brier": 0.20609109107972967,
-      "loss": 0.5971199915755258,
-      "ece": 0.23547354969727835
+      "selection_counts": "{\"under\": 12}",
+      "hindsight": 0.6666666666666666,
+      "paired": 11,
+      "model": 0.7272727272727273,
+      "reference": 0.2727272727272727,
+      "delta": 0.45454545454545453,
+      "brier": 0.1998154177804514,
+      "loss": 0.5847643136053902,
+      "ece": 0.1857141423085998
     }
   ],
   "version": "v4-package3-integrated-production",
-  "games": 148,
+  "games": 149,
   "dates": [
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
-  "settled": 1331,
-  "correct": 795,
+  "settled": 1340,
+  "correct": 800,
   "total": 1494,
   "pairs": [
     {
@@ -2223,45 +2224,15 @@
   },
   "bootstrap": [],
   "fixtures": {
-    "matched": 10,
-    "local": 12,
-    "external": 12,
-    "errors": [
-      [
-        "local",
-        "2026-12-27",
-        "source_warning"
-      ]
-    ],
+    "matched": 2,
+    "local": 2,
+    "external": 2,
+    "errors": [],
     "rows": [
       {
         "league": "E0",
         "local": [
           [
-            "Coventry",
-            "Chelsea",
-            "17:00"
-          ]
-        ],
-        "espn": [],
-        "state": "local_only"
-      },
-      {
-        "league": "E0",
-        "local": [],
-        "espn": [
-          [
-            "Coventry City",
-            "Chelsea",
-            "17:00"
-          ]
-        ],
-        "state": "external_only"
-      },
-      {
-        "league": "E0",
-        "local": [
-          [
             "Crystal Palace",
             "Arsenal",
             "22:00"
@@ -2272,120 +2243,6 @@
             "Crystal Palace",
             "Arsenal",
             "22:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "E0",
-        "local": [],
-        "espn": [
-          [
-            "Manchester United",
-            "Nottingham Forest",
-            "19:30"
-          ]
-        ],
-        "state": "external_only"
-      },
-      {
-        "league": "E0",
-        "local": [
-          [
-            "Man United",
-            "Nott'm Forest",
-            "19:30"
-          ]
-        ],
-        "espn": [],
-        "state": "local_only"
-      },
-      {
-        "league": "I2",
-        "local": [
-          [
-            "Arezzo",
-            "Vicenza",
-            "17:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Arezzo",
-            "Vicenza",
-            "17:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "I2",
-        "local": [
-          [
-            "Catanzaro",
-            "Empoli",
-            "17:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Catanzaro",
-            "Empoli",
-            "17:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "I2",
-        "local": [
-          [
-            "Cesena",
-            "Pisa",
-            "19:15"
-          ]
-        ],
-        "espn": [
-          [
-            "Cesena",
-            "Pisa",
-            "19:15"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "I2",
-        "local": [
-          [
-            "Cremonese",
-            "Ascoli",
-            "17:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Cremonese",
-            "Ascoli",
-            "17:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "I2",
-        "local": [
-          [
-            "Mantova",
-            "Padova",
-            "17:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Mantova",
-            "Padova",
-            "17:00"
           ]
         ],
         "state": "matched"
@@ -2407,67 +2264,13 @@
           ]
         ],
         "state": "matched"
-      },
-      {
-        "league": "I2",
-        "local": [
-          [
-            "Sudtirol",
-            "Carrarese",
-            "17:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Sudtirol",
-            "Carrarese",
-            "17:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "I2",
-        "local": [
-          [
-            "Virtus Entella",
-            "Benevento",
-            "17:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Virtus Entella",
-            "Benevento",
-            "17:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "P1",
-        "local": [
-          [
-            "Santa Clara",
-            "Estrela",
-            "18:30"
-          ]
-        ],
-        "espn": [
-          [
-            "Santa Clara",
-            "Estrela",
-            "18:30"
-          ]
-        ],
-        "state": "matched"
       }
     ],
-    "all_agree": false,
-    "reference": "2026-12-27T16:51:43.890408+03:00",
+    "all_agree": true,
+    "reference": "2026-12-27T19:44:22.912396+03:00",
     "provider": "ESPN",
     "leagues": 14,
-    "checked": "2026-12-27T16:55:40.015786+03:00"
+    "checked": "2026-12-27T19:46:31.464310+03:00"
   },
   "results": [
     {

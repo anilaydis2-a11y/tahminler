@@ -1,43 +1,13 @@
 {
-  "matched": 10,
-  "local": 12,
-  "external": 12,
-  "errors": [
-    [
-      "local",
-      "2026-12-27",
-      "source_warning"
-    ]
-  ],
+  "matched": 2,
+  "local": 2,
+  "external": 2,
+  "errors": [],
   "rows": [
     {
       "league": "E0",
       "local": [
         [
-          "Coventry",
-          "Chelsea",
-          "17:00"
-        ]
-      ],
-      "espn": [],
-      "state": "local_only"
-    },
-    {
-      "league": "E0",
-      "local": [],
-      "espn": [
-        [
-          "Coventry City",
-          "Chelsea",
-          "17:00"
-        ]
-      ],
-      "state": "external_only"
-    },
-    {
-      "league": "E0",
-      "local": [
-        [
           "Crystal Palace",
           "Arsenal",
           "22:00"
@@ -48,120 +18,6 @@
           "Crystal Palace",
           "Arsenal",
           "22:00"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "E0",
-      "local": [],
-      "espn": [
-        [
-          "Manchester United",
-          "Nottingham Forest",
-          "19:30"
-        ]
-      ],
-      "state": "external_only"
-    },
-    {
-      "league": "E0",
-      "local": [
-        [
-          "Man United",
-          "Nott'm Forest",
-          "19:30"
-        ]
-      ],
-      "espn": [],
-      "state": "local_only"
-    },
-    {
-      "league": "I2",
-      "local": [
-        [
-          "Arezzo",
-          "Vicenza",
-          "17:00"
-        ]
-      ],
-      "espn": [
-        [
-          "Arezzo",
-          "Vicenza",
-          "17:00"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "I2",
-      "local": [
-        [
-          "Catanzaro",
-          "Empoli",
-          "17:00"
-        ]
-      ],
-      "espn": [
-        [
-          "Catanzaro",
-          "Empoli",
-          "17:00"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "I2",
-      "local": [
-        [
-          "Cesena",
-          "Pisa",
-          "19:15"
-        ]
-      ],
-      "espn": [
-        [
-          "Cesena",
-          "Pisa",
-          "19:15"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "I2",
-      "local": [
-        [
-          "Cremonese",
-          "Ascoli",
-          "17:00"
-        ]
-      ],
-      "espn": [
-        [
-          "Cremonese",
-          "Ascoli",
-          "17:00"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "I2",
-      "local": [
-        [
-          "Mantova",
-          "Padova",
-          "17:00"
-        ]
-      ],
-      "espn": [
-        [
-          "Mantova",
-          "Padova",
-          "17:00"
         ]
       ],
       "state": "matched"
@@ -183,65 +39,11 @@
         ]
       ],
       "state": "matched"
-    },
-    {
-      "league": "I2",
-      "local": [
-        [
-          "Sudtirol",
-          "Carrarese",
-          "17:00"
-        ]
-      ],
-      "espn": [
-        [
-          "Sudtirol",
-          "Carrarese",
-          "17:00"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "I2",
-      "local": [
-        [
-          "Virtus Entella",
-          "Benevento",
-          "17:00"
-        ]
-      ],
-      "espn": [
-        [
-          "Virtus Entella",
-          "Benevento",
-          "17:00"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "P1",
-      "local": [
-        [
-          "Santa Clara",
-          "Estrela",
-          "18:30"
-        ]
-      ],
-      "espn": [
-        [
-          "Santa Clara",
-          "Estrela",
-          "18:30"
-        ]
-      ],
-      "state": "matched"
     }
   ],
-  "all_agree": false,
-  "reference": "2026-12-27T16:51:43.890408+03:00",
+  "all_agree": true,
+  "reference": "2026-12-27T19:44:22.912396+03:00",
   "provider": "ESPN",
   "leagues": 14,
-  "checked": "2026-12-27T16:55:40.015786+03:00"
+  "checked": "2026-12-27T19:46:31.464310+03:00"
 }

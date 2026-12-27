@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-27",
+  "rows": [
+    {
+      "key": "I2|2026-12-27|Modena|Palermo",
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "14:30",
+        "home": "Modena",
+        "away": "Palermo",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        3,
+        1
+      ],
+      "match_id": "m_0jMXO9",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 605785,
+        "SportAPI": 19456575
+      }
+    }
+  ]
+}

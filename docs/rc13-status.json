@@ -1,41 +1,41 @@
 {
   "day": "2026-12-27",
-  "generated": "2026-12-27T16:58:45.502329+03:00",
-  "protocol": "5cfb39ae80d3d60dcf02a427eece89508e05ea4314910fa45f8270d83e75297f",
+  "generated": "2026-12-27T19:48:18.259729+03:00",
+  "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
   "active": "Package3",
   "promotion": false,
   "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
   "snapshot": "facb2e2a0cbe990b071c5f093a11bb45a091992db36bc0280354228a465b9a4d",
   "counts": {
-    "fixtures": 0,
-    "other": 45,
-    "pending": 0
+    "fixtures": 45,
+    "other": 0,
+    "pending": 154
   },
-  "settled": 0,
+  "settled": 251,
   "monitor": {
     "1X2": {
-      "n": 0,
+      "n": 3,
       "net": 0,
       "blocked": false
     },
     "HTFT": {
-      "n": 0,
+      "n": 1,
       "net": 0,
       "blocked": false
     },
     "BTTS": {
-      "n": 0,
+      "n": 27,
       "net": 0,
       "blocked": false
     },
     "OU 1.5": {
-      "n": 0,
+      "n": 1,
       "net": 0,
       "blocked": false
     },
     "OU 2.5": {
-      "n": 0,
-      "net": 0,
+      "n": 27,
+      "net": 1,
       "blocked": false
     },
     "OU 3.5": {
@@ -44,12 +44,12 @@
       "blocked": false
     },
     "CORNER 8.5": {
-      "n": 0,
+      "n": 16,
       "net": 0,
       "blocked": false
     },
     "CORNER 9.5": {
-      "n": 0,
+      "n": 27,
       "net": 0,
       "blocked": false
     },
@@ -60,11 +60,5391 @@
     }
   },
   "missing": 0,
-  "today": [],
-  "ranked": [],
-  "candidates": [],
-  "choices": [],
-  "recent": [],
+  "today": [
+    {
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "14:30",
+        "home": "Modena",
+        "away": "Palermo",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
+      "parent_sha": "6cd02d8d055c7ea047a5edfe8529374fbe7847b14e9f0a4ab969d30660bee904",
+      "parent_time": "2026-12-27T08:01:30.548970+03:00",
+      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
+      "snapshot": "facb2e2a0cbe990b071c5f093a11bb45a091992db36bc0280354228a465b9a4d",
+      "q": {
+        "1X2": {
+          "1": 0.4001466445854348,
+          "X": 0.314569195390733,
+          "2": 0.28528416002383217
+        },
+        "HTFT": {
+          "1/1": 0.2129396231484877,
+          "1/X": 0.06384900218592769,
+          "1/2": 0.02358143602826954,
+          "X/1": 0.15779910522153429,
+          "X/X": 0.20114450037962556,
+          "X/2": 0.11665230438079599,
+          "2/1": 0.02940791621541284,
+          "2/X": 0.049575692825179755,
+          "2/2": 0.14505041961476667
+        },
+        "BTTS": {
+          "no": 0.44031989167334773,
+          "yes": 0.5596801083266523
+        },
+        "OU 1.5": {
+          "under": 0.23968114482879366,
+          "over": 0.7603188551712063
+        },
+        "OU 2.5": {
+          "under": 0.4760170726718389,
+          "over": 0.5239829273281611
+        },
+        "OU 3.5": {
+          "under": 0.7076553584584273,
+          "over": 0.29234464154157264
+        },
+        "CORNER 8.5": {
+          "under": 0.42368567767923304,
+          "over": 0.576314322320767
+        },
+        "CORNER 9.5": {
+          "under": 0.5550062941819311,
+          "over": 0.4449937058180688
+        },
+        "CORNER 10.5": {
+          "under": 0.6772217945726411,
+          "over": 0.3227782054273589
+        }
+      },
+      "trial": {
+        "1X2": "PAS",
+        "HTFT": "PAS",
+        "BTTS": "yes",
+        "OU 1.5": "PAS",
+        "OU 2.5": "over",
+        "OU 3.5": "PAS",
+        "CORNER 8.5": "PAS",
+        "CORNER 9.5": "under",
+        "CORNER 10.5": "PAS"
+      },
+      "choices": {
+        "1X2": {
+          "model": "Geçiş",
+          "top": "1",
+          "prob": 0.4001466445854348,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "HTFT": {
+          "model": "Geçiş",
+          "top": "1/1",
+          "prob": 0.2129396231484877,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "BTTS": {
+          "model": "RC12",
+          "top": "yes",
+          "prob": 0.5596801083266523,
+          "pick": "yes",
+          "listed": false,
+          "rank": -0.013189440955640584,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 1.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.7603188551712063,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "OU 2.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.5239829273281611,
+          "pick": "over",
+          "listed": false,
+          "rank": 0.0015309591149195827,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 3.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.7076553584584273,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Doğrulama koşulları sağlanmadı"
+        },
+        "CORNER 8.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.576314322320767,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "CORNER 9.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.5550062941819311,
+          "pick": "under",
+          "listed": true,
+          "rank": 0.04451132209985162,
+          "reason": "İki dönemde doğrulandı"
+        },
+        "CORNER 10.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.6772217945726411,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        }
+      },
+      "health": {
+        "lineups": 0,
+        "excluded": 0,
+        "suspension": 0,
+        "injury": 0,
+        "adjusted": false
+      },
+      "draw": true,
+      "draw_p": 0.2889575666167432,
+      "method": "RC12",
+      "captured": "2026-12-27T08:01:58.507507+03:00",
+      "checksum": "f7efa3d283ba38be62c7d1aabe6de80271e64ad46ba4b589a39c8c64b1cfdc62"
+    },
+    {
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "17:00",
+        "home": "Catanzaro",
+        "away": "Empoli",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
+      "parent_sha": "5e7d581b994910c2a927bd817a431a2638b040bd1c14188d9df26697f46948bf",
+      "parent_time": "2026-12-27T08:01:30.544383+03:00",
+      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
+      "snapshot": "facb2e2a0cbe990b071c5f093a11bb45a091992db36bc0280354228a465b9a4d",
+      "q": {
+        "1X2": {
+          "1": 0.549097746622499,
+          "X": 0.2591050667096127,
+          "2": 0.19179718666788823
+        },
+        "HTFT": {
+          "1/1": 0.36921426715237526,
+          "1/X": 0.05041981305714919,
+          "1/2": 0.014803032895331775,
+          "X/1": 0.14597549609376162,
+          "X/X": 0.15911051524953904,
+          "X/2": 0.07376893013921891,
+          "2/1": 0.0339079833763621,
+          "2/X": 0.04957473840292446,
+          "2/2": 0.10322522363333755
+        },
+        "BTTS": {
+          "no": 0.40150458494939567,
+          "yes": 0.5984954150506043
+        },
+        "OU 1.5": {
+          "under": 0.17981129155296072,
+          "over": 0.8201887084470393
+        },
+        "OU 2.5": {
+          "under": 0.4257140162443305,
+          "over": 0.5742859837556695
+        },
+        "OU 3.5": {
+          "under": 0.6220374769192099,
+          "over": 0.3779625230807902
+        },
+        "CORNER 8.5": {
+          "under": 0.28649919479731323,
+          "over": 0.7135008052026868
+        },
+        "CORNER 9.5": {
+          "under": 0.4053722759135445,
+          "over": 0.5946277240864555
+        },
+        "CORNER 10.5": {
+          "under": 0.530096401528332,
+          "over": 0.46990359847166796
+        }
+      },
+      "trial": {
+        "1X2": "PAS",
+        "HTFT": "PAS",
+        "BTTS": "yes",
+        "OU 1.5": "PAS",
+        "OU 2.5": "over",
+        "OU 3.5": "PAS",
+        "CORNER 8.5": "over",
+        "CORNER 9.5": "over",
+        "CORNER 10.5": "PAS"
+      },
+      "choices": {
+        "1X2": {
+          "model": "Geçiş",
+          "top": "1",
+          "prob": 0.549097746622499,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "HTFT": {
+          "model": "Geçiş",
+          "top": "1/1",
+          "prob": 0.36921426715237526,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "BTTS": {
+          "model": "RC12",
+          "top": "yes",
+          "prob": 0.5984954150506043,
+          "pick": "yes",
+          "listed": false,
+          "rank": 0.0023366817339402386,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 1.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.8201887084470393,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "OU 2.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.5742859837556695,
+          "pick": "over",
+          "listed": false,
+          "rank": 0.021652181685922957,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 3.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.6220374769192099,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Doğrulama koşulları sağlanmadı"
+        },
+        "CORNER 8.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.7135008052026868,
+          "pick": "over",
+          "listed": true,
+          "rank": 0.07193848022396529,
+          "reason": "İki dönemde doğrulandı"
+        },
+        "CORNER 9.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.5946277240864555,
+          "pick": "over",
+          "listed": false,
+          "rank": 0.060359894061661354,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "CORNER 10.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.530096401528332,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        }
+      },
+      "health": {
+        "lineups": 0,
+        "excluded": 0,
+        "suspension": 0,
+        "injury": 0,
+        "adjusted": false
+      },
+      "draw": false,
+      "draw_p": 0.253828879516816,
+      "method": "RC12",
+      "captured": "2026-12-27T08:01:58.505412+03:00",
+      "checksum": "cd33036f4286edc640e1fbee51c49588c8a04fcb5bf1bdbe18c508700ed680db"
+    },
+    {
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "17:00",
+        "home": "Cremonese",
+        "away": "Ascoli",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
+      "parent_sha": "65198e94f3e85180c6d6129860088bbf901fdfb7e557a0d9fd89c7c4188a3278",
+      "parent_time": "2026-12-27T08:01:30.546678+03:00",
+      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
+      "snapshot": "facb2e2a0cbe990b071c5f093a11bb45a091992db36bc0280354228a465b9a4d",
+      "q": {
+        "1X2": {
+          "1": 0.48057070268583885,
+          "X": 0.2645406311365371,
+          "2": 0.2548886661776242
+        },
+        "HTFT": {
+          "1/1": 0.29728180149035427,
+          "1/X": 0.05752943413271632,
+          "1/2": 0.018654263192118346,
+          "X/1": 0.16125525980340213,
+          "X/X": 0.1419887905445527,
+          "X/2": 0.09296174046841171,
+          "2/1": 0.022033641392082488,
+          "2/X": 0.06502240645926805,
+          "2/2": 0.1432726625170941
+        },
+        "BTTS": {
+          "no": 0.42092108240713355,
+          "yes": 0.5790789175928664
+        },
+        "OU 1.5": {
+          "under": 0.21151979129559995,
+          "over": 0.7884802087044
+        },
+        "OU 2.5": {
+          "under": 0.46957841656879185,
+          "over": 0.5304215834312082
+        },
+        "OU 3.5": {
+          "under": 0.6702025126073853,
+          "over": 0.3297974873926147
+        },
+        "CORNER 8.5": {
+          "under": 0.3636848414776599,
+          "over": 0.6363151585223401
+        },
+        "CORNER 9.5": {
+          "under": 0.49176244549467385,
+          "over": 0.5082375545053262
+        },
+        "CORNER 10.5": {
+          "under": 0.5994178580958935,
+          "over": 0.40058214190410646
+        }
+      },
+      "trial": {
+        "1X2": "PAS",
+        "HTFT": "PAS",
+        "BTTS": "yes",
+        "OU 1.5": "PAS",
+        "OU 2.5": "over",
+        "OU 3.5": "PAS",
+        "CORNER 8.5": "PAS",
+        "CORNER 9.5": "over",
+        "CORNER 10.5": "PAS"
+      },
+      "choices": {
+        "1X2": {
+          "model": "Geçiş",
+          "top": "1",
+          "prob": 0.48057070268583885,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "HTFT": {
+          "model": "Geçiş",
+          "top": "1/1",
+          "prob": 0.29728180149035427,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "BTTS": {
+          "model": "RC12",
+          "top": "yes",
+          "prob": 0.5790789175928664,
+          "pick": "yes",
+          "listed": false,
+          "rank": -0.005429917249154913,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 1.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.7884802087044,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "OU 2.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.5304215834312082,
+          "pick": "over",
+          "listed": false,
+          "rank": 0.004106421556138406,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 3.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.6702025126073853,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Doğrulama koşulları sağlanmadı"
+        },
+        "CORNER 8.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.6363151585223401,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "CORNER 9.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.5082375545053262,
+          "pick": "over",
+          "listed": true,
+          "rank": 0.025803826229209625,
+          "reason": "İki dönemde doğrulandı"
+        },
+        "CORNER 10.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.5994178580958935,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        }
+      },
+      "health": {
+        "lineups": 0,
+        "excluded": 0,
+        "suspension": 0,
+        "injury": 0,
+        "adjusted": false
+      },
+      "draw": false,
+      "draw_p": 0.2710323603114329,
+      "method": "RC12",
+      "captured": "2026-12-27T08:01:58.506473+03:00",
+      "checksum": "65ed68db754df2e9a61e50f5dfa47ed904864965a0273007da4634e18b78e4af"
+    },
+    {
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "17:00",
+        "home": "Sudtirol",
+        "away": "Carrarese",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
+      "parent_sha": "affd2a8298f84d450c52bc07b0db57f492333b29c282d3d90a9ed71d81fa85d0",
+      "parent_time": "2026-12-27T08:01:30.551275+03:00",
+      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
+      "snapshot": "facb2e2a0cbe990b071c5f093a11bb45a091992db36bc0280354228a465b9a4d",
+      "q": {
+        "1X2": {
+          "1": 0.3083697595392487,
+          "X": 0.35316032997820296,
+          "2": 0.33846991048254843
+        },
+        "HTFT": {
+          "1/1": 0.17494939885408303,
+          "1/X": 0.058586313124706045,
+          "1/2": 0.025632612191532594,
+          "X/1": 0.1094301688948944,
+          "X/X": 0.22960962269840693,
+          "X/2": 0.14537768650306462,
+          "2/1": 0.023990191790271266,
+          "2/X": 0.06496439415508999,
+          "2/2": 0.16745961178795124
+        },
+        "BTTS": {
+          "no": 0.46646248631164666,
+          "yes": 0.5335375136883533
+        },
+        "OU 1.5": {
+          "under": 0.26778171123736383,
+          "over": 0.7322182887626362
+        },
+        "OU 2.5": {
+          "under": 0.5535376123212886,
+          "over": 0.4464623876787114
+        },
+        "OU 3.5": {
+          "under": 0.7408139757320875,
+          "over": 0.25918602426791254
+        },
+        "CORNER 8.5": {
+          "under": 0.40844844317452567,
+          "over": 0.5915515568254743
+        },
+        "CORNER 9.5": {
+          "under": 0.5392507772302721,
+          "over": 0.46074922276972785
+        },
+        "CORNER 10.5": {
+          "under": 0.6559692526998403,
+          "over": 0.3440307473001597
+        }
+      },
+      "trial": {
+        "1X2": "PAS",
+        "HTFT": "PAS",
+        "BTTS": "yes",
+        "OU 1.5": "PAS",
+        "OU 2.5": "under",
+        "OU 3.5": "PAS",
+        "CORNER 8.5": "PAS",
+        "CORNER 9.5": "under",
+        "CORNER 10.5": "PAS"
+      },
+      "choices": {
+        "1X2": {
+          "model": "Geçiş",
+          "top": "X",
+          "prob": 0.35316032997820296,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "HTFT": {
+          "model": "Geçiş",
+          "top": "X/X",
+          "prob": 0.22960962269840693,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "BTTS": {
+          "model": "RC12",
+          "top": "yes",
+          "prob": 0.5335375136883533,
+          "pick": "yes",
+          "listed": false,
+          "rank": -0.02364647881096016,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 1.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.7322182887626362,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "OU 2.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.5535376123212886,
+          "pick": "under",
+          "listed": false,
+          "rank": 0.013352833112170592,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 3.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.7408139757320875,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Doğrulama koşulları sağlanmadı"
+        },
+        "CORNER 8.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.5915515568254743,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "CORNER 9.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.5392507772302721,
+          "pick": "under",
+          "listed": true,
+          "rank": 0.038209115319188025,
+          "reason": "İki dönemde doğrulandı"
+        },
+        "CORNER 10.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.6559692526998403,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        }
+      },
+      "health": {
+        "lineups": 0,
+        "excluded": 0,
+        "suspension": 0,
+        "injury": 0,
+        "adjusted": false
+      },
+      "draw": true,
+      "draw_p": 0.31396877039561244,
+      "method": "RC12",
+      "captured": "2026-12-27T08:01:58.508536+03:00",
+      "checksum": "121afde3a118ab8e2a6f7bd6286039c75b22d7c9b0736a5a2caf731b30dea8c6"
+    },
+    {
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "17:00",
+        "home": "Coventry",
+        "away": "Chelsea",
+        "league_code": "E0",
+        "source": "Football-data.co.uk"
+      },
+      "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
+      "parent_sha": "f1c9407a76198488bd441a6abadb443e2157bac8c6564ae580f2951aa7e92c25",
+      "parent_time": "2026-12-27T08:01:30.539128+03:00",
+      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
+      "snapshot": "facb2e2a0cbe990b071c5f093a11bb45a091992db36bc0280354228a465b9a4d",
+      "q": {
+        "1X2": {
+          "1": 0.22485800409932138,
+          "X": 0.2849694128302713,
+          "2": 0.49017258307040723
+        },
+        "HTFT": {
+          "1/1": 0.12844347644175905,
+          "1/X": 0.07000033490125973,
+          "1/2": 0.032973098043507336,
+          "X/1": 0.08127367340843361,
+          "X/X": 0.16826501389295,
+          "X/2": 0.19114985616918972,
+          "2/1": 0.015140854249128723,
+          "2/X": 0.04670406403606152,
+          "2/2": 0.26604962885771016
+        },
+        "BTTS": {
+          "no": 0.423367418815666,
+          "yes": 0.576632581184334
+        },
+        "OU 1.5": {
+          "under": 0.1973131650749279,
+          "over": 0.8026868349250721
+        },
+        "OU 2.5": {
+          "under": 0.4358999242920901,
+          "over": 0.5641000757079099
+        },
+        "OU 3.5": {
+          "under": 0.6495548505630543,
+          "over": 0.3504451494369457
+        },
+        "CORNER 8.5": {
+          "under": 0.3563455201674106,
+          "over": 0.6436544798325894
+        },
+        "CORNER 9.5": {
+          "under": 0.48380011292232095,
+          "over": 0.516199887077679
+        },
+        "CORNER 10.5": {
+          "under": 0.6046055972120921,
+          "over": 0.395394402787908
+        }
+      },
+      "trial": {
+        "1X2": "PAS",
+        "HTFT": "PAS",
+        "BTTS": "yes",
+        "OU 1.5": "PAS",
+        "OU 2.5": "over",
+        "OU 3.5": "PAS",
+        "CORNER 8.5": "PAS",
+        "CORNER 9.5": "over",
+        "CORNER 10.5": "PAS"
+      },
+      "choices": {
+        "1X2": {
+          "model": "Geçiş",
+          "top": "2",
+          "prob": 0.49017258307040723,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "HTFT": {
+          "model": "Geçiş",
+          "top": "2/2",
+          "prob": 0.26604962885771016,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "BTTS": {
+          "model": "RC12",
+          "top": "yes",
+          "prob": 0.576632581184334,
+          "pick": "yes",
+          "listed": false,
+          "rank": -0.006408451812567883,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 1.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.8026868349250721,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "OU 2.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.5641000757079099,
+          "pick": "over",
+          "listed": false,
+          "rank": 0.017577818466819096,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 3.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.6495548505630543,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Doğrulama koşulları sağlanmadı"
+        },
+        "CORNER 8.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.6436544798325894,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "CORNER 9.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.516199887077679,
+          "pick": "over",
+          "listed": true,
+          "rank": 0.028988759258150785,
+          "reason": "İki dönemde doğrulandı"
+        },
+        "CORNER 10.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.6046055972120921,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        }
+      },
+      "health": {
+        "lineups": 0,
+        "excluded": 0,
+        "suspension": 0,
+        "injury": 0,
+        "adjusted": false
+      },
+      "draw": true,
+      "draw_p": 0.27654251525095225,
+      "method": "RC12",
+      "captured": "2026-12-27T08:01:58.502895+03:00",
+      "checksum": "8b05914acb32c078daf9771dff021811189a9aa606a13befddb0e9a3ca8fcdda"
+    },
+    {
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "17:00",
+        "home": "Mantova",
+        "away": "Padova",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
+      "parent_sha": "50e3541635a574bd0e13cd7ab8209c930749b9d64a36f5f58284b9f84ef49bf5",
+      "parent_time": "2026-12-27T08:01:30.547831+03:00",
+      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
+      "snapshot": "facb2e2a0cbe990b071c5f093a11bb45a091992db36bc0280354228a465b9a4d",
+      "q": {
+        "1X2": {
+          "1": 0.6318236609916117,
+          "X": 0.24791240002685902,
+          "2": 0.12026393898152939
+        },
+        "HTFT": {
+          "1/1": 0.39477037345726257,
+          "1/X": 0.056116207621388976,
+          "1/2": 0.012425982290922058,
+          "X/1": 0.18830176529671228,
+          "X/X": 0.1432220958448397,
+          "X/2": 0.05422939210345063,
+          "2/1": 0.048751522237636895,
+          "2/X": 0.048574096560630366,
+          "2/2": 0.053608564587156696
+        },
+        "BTTS": {
+          "no": 0.491647426306385,
+          "yes": 0.508352573693615
+        },
+        "OU 1.5": {
+          "under": 0.18307306990491323,
+          "over": 0.8169269300950868
+        },
+        "OU 2.5": {
+          "under": 0.41715952659352984,
+          "over": 0.5828404734064702
+        },
+        "OU 3.5": {
+          "under": 0.6264264858725712,
+          "over": 0.37357351412742873
+        },
+        "CORNER 8.5": {
+          "under": 0.2949397893177218,
+          "over": 0.7050602106822782
+        },
+        "CORNER 9.5": {
+          "under": 0.41511596958494645,
+          "over": 0.5848840304150535
+        },
+        "CORNER 10.5": {
+          "under": 0.5431519124374673,
+          "over": 0.4568480875625327
+        }
+      },
+      "trial": {
+        "1X2": "PAS",
+        "HTFT": "PAS",
+        "BTTS": "yes",
+        "OU 1.5": "PAS",
+        "OU 2.5": "over",
+        "OU 3.5": "PAS",
+        "CORNER 8.5": "over",
+        "CORNER 9.5": "over",
+        "CORNER 10.5": "PAS"
+      },
+      "choices": {
+        "1X2": {
+          "model": "Geçiş",
+          "top": "1",
+          "prob": 0.6318236609916117,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "HTFT": {
+          "model": "Geçiş",
+          "top": "1/1",
+          "prob": 0.39477037345726257,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "BTTS": {
+          "model": "RC12",
+          "top": "yes",
+          "prob": 0.508352573693615,
+          "pick": "yes",
+          "listed": false,
+          "rank": -0.03372045480885551,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 1.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.8169269300950868,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "OU 2.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.5828404734064702,
+          "pick": "over",
+          "listed": false,
+          "rank": 0.025073977546243208,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 3.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.6264264858725712,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Doğrulama koşulları sağlanmadı"
+        },
+        "CORNER 8.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.7050602106822782,
+          "pick": "over",
+          "listed": true,
+          "rank": 0.06856224241580186,
+          "reason": "İki dönemde doğrulandı"
+        },
+        "CORNER 9.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.5848840304150535,
+          "pick": "over",
+          "listed": false,
+          "rank": 0.056462416593100584,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "CORNER 10.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.5431519124374673,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        }
+      },
+      "health": {
+        "lineups": 0,
+        "excluded": 0,
+        "suspension": 0,
+        "injury": 0,
+        "adjusted": false
+      },
+      "draw": false,
+      "draw_p": 0.19815658841553407,
+      "method": "RC12",
+      "captured": "2026-12-27T08:01:58.506985+03:00",
+      "checksum": "7fe79fe839175545fba787befdb217aa317cc0e28426584bee8fe764d5a3958e"
+    },
+    {
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "17:00",
+        "home": "Arezzo",
+        "away": "Vicenza",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
+      "parent_sha": "e648aa87c3cf7b4f4b761eff443162720b8ae0c6ca0e4c3aa4af261535af8a6c",
+      "parent_time": "2026-12-27T08:01:30.543206+03:00",
+      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
+      "snapshot": "facb2e2a0cbe990b071c5f093a11bb45a091992db36bc0280354228a465b9a4d",
+      "q": {
+        "1X2": {
+          "1": 0.4269874167885466,
+          "X": 0.32468200419574367,
+          "2": 0.24833057901570968
+        },
+        "HTFT": {
+          "1/1": 0.2271121630709652,
+          "1/X": 0.06906180385378563,
+          "1/2": 0.015892535139112453,
+          "X/1": 0.16794509882561828,
+          "X/X": 0.1943808193522146,
+          "X/2": 0.11191737781993943,
+          "2/1": 0.03193015489196311,
+          "2/X": 0.061239380989743394,
+          "2/2": 0.1205206660566578
+        },
+        "BTTS": {
+          "no": 0.45813694267136207,
+          "yes": 0.5418630573286379
+        },
+        "OU 1.5": {
+          "under": 0.2492888244482261,
+          "over": 0.7507111755517739
+        },
+        "OU 2.5": {
+          "under": 0.510399584806475,
+          "over": 0.48960041519352504
+        },
+        "OU 3.5": {
+          "under": 0.7193870301910802,
+          "over": 0.2806129698089198
+        },
+        "CORNER 8.5": {
+          "under": 0.3544954787125213,
+          "over": 0.6455045212874787
+        },
+        "CORNER 9.5": {
+          "under": 0.48178498510746803,
+          "over": 0.518215014892532
+        },
+        "CORNER 10.5": {
+          "under": 0.6064446353204294,
+          "over": 0.39355536467957064
+        }
+      },
+      "trial": {
+        "1X2": "PAS",
+        "HTFT": "PAS",
+        "BTTS": "yes",
+        "OU 1.5": "PAS",
+        "OU 2.5": "under",
+        "OU 3.5": "PAS",
+        "CORNER 8.5": "PAS",
+        "CORNER 9.5": "over",
+        "CORNER 10.5": "PAS"
+      },
+      "choices": {
+        "1X2": {
+          "model": "Geçiş",
+          "top": "1",
+          "prob": 0.4269874167885466,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "HTFT": {
+          "model": "Geçiş",
+          "top": "1/1",
+          "prob": 0.2271121630709652,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "BTTS": {
+          "model": "RC12",
+          "top": "yes",
+          "prob": 0.5418630573286379,
+          "pick": "yes",
+          "listed": false,
+          "rank": -0.02031626135484632,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 1.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.7507111755517739,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "OU 2.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.510399584806475,
+          "pick": "under",
+          "listed": false,
+          "rank": -0.0039023778937548725,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 3.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.7193870301910802,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Doğrulama koşulları sağlanmadı"
+        },
+        "CORNER 8.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.6455045212874787,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "CORNER 9.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.518215014892532,
+          "pick": "over",
+          "listed": true,
+          "rank": 0.02979481038409195,
+          "reason": "İki dönemde doğrulandı"
+        },
+        "CORNER 10.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.6064446353204294,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        }
+      },
+      "health": {
+        "lineups": 0,
+        "excluded": 0,
+        "suspension": 0,
+        "injury": 0,
+        "adjusted": false
+      },
+      "draw": true,
+      "draw_p": 0.2943273915435351,
+      "method": "RC12",
+      "captured": "2026-12-27T08:01:58.504857+03:00",
+      "checksum": "fd61b27bea315f0e5aa1a2721b9b71b9c4915c7ea1d307bfb6eb61d50521f53f"
+    },
+    {
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "17:00",
+        "home": "Virtus Entella",
+        "away": "Benevento",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
+      "parent_sha": "921e8882918fe4da72de61f14b9ffecec0a75f0038d30079cd029ebb55230a7a",
+      "parent_time": "2026-12-27T08:01:30.552427+03:00",
+      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
+      "snapshot": "facb2e2a0cbe990b071c5f093a11bb45a091992db36bc0280354228a465b9a4d",
+      "q": {
+        "1X2": {
+          "1": 0.2872079063182001,
+          "X": 0.3252715578937567,
+          "2": 0.38752053578804324
+        },
+        "HTFT": {
+          "1/1": 0.14663729335657505,
+          "1/X": 0.05531700530909019,
+          "1/2": 0.021333884979584695,
+          "X/1": 0.12238153633935554,
+          "X/X": 0.20522778712621292,
+          "X/2": 0.11401899535950714,
+          "2/1": 0.018189076622269495,
+          "2/X": 0.0647267654584536,
+          "2/2": 0.2521676554489514
+        },
+        "BTTS": {
+          "no": 0.4796603258403713,
+          "yes": 0.5203396741596287
+        },
+        "OU 1.5": {
+          "under": 0.2754461741161288,
+          "over": 0.7245538258838712
+        },
+        "OU 2.5": {
+          "under": 0.5305836763121244,
+          "over": 0.46941632368787556
+        },
+        "OU 3.5": {
+          "under": 0.7491238447869116,
+          "over": 0.25087615521308837
+        },
+        "CORNER 8.5": {
+          "under": 0.39687733181000917,
+          "over": 0.6031226681899908
+        },
+        "CORNER 9.5": {
+          "under": 0.5271491442704245,
+          "over": 0.4728508557295755
+        },
+        "CORNER 10.5": {
+          "under": 0.6548956638900932,
+          "over": 0.34510433610990676
+        }
+      },
+      "trial": {
+        "1X2": "PAS",
+        "HTFT": "PAS",
+        "BTTS": "yes",
+        "OU 1.5": "PAS",
+        "OU 2.5": "under",
+        "OU 3.5": "PAS",
+        "CORNER 8.5": "PAS",
+        "CORNER 9.5": "under",
+        "CORNER 10.5": "PAS"
+      },
+      "choices": {
+        "1X2": {
+          "model": "Geçiş",
+          "top": "2",
+          "prob": 0.38752053578804324,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "HTFT": {
+          "model": "Geçiş",
+          "top": "2/2",
+          "prob": 0.2521676554489514,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "BTTS": {
+          "model": "RC12",
+          "top": "yes",
+          "prob": 0.5203396741596287,
+          "pick": "yes",
+          "listed": false,
+          "rank": -0.028925614622450024,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 1.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.7245538258838712,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "OU 2.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.5305836763121244,
+          "pick": "under",
+          "listed": false,
+          "rank": 0.004171258708504921,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 3.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.7491238447869116,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Doğrulama koşulları sağlanmadı"
+        },
+        "CORNER 8.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.6031226681899908,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "CORNER 9.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.5271491442704245,
+          "pick": "under",
+          "listed": true,
+          "rank": 0.03336846213524895,
+          "reason": "İki dönemde doğrulandı"
+        },
+        "CORNER 10.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.6548956638900932,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        }
+      },
+      "health": {
+        "lineups": 0,
+        "excluded": 0,
+        "suspension": 0,
+        "injury": 0,
+        "adjusted": false
+      },
+      "draw": true,
+      "draw_p": 0.29360212547890546,
+      "method": "RC12",
+      "captured": "2026-12-27T08:01:58.509035+03:00",
+      "checksum": "6c3e52419116e74fdb40c9225c741d8edcdb3c53516b1964a096eb88bbfdbd88"
+    },
+    {
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "18:30",
+        "home": "Santa Clara",
+        "away": "Estrela",
+        "league_code": "P1",
+        "source": "Football-data.co.uk"
+      },
+      "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
+      "parent_sha": "1087c8d3435bc94d132422d31a99cb51a10ba95a398bfe36aafc84910f0f9c30",
+      "parent_time": "2026-12-27T08:01:30.553568+03:00",
+      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
+      "snapshot": "facb2e2a0cbe990b071c5f093a11bb45a091992db36bc0280354228a465b9a4d",
+      "q": {
+        "1X2": {
+          "1": 0.5464576032245304,
+          "X": 0.2674258933065509,
+          "2": 0.18611650346891861
+        },
+        "HTFT": {
+          "1/1": 0.29770800505249095,
+          "1/X": 0.055393533707901906,
+          "1/2": 0.01731503635831057,
+          "X/1": 0.21913674080982548,
+          "X/X": 0.16793503756921205,
+          "X/2": 0.08215733634459792,
+          "2/1": 0.02961285736221392,
+          "2/X": 0.04409732202943698,
+          "2/2": 0.08664413076601013
+        },
+        "BTTS": {
+          "no": 0.48652820108518413,
+          "yes": 0.5134717989148159
+        },
+        "OU 1.5": {
+          "under": 0.2446112655398478,
+          "over": 0.7553887344601522
+        },
+        "OU 2.5": {
+          "under": 0.5001437345448696,
+          "over": 0.49985626545513046
+        },
+        "OU 3.5": {
+          "under": 0.7137326740910048,
+          "over": 0.2862673259089951
+        },
+        "CORNER 8.5": {
+          "under": 0.36917654509283393,
+          "over": 0.6308234549071661
+        },
+        "CORNER 9.5": {
+          "under": 0.4976872363821403,
+          "over": 0.5023127636178597
+        },
+        "CORNER 10.5": {
+          "under": 0.6147658472396167,
+          "over": 0.3852341527603833
+        }
+      },
+      "trial": {
+        "1X2": "PAS",
+        "HTFT": "PAS",
+        "BTTS": "yes",
+        "OU 1.5": "PAS",
+        "OU 2.5": "under",
+        "OU 3.5": "PAS",
+        "CORNER 8.5": "PAS",
+        "CORNER 9.5": "over",
+        "CORNER 10.5": "PAS"
+      },
+      "choices": {
+        "1X2": {
+          "model": "Geçiş",
+          "top": "1",
+          "prob": 0.5464576032245304,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "HTFT": {
+          "model": "Geçiş",
+          "top": "1/1",
+          "prob": 0.29770800505249095,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "BTTS": {
+          "model": "RC12",
+          "top": "yes",
+          "prob": 0.5134717989148159,
+          "pick": "yes",
+          "listed": false,
+          "rank": -0.03167276472037515,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 1.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.7553887344601522,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "OU 2.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.5001437345448696,
+          "pick": "under",
+          "listed": false,
+          "rank": -0.008004717998397018,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 3.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.7137326740910048,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Doğrulama koşulları sağlanmadı"
+        },
+        "CORNER 8.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.6308234549071661,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "CORNER 9.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.5023127636178597,
+          "pick": "over",
+          "listed": true,
+          "rank": 0.023433909874223044,
+          "reason": "İki dönemde doğrulandı"
+        },
+        "CORNER 10.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.6147658472396167,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        }
+      },
+      "health": {
+        "lineups": 0,
+        "excluded": 0,
+        "suspension": 0,
+        "injury": 0,
+        "adjusted": false
+      },
+      "draw": false,
+      "draw_p": 0.2652856342087772,
+      "method": "RC12",
+      "captured": "2026-12-27T08:01:58.509553+03:00",
+      "checksum": "2ad26f9d4958e8dfc6f9d059f178be9533c70e050c63e2caa296e6edf180ec0d"
+    },
+    {
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "19:15",
+        "home": "Cesena",
+        "away": "Pisa",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
+      "parent_sha": "11f3bfd384b18b3b26ab2df43b7a30c38f6c0759e02a216b06b18bd81c977d37",
+      "parent_time": "2026-12-27T08:01:30.545537+03:00",
+      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
+      "snapshot": "facb2e2a0cbe990b071c5f093a11bb45a091992db36bc0280354228a465b9a4d",
+      "q": {
+        "1X2": {
+          "1": 0.23844419297533992,
+          "X": 0.3080854096381261,
+          "2": 0.45347039738653405
+        },
+        "HTFT": {
+          "1/1": 0.11942819070445096,
+          "1/X": 0.0620425384451007,
+          "1/2": 0.03788516360563351,
+          "X/1": 0.10402759123035994,
+          "X/X": 0.1650385058985899,
+          "X/2": 0.14593663150099778,
+          "2/1": 0.014988411040528997,
+          "2/X": 0.0810043652944355,
+          "2/2": 0.2696486022799028
+        },
+        "BTTS": {
+          "no": 0.36888339577340523,
+          "yes": 0.6311166042265948
+        },
+        "OU 1.5": {
+          "under": 0.16338879760244174,
+          "over": 0.8366112023975583
+        },
+        "OU 2.5": {
+          "under": 0.39684053201156666,
+          "over": 0.6031594679884333
+        },
+        "OU 3.5": {
+          "under": 0.5945070063138165,
+          "over": 0.4054929936861836
+        },
+        "CORNER 8.5": {
+          "under": 0.2744753700812408,
+          "over": 0.7255246299187592
+        },
+        "CORNER 9.5": {
+          "under": 0.39135849896846964,
+          "over": 0.6086415010315304
+        },
+        "CORNER 10.5": {
+          "under": 0.5378918997132653,
+          "over": 0.46210810028673466
+        }
+      },
+      "trial": {
+        "1X2": "PAS",
+        "HTFT": "PAS",
+        "BTTS": "yes",
+        "OU 1.5": "PAS",
+        "OU 2.5": "over",
+        "OU 3.5": "PAS",
+        "CORNER 8.5": "over",
+        "CORNER 9.5": "over",
+        "CORNER 10.5": "PAS"
+      },
+      "choices": {
+        "1X2": {
+          "model": "Geçiş",
+          "top": "2",
+          "prob": 0.45347039738653405,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "HTFT": {
+          "model": "Geçiş",
+          "top": "2/2",
+          "prob": 0.2696486022799028,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "BTTS": {
+          "model": "RC12",
+          "top": "yes",
+          "prob": 0.6311166042265948,
+          "pick": "yes",
+          "listed": false,
+          "rank": 0.015385157404336415,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 1.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.8366112023975583,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "OU 2.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.6031594679884333,
+          "pick": "over",
+          "listed": false,
+          "rank": 0.03320157537902848,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 3.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.5945070063138165,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Doğrulama koşulları sağlanmadı"
+        },
+        "CORNER 8.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.7255246299187592,
+          "pick": "over",
+          "listed": true,
+          "rank": 0.07674801011039428,
+          "reason": "İki dönemde doğrulandı"
+        },
+        "CORNER 9.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.6086415010315304,
+          "pick": "over",
+          "listed": false,
+          "rank": 0.06596540483969131,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "CORNER 10.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.5378918997132653,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        }
+      },
+      "health": {
+        "lineups": 0,
+        "excluded": 0,
+        "suspension": 0,
+        "injury": 0,
+        "adjusted": false
+      },
+      "draw": false,
+      "draw_p": 0.25650116710810283,
+      "method": "RC12",
+      "captured": "2026-12-27T08:01:58.505940+03:00",
+      "checksum": "20f36ab74646a77ca4b8c8a4c4a6894451b5bd8456a13e5f850e8958b3480912"
+    },
+    {
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "19:30",
+        "home": "Man United",
+        "away": "Nott'm Forest",
+        "league_code": "E0",
+        "source": "Football-data.co.uk"
+      },
+      "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
+      "parent_sha": "4b2a335067a00b619c69d66c9da2051aa7af3751e8bad2d2bada9385ae823591",
+      "parent_time": "2026-12-27T08:01:30.541982+03:00",
+      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
+      "snapshot": "facb2e2a0cbe990b071c5f093a11bb45a091992db36bc0280354228a465b9a4d",
+      "q": {
+        "1X2": {
+          "1": 0.397221032727789,
+          "X": 0.2720918772461321,
+          "2": 0.33068709002607893
+        },
+        "HTFT": {
+          "1/1": 0.24334275024202767,
+          "1/X": 0.05986221885830156,
+          "1/2": 0.030551356728961206,
+          "X/1": 0.12831311697871414,
+          "X/X": 0.15057952036337047,
+          "X/2": 0.11952445138269416,
+          "2/1": 0.025565165507047183,
+          "2/X": 0.06165013802446007,
+          "2/2": 0.18061128191442358
+        },
+        "BTTS": {
+          "no": 0.4525007785948223,
+          "yes": 0.5474992214051777
+        },
+        "OU 1.5": {
+          "under": 0.2518422753094275,
+          "over": 0.7481577246905725
+        },
+        "OU 2.5": {
+          "under": 0.4786195021382622,
+          "over": 0.5213804978617378
+        },
+        "OU 3.5": {
+          "under": 0.7224881569471722,
+          "over": 0.2775118430528279
+        },
+        "CORNER 8.5": {
+          "under": 0.3210713535772569,
+          "over": 0.6789286464227431
+        },
+        "CORNER 9.5": {
+          "under": 0.4448074364387049,
+          "over": 0.5551925635612951
+        },
+        "CORNER 10.5": {
+          "under": 0.6002002201867929,
+          "over": 0.39979977981320713
+        }
+      },
+      "trial": {
+        "1X2": "PAS",
+        "HTFT": "PAS",
+        "BTTS": "yes",
+        "OU 1.5": "PAS",
+        "OU 2.5": "over",
+        "OU 3.5": "PAS",
+        "CORNER 8.5": "PAS",
+        "CORNER 9.5": "over",
+        "CORNER 10.5": "PAS"
+      },
+      "choices": {
+        "1X2": {
+          "model": "Geçiş",
+          "top": "1",
+          "prob": 0.397221032727789,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "HTFT": {
+          "model": "Geçiş",
+          "top": "1/1",
+          "prob": 0.24334275024202767,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "BTTS": {
+          "model": "RC12",
+          "top": "yes",
+          "prob": 0.5474992214051777,
+          "pick": "yes",
+          "listed": false,
+          "rank": -0.01806179572423041,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 1.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.7481577246905725,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "OU 2.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.5213804978617378,
+          "pick": "over",
+          "listed": false,
+          "rank": 0.0004899873283502601,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 3.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.7224881569471722,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Doğrulama koşulları sağlanmadı"
+        },
+        "CORNER 8.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.6789286464227431,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "CORNER 9.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.5551925635612951,
+          "pick": "over",
+          "listed": true,
+          "rank": 0.0445858298515972,
+          "reason": "İki dönemde doğrulandı"
+        },
+        "CORNER 10.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.6002002201867929,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        }
+      },
+      "health": {
+        "lineups": 0,
+        "excluded": 0,
+        "suspension": 0,
+        "injury": 0,
+        "adjusted": false
+      },
+      "draw": true,
+      "draw_p": 0.2757829938564656,
+      "method": "RC12",
+      "captured": "2026-12-27T08:01:58.504283+03:00",
+      "checksum": "aa98d065ea23217644ed0ad9a9303de3c57d4a1fe217864717209a1453027cad"
+    },
+    {
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "21:30",
+        "home": "Sampdoria",
+        "away": "Verona",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
+      "parent_sha": "0fd40e45a69cabb3631136c3ebf5487bb1d0174ba29a1ffa3d3791327f07fcfc",
+      "parent_time": "2026-12-27T08:01:30.550113+03:00",
+      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
+      "snapshot": "facb2e2a0cbe990b071c5f093a11bb45a091992db36bc0280354228a465b9a4d",
+      "q": {
+        "1X2": {
+          "1": 0.3115897041809331,
+          "X": 0.327088602508064,
+          "2": 0.36132169331100294
+        },
+        "HTFT": {
+          "1/1": 0.16960101226361535,
+          "1/X": 0.06497397158045974,
+          "1/2": 0.02207038034712168,
+          "X/1": 0.1166793760715175,
+          "X/X": 0.20704494462439232,
+          "X/2": 0.1214578323440859,
+          "2/1": 0.02530931584580027,
+          "2/X": 0.05506968630321193,
+          "2/2": 0.21779348061979537
+        },
+        "BTTS": {
+          "no": 0.4404363645202427,
+          "yes": 0.5595636354797573
+        },
+        "OU 1.5": {
+          "under": 0.2396231950369574,
+          "over": 0.7603768049630426
+        },
+        "OU 2.5": {
+          "under": 0.48415447885367535,
+          "over": 0.5158455211463246
+        },
+        "OU 3.5": {
+          "under": 0.707601578046714,
+          "over": 0.2923984219532861
+        },
+        "CORNER 8.5": {
+          "under": 0.3107827156624319,
+          "over": 0.6892172843375681
+        },
+        "CORNER 9.5": {
+          "under": 0.43320134155873324,
+          "over": 0.5667986584412668
+        },
+        "CORNER 10.5": {
+          "under": 0.5557281269962611,
+          "over": 0.44427187300373894
+        }
+      },
+      "trial": {
+        "1X2": "PAS",
+        "HTFT": "PAS",
+        "BTTS": "yes",
+        "OU 1.5": "PAS",
+        "OU 2.5": "over",
+        "OU 3.5": "PAS",
+        "CORNER 8.5": "PAS",
+        "CORNER 9.5": "over",
+        "CORNER 10.5": "PAS"
+      },
+      "choices": {
+        "1X2": {
+          "model": "Geçiş",
+          "top": "2",
+          "prob": 0.36132169331100294,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "HTFT": {
+          "model": "Geçiş",
+          "top": "2/2",
+          "prob": 0.21779348061979537,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "BTTS": {
+          "model": "RC12",
+          "top": "yes",
+          "prob": 0.5595636354797573,
+          "pick": "yes",
+          "listed": false,
+          "rank": -0.013236030094398575,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 1.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.7603768049630426,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "OU 2.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.5158455211463246,
+          "pick": "over",
+          "listed": false,
+          "rank": -0.0017240033578149964,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 3.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.707601578046714,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Doğrulama koşulları sağlanmadı"
+        },
+        "CORNER 8.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.6892172843375681,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "CORNER 9.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.5667986584412668,
+          "pick": "over",
+          "listed": true,
+          "rank": 0.04922826780358587,
+          "reason": "İki dönemde doğrulandı"
+        },
+        "CORNER 10.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.5557281269962611,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        }
+      },
+      "health": {
+        "lineups": 0,
+        "excluded": 0,
+        "suspension": 0,
+        "injury": 0,
+        "adjusted": false
+      },
+      "draw": true,
+      "draw_p": 0.29158943574276946,
+      "method": "RC12",
+      "captured": "2026-12-27T08:01:58.508015+03:00",
+      "checksum": "efaf2ab910b6337187cddf2aa06ea7cc781d57908fe8e8e8cc57412d79569540"
+    },
+    {
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "22:00",
+        "home": "Crystal Palace",
+        "away": "Arsenal",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
+      "parent_sha": "a64043dd23a65aa62fd3e1045515798f3c8135d2483b396f37677146d17c07b9",
+      "parent_time": "2026-12-27T08:01:30.540672+03:00",
+      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
+      "snapshot": "facb2e2a0cbe990b071c5f093a11bb45a091992db36bc0280354228a465b9a4d",
+      "q": {
+        "1X2": {
+          "1": 0.12931281244898207,
+          "X": 0.17711227192347717,
+          "2": 0.6935749156275407
+        },
+        "HTFT": {
+          "1/1": 0.07521981375099264,
+          "1/X": 0.035298633799104084,
+          "1/2": 0.03909819441464103,
+          "X/1": 0.04365537871259535,
+          "X/X": 0.09108629637189643,
+          "X/2": 0.2144711354178478,
+          "2/1": 0.010437619985394074,
+          "2/X": 0.05072734175247668,
+          "2/2": 0.4400055857950519
+        },
+        "BTTS": {
+          "no": 0.4336232977577201,
+          "yes": 0.5663767022422799
+        },
+        "OU 1.5": {
+          "under": 0.1613107900819426,
+          "over": 0.8386892099180574
+        },
+        "OU 2.5": {
+          "under": 0.37678474296638553,
+          "over": 0.6232152570336145
+        },
+        "OU 3.5": {
+          "under": 0.5901702336839159,
+          "over": 0.40982976631608414
+        },
+        "CORNER 8.5": {
+          "under": 0.3196901242603083,
+          "over": 0.6803098757396917
+        },
+        "CORNER 9.5": {
+          "under": 0.44325559004319803,
+          "over": 0.556744409956802
+        },
+        "CORNER 10.5": {
+          "under": 0.5804381288640981,
+          "over": 0.4195618711359019
+        }
+      },
+      "trial": {
+        "1X2": "2",
+        "HTFT": "PAS",
+        "BTTS": "yes",
+        "OU 1.5": "PAS",
+        "OU 2.5": "over",
+        "OU 3.5": "PAS",
+        "CORNER 8.5": "PAS",
+        "CORNER 9.5": "over",
+        "CORNER 10.5": "PAS"
+      },
+      "choices": {
+        "1X2": {
+          "model": "Geçiş",
+          "top": "2",
+          "prob": 0.6935749156275407,
+          "pick": "2",
+          "listed": true,
+          "rank": 0.23690967252859804,
+          "reason": "İki dönemde doğrulandı"
+        },
+        "HTFT": {
+          "model": "Geçiş",
+          "top": "2/2",
+          "prob": 0.4400055857950519,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "BTTS": {
+          "model": "RC12",
+          "top": "yes",
+          "prob": 0.5663767022422799,
+          "pick": "yes",
+          "listed": false,
+          "rank": -0.010510803389389544,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 1.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.8386892099180574,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "OU 2.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.6232152570336145,
+          "pick": "over",
+          "listed": false,
+          "rank": 0.041223890997100936,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "OU 3.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.5901702336839159,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Doğrulama koşulları sağlanmadı"
+        },
+        "CORNER 8.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.6803098757396917,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        },
+        "CORNER 9.5": {
+          "model": "RC12",
+          "top": "over",
+          "prob": 0.556744409956802,
+          "pick": "over",
+          "listed": false,
+          "rank": 0.045206568409799947,
+          "reason": "Aynı maçta daha yüksek puanlı seçim var"
+        },
+        "CORNER 10.5": {
+          "model": "RC12",
+          "top": "under",
+          "prob": 0.5804381288640981,
+          "pick": "PAS",
+          "listed": false,
+          "rank": -1.0,
+          "reason": "Olasılık eşik altında"
+        }
+      },
+      "health": {
+        "lineups": 0,
+        "excluded": 0,
+        "suspension": 0,
+        "injury": 0,
+        "adjusted": false
+      },
+      "draw": false,
+      "draw_p": 0.20608595978576594,
+      "method": "RC12",
+      "captured": "2026-12-27T08:01:58.503678+03:00",
+      "checksum": "9ed23896600ea8f8543b6b11320c021a3f110619f1f520e26920eaa2874229b1"
+    }
+  ],
+  "ranked": [
+    {
+      "time": "22:00",
+      "league": "E0",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "market": "1X2",
+      "model": "Geçiş",
+      "top": "2",
+      "prob": 0.6935749156275407,
+      "pick": "2",
+      "listed": true,
+      "rank": 0.23690967252859804,
+      "reason": "İki dönemde doğrulandı"
+    },
+    {
+      "time": "21:30",
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Verona",
+      "market": "CORNER 9.5",
+      "model": "RC12",
+      "top": "over",
+      "prob": 0.5667986584412668,
+      "pick": "over",
+      "listed": true,
+      "rank": 0.04922826780358587,
+      "reason": "İki dönemde doğrulandı"
+    }
+  ],
+  "candidates": [
+    {
+      "time": "21:30",
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Verona",
+      "prob": 0.29158943574276946,
+      "method": "RC12"
+    }
+  ],
+  "choices": [
+    {
+      "time": "21:30",
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Verona",
+      "market": "1X2",
+      "model": "Geçiş",
+      "top": "2",
+      "prob": 0.36132169331100294,
+      "pick": "PAS",
+      "listed": false,
+      "rank": -1.0,
+      "reason": "Olasılık eşik altında"
+    },
+    {
+      "time": "21:30",
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Verona",
+      "market": "HTFT",
+      "model": "Geçiş",
+      "top": "2/2",
+      "prob": 0.21779348061979537,
+      "pick": "PAS",
+      "listed": false,
+      "rank": -1.0,
+      "reason": "Olasılık eşik altında"
+    },
+    {
+      "time": "21:30",
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Verona",
+      "market": "BTTS",
+      "model": "RC12",
+      "top": "yes",
+      "prob": 0.5595636354797573,
+      "pick": "yes",
+      "listed": false,
+      "rank": -0.013236030094398575,
+      "reason": "Aynı maçta daha yüksek puanlı seçim var"
+    },
+    {
+      "time": "21:30",
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Verona",
+      "market": "OU 1.5",
+      "model": "RC12",
+      "top": "over",
+      "prob": 0.7603768049630426,
+      "pick": "PAS",
+      "listed": false,
+      "rank": -1.0,
+      "reason": "Olasılık eşik altında"
+    },
+    {
+      "time": "21:30",
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Verona",
+      "market": "OU 2.5",
+      "model": "RC12",
+      "top": "over",
+      "prob": 0.5158455211463246,
+      "pick": "over",
+      "listed": false,
+      "rank": -0.0017240033578149964,
+      "reason": "Aynı maçta daha yüksek puanlı seçim var"
+    },
+    {
+      "time": "21:30",
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Verona",
+      "market": "OU 3.5",
+      "model": "RC12",
+      "top": "under",
+      "prob": 0.707601578046714,
+      "pick": "PAS",
+      "listed": false,
+      "rank": -1.0,
+      "reason": "Doğrulama koşulları sağlanmadı"
+    },
+    {
+      "time": "21:30",
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Verona",
+      "market": "CORNER 8.5",
+      "model": "RC12",
+      "top": "over",
+      "prob": 0.6892172843375681,
+      "pick": "PAS",
+      "listed": false,
+      "rank": -1.0,
+      "reason": "Olasılık eşik altında"
+    },
+    {
+      "time": "21:30",
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Verona",
+      "market": "CORNER 9.5",
+      "model": "RC12",
+      "top": "over",
+      "prob": 0.5667986584412668,
+      "pick": "over",
+      "listed": true,
+      "rank": 0.04922826780358587,
+      "reason": "İki dönemde doğrulandı"
+    },
+    {
+      "time": "21:30",
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Verona",
+      "market": "CORNER 10.5",
+      "model": "RC12",
+      "top": "under",
+      "prob": 0.5557281269962611,
+      "pick": "PAS",
+      "listed": false,
+      "rank": -1.0,
+      "reason": "Olasılık eşik altında"
+    },
+    {
+      "time": "22:00",
+      "league": "E0",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "market": "1X2",
+      "model": "Geçiş",
+      "top": "2",
+      "prob": 0.6935749156275407,
+      "pick": "2",
+      "listed": true,
+      "rank": 0.23690967252859804,
+      "reason": "İki dönemde doğrulandı"
+    },
+    {
+      "time": "22:00",
+      "league": "E0",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "market": "HTFT",
+      "model": "Geçiş",
+      "top": "2/2",
+      "prob": 0.4400055857950519,
+      "pick": "PAS",
+      "listed": false,
+      "rank": -1.0,
+      "reason": "Olasılık eşik altında"
+    },
+    {
+      "time": "22:00",
+      "league": "E0",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "market": "BTTS",
+      "model": "RC12",
+      "top": "yes",
+      "prob": 0.5663767022422799,
+      "pick": "yes",
+      "listed": false,
+      "rank": -0.010510803389389544,
+      "reason": "Aynı maçta daha yüksek puanlı seçim var"
+    },
+    {
+      "time": "22:00",
+      "league": "E0",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "market": "OU 1.5",
+      "model": "RC12",
+      "top": "over",
+      "prob": 0.8386892099180574,
+      "pick": "PAS",
+      "listed": false,
+      "rank": -1.0,
+      "reason": "Olasılık eşik altında"
+    },
+    {
+      "time": "22:00",
+      "league": "E0",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "market": "OU 2.5",
+      "model": "RC12",
+      "top": "over",
+      "prob": 0.6232152570336145,
+      "pick": "over",
+      "listed": false,
+      "rank": 0.041223890997100936,
+      "reason": "Aynı maçta daha yüksek puanlı seçim var"
+    },
+    {
+      "time": "22:00",
+      "league": "E0",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "market": "OU 3.5",
+      "model": "RC12",
+      "top": "under",
+      "prob": 0.5901702336839159,
+      "pick": "PAS",
+      "listed": false,
+      "rank": -1.0,
+      "reason": "Doğrulama koşulları sağlanmadı"
+    },
+    {
+      "time": "22:00",
+      "league": "E0",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "market": "CORNER 8.5",
+      "model": "RC12",
+      "top": "over",
+      "prob": 0.6803098757396917,
+      "pick": "PAS",
+      "listed": false,
+      "rank": -1.0,
+      "reason": "Olasılık eşik altında"
+    },
+    {
+      "time": "22:00",
+      "league": "E0",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "market": "CORNER 9.5",
+      "model": "RC12",
+      "top": "over",
+      "prob": 0.556744409956802,
+      "pick": "over",
+      "listed": false,
+      "rank": 0.045206568409799947,
+      "reason": "Aynı maçta daha yüksek puanlı seçim var"
+    },
+    {
+      "time": "22:00",
+      "league": "E0",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "market": "CORNER 10.5",
+      "model": "RC12",
+      "top": "under",
+      "prob": 0.5804381288640981,
+      "pick": "PAS",
+      "listed": false,
+      "rank": -1.0,
+      "reason": "Olasılık eşik altında"
+    }
+  ],
+  "recent": [
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 12,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 12,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 12,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 12,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 27,
+      "hits": 7,
+      "accuracy": 0.25925925925925924
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 27,
+      "hits": 7,
+      "accuracy": 0.25925925925925924
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 27,
+      "hits": 7,
+      "accuracy": 0.25925925925925924
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 27,
+      "hits": 7,
+      "accuracy": 0.25925925925925924
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 25,
+      "accuracy": 0.8928571428571429
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 25,
+      "accuracy": 0.8928571428571429
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 25,
+      "accuracy": 0.8928571428571429
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 25,
+      "accuracy": 0.8928571428571429
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 13,
+      "accuracy": 0.4642857142857143
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 13,
+      "accuracy": 0.4642857142857143
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 14,
+      "accuracy": 0.5
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 14,
+      "accuracy": 0.5
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 28,
+      "hits": 13,
+      "accuracy": 0.4642857142857143
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 28,
+      "hits": 13,
+      "accuracy": 0.4642857142857143
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 28,
+      "hits": 14,
+      "accuracy": 0.5
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 28,
+      "hits": 14,
+      "accuracy": 0.5
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 21,
+      "accuracy": 0.75
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 21,
+      "accuracy": 0.75
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 21,
+      "accuracy": 0.75
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 21,
+      "accuracy": 0.75
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 16,
+      "hits": 10,
+      "accuracy": 0.625
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 16,
+      "hits": 10,
+      "accuracy": 0.625
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 16,
+      "hits": 10,
+      "accuracy": 0.625
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 16,
+      "hits": 10,
+      "accuracy": 0.625
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 13,
+      "hits": 7,
+      "accuracy": 0.5384615384615384
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 13,
+      "hits": 7,
+      "accuracy": 0.5384615384615384
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 13,
+      "hits": 7,
+      "accuracy": 0.5384615384615384
+    },
+    {
+      "days": 7,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 13,
+      "hits": 7,
+      "accuracy": 0.5384615384615384
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 12,
+      "hits": 5,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 12,
+      "hits": 6,
+      "accuracy": 0.5
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 12,
+      "hits": 5,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 7,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 12,
+      "hits": 5,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 19,
+      "accuracy": 0.6785714285714286
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 18,
+      "accuracy": 0.6428571428571429
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 18,
+      "accuracy": 0.6428571428571429
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 18,
+      "accuracy": 0.6428571428571429
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 7,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 12,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 12,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 12,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 12,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 27,
+      "hits": 7,
+      "accuracy": 0.25925925925925924
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 27,
+      "hits": 7,
+      "accuracy": 0.25925925925925924
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 27,
+      "hits": 7,
+      "accuracy": 0.25925925925925924
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 27,
+      "hits": 7,
+      "accuracy": 0.25925925925925924
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 25,
+      "accuracy": 0.8928571428571429
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 25,
+      "accuracy": 0.8928571428571429
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 25,
+      "accuracy": 0.8928571428571429
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 25,
+      "accuracy": 0.8928571428571429
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 13,
+      "accuracy": 0.4642857142857143
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 13,
+      "accuracy": 0.4642857142857143
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 14,
+      "accuracy": 0.5
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 14,
+      "accuracy": 0.5
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 28,
+      "hits": 13,
+      "accuracy": 0.4642857142857143
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 28,
+      "hits": 13,
+      "accuracy": 0.4642857142857143
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 28,
+      "hits": 14,
+      "accuracy": 0.5
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 28,
+      "hits": 14,
+      "accuracy": 0.5
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 21,
+      "accuracy": 0.75
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 21,
+      "accuracy": 0.75
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 21,
+      "accuracy": 0.75
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 21,
+      "accuracy": 0.75
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 16,
+      "hits": 10,
+      "accuracy": 0.625
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 16,
+      "hits": 10,
+      "accuracy": 0.625
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 16,
+      "hits": 10,
+      "accuracy": 0.625
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 16,
+      "hits": 10,
+      "accuracy": 0.625
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 13,
+      "hits": 7,
+      "accuracy": 0.5384615384615384
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 13,
+      "hits": 7,
+      "accuracy": 0.5384615384615384
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 13,
+      "hits": 7,
+      "accuracy": 0.5384615384615384
+    },
+    {
+      "days": 30,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 13,
+      "hits": 7,
+      "accuracy": 0.5384615384615384
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 12,
+      "hits": 5,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 12,
+      "hits": 6,
+      "accuracy": 0.5
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 12,
+      "hits": 5,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 30,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 12,
+      "hits": 5,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 19,
+      "accuracy": 0.6785714285714286
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 18,
+      "accuracy": 0.6428571428571429
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 18,
+      "accuracy": 0.6428571428571429
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 18,
+      "accuracy": 0.6428571428571429
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 30,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 12,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 12,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 12,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 12,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "1X2",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 3,
+      "hits": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 27,
+      "hits": 7,
+      "accuracy": 0.25925925925925924
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 27,
+      "hits": 7,
+      "accuracy": 0.25925925925925924
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 27,
+      "hits": 7,
+      "accuracy": 0.25925925925925924
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 27,
+      "hits": 7,
+      "accuracy": 0.25925925925925924
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "HTFT",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "BTTS",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 25,
+      "accuracy": 0.8928571428571429
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 25,
+      "accuracy": 0.8928571428571429
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 25,
+      "accuracy": 0.8928571428571429
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 25,
+      "accuracy": 0.8928571428571429
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 1,
+      "hits": 1,
+      "accuracy": 1.0
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 1.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 13,
+      "accuracy": 0.4642857142857143
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 13,
+      "accuracy": 0.4642857142857143
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 14,
+      "accuracy": 0.5
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 14,
+      "accuracy": 0.5
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 28,
+      "hits": 13,
+      "accuracy": 0.4642857142857143
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 28,
+      "hits": 13,
+      "accuracy": 0.4642857142857143
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 28,
+      "hits": 14,
+      "accuracy": 0.5
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 28,
+      "hits": 14,
+      "accuracy": 0.5
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 2.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 21,
+      "accuracy": 0.75
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 21,
+      "accuracy": 0.75
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 21,
+      "accuracy": 0.75
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 21,
+      "accuracy": 0.75
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "OU 3.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 16,
+      "hits": 10,
+      "accuracy": 0.625
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 16,
+      "hits": 10,
+      "accuracy": 0.625
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 16,
+      "hits": 10,
+      "accuracy": 0.625
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 16,
+      "hits": 10,
+      "accuracy": 0.625
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 13,
+      "hits": 7,
+      "accuracy": 0.5384615384615384
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 13,
+      "hits": 7,
+      "accuracy": 0.5384615384615384
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 13,
+      "hits": 7,
+      "accuracy": 0.5384615384615384
+    },
+    {
+      "days": 90,
+      "market": "CORNER 8.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 13,
+      "hits": 7,
+      "accuracy": 0.5384615384615384
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 28,
+      "hits": 16,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 28,
+      "hits": 15,
+      "accuracy": 0.5357142857142857
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 12,
+      "hits": 5,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 12,
+      "hits": 6,
+      "accuracy": 0.5
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 12,
+      "hits": 5,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 90,
+      "market": "CORNER 9.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 12,
+      "hits": 5,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "days": 90,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC10",
+      "n": 28,
+      "hits": 19,
+      "accuracy": 0.6785714285714286
+    },
+    {
+      "days": 90,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC11",
+      "n": 28,
+      "hits": 18,
+      "accuracy": 0.6428571428571429
+    },
+    {
+      "days": 90,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC12",
+      "n": 28,
+      "hits": 18,
+      "accuracy": 0.6428571428571429
+    },
+    {
+      "days": 90,
+      "market": "CORNER 10.5",
+      "mode": "Tümü",
+      "model": "RC13",
+      "n": 28,
+      "hits": 18,
+      "accuracy": 0.6428571428571429
+    },
+    {
+      "days": 90,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "CORNER 10.5",
+      "mode": "Filtre",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC10",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC11",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC12",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    },
+    {
+      "days": 90,
+      "market": "CORNER 10.5",
+      "mode": "Liste",
+      "model": "RC13",
+      "n": 0,
+      "hits": 0,
+      "accuracy": null
+    }
+  ],
   "test": {
     "scores": [
       {
@@ -74,8 +5454,8 @@
         "hits": 1151,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 1.0119064570036747,
-        "brier": 0.6056236368603551,
+        "logloss": 1.0119064562062363,
+        "brier": 0.6056236368746923,
         "accuracy": 0.4925117672229354,
         "auc": null
       },
@@ -86,8 +5466,8 @@
         "hits": 1158,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 1.0100098322806905,
-        "brier": 0.6042119860497182,
+        "logloss": 1.0100098321297946,
+        "brier": 0.604211985771348,
         "accuracy": 0.49550706033376124,
         "auc": null
       },
@@ -98,8 +5478,8 @@
         "hits": 1151,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 1.0119064570036747,
-        "brier": 0.6056236368603551,
+        "logloss": 1.0119064562062363,
+        "brier": 0.6056236368746923,
         "accuracy": 0.4925117672229354,
         "auc": null
       },
@@ -110,8 +5490,8 @@
         "hits": 1161,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 1.014030359334527,
-        "brier": 0.6070122578283361,
+        "logloss": 1.0140303606315306,
+        "brier": 0.6070122589499312,
         "accuracy": 0.496790757381258,
         "auc": null
       },
@@ -122,8 +5502,8 @@
         "hits": 199,
         "coverage": 0.11125374411638853,
         "n": 260,
-        "logloss": 0.7069331487874306,
-        "brier": 0.389410024668145,
+        "logloss": 0.7069331365453552,
+        "brier": 0.38941002221100113,
         "accuracy": 0.7653846153846153,
         "auc": null
       },
@@ -134,8 +5514,8 @@
         "hits": 199,
         "coverage": 0.11125374411638853,
         "n": 260,
-        "logloss": 0.7083730619878419,
-        "brier": 0.39026136448808874,
+        "logloss": 0.7083730640910599,
+        "brier": 0.39026136500788455,
         "accuracy": 0.7653846153846153,
         "auc": null
       },
@@ -146,8 +5526,8 @@
         "hits": 199,
         "coverage": 0.11125374411638853,
         "n": 260,
-        "logloss": 0.7069331487874306,
-        "brier": 0.389410024668145,
+        "logloss": 0.7069331365453552,
+        "brier": 0.38941002221100113,
         "accuracy": 0.7653846153846153,
         "auc": null
       },
@@ -158,8 +5538,8 @@
         "hits": 199,
         "coverage": 0.11125374411638853,
         "n": 260,
-        "logloss": 0.7036620496564303,
-        "brier": 0.38817634037921284,
+        "logloss": 0.7036620439104726,
+        "brier": 0.38817633881846725,
         "accuracy": 0.7653846153846153,
         "auc": null
       },
@@ -170,8 +5550,8 @@
         "hits": 197,
         "coverage": 0.110397946084724,
         "n": 258,
-        "logloss": 0.7116796610695348,
-        "brier": 0.3923279207926576,
+        "logloss": 0.7116796493478574,
+        "brier": 0.39232791846666765,
         "accuracy": 0.7635658914728682,
         "auc": null
       },
@@ -182,8 +5562,8 @@
         "hits": 197,
         "coverage": 0.110397946084724,
         "n": 258,
-        "logloss": 0.7130949401642782,
-        "brier": 0.39317213212264496,
+        "logloss": 0.7130949423778478,
+        "brier": 0.39317213267497536,
         "accuracy": 0.7635658914728682,
         "auc": null
       },
@@ -194,8 +5574,8 @@
         "hits": 197,
         "coverage": 0.110397946084724,
         "n": 258,
-        "logloss": 0.7116796610695348,
-        "brier": 0.3923279207926576,
+        "logloss": 0.7116796493478574,
+        "brier": 0.39232791846666765,
         "accuracy": 0.7635658914728682,
         "auc": null
       },
@@ -206,8 +5586,8 @@
         "hits": 197,
         "coverage": 0.110397946084724,
         "n": 258,
-        "logloss": 0.7084538931265575,
-        "brier": 0.39110264843100545,
+        "logloss": 0.7084538877213646,
+        "brier": 0.3911026469433167,
         "accuracy": 0.7635658914728682,
         "auc": null
       },
@@ -218,8 +5598,8 @@
         "hits": 709,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 1.8990645530636996,
-        "brier": 0.8107645010675776,
+        "logloss": 1.8990645522662053,
+        "brier": 0.8107645015509783,
         "accuracy": 0.3033804022250749,
         "auc": null
       },
@@ -230,8 +5610,8 @@
         "hits": 718,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 1.8971679283407155,
-        "brier": 0.8101944430806696,
+        "logloss": 1.8971679281897638,
+        "brier": 0.8101944428955796,
         "accuracy": 0.3072314933675653,
         "auc": null
       },
@@ -242,8 +5622,8 @@
         "hits": 709,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 1.8990645530636996,
-        "brier": 0.8107645010675776,
+        "logloss": 1.8990645522662053,
+        "brier": 0.8107645015509783,
         "accuracy": 0.3033804022250749,
         "auc": null
       },
@@ -254,8 +5634,8 @@
         "hits": 698,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 1.9061634579317024,
-        "brier": 0.8135488153616378,
+        "logloss": 1.9061634592287064,
+        "brier": 0.8135488160222741,
         "accuracy": 0.29867351305092,
         "auc": null
       },
@@ -266,8 +5646,8 @@
         "hits": 74,
         "coverage": 0.05305947796320069,
         "n": 124,
-        "logloss": 1.437176786011181,
-        "brier": 0.6204379983483169,
+        "logloss": 1.437176757199615,
+        "brier": 0.6204379969018124,
         "accuracy": 0.5967741935483871,
         "auc": null
       },
@@ -278,8 +5658,8 @@
         "hits": 74,
         "coverage": 0.05305947796320069,
         "n": 124,
-        "logloss": 1.4372928555027646,
-        "brier": 0.6230452665859157,
+        "logloss": 1.4372928602502972,
+        "brier": 0.6230452665950921,
         "accuracy": 0.5967741935483871,
         "auc": null
       },
@@ -290,8 +5670,8 @@
         "hits": 74,
         "coverage": 0.05305947796320069,
         "n": 124,
-        "logloss": 1.437176786011181,
-        "brier": 0.6204379983483169,
+        "logloss": 1.437176757199615,
+        "brier": 0.6204379969018126,
         "accuracy": 0.5967741935483871,
         "auc": null
       },
@@ -302,8 +5682,8 @@
         "hits": 74,
         "coverage": 0.05305947796320069,
         "n": 124,
-        "logloss": 1.4405019195142785,
-        "brier": 0.6205772451386105,
+        "logloss": 1.4405019113754913,
+        "brier": 0.6205772454363871,
         "accuracy": 0.5967741935483871,
         "auc": null
       },
@@ -314,8 +5694,8 @@
         "hits": 1,
         "coverage": 0.0008557980316645272,
         "n": 2,
-        "logloss": 1.0808994885360603,
-        "brier": 0.6442933038728672,
+        "logloss": 1.0808994091468411,
+        "brier": 0.6442933033632414,
         "accuracy": 0.5,
         "auc": null
       },
@@ -326,8 +5706,8 @@
         "hits": 1,
         "coverage": 0.0008557980316645272,
         "n": 2,
-        "logloss": 1.0855172013676437,
-        "brier": 0.6450733055905573,
+        "logloss": 1.0855171892197297,
+        "brier": 0.645073306548815,
         "accuracy": 0.5,
         "auc": null
       },
@@ -338,8 +5718,8 @@
         "hits": 1,
         "coverage": 0.0008557980316645272,
         "n": 2,
-        "logloss": 1.0808994885360603,
-        "brier": 0.6442933038728671,
+        "logloss": 1.0808994091468411,
+        "brier": 0.6442933033632414,
         "accuracy": 0.5,
         "auc": null
       },
@@ -350,8 +5730,8 @@
         "hits": 1,
         "coverage": 0.0008557980316645272,
         "n": 2,
-        "logloss": 1.1671043745434286,
-        "brier": 0.6971908142357338,
+        "logloss": 1.1671043248387907,
+        "brier": 0.6971908204972843,
         "accuracy": 0.5,
         "auc": null
       },
@@ -362,8 +5742,8 @@
         "hits": 1333,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.67915295449811,
-        "brier": 0.24311598034558415,
+        "logloss": 0.6791529539017762,
+        "brier": 0.24311598004497806,
         "accuracy": 0.5703893881044073,
         "auc": 0.5577410580877594
       },
@@ -374,8 +5754,8 @@
         "hits": 1313,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6795315387980115,
-        "brier": 0.24329343036104542,
+        "logloss": 0.6795315387976703,
+        "brier": 0.24329343036087947,
         "accuracy": 0.5618314077877621,
         "auc": 0.5566964804967447
       },
@@ -386,8 +5766,8 @@
         "hits": 1333,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.67915295449811,
-        "brier": 0.24311598034558415,
+        "logloss": 0.6791529539017762,
+        "brier": 0.24311598004497806,
         "accuracy": 0.5703893881044073,
         "auc": 0.5577410580877594
       },
@@ -398,8 +5778,8 @@
         "hits": 1333,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.67915295449811,
-        "brier": 0.24311598034558415,
+        "logloss": 0.6791529539017762,
+        "brier": 0.24311598004497806,
         "accuracy": 0.5703893881044073,
         "auc": 0.5577410580877594
       },
@@ -410,8 +5790,8 @@
         "hits": 1329,
         "coverage": 0.9970047068891742,
         "n": 2330,
-        "logloss": 0.679110983099192,
-        "brier": 0.2430953344116334,
+        "logloss": 0.6791109825004367,
+        "brier": 0.24309533410980913,
         "accuracy": 0.5703862660944206,
         "auc": 0.5568005126912087
       },
@@ -422,8 +5802,8 @@
         "hits": 1310,
         "coverage": 0.9970047068891742,
         "n": 2330,
-        "logloss": 0.6794276001984796,
-        "brier": 0.24324178514617598,
+        "logloss": 0.6794276001981324,
+        "brier": 0.24324178514600717,
         "accuracy": 0.5622317596566524,
         "auc": 0.5562429459933242
       },
@@ -434,8 +5814,8 @@
         "hits": 1329,
         "coverage": 0.9970047068891742,
         "n": 2330,
-        "logloss": 0.679110983099192,
-        "brier": 0.2430953344116334,
+        "logloss": 0.6791109825004367,
+        "brier": 0.24309533410980913,
         "accuracy": 0.5703862660944206,
         "auc": 0.5568005126912087
       },
@@ -446,8 +5826,8 @@
         "hits": 1329,
         "coverage": 0.9970047068891742,
         "n": 2330,
-        "logloss": 0.679110983099192,
-        "brier": 0.2430953344116334,
+        "logloss": 0.6791109825004367,
+        "brier": 0.24309533410980913,
         "accuracy": 0.5703862660944206,
         "auc": 0.5568005126912087
       },
@@ -506,8 +5886,8 @@
         "hits": 1833,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.5103892273662153,
-        "brier": 0.16550683137372693,
+        "logloss": 0.5103892273908526,
+        "brier": 0.1655068314037722,
         "accuracy": 0.7843388960205392,
         "auc": 0.6047658015743123
       },
@@ -518,8 +5898,8 @@
         "hits": 1833,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.510949116894895,
-        "brier": 0.16573980655968368,
+        "logloss": 0.510949116894687,
+        "brier": 0.16573980655963463,
         "accuracy": 0.7843388960205392,
         "auc": 0.604746317512275
       },
@@ -530,8 +5910,8 @@
         "hits": 1833,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.5103892273662153,
-        "brier": 0.16550683137372693,
+        "logloss": 0.5103892273908526,
+        "brier": 0.1655068314037722,
         "accuracy": 0.7843388960205392,
         "auc": 0.6047658015743123
       },
@@ -542,8 +5922,8 @@
         "hits": 1833,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.5103892273662153,
-        "brier": 0.16550683137372693,
+        "logloss": 0.5103892273908526,
+        "brier": 0.1655068314037722,
         "accuracy": 0.7843388960205392,
         "auc": 0.6047658015743123
       },
@@ -554,8 +5934,8 @@
         "hits": 200,
         "coverage": 0.0928540864356012,
         "n": 217,
-        "logloss": 0.28840452538535255,
-        "brier": 0.07448657523716279,
+        "logloss": 0.2884045252131128,
+        "brier": 0.07448657529209017,
         "accuracy": 0.9216589861751152,
         "auc": 0.4591176470588235
       },
@@ -566,8 +5946,8 @@
         "hits": 200,
         "coverage": 0.0928540864356012,
         "n": 217,
-        "logloss": 0.29050455658219126,
-        "brier": 0.07519006867907763,
+        "logloss": 0.29050455658160634,
+        "brier": 0.0751900686790685,
         "accuracy": 0.9216589861751152,
         "auc": 0.4785294117647059
       },
@@ -578,8 +5958,8 @@
         "hits": 200,
         "coverage": 0.0928540864356012,
         "n": 217,
-        "logloss": 0.28840452538535255,
-        "brier": 0.07448657523716279,
+        "logloss": 0.2884045252131128,
+        "brier": 0.07448657529209017,
         "accuracy": 0.9216589861751152,
         "auc": 0.4591176470588235
       },
@@ -590,8 +5970,8 @@
         "hits": 200,
         "coverage": 0.0928540864356012,
         "n": 217,
-        "logloss": 0.28840452538535255,
-        "brier": 0.07448657523716279,
+        "logloss": 0.2884045252131128,
+        "brier": 0.07448657529209017,
         "accuracy": 0.9216589861751152,
         "auc": 0.4591176470588235
       },
@@ -602,8 +5982,8 @@
         "hits": 6,
         "coverage": 0.0025673940949935813,
         "n": 6,
-        "logloss": 0.14128316069696176,
-        "brier": 0.017386280077708486,
+        "logloss": 0.14128316175895103,
+        "brier": 0.017386280320539238,
         "accuracy": 1.0,
         "auc": null
       },
@@ -614,8 +5994,8 @@
         "hits": 6,
         "coverage": 0.0025673940949935813,
         "n": 6,
-        "logloss": 0.16236404633290638,
-        "brier": 0.022614030855556463,
+        "logloss": 0.16236404633282947,
+        "brier": 0.02261403085559245,
         "accuracy": 1.0,
         "auc": null
       },
@@ -626,8 +6006,8 @@
         "hits": 6,
         "coverage": 0.0025673940949935813,
         "n": 6,
-        "logloss": 0.14128316069696176,
-        "brier": 0.017386280077708486,
+        "logloss": 0.14128316175895103,
+        "brier": 0.017386280320539238,
         "accuracy": 1.0,
         "auc": null
       },
@@ -638,8 +6018,8 @@
         "hits": 6,
         "coverage": 0.0025673940949935813,
         "n": 6,
-        "logloss": 0.14128316069696176,
-        "brier": 0.017386280077708486,
+        "logloss": 0.14128316175895103,
+        "brier": 0.017386280320539238,
         "accuracy": 1.0,
         "auc": null
       },
@@ -650,8 +6030,8 @@
         "hits": 1346,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6698441941032461,
-        "brier": 0.23853625565051853,
+        "logloss": 0.6698441951057958,
+        "brier": 0.23853625613551685,
         "accuracy": 0.5759520753102267,
         "auc": 0.6040352443322842
       },
@@ -662,8 +6042,8 @@
         "hits": 1361,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6693232809064689,
-        "brier": 0.23830806511558977,
+        "logloss": 0.6693232811493743,
+        "brier": 0.2383080652319396,
         "accuracy": 0.5823705605477107,
         "auc": 0.6060092715408849
       },
@@ -674,8 +6054,8 @@
         "hits": 1360,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6686899230843607,
-        "brier": 0.23803267811255951,
+        "logloss": 0.6686899228151272,
+        "brier": 0.23803267785600352,
         "accuracy": 0.5819426615318785,
         "auc": 0.6080293445308751
       },
@@ -686,8 +6066,8 @@
         "hits": 1360,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6686899230843607,
-        "brier": 0.23803267811255951,
+        "logloss": 0.6686899228151272,
+        "brier": 0.23803267785600352,
         "accuracy": 0.5819426615318785,
         "auc": 0.6080293445308751
       },
@@ -698,8 +6078,8 @@
         "hits": 1346,
         "coverage": 0.9995721009841677,
         "n": 2336,
-        "logloss": 0.6698225755340591,
-        "brier": 0.2385255281444082,
+        "logloss": 0.6698225765190264,
+        "brier": 0.23852552862061485,
         "accuracy": 0.5761986301369864,
         "auc": 0.6042268228963436
       },
@@ -710,8 +6090,8 @@
         "hits": 1361,
         "coverage": 0.9995721009841677,
         "n": 2336,
-        "logloss": 0.6692954473736373,
-        "brier": 0.23829424737035362,
+        "logloss": 0.6692954476120792,
+        "brier": 0.23829424748447312,
         "accuracy": 0.5826198630136986,
         "auc": 0.6062254033022286
       },
@@ -722,8 +6102,8 @@
         "hits": 1359,
         "coverage": 0.9995721009841677,
         "n": 2336,
-        "logloss": 0.6686794537795544,
-        "brier": 0.2380275553209655,
+        "logloss": 0.6686794535286726,
+        "brier": 0.23802755507353326,
         "accuracy": 0.581763698630137,
         "auc": 0.6081652675117339
       },
@@ -734,8 +6114,8 @@
         "hits": 1359,
         "coverage": 0.9995721009841677,
         "n": 2336,
-        "logloss": 0.6686794537795544,
-        "brier": 0.2380275553209655,
+        "logloss": 0.6686794535286726,
+        "brier": 0.23802755507353326,
         "accuracy": 0.581763698630137,
         "auc": 0.6081652675117339
       },
@@ -746,8 +6126,8 @@
         "hits": 60,
         "coverage": 0.04321780059905862,
         "n": 101,
-        "logloss": 0.6650694314567501,
-        "brier": 0.23632223112714051,
+        "logloss": 0.6650694329462958,
+        "brier": 0.23632223164915062,
         "accuracy": 0.594059405940594,
         "auc": 0.6487240829346093
       },
@@ -758,8 +6138,8 @@
         "hits": 60,
         "coverage": 0.04321780059905862,
         "n": 101,
-        "logloss": 0.6622928710202809,
-        "brier": 0.23491509562489385,
+        "logloss": 0.6622928714827682,
+        "brier": 0.23491509579477737,
         "accuracy": 0.594059405940594,
         "auc": 0.6690590111642742
       },
@@ -770,8 +6150,8 @@
         "hits": 60,
         "coverage": 0.04321780059905862,
         "n": 101,
-        "logloss": 0.667350371842457,
-        "brier": 0.2374084806601212,
+        "logloss": 0.667350375837314,
+        "brier": 0.23740848247724677,
         "accuracy": 0.594059405940594,
         "auc": 0.6355661881977672
       },
@@ -782,8 +6162,8 @@
         "hits": 60,
         "coverage": 0.04321780059905862,
         "n": 101,
-        "logloss": 0.667350371842457,
-        "brier": 0.2374084806601212,
+        "logloss": 0.667350375837314,
+        "brier": 0.23740848247724677,
         "accuracy": 0.594059405940594,
         "auc": 0.6355661881977672
       },
@@ -794,8 +6174,8 @@
         "hits": 1546,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6315077525398685,
-        "brier": 0.22019205050825458,
+        "logloss": 0.6315077524947301,
+        "brier": 0.22019205049216012,
         "accuracy": 0.6615318784766795,
         "auc": 0.6000135984821504
       },
@@ -806,8 +6186,8 @@
         "hits": 1546,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6315077525398685,
-        "brier": 0.22019205050825458,
+        "logloss": 0.6315077524947301,
+        "brier": 0.22019205049216012,
         "accuracy": 0.6615318784766795,
         "auc": 0.6000135984821504
       },
@@ -818,8 +6198,8 @@
         "hits": 1546,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6315077525398685,
-        "brier": 0.22019205050825458,
+        "logloss": 0.6315077524947301,
+        "brier": 0.22019205049216012,
         "accuracy": 0.6615318784766795,
         "auc": 0.6000135984821504
       },
@@ -830,8 +6210,8 @@
         "hits": 1546,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6315077525398685,
-        "brier": 0.22019205050825458,
+        "logloss": 0.6315077524947301,
+        "brier": 0.22019205049216012,
         "accuracy": 0.6615318784766795,
         "auc": 0.6000135984821504
       },
@@ -938,8 +6318,8 @@
         "hits": 1492,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.647165334197293,
-        "brier": 0.22741960466992378,
+        "logloss": 0.6471653338019677,
+        "brier": 0.22741960446816317,
         "accuracy": 0.6384253316217373,
         "auc": 0.5721069416205872
       },
@@ -950,8 +6330,8 @@
         "hits": 1491,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.646495675654829,
-        "brier": 0.22730513089149873,
+        "logloss": 0.6464956756368377,
+        "brier": 0.2273051308843327,
         "accuracy": 0.637997432605905,
         "auc": 0.5711126431145028
       },
@@ -962,8 +6342,8 @@
         "hits": 1492,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.647165334197293,
-        "brier": 0.22741960466992378,
+        "logloss": 0.6471653338019677,
+        "brier": 0.22741960446816317,
         "accuracy": 0.6384253316217373,
         "auc": 0.5721069416205872
       },
@@ -974,8 +6354,8 @@
         "hits": 1492,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.647165334197293,
-        "brier": 0.22741960466992378,
+        "logloss": 0.6471653338019677,
+        "brier": 0.22741960446816317,
         "accuracy": 0.6384253316217373,
         "auc": 0.5721069416205872
       },
@@ -986,8 +6366,8 @@
         "hits": 585,
         "coverage": 0.35772357723577236,
         "n": 836,
-        "logloss": 0.6126558722107657,
-        "brier": 0.2106204465390346,
+        "logloss": 0.6126558723555137,
+        "brier": 0.21062044657340742,
         "accuracy": 0.6997607655502392,
         "auc": 0.5443252630503627
       },
@@ -998,8 +6378,8 @@
         "hits": 585,
         "coverage": 0.35772357723577236,
         "n": 836,
-        "logloss": 0.607044735856429,
-        "brier": 0.20846861659769822,
+        "logloss": 0.6070447354012511,
+        "brier": 0.2084686163847069,
         "accuracy": 0.6997607655502392,
         "auc": 0.5567950420540062
       },
@@ -1010,8 +6390,8 @@
         "hits": 585,
         "coverage": 0.35772357723577236,
         "n": 836,
-        "logloss": 0.6126558722107657,
-        "brier": 0.2106204465390346,
+        "logloss": 0.6126558723555137,
+        "brier": 0.21062044657340742,
         "accuracy": 0.6997607655502392,
         "auc": 0.5443252630503627
       },
@@ -1022,8 +6402,8 @@
         "hits": 585,
         "coverage": 0.35772357723577236,
         "n": 836,
-        "logloss": 0.6126558722107657,
-        "brier": 0.2106204465390346,
+        "logloss": 0.6126558723555137,
+        "brier": 0.21062044657340742,
         "accuracy": 0.6997607655502392,
         "auc": 0.5443252630503627
       },
@@ -1034,8 +6414,8 @@
         "hits": 453,
         "coverage": 0.2777064612751391,
         "n": 649,
-        "logloss": 0.6099606034417845,
-        "brier": 0.20985826997612975,
+        "logloss": 0.6099606040070876,
+        "brier": 0.20985827019979972,
         "accuracy": 0.6979969183359014,
         "auc": 0.564952471054647
       },
@@ -1046,8 +6426,8 @@
         "hits": 453,
         "coverage": 0.2777064612751391,
         "n": 649,
-        "logloss": 0.6067774006075015,
-        "brier": 0.20835784847502148,
+        "logloss": 0.6067774002235541,
+        "brier": 0.20835784829240722,
         "accuracy": 0.6979969183359014,
         "auc": 0.5758661080326171
       },
@@ -1058,8 +6438,8 @@
         "hits": 453,
         "coverage": 0.2777064612751391,
         "n": 649,
-        "logloss": 0.6099606034417845,
-        "brier": 0.20985826997612975,
+        "logloss": 0.6099606040070876,
+        "brier": 0.20985827019979972,
         "accuracy": 0.6979969183359014,
         "auc": 0.564952471054647
       },
@@ -1070,8 +6450,8 @@
         "hits": 453,
         "coverage": 0.2777064612751391,
         "n": 649,
-        "logloss": 0.6099606034417845,
-        "brier": 0.20985826997612975,
+        "logloss": 0.6099606040070876,
+        "brier": 0.20985827019979972,
         "accuracy": 0.6979969183359014,
         "auc": 0.564952471054647
       },
@@ -1082,8 +6462,8 @@
         "hits": 1305,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6856017991764216,
-        "brier": 0.24620326243924073,
+        "logloss": 0.6856017982874023,
+        "brier": 0.2462032619865417,
         "accuracy": 0.558408215661104,
         "auc": 0.5684630034044368
       },
@@ -1094,8 +6474,8 @@
         "hits": 1300,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.684703277928675,
-        "brier": 0.2458144704979632,
+        "logloss": 0.6847032775252795,
+        "brier": 0.24581447029832293,
         "accuracy": 0.5562687205819427,
         "auc": 0.5688644769446833
       },
@@ -1106,8 +6486,8 @@
         "hits": 1305,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6856017991764216,
-        "brier": 0.24620326243924073,
+        "logloss": 0.6856017982874023,
+        "brier": 0.2462032619865417,
         "accuracy": 0.558408215661104,
         "auc": 0.5684630034044368
       },
@@ -1118,8 +6498,8 @@
         "hits": 1305,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6856017991764216,
-        "brier": 0.24620326243924073,
+        "logloss": 0.6856017982874023,
+        "brier": 0.2462032619865417,
         "accuracy": 0.558408215661104,
         "auc": 0.5684630034044368
       },
@@ -1130,8 +6510,8 @@
         "hits": 1305,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6856017991764216,
-        "brier": 0.24620326243924073,
+        "logloss": 0.6856017982874023,
+        "brier": 0.2462032619865417,
         "accuracy": 0.558408215661104,
         "auc": 0.5684630034044368
       },
@@ -1142,8 +6522,8 @@
         "hits": 1300,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.684703277928675,
-        "brier": 0.2458144704979632,
+        "logloss": 0.6847032775252795,
+        "brier": 0.24581447029832293,
         "accuracy": 0.5562687205819427,
         "auc": 0.5688644769446833
       },
@@ -1154,8 +6534,8 @@
         "hits": 1305,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6856017991764216,
-        "brier": 0.24620326243924073,
+        "logloss": 0.6856017982874023,
+        "brier": 0.2462032619865417,
         "accuracy": 0.558408215661104,
         "auc": 0.5684630034044368
       },
@@ -1166,8 +6546,8 @@
         "hits": 1305,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6856017991764216,
-        "brier": 0.24620326243924073,
+        "logloss": 0.6856017982874023,
+        "brier": 0.2462032619865417,
         "accuracy": 0.558408215661104,
         "auc": 0.5684630034044368
       },
@@ -1178,8 +6558,8 @@
         "hits": 652,
         "coverage": 0.5139067180145486,
         "n": 1201,
-        "logloss": 0.6905286367164465,
-        "brier": 0.2485889277997238,
+        "logloss": 0.6905286360016588,
+        "brier": 0.24858892743151098,
         "accuracy": 0.5428809325562032,
         "auc": 0.5526517295335753
       },
@@ -1190,8 +6570,8 @@
         "hits": 654,
         "coverage": 0.5139067180145486,
         "n": 1201,
-        "logloss": 0.6906288487495775,
-        "brier": 0.24869942168880982,
+        "logloss": 0.6906288486007358,
+        "brier": 0.24869942161414724,
         "accuracy": 0.5445462114904246,
         "auc": 0.549033969215745
       },
@@ -1202,8 +6582,8 @@
         "hits": 652,
         "coverage": 0.5139067180145486,
         "n": 1201,
-        "logloss": 0.6905286367164465,
-        "brier": 0.2485889277997238,
+        "logloss": 0.6905286360016588,
+        "brier": 0.24858892743151098,
         "accuracy": 0.5428809325562032,
         "auc": 0.5526517295335753
       },
@@ -1214,8 +6594,8 @@
         "hits": 652,
         "coverage": 0.5139067180145486,
         "n": 1201,
-        "logloss": 0.6905286367164465,
-        "brier": 0.2485889277997238,
+        "logloss": 0.6905286360016588,
+        "brier": 0.24858892743151098,
         "accuracy": 0.5428809325562032,
         "auc": 0.5526517295335753
       },
@@ -1226,8 +6606,8 @@
         "hits": 1346,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6746628436219173,
-        "brier": 0.24081786553313464,
+        "logloss": 0.6746628422785167,
+        "brier": 0.24081786491287246,
         "accuracy": 0.5759520753102267,
         "auc": 0.5697556543417535
       },
@@ -1238,8 +6618,8 @@
         "hits": 1367,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6741846197655113,
-        "brier": 0.24056276511641042,
+        "logloss": 0.6741846189554682,
+        "brier": 0.24056276473452015,
         "accuracy": 0.5849379546427044,
         "auc": 0.5700274832547383
       },
@@ -1250,8 +6630,8 @@
         "hits": 1367,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6741846197655113,
-        "brier": 0.24056276511641042,
+        "logloss": 0.6741846189554682,
+        "brier": 0.24056276473452015,
         "accuracy": 0.5849379546427044,
         "auc": 0.5700274832547383
       },
@@ -1262,8 +6642,8 @@
         "hits": 1367,
         "coverage": 1.0,
         "n": 2337,
-        "logloss": 0.6741846197655113,
-        "brier": 0.24056276511641042,
+        "logloss": 0.6741846189554682,
+        "brier": 0.24056276473452015,
         "accuracy": 0.5849379546427044,
         "auc": 0.5700274832547383
       },
@@ -1274,8 +6654,8 @@
         "hits": 78,
         "coverage": 0.051775780915703895,
         "n": 121,
-        "logloss": 0.6712744162491388,
-        "brier": 0.23756547070450082,
+        "logloss": 0.6712744139059641,
+        "brier": 0.23756546978728646,
         "accuracy": 0.6446280991735537,
         "auc": 0.4498229043683589
       },
@@ -1286,8 +6666,8 @@
         "hits": 78,
         "coverage": 0.051775780915703895,
         "n": 121,
-        "logloss": 0.667785533311159,
-        "brier": 0.23617696119610734,
+        "logloss": 0.6677855321534305,
+        "brier": 0.2361769607287927,
         "accuracy": 0.6446280991735537,
         "auc": 0.4489374262101535
       },
@@ -1298,8 +6678,8 @@
         "hits": 78,
         "coverage": 0.051775780915703895,
         "n": 121,
-        "logloss": 0.667785533311159,
-        "brier": 0.23617696119610734,
+        "logloss": 0.6677855321534305,
+        "brier": 0.2361769607287927,
         "accuracy": 0.6446280991735537,
         "auc": 0.4489374262101535
       },
@@ -1310,8 +6690,8 @@
         "hits": 78,
         "coverage": 0.051775780915703895,
         "n": 121,
-        "logloss": 0.667785533311159,
-        "brier": 0.23617696119610734,
+        "logloss": 0.6677855321534305,
+        "brier": 0.2361769607287927,
         "accuracy": 0.6446280991735537,
         "auc": 0.4489374262101535
       },
@@ -1322,8 +6702,8 @@
         "hits": 77,
         "coverage": 0.051347881899871634,
         "n": 120,
-        "logloss": 0.6744837414578829,
-        "brier": 0.2390291132074988,
+        "logloss": 0.6744837392096078,
+        "brier": 0.23902911232541926,
         "accuracy": 0.6416666666666667,
         "auc": 0.4370280881908789
       },
@@ -1334,8 +6714,8 @@
         "hits": 77,
         "coverage": 0.051347881899871634,
         "n": 120,
-        "logloss": 0.6704315864131213,
-        "brier": 0.2374174608060247,
+        "logloss": 0.6704315852948627,
+        "brier": 0.23741746035526615,
         "accuracy": 0.6416666666666667,
         "auc": 0.43612201751736634
       },
@@ -1346,8 +6726,8 @@
         "hits": 77,
         "coverage": 0.051347881899871634,
         "n": 120,
-        "logloss": 0.6704315864131213,
-        "brier": 0.2374174608060247,
+        "logloss": 0.6704315852948627,
+        "brier": 0.23741746035526615,
         "accuracy": 0.6416666666666667,
         "auc": 0.43612201751736634
       },
@@ -1358,8 +6738,8 @@
         "hits": 77,
         "coverage": 0.051347881899871634,
         "n": 120,
-        "logloss": 0.6704315864131213,
-        "brier": 0.2374174608060247,
+        "logloss": 0.6704315852948627,
+        "brier": 0.23741746035526615,
         "accuracy": 0.6416666666666667,
         "auc": 0.43612201751736634
       }
@@ -1612,9 +6992,9 @@
         "weeks": 21,
         "lo": -0.0028862566202243487,
         "hi": 0.01139308025866964,
-        "loss": -0.002123902330852362,
-        "low_loss": -0.005330975673144606,
-        "high_loss": 0.0011232446755758808,
+        "loss": -0.002123904425294272,
+        "low_loss": -0.005330976709831957,
+        "high_loss": 0.0011232407407193077,
         "reproduced": true
       },
       {
@@ -1628,9 +7008,9 @@
         "weeks": 21,
         "lo": -0.0028862566202243487,
         "hi": 0.01139308025866964,
-        "loss": -0.002123902330852362,
-        "low_loss": -0.005330975673144606,
-        "high_loss": 0.0011232446755758808,
+        "loss": -0.002123904425294272,
+        "low_loss": -0.005330976709831957,
+        "high_loss": 0.0011232407407193077,
         "reproduced": true
       },
       {
@@ -1708,9 +7088,9 @@
         "weeks": 21,
         "lo": -0.011481170990284933,
         "hi": 0.0014221067845912672,
-        "loss": -0.007098904868003314,
-        "low_loss": -0.012219140908202307,
-        "high_loss": -0.0030289440022939172,
+        "loss": -0.007098906962500328,
+        "low_loss": -0.012219139655692206,
+        "high_loss": -0.0030289436614346116,
         "reproduced": true
       },
       {
@@ -1724,9 +7104,9 @@
         "weeks": 21,
         "lo": -0.011481170990284933,
         "hi": 0.0014221067845912672,
-        "loss": -0.007098904868003313,
-        "low_loss": -0.012219140908202301,
-        "high_loss": -0.003028944002293914,
+        "loss": -0.007098906962500332,
+        "low_loss": -0.012219139655692213,
+        "high_loss": -0.003028943661434615,
         "reproduced": true
       },
       {
@@ -1996,9 +7376,9 @@
         "weeks": 21,
         "lo": -0.003453812789810444,
         "hi": 0.015688656481629606,
-        "loss": 0.0011542710188854654,
-        "low_loss": 0.00022749654175929,
-        "high_loss": 0.002125199376130565,
+        "loss": 0.001154272290668615,
+        "low_loss": 0.0002274959648660653,
+        "high_loss": 0.0021251984073384707,
         "reproduced": true
       },
       {
@@ -2380,9 +7760,9 @@
         "weeks": 21,
         "lo": 0.001401198031758243,
         "hi": 0.017094220110847193,
-        "loss": 0.0004782238564061336,
-        "low_loss": -0.0008698444946590667,
-        "high_loss": 0.001835106457722026,
+        "loss": 0.0004782233230485037,
+        "low_loss": -0.0008698447050227796,
+        "high_loss": 0.0018351065233867874,
         "reproduced": true
       },
       {
@@ -2537,25 +7917,25 @@
     }
   },
   "offsets": {
-    "D1": -0.013684905261058228,
-    "D2": -0.023747933224628086,
-    "E0": -0.012215208874984281,
-    "E1": 0.0006752679160924372,
-    "E2": -0.02663123796450076,
-    "F1": -0.00043769703936203633,
-    "F2": 0.0051068097742908575,
-    "I1": 0.027044686664784406,
-    "I2": 0.02816078691609099,
-    "N1": -0.007653780605514506,
-    "P1": 0.0041110625593749495,
-    "SP1": 0.004692232296892003,
-    "SP2": 0.005478402235645604,
-    "T1": 0.013091169987043934
+    "D1": -0.013684904333264067,
+    "D2": -0.02374793688527667,
+    "E0": -0.012215209136233732,
+    "E1": 0.0006752601867644811,
+    "E2": -0.026631231078545682,
+    "F1": -0.0004376941552546742,
+    "F2": 0.005106816662687508,
+    "I1": 0.027044686484330036,
+    "I2": 0.028160775801662135,
+    "N1": -0.007653780597523829,
+    "P1": 0.004111065228666744,
+    "SP1": 0.004692233885978357,
+    "SP2": 0.005478401310644824,
+    "T1": 0.0130911713806057
   },
   "rules": {
     "1X2": {
       "enabled": true,
-      "cut": 0.6690488,
+      "cut": 0.6690489,
       "fit": {
         "n": 153,
         "hits": 116,
@@ -2897,21 +8277,21 @@
       "net10": 0,
       "net12": 0,
       "edge": 25,
-      "loss_a": -0.0008523327118246105,
-      "loss_b": 0.002349734132144121
+      "loss_a": -0.0008523316746029685,
+      "loss_b": 0.002349734931580638
     },
     {
       "market": "1X2",
       "model": "Geçiş",
-      "cut": 0.6690488,
+      "cut": 0.6690489,
       "ok": true,
       "fit": 153,
       "confirm": 253,
       "net10": 0,
       "net12": 0,
       "edge": 24,
-      "loss_a": -0.001077043137150513,
-      "loss_b": -0.0012797367746109067
+      "loss_a": -0.001077043952980583,
+      "loss_b": -0.001279737031796735
     },
     {
       "market": "HTFT",
@@ -2950,7 +8330,7 @@
       "net12": 0,
       "edge": 8,
       "loss_a": 0.0,
-      "loss_b": 0.0
+      "loss_b": 2.220446049250313e-16
     },
     {
       "market": "HTFT",
@@ -2962,8 +8342,8 @@
       "net10": 0,
       "net12": 0,
       "edge": 5,
-      "loss_a": -4.787159303853983e-06,
-      "loss_b": 0.0008932568973891719
+      "loss_a": -4.787158892183285e-06,
+      "loss_b": 0.0008932568970920762
     },
     {
       "market": "BTTS",
@@ -3001,8 +8381,8 @@
       "net10": 2,
       "net12": 2,
       "edge": 16,
-      "loss_a": -0.0005151331335111475,
-      "loss_b": 0.0007009029458103777
+      "loss_a": -0.0005151338614410861,
+      "loss_b": 0.0007009032904303769
     },
     {
       "market": "OU 1.5",
@@ -3040,8 +8420,8 @@
       "net10": 0,
       "net12": 0,
       "edge": 0,
-      "loss_a": -0.0004091347422126024,
-      "loss_b": -0.0009398064380247151
+      "loss_a": -0.0004091348660412164,
+      "loss_b": -0.0009398064451086041
     },
     {
       "market": "OU 2.5",
@@ -3066,8 +8446,8 @@
       "net10": 0,
       "net12": 0,
       "edge": 3,
-      "loss_a": -0.00014591050537293704,
-      "loss_b": -0.00020704419078887426
+      "loss_a": -0.00014591025080945563,
+      "loss_b": -0.00020704470782484385
     },
     {
       "market": "OU 2.5",
@@ -3079,8 +8459,8 @@
       "net10": -12,
       "net12": -19,
       "edge": 58,
-      "loss_a": -0.00016702647687427685,
-      "loss_b": -0.0006078936440067073
+      "loss_a": -0.0001670264824916723,
+      "loss_b": -0.0006078939412660356
     },
     {
       "market": "OU 3.5",
@@ -3157,8 +8537,8 @@
       "net10": 0,
       "net12": 0,
       "edge": 0,
-      "loss_a": -0.0025238312410662544,
-      "loss_b": 7.389798105206236e-05
+      "loss_a": -0.0025238307478677724,
+      "loss_b": 7.389800558943449e-05
     },
     {
       "market": "CORNER 9.5",
@@ -3196,8 +8576,8 @@
       "net10": -3,
       "net12": -3,
       "edge": 112,
-      "loss_a": -0.001496401465565178,
-      "loss_b": -0.0006403283745592958
+      "loss_a": -0.0014964010314841847,
+      "loss_b": -0.0006403288194558598
     },
     {
       "market": "CORNER 10.5",
@@ -3222,8 +8602,8 @@
       "net10": 0,
       "net12": 0,
       "edge": 0,
-      "loss_a": -3.0057086031320956e-05,
-      "loss_b": -5.183981484158107e-05
+      "loss_a": -3.005720249416033e-05,
+      "loss_b": -5.183950162490625e-05
     },
     {
       "market": "CORNER 10.5",
@@ -3271,5 +8651,201 @@
     "reproduced": 0,
     "bootstrap": "Veri bekleniyor"
   },
-  "draw_live": []
+  "draw_live": [
+    {
+      "day": "2026-12-26",
+      "market": "1X2",
+      "actual": "1",
+      "models": {
+        "RC10": "1",
+        "RC11": "1",
+        "RC12": "1",
+        "RC13": "1"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    },
+    {
+      "day": "2026-12-26",
+      "market": "1X2",
+      "actual": "1",
+      "models": {
+        "RC10": "1",
+        "RC11": "1",
+        "RC12": "1",
+        "RC13": "1"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    },
+    {
+      "day": "2026-12-26",
+      "market": "1X2",
+      "actual": "X",
+      "models": {
+        "RC10": "2",
+        "RC11": "2",
+        "RC12": "2",
+        "RC13": "2"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    },
+    {
+      "day": "2026-12-26",
+      "market": "1X2",
+      "actual": "1",
+      "models": {
+        "RC10": "1",
+        "RC11": "1",
+        "RC12": "1",
+        "RC13": "1"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    },
+    {
+      "day": "2026-12-26",
+      "market": "1X2",
+      "actual": "2",
+      "models": {
+        "RC10": "1",
+        "RC11": "1",
+        "RC12": "1",
+        "RC13": "1"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    },
+    {
+      "day": "2026-12-26",
+      "market": "1X2",
+      "actual": "2",
+      "models": {
+        "RC10": "1",
+        "RC11": "1",
+        "RC12": "1",
+        "RC13": "1"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    },
+    {
+      "day": "2026-12-26",
+      "market": "1X2",
+      "actual": "2",
+      "models": {
+        "RC10": "2",
+        "RC11": "2",
+        "RC12": "2",
+        "RC13": "2"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    },
+    {
+      "day": "2026-12-26",
+      "market": "1X2",
+      "actual": "1",
+      "models": {
+        "RC10": "1",
+        "RC11": "1",
+        "RC12": "1",
+        "RC13": "1"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    },
+    {
+      "day": "2026-12-26",
+      "market": "1X2",
+      "actual": "1",
+      "models": {
+        "RC10": "1",
+        "RC11": "1",
+        "RC12": "1",
+        "RC13": "1"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    },
+    {
+      "day": "2026-12-26",
+      "market": "1X2",
+      "actual": "X",
+      "models": {
+        "RC10": "1",
+        "RC11": "1",
+        "RC12": "1",
+        "RC13": "1"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    },
+    {
+      "day": "2026-12-27",
+      "market": "1X2",
+      "actual": "X",
+      "models": {
+        "RC10": "1",
+        "RC11": "1",
+        "RC12": "1",
+        "RC13": "1"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    },
+    {
+      "day": "2026-12-26",
+      "market": "1X2",
+      "actual": "X",
+      "models": {
+        "RC10": "1",
+        "RC11": "1",
+        "RC12": "1",
+        "RC13": "1"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    },
+    {
+      "day": "2026-12-26",
+      "market": "1X2",
+      "actual": "2",
+      "models": {
+        "RC10": "2",
+        "RC11": "2",
+        "RC12": "2",
+        "RC13": "2"
+      },
+      "listed": false,
+      "pick": "PAS",
+      "trial": "PAS",
+      "draw": true
+    }
+  ]
 }
