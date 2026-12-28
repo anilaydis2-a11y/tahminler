@@ -1,12 +1,79 @@
 {
-  "matched": 0,
-  "local": 0,
-  "external": 0,
-  "errors": [],
-  "rows": [],
+  "matched": 2,
+  "local": 3,
+  "external": 3,
+  "errors": [
+    [
+      "local",
+      "2026-12-28",
+      "source_warning"
+    ]
+  ],
+  "rows": [
+    {
+      "league": "P1",
+      "local": [],
+      "espn": [
+        [
+          "FC Porto",
+          "C.D. Nacional",
+          "23:45"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "P1",
+      "local": [
+        [
+          "Gil Vicente",
+          "Arouca",
+          "21:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Gil Vicente",
+          "Arouca",
+          "21:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "P1",
+      "local": [
+        [
+          "Maritimo",
+          "Sp Braga",
+          "21:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Maritimo",
+          "Braga",
+          "21:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "P1",
+      "local": [
+        [
+          "Porto",
+          "Nacional",
+          "23:45"
+        ]
+      ],
+      "espn": [],
+      "state": "local_only"
+    }
+  ],
   "all_agree": false,
-  "reference": "2026-12-27T22:43:22.314561+03:00",
+  "reference": "2026-12-28T08:14:50.177610+03:00",
   "provider": "ESPN",
   "leagues": 14,
-  "checked": "2026-12-27T22:46:21.038784+03:00"
+  "checked": "2026-12-28T08:17:43.837789+03:00"
 }

@@ -1,23 +1,13 @@
 {
-  "day": "2026-12-27",
-  "requests": 3,
+  "day": "2026-12-28",
+  "requests": 1,
   "rows": [
-    {
-      "key": "P1|2026-12-27|Santa Clara|Estrela",
-      "state": "filled",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885351",
-      "half": [
-        1,
-        0
-      ]
-    },
     {
       "key": "I2|2026-12-26|Avellino|Juve Stabia",
       "state": "unmatched"
     }
   ],
   "states": {
-    "filled": 1,
     "unmatched": 1
   }
 }

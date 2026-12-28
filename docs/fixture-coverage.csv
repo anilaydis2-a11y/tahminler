@@ -1,14 +1,4 @@
 ﻿league,home,away,time,sources,status,duplicate_records,cross_source_time_conflict
-E0,Coventry,Chelsea,17:00,Football-data,started,0,False
-E0,Crystal Palace,Arsenal,22:00,Football-data + PitchAPI,started,0,False
-E0,Man United,Nott'm Forest,19:30,Football-data,started,0,False
-I2,Arezzo,Vicenza,17:00,Football-data + PitchAPI,provider_status_excluded,1,False
-I2,Catanzaro,Empoli,17:00,Football-data + PitchAPI,provider_status_excluded,0,False
-I2,Cesena,Pisa,19:15,Football-data + PitchAPI,provider_status_excluded,0,False
-I2,Cremonese,Ascoli,17:00,Football-data + PitchAPI,provider_status_excluded,0,False
-I2,Mantova,Padova,17:00,Football-data + PitchAPI,provider_status_excluded,0,False
-I2,Modena,Palermo,14:30,Football-data + PitchAPI,provider_status_excluded,0,False
-I2,Sampdoria,Verona,21:30,Football-data + PitchAPI,started,0,False
-I2,Sudtirol,Carrarese,17:00,Football-data + PitchAPI,provider_status_excluded,0,False
-I2,Virtus Entella,Benevento,17:00,Football-data + PitchAPI,provider_status_excluded,0,False
-P1,Santa Clara,Estrela,18:30,Football-data,started,0,False
+P1,Gil Vicente,Arouca,21:45,Football-data + PitchAPI,published,0,False
+P1,Maritimo,Sp Braga,21:00,Football-data + PitchAPI,published,0,False
+P1,Porto,Nacional,23:45,Football-data,published,0,False

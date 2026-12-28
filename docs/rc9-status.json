@@ -1,1414 +1,266 @@
 {
-  "day": "2026-12-27",
+  "day": "2026-12-28",
   "active": "Package3",
   "promotion": false,
   "protocol": "bb8096c7ac5062744cd4aa6853d67e5c693008373db5876a9709298e249638af",
   "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
   "counts": {
-    "fixtures": 45,
-    "pending": 88,
+    "fixtures": 48,
+    "pending": 97,
     "other": 0
   },
   "today": [
     {
       "fixture": {
-        "date": "2026-12-27",
-        "time": "14:30",
-        "home": "Modena",
-        "away": "Palermo",
-        "league_code": "I2",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "protocol": "bb8096c7ac5062744cd4aa6853d67e5c693008373db5876a9709298e249638af",
-      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
-      "rc8_time": "2026-12-27T08:00:30.267498+03:00",
-      "rc8_sha": "14118084cedee2fa3a0d2d9b93aa90813ba0049eb9dc148769414f507e163591",
-      "q": {
-        "1X2": {
-          "1": 0.43918658532561483,
-          "X": 0.25598154946652346,
-          "2": 0.3048318652078615
-        },
-        "HTFT": {
-          "1/1": 0.2537704409567515,
-          "1/X": 0.05286034252125561,
-          "1/2": 0.019906383649609238,
-          "X/1": 0.1516790408137376,
-          "X/X": 0.15188743095765395,
-          "X/2": 0.11370690922821987,
-          "2/1": 0.03373710355512574,
-          "2/X": 0.05123377598761393,
-          "2/2": 0.1712185723300324
-        },
-        "BTTS": {
-          "no": 0.4406529930139146,
-          "yes": 0.5593470069860854
-        },
-        "OU 1.5": {
-          "under": 0.23267851831122077,
-          "over": 0.7673214816887792
-        },
-        "OU 2.5": {
-          "under": 0.4760170726718389,
-          "over": 0.5239829273281611
-        },
-        "OU 3.5": {
-          "under": 0.6987729423447551,
-          "over": 0.3012270576552449
-        },
-        "CORNER 8.5": {
-          "under": 0.42368567767923304,
-          "over": 0.576314322320767
-        },
-        "CORNER 9.5": {
-          "under": 0.5550062941819311,
-          "over": 0.4449937058180688
-        },
-        "CORNER 10.5": {
-          "under": 0.6764279223625107,
-          "over": 0.32357207763748935
-        }
-      },
-      "choices": {
-        "1X2": {
-          "pick": "1",
-          "probability": 0.43918658532561483,
-          "relative": "1",
-          "relative_p": 0.43918658532561483,
-          "base": 0.3947581802090869,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "1",
-          "local": "1"
-        },
-        "HTFT": {
-          "pick": "1/1",
-          "probability": 0.2537704409567515,
-          "relative": "X/1",
-          "relative_p": 0.1516790408137376,
-          "base": 0.13188119711625843,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "1/1",
-          "local": "1/1"
-        },
-        "BTTS": {
-          "pick": "yes",
-          "probability": 0.5593470069860854,
-          "relative": "yes",
-          "relative_p": 0.5593470069860854,
-          "base": 0.5252633025372423,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "yes",
-          "local": "yes"
-        },
-        "OU 1.5": {
-          "pick": "over",
-          "probability": 0.7673214816887792,
-          "relative": "over",
-          "relative_p": 0.7673214816887792,
-          "base": 0.7084004219306967,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "OU 2.5": {
-          "pick": "over",
-          "probability": 0.5239829273281611,
-          "relative": "over",
-          "relative_p": 0.5239829273281611,
-          "base": 0.45733003548421,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "under"
-        },
-        "OU 3.5": {
-          "pick": "under",
-          "probability": 0.6987729423447551,
-          "relative": "over",
-          "relative_p": 0.3012270576552449,
-          "base": 0.23520797465182636,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        },
-        "CORNER 8.5": {
-          "pick": "over",
-          "probability": 0.576314322320767,
-          "relative": "under",
-          "relative_p": 0.42368567767923304,
-          "base": 0.3637907482399347,
-          "signal": "under",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 9.5": {
-          "pick": "under",
-          "probability": 0.5550062941819311,
-          "relative": "under",
-          "relative_p": 0.5550062941819311,
-          "base": 0.4952718704785923,
-          "signal": "under",
-          "selection": "under",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 10.5": {
-          "pick": "under",
-          "probability": 0.6764279223625107,
-          "relative": "under",
-          "relative_p": 0.6764279223625107,
-          "base": 0.6240941018615065,
-          "signal": "under",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        }
-      },
-      "x": false,
-      "captured": "2026-12-27T08:00:36.814826+03:00",
-      "checksum": "a6a317994ca02e368b0368c8d60c2b8b4d8b4fd0bdc471e55b5f813394ddd28f"
-    },
-    {
-      "fixture": {
-        "date": "2026-12-27",
-        "time": "17:00",
-        "home": "Catanzaro",
-        "away": "Empoli",
-        "league_code": "I2",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "protocol": "bb8096c7ac5062744cd4aa6853d67e5c693008373db5876a9709298e249638af",
-      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
-      "rc8_time": "2026-12-27T08:00:30.266081+03:00",
-      "rc8_sha": "eb0e327a6c1efefe0450d4f1d65bffb1ed53622217133229ab51d379a5abd4ca",
-      "q": {
-        "1X2": {
-          "1": 0.546463631096104,
-          "X": 0.25214272271037746,
-          "2": 0.20139364619351843
-        },
-        "HTFT": {
-          "1/1": 0.3356736429922561,
-          "1/X": 0.051066831669255706,
-          "1/2": 0.01641747491557593,
-          "X/1": 0.17624724346737528,
-          "X/X": 0.14027611638920862,
-          "X/2": 0.07896040585213568,
-          "2/1": 0.03454274463647264,
-          "2/X": 0.06079977465191315,
-          "2/2": 0.10601576542580682
-        },
-        "BTTS": {
-          "no": 0.4203570000348573,
-          "yes": 0.5796429999651427
-        },
-        "OU 1.5": {
-          "under": 0.1926164428381305,
-          "over": 0.8073835571618695
-        },
-        "OU 2.5": {
-          "under": 0.4257140162443305,
-          "over": 0.5742859837556695
-        },
-        "OU 3.5": {
-          "under": 0.6421372894358774,
-          "over": 0.35786271056412255
-        },
-        "CORNER 8.5": {
-          "under": 0.28649919479731323,
-          "over": 0.7135008052026868
-        },
-        "CORNER 9.5": {
-          "under": 0.4053722759135445,
-          "over": 0.5946277240864555
-        },
-        "CORNER 10.5": {
-          "under": 0.5293610470439112,
-          "over": 0.4706389529560889
-        }
-      },
-      "choices": {
-        "1X2": {
-          "pick": "1",
-          "probability": 0.546463631096104,
-          "relative": "1",
-          "relative_p": 0.546463631096104,
-          "base": 0.3947581802090869,
-          "signal": "1",
-          "selection": "1",
-          "constant": "1",
-          "local": "1"
-        },
-        "HTFT": {
-          "pick": "1/1",
-          "probability": 0.3356736429922561,
-          "relative": "1/1",
-          "relative_p": 0.3356736429922561,
-          "base": 0.23306862012560833,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "1/1",
-          "local": "1/1"
-        },
-        "BTTS": {
-          "pick": "yes",
-          "probability": 0.5796429999651427,
-          "relative": "yes",
-          "relative_p": 0.5796429999651427,
-          "base": 0.5252633025372423,
-          "signal": "yes",
-          "selection": "PAS",
-          "constant": "yes",
-          "local": "yes"
-        },
-        "OU 1.5": {
-          "pick": "over",
-          "probability": 0.8073835571618695,
-          "relative": "over",
-          "relative_p": 0.8073835571618695,
-          "base": 0.7084004219306967,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "OU 2.5": {
-          "pick": "over",
-          "probability": 0.5742859837556695,
-          "relative": "over",
-          "relative_p": 0.5742859837556695,
-          "base": 0.45733003548421,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "under"
-        },
-        "OU 3.5": {
-          "pick": "under",
-          "probability": 0.6421372894358774,
-          "relative": "over",
-          "relative_p": 0.35786271056412255,
-          "base": 0.23520797465182636,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        },
-        "CORNER 8.5": {
-          "pick": "over",
-          "probability": 0.7135008052026868,
-          "relative": "over",
-          "relative_p": 0.7135008052026868,
-          "base": 0.6362092517600654,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 9.5": {
-          "pick": "over",
-          "probability": 0.5946277240864555,
-          "relative": "over",
-          "relative_p": 0.5946277240864555,
-          "base": 0.5047281295214077,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 10.5": {
-          "pick": "under",
-          "probability": 0.5293610470439112,
-          "relative": "over",
-          "relative_p": 0.4706389529560889,
-          "base": 0.37590589813849346,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        }
-      },
-      "x": false,
-      "captured": "2026-12-27T08:00:36.815584+03:00",
-      "checksum": "288753263fe9958d4dc7ed5c6c9e2f51c908bfbf2f57f39f271f3ac664773e0f"
-    },
-    {
-      "fixture": {
-        "date": "2026-12-27",
-        "time": "17:00",
-        "home": "Cremonese",
-        "away": "Ascoli",
-        "league_code": "I2",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "protocol": "bb8096c7ac5062744cd4aa6853d67e5c693008373db5876a9709298e249638af",
-      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
-      "rc8_time": "2026-12-27T08:00:30.266578+03:00",
-      "rc8_sha": "e3ae1c541083509aa58ff72be855aaf3d3de82e3b4196acd8a4bf59999a9e91b",
-      "q": {
-        "1X2": {
-          "1": 0.4653969634897566,
-          "X": 0.27391191544423876,
-          "2": 0.26069112106600445
-        },
-        "HTFT": {
-          "1/1": 0.259936621269939,
-          "1/X": 0.04600072019953588,
-          "1/2": 0.020953703636482374,
-          "X/1": 0.16474994161030815,
-          "X/X": 0.16383593251968845,
-          "X/2": 0.10049182593184093,
-          "2/1": 0.040710400609509485,
-          "2/X": 0.06407526272501443,
-          "2/2": 0.13924559149768115
-        },
-        "BTTS": {
-          "no": 0.43029356296063137,
-          "yes": 0.5697064370393686
-        },
-        "OU 1.5": {
-          "under": 0.22266135405980314,
-          "over": 0.7773386459401969
-        },
-        "OU 2.5": {
-          "under": 0.46957841656879185,
-          "over": 0.5304215834312082
-        },
-        "OU 3.5": {
-          "under": 0.6855541154852403,
-          "over": 0.31444588451475974
-        },
-        "CORNER 8.5": {
-          "under": 0.3636848414776599,
-          "over": 0.6363151585223401
-        },
-        "CORNER 9.5": {
-          "under": 0.49176244549467385,
-          "over": 0.5082375545053262
-        },
-        "CORNER 10.5": {
-          "under": 0.6164188464933442,
-          "over": 0.3835811535066557
-        }
-      },
-      "choices": {
-        "1X2": {
-          "pick": "1",
-          "probability": 0.4653969634897566,
-          "relative": "1",
-          "relative_p": 0.4653969634897566,
-          "base": 0.3947581802090869,
-          "signal": "1",
-          "selection": "1",
-          "constant": "1",
-          "local": "1"
-        },
-        "HTFT": {
-          "pick": "1/1",
-          "probability": 0.259936621269939,
-          "relative": "2/1",
-          "relative_p": 0.040710400609509485,
-          "base": 0.029798158282679375,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "1/1",
-          "local": "1/1"
-        },
-        "BTTS": {
-          "pick": "yes",
-          "probability": 0.5697064370393686,
-          "relative": "yes",
-          "relative_p": 0.5697064370393686,
-          "base": 0.5252633025372423,
-          "signal": "yes",
-          "selection": "PAS",
-          "constant": "yes",
-          "local": "yes"
-        },
-        "OU 1.5": {
-          "pick": "over",
-          "probability": 0.7773386459401969,
-          "relative": "over",
-          "relative_p": 0.7773386459401969,
-          "base": 0.7084004219306967,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "OU 2.5": {
-          "pick": "over",
-          "probability": 0.5304215834312082,
-          "relative": "over",
-          "relative_p": 0.5304215834312082,
-          "base": 0.45733003548421,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "under"
-        },
-        "OU 3.5": {
-          "pick": "under",
-          "probability": 0.6855541154852403,
-          "relative": "over",
-          "relative_p": 0.31444588451475974,
-          "base": 0.23520797465182636,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        },
-        "CORNER 8.5": {
-          "pick": "over",
-          "probability": 0.6363151585223401,
-          "relative": "over",
-          "relative_p": 0.6363151585223401,
-          "base": 0.6362092517600654,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 9.5": {
-          "pick": "over",
-          "probability": 0.5082375545053262,
-          "relative": "over",
-          "relative_p": 0.5082375545053262,
-          "base": 0.5047281295214077,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 10.5": {
-          "pick": "under",
-          "probability": 0.6164188464933442,
-          "relative": "over",
-          "relative_p": 0.3835811535066557,
-          "base": 0.37590589813849346,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        }
-      },
-      "x": true,
-      "captured": "2026-12-27T08:00:36.816205+03:00",
-      "checksum": "f74e880149048f1e375e681d543190b82111ddb5eb9d437abc7aebd064bfaf31"
-    },
-    {
-      "fixture": {
-        "date": "2026-12-27",
-        "time": "17:00",
-        "home": "Sudtirol",
-        "away": "Carrarese",
-        "league_code": "I2",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "protocol": "bb8096c7ac5062744cd4aa6853d67e5c693008373db5876a9709298e249638af",
-      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
-      "rc8_time": "2026-12-27T08:00:30.267038+03:00",
-      "rc8_sha": "09e7c1dce23df4f060269444580ecf0aa68065f6ea8a58f95c60900b10f85eaa",
-      "q": {
-        "1X2": {
-          "1": 0.29261270585613797,
-          "X": 0.3109263434823959,
-          "2": 0.3964609506614663
-        },
-        "HTFT": {
-          "1/1": 0.16282374474648126,
-          "1/X": 0.04725724172113709,
-          "1/2": 0.02716903734929647,
-          "X/1": 0.10835854961772895,
-          "X/X": 0.21498926634210266,
-          "X/2": 0.12161239239856793,
-          "2/1": 0.021430411491927776,
-          "2/X": 0.048679835419156124,
-          "2/2": 0.24767952091360193
-        },
-        "BTTS": {
-          "no": 0.48009614266184664,
-          "yes": 0.5199038573381534
-        },
-        "OU 1.5": {
-          "under": 0.28291231079697576,
-          "over": 0.7170876892030242
-        },
-        "OU 2.5": {
-          "under": 0.5535376123212886,
-          "over": 0.4464623876787114
-        },
-        "OU 3.5": {
-          "under": 0.7571238010032308,
-          "over": 0.24287619899676915
-        },
-        "CORNER 8.5": {
-          "under": 0.40844844317452567,
-          "over": 0.5915515568254743
-        },
-        "CORNER 9.5": {
-          "under": 0.5392507772302721,
-          "over": 0.46074922276972785
-        },
-        "CORNER 10.5": {
-          "under": 0.6617654330056839,
-          "over": 0.3382345669943161
-        }
-      },
-      "choices": {
-        "1X2": {
-          "pick": "2",
-          "probability": 0.3964609506614663,
-          "relative": "2",
-          "relative_p": 0.3964609506614663,
-          "base": 0.2946832176903462,
-          "signal": "2",
-          "selection": "2",
-          "constant": "1",
-          "local": "1"
-        },
-        "HTFT": {
-          "pick": "2/2",
-          "probability": 0.24767952091360193,
-          "relative": "2/2",
-          "relative_p": 0.24767952091360193,
-          "base": 0.15557058906682283,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "1/1",
-          "local": "1/1"
-        },
-        "BTTS": {
-          "pick": "yes",
-          "probability": 0.5199038573381534,
-          "relative": "no",
-          "relative_p": 0.48009614266184664,
-          "base": 0.47473669746275776,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "yes",
-          "local": "yes"
-        },
-        "OU 1.5": {
-          "pick": "over",
-          "probability": 0.7170876892030242,
-          "relative": "over",
-          "relative_p": 0.7170876892030242,
-          "base": 0.7084004219306967,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "OU 2.5": {
-          "pick": "under",
-          "probability": 0.5535376123212886,
-          "relative": "under",
-          "relative_p": 0.5535376123212886,
-          "base": 0.5426699645157901,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "under"
-        },
-        "OU 3.5": {
-          "pick": "under",
-          "probability": 0.7571238010032308,
-          "relative": "over",
-          "relative_p": 0.24287619899676915,
-          "base": 0.23520797465182636,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        },
-        "CORNER 8.5": {
-          "pick": "over",
-          "probability": 0.5915515568254743,
-          "relative": "under",
-          "relative_p": 0.40844844317452567,
-          "base": 0.3637907482399347,
-          "signal": "under",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 9.5": {
-          "pick": "under",
-          "probability": 0.5392507772302721,
-          "relative": "under",
-          "relative_p": 0.5392507772302721,
-          "base": 0.4952718704785923,
-          "signal": "under",
-          "selection": "under",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 10.5": {
-          "pick": "under",
-          "probability": 0.6617654330056839,
-          "relative": "under",
-          "relative_p": 0.6617654330056839,
-          "base": 0.6240941018615065,
-          "signal": "under",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        }
-      },
-      "x": true,
-      "captured": "2026-12-27T08:00:36.816805+03:00",
-      "checksum": "d69e3ace11731dada76e74ef0bda7bdf892b0ddb479a3e7f8f2ced4302d8a6f5"
-    },
-    {
-      "fixture": {
-        "date": "2026-12-27",
-        "time": "17:00",
-        "home": "Coventry",
-        "away": "Chelsea",
-        "league_code": "E0",
-        "source": "Football-data.co.uk"
-      },
-      "protocol": "bb8096c7ac5062744cd4aa6853d67e5c693008373db5876a9709298e249638af",
-      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
-      "rc8_time": "2026-12-27T08:00:30.267955+03:00",
-      "rc8_sha": "09fb60b8847ecc0a805019474fef55a2119dc23822207d41771ebaaeaa105f40",
-      "q": {
-        "1X2": {
-          "1": 0.2233104220526335,
-          "X": 0.2536166217619796,
-          "2": 0.523072956185387
-        },
-        "HTFT": {
-          "1/1": 0.12026111820762529,
-          "1/X": 0.05594050371758282,
-          "1/2": 0.03456226717277594,
-          "X/1": 0.08527749017432078,
-          "X/X": 0.1578109215010458,
-          "X/2": 0.17093584022200856,
-          "2/1": 0.017771813670687427,
-          "2/X": 0.039865196543350974,
-          "2/2": 0.31757484879060244
-        },
-        "BTTS": {
-          "no": 0.42170452719927687,
-          "yes": 0.5782954728007231
-        },
-        "OU 1.5": {
-          "under": 0.20061843714832062,
-          "over": 0.7993815628516794
-        },
-        "OU 2.5": {
-          "under": 0.4358999242920901,
-          "over": 0.5641000757079099
-        },
-        "OU 3.5": {
-          "under": 0.6543244082678272,
-          "over": 0.3456755917321727
-        },
-        "CORNER 8.5": {
-          "under": 0.3563455201674106,
-          "over": 0.6436544798325894
-        },
-        "CORNER 9.5": {
-          "under": 0.48380011292232095,
-          "over": 0.516199887077679
-        },
-        "CORNER 10.5": {
-          "under": 0.6086444137807628,
-          "over": 0.39135558621923716
-        }
-      },
-      "choices": {
-        "1X2": {
-          "pick": "2",
-          "probability": 0.523072956185387,
-          "relative": "2",
-          "relative_p": 0.523072956185387,
-          "base": 0.3044658263859984,
-          "signal": "2",
-          "selection": "2",
-          "constant": "1",
-          "local": "1"
-        },
-        "HTFT": {
-          "pick": "2/2",
-          "probability": 0.31757484879060244,
-          "relative": "2/2",
-          "relative_p": 0.31757484879060244,
-          "base": 0.17187493689290978,
-          "signal": "2/2",
-          "selection": "2/2",
-          "constant": "1/1",
-          "local": "1/1"
-        },
-        "BTTS": {
-          "pick": "yes",
-          "probability": 0.5782954728007231,
-          "relative": "yes",
-          "relative_p": 0.5782954728007231,
-          "base": 0.5578719981894161,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "yes",
-          "local": "yes"
-        },
-        "OU 1.5": {
-          "pick": "over",
-          "probability": 0.7993815628516794,
-          "relative": "over",
-          "relative_p": 0.7993815628516794,
-          "base": 0.7964439001915663,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "OU 2.5": {
-          "pick": "over",
-          "probability": 0.5641000757079099,
-          "relative": "under",
-          "relative_p": 0.4358999242920901,
-          "base": 0.4274525732114422,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "OU 3.5": {
-          "pick": "under",
-          "probability": 0.6543244082678272,
-          "relative": "under",
-          "relative_p": 0.6543244082678272,
-          "base": 0.6387050688264345,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        },
-        "CORNER 8.5": {
-          "pick": "over",
-          "probability": 0.6436544798325894,
-          "relative": "under",
-          "relative_p": 0.3563455201674106,
-          "base": 0.3148777047616738,
-          "signal": "under",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 9.5": {
-          "pick": "over",
-          "probability": 0.516199887077679,
-          "relative": "under",
-          "relative_p": 0.48380011292232095,
-          "base": 0.43331534873946187,
-          "signal": "under",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 10.5": {
-          "pick": "under",
-          "probability": 0.6086444137807628,
-          "relative": "under",
-          "relative_p": 0.6086444137807628,
-          "base": 0.5371375801223761,
-          "signal": "under",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        }
-      },
-      "x": false,
-      "captured": "2026-12-27T08:00:36.817383+03:00",
-      "checksum": "946bb24d5af53b0c914d19c6a755195c0a902b05ef17fa2cfc95206869a1b53f"
-    },
-    {
-      "fixture": {
-        "date": "2026-12-27",
-        "time": "17:00",
-        "home": "Mantova",
-        "away": "Padova",
-        "league_code": "I2",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "protocol": "bb8096c7ac5062744cd4aa6853d67e5c693008373db5876a9709298e249638af",
-      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
-      "rc8_time": "2026-12-27T08:00:30.269297+03:00",
-      "rc8_sha": "a161eac73ca5999182311ecae575fc3f843265ae0d2f7aa24246aa92a93ca881",
-      "q": {
-        "1X2": {
-          "1": 0.6787728025444705,
-          "X": 0.21376403213575948,
-          "2": 0.10746316531976967
-        },
-        "HTFT": {
-          "1/1": 0.46590650873486705,
-          "1/X": 0.057839781652952324,
-          "1/2": 0.011680499275122554,
-          "X/1": 0.16962865410522643,
-          "X/X": 0.10882456090342402,
-          "X/2": 0.04207239901393606,
-          "2/1": 0.04323763970437693,
-          "2/X": 0.04709968957938316,
-          "2/2": 0.053710267030711065
-        },
-        "BTTS": {
-          "no": 0.493455084757062,
-          "yes": 0.506544915242938
-        },
-        "OU 1.5": {
-          "under": 0.1870078950177123,
-          "over": 0.8129921049822877
-        },
-        "OU 2.5": {
-          "under": 0.41715952659352984,
-          "over": 0.5828404734064702
-        },
-        "OU 3.5": {
-          "under": 0.6319380548998814,
-          "over": 0.3680619451001185
-        },
-        "CORNER 8.5": {
-          "under": 0.2949397893177218,
-          "over": 0.7050602106822782
-        },
-        "CORNER 9.5": {
-          "under": 0.41511596958494645,
-          "over": 0.5848840304150535
-        },
-        "CORNER 10.5": {
-          "under": 0.5394842732996756,
-          "over": 0.4605157267003244
-        }
-      },
-      "choices": {
-        "1X2": {
-          "pick": "1",
-          "probability": 0.6787728025444705,
-          "relative": "1",
-          "relative_p": 0.6787728025444705,
-          "base": 0.3947581802090869,
-          "signal": "1",
-          "selection": "1",
-          "constant": "1",
-          "local": "1"
-        },
-        "HTFT": {
-          "pick": "1/1",
-          "probability": 0.46590650873486705,
-          "relative": "1/1",
-          "relative_p": 0.46590650873486705,
-          "base": 0.23306862012560833,
-          "signal": "1/1",
-          "selection": "1/1",
-          "constant": "1/1",
-          "local": "1/1"
-        },
-        "BTTS": {
-          "pick": "yes",
-          "probability": 0.506544915242938,
-          "relative": "no",
-          "relative_p": 0.493455084757062,
-          "base": 0.47473669746275776,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "yes",
-          "local": "yes"
-        },
-        "OU 1.5": {
-          "pick": "over",
-          "probability": 0.8129921049822877,
-          "relative": "over",
-          "relative_p": 0.8129921049822877,
-          "base": 0.7084004219306967,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "OU 2.5": {
-          "pick": "over",
-          "probability": 0.5828404734064702,
-          "relative": "over",
-          "relative_p": 0.5828404734064702,
-          "base": 0.45733003548421,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "under"
-        },
-        "OU 3.5": {
-          "pick": "under",
-          "probability": 0.6319380548998814,
-          "relative": "over",
-          "relative_p": 0.3680619451001185,
-          "base": 0.23520797465182636,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        },
-        "CORNER 8.5": {
-          "pick": "over",
-          "probability": 0.7050602106822782,
-          "relative": "over",
-          "relative_p": 0.7050602106822782,
-          "base": 0.6362092517600654,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 9.5": {
-          "pick": "over",
-          "probability": 0.5848840304150535,
-          "relative": "over",
-          "relative_p": 0.5848840304150535,
-          "base": 0.5047281295214077,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 10.5": {
-          "pick": "under",
-          "probability": 0.5394842732996756,
-          "relative": "over",
-          "relative_p": 0.4605157267003244,
-          "base": 0.37590589813849346,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        }
-      },
-      "x": false,
-      "captured": "2026-12-27T08:00:36.817939+03:00",
-      "checksum": "53141686a27f4e5ede191e8eab9a954d28dd1a3209f7998623662551586a1e44"
-    },
-    {
-      "fixture": {
-        "date": "2026-12-27",
-        "time": "17:00",
-        "home": "Arezzo",
-        "away": "Vicenza",
-        "league_code": "I2",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "protocol": "bb8096c7ac5062744cd4aa6853d67e5c693008373db5876a9709298e249638af",
-      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
-      "rc8_time": "2026-12-27T08:00:30.269766+03:00",
-      "rc8_sha": "6261dfe8da251f7208e02ee3d0857a4f3636a885befa7292b66badb25bf81816",
-      "q": {
-        "1X2": {
-          "1": 0.4512852070799788,
-          "X": 0.28839681723556154,
-          "2": 0.2603179756844591
-        },
-        "HTFT": {
-          "1/1": 0.24058304117925905,
-          "1/X": 0.056375352559297515,
-          "1/2": 0.023262622487077136,
-          "X/1": 0.17737253005625472,
-          "X/X": 0.18309288925827952,
-          "X/2": 0.1000117126291459,
-          "2/1": 0.03332963584446503,
-          "2/X": 0.04892857541798452,
-          "2/2": 0.1370436405682361
-        },
-        "BTTS": {
-          "no": 0.45833015000640953,
-          "yes": 0.5416698499935905
-        },
-        "OU 1.5": {
-          "under": 0.25131091045078136,
-          "over": 0.7486890895492186
-        },
-        "OU 2.5": {
-          "under": 0.510399584806475,
-          "over": 0.48960041519352504
-        },
-        "OU 3.5": {
-          "under": 0.7217572398207581,
-          "over": 0.27824276017924193
-        },
-        "CORNER 8.5": {
-          "under": 0.3544954787125213,
-          "over": 0.6455045212874787
-        },
-        "CORNER 9.5": {
-          "under": 0.48178498510746803,
-          "over": 0.518215014892532
-        },
-        "CORNER 10.5": {
-          "under": 0.6066689624292598,
-          "over": 0.3933310375707402
-        }
-      },
-      "choices": {
-        "1X2": {
-          "pick": "1",
-          "probability": 0.4512852070799788,
-          "relative": "1",
-          "relative_p": 0.4512852070799788,
-          "base": 0.3947581802090869,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "1",
-          "local": "1"
-        },
-        "HTFT": {
-          "pick": "1/1",
-          "probability": 0.24058304117925905,
-          "relative": "X/1",
-          "relative_p": 0.17737253005625472,
-          "base": 0.13188119711625843,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "1/1",
-          "local": "1/1"
-        },
-        "BTTS": {
-          "pick": "yes",
-          "probability": 0.5416698499935905,
-          "relative": "yes",
-          "relative_p": 0.5416698499935905,
-          "base": 0.5252633025372423,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "yes",
-          "local": "yes"
-        },
-        "OU 1.5": {
-          "pick": "over",
-          "probability": 0.7486890895492186,
-          "relative": "over",
-          "relative_p": 0.7486890895492186,
-          "base": 0.7084004219306967,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "OU 2.5": {
-          "pick": "under",
-          "probability": 0.510399584806475,
-          "relative": "over",
-          "relative_p": 0.48960041519352504,
-          "base": 0.45733003548421,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "under"
-        },
-        "OU 3.5": {
-          "pick": "under",
-          "probability": 0.7217572398207581,
-          "relative": "over",
-          "relative_p": 0.27824276017924193,
-          "base": 0.23520797465182636,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        },
-        "CORNER 8.5": {
-          "pick": "over",
-          "probability": 0.6455045212874787,
-          "relative": "over",
-          "relative_p": 0.6455045212874787,
-          "base": 0.6362092517600654,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 9.5": {
-          "pick": "over",
-          "probability": 0.518215014892532,
-          "relative": "over",
-          "relative_p": 0.518215014892532,
-          "base": 0.5047281295214077,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 10.5": {
-          "pick": "under",
-          "probability": 0.6066689624292598,
-          "relative": "over",
-          "relative_p": 0.3933310375707402,
-          "base": 0.37590589813849346,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        }
-      },
-      "x": true,
-      "captured": "2026-12-27T08:00:36.818503+03:00",
-      "checksum": "312f7d8357df403dcf83afbd1607db6584f1d6fdcecac42b6443b496a933dbba"
-    },
-    {
-      "fixture": {
-        "date": "2026-12-27",
-        "time": "17:00",
-        "home": "Virtus Entella",
-        "away": "Benevento",
-        "league_code": "I2",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "protocol": "bb8096c7ac5062744cd4aa6853d67e5c693008373db5876a9709298e249638af",
-      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
-      "rc8_time": "2026-12-27T08:00:30.270201+03:00",
-      "rc8_sha": "cba754279d5153dd7206e0b07e8f0febafed0ae85cb2710ae0feebff663165b1",
-      "q": {
-        "1X2": {
-          "1": 0.2903672395155313,
-          "X": 0.2717766661613453,
-          "2": 0.43785609432312345
-        },
-        "HTFT": {
-          "1/1": 0.1566445471932603,
-          "1/X": 0.04942534950592815,
-          "1/2": 0.022992788160770175,
-          "X/1": 0.11369350821137947,
-          "X/X": 0.1758696059334608,
-          "X/2": 0.14112853092626432,
-          "2/1": 0.02002918411089152,
-          "2/X": 0.04648171072195637,
-          "2/2": 0.27373477523608897
-        },
-        "BTTS": {
-          "no": 0.48277371155264825,
-          "yes": 0.5172262884473517
-        },
-        "OU 1.5": {
-          "under": 0.2726579041039029,
-          "over": 0.7273420958960971
-        },
-        "OU 2.5": {
-          "under": 0.5305836763121244,
-          "over": 0.46941632368787556
-        },
-        "OU 3.5": {
-          "under": 0.7461284517733721,
-          "over": 0.25387154822662794
-        },
-        "CORNER 8.5": {
-          "under": 0.39687733181000917,
-          "over": 0.6031226681899908
-        },
-        "CORNER 9.5": {
-          "under": 0.5271491442704245,
-          "over": 0.4728508557295755
-        },
-        "CORNER 10.5": {
-          "under": 0.6503745104394358,
-          "over": 0.3496254895605641
-        }
-      },
-      "choices": {
-        "1X2": {
-          "pick": "2",
-          "probability": 0.43785609432312345,
-          "relative": "2",
-          "relative_p": 0.43785609432312345,
-          "base": 0.2946832176903462,
-          "signal": "2",
-          "selection": "2",
-          "constant": "1",
-          "local": "1"
-        },
-        "HTFT": {
-          "pick": "2/2",
-          "probability": 0.27373477523608897,
-          "relative": "2/2",
-          "relative_p": 0.27373477523608897,
-          "base": 0.15557058906682283,
-          "signal": "2/2",
-          "selection": "2/2",
-          "constant": "1/1",
-          "local": "1/1"
-        },
-        "BTTS": {
-          "pick": "yes",
-          "probability": 0.5172262884473517,
-          "relative": "no",
-          "relative_p": 0.48277371155264825,
-          "base": 0.47473669746275776,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "yes",
-          "local": "yes"
-        },
-        "OU 1.5": {
-          "pick": "over",
-          "probability": 0.7273420958960971,
-          "relative": "over",
-          "relative_p": 0.7273420958960971,
-          "base": 0.7084004219306967,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "OU 2.5": {
-          "pick": "under",
-          "probability": 0.5305836763121244,
-          "relative": "over",
-          "relative_p": 0.46941632368787556,
-          "base": 0.45733003548421,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "under"
-        },
-        "OU 3.5": {
-          "pick": "under",
-          "probability": 0.7461284517733721,
-          "relative": "over",
-          "relative_p": 0.25387154822662794,
-          "base": 0.23520797465182636,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        },
-        "CORNER 8.5": {
-          "pick": "over",
-          "probability": 0.6031226681899908,
-          "relative": "under",
-          "relative_p": 0.39687733181000917,
-          "base": 0.3637907482399347,
-          "signal": "under",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 9.5": {
-          "pick": "under",
-          "probability": 0.5271491442704245,
-          "relative": "under",
-          "relative_p": 0.5271491442704245,
-          "base": 0.4952718704785923,
-          "signal": "under",
-          "selection": "under",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 10.5": {
-          "pick": "under",
-          "probability": 0.6503745104394358,
-          "relative": "under",
-          "relative_p": 0.6503745104394358,
-          "base": 0.6240941018615065,
-          "signal": "under",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        }
-      },
-      "x": true,
-      "captured": "2026-12-27T08:00:36.819041+03:00",
-      "checksum": "5837b87ae761db135df13703ea1492c14a65260cba11e8cffd3d76cd14b3b2fb"
-    },
-    {
-      "fixture": {
-        "date": "2026-12-27",
-        "time": "18:30",
-        "home": "Santa Clara",
-        "away": "Estrela",
+        "date": "2026-12-28",
+        "time": "21:00",
+        "home": "Maritimo",
+        "away": "Sp Braga",
         "league_code": "P1",
-        "source": "Football-data.co.uk"
+        "source": "PitchAPI + Football-data.co.uk"
       },
       "protocol": "bb8096c7ac5062744cd4aa6853d67e5c693008373db5876a9709298e249638af",
       "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
-      "rc8_time": "2026-12-27T08:00:30.264820+03:00",
-      "rc8_sha": "99fc3c673ff9f6bad372c76e2e2a40f6f1a4cfd127930e3b990313b45cf639f1",
+      "rc8_time": "2026-12-28T08:18:13.487616+03:00",
+      "rc8_sha": "65ece64d8f4750246f774988598ec6fb2bb38d89d09622b9f8cc81a1b5dffe35",
       "q": {
         "1X2": {
-          "1": 0.5425286604789943,
-          "X": 0.252404700730122,
-          "2": 0.2050666387908835
+          "1": 0.18215845551611104,
+          "X": 0.2392658393811955,
+          "2": 0.5785757051026933
         },
         "HTFT": {
-          "1/1": 0.33197293563050195,
-          "1/X": 0.04753484423658481,
-          "1/2": 0.018903907035237952,
-          "X/1": 0.17727532589970857,
-          "X/X": 0.1588632070802514,
-          "X/2": 0.09618208864617477,
-          "2/1": 0.03328039894878379,
-          "2/X": 0.04600664941328579,
-          "2/2": 0.08998064310947076
+          "1/1": 0.09410023566508903,
+          "1/X": 0.04637718159966493,
+          "1/2": 0.033588268978973594,
+          "X/1": 0.0731274473490435,
+          "X/X": 0.14955655925156774,
+          "X/2": 0.1813284743955194,
+          "2/1": 0.014930772501978497,
+          "2/X": 0.04333209852996284,
+          "2/2": 0.3636589617282002
         },
         "BTTS": {
-          "no": 0.4866312210459165,
-          "yes": 0.5133687789540835
+          "no": 0.44061249477370945,
+          "yes": 0.5593875052262905
         },
         "OU 1.5": {
-          "under": 0.24847504539867182,
-          "over": 0.7515249546013282
+          "under": 0.1972014044642233,
+          "over": 0.8027985955357767
         },
         "OU 2.5": {
-          "under": 0.5001437345448696,
-          "over": 0.49985626545513046
+          "under": 0.43028068326563274,
+          "over": 0.5697193167343673
         },
         "OU 3.5": {
-          "under": 0.7180919676133672,
-          "over": 0.2819080323866327
+          "under": 0.648935756027012,
+          "over": 0.35106424397298797
         },
         "CORNER 8.5": {
-          "under": 0.36917654509283393,
-          "over": 0.6308234549071661
+          "under": 0.3245813667168638,
+          "over": 0.6754186332831362
         },
         "CORNER 9.5": {
-          "under": 0.4976872363821403,
-          "over": 0.5023127636178597
+          "under": 0.4487423822105945,
+          "over": 0.5512576177894055
         },
         "CORNER 10.5": {
-          "under": 0.622171686435407,
-          "over": 0.37782831356459307
+          "under": 0.5738186005458303,
+          "over": 0.42618139945416966
+        }
+      },
+      "choices": {
+        "1X2": {
+          "pick": "2",
+          "probability": 0.5785757051026933,
+          "relative": "2",
+          "relative_p": 0.5785757051026933,
+          "base": 0.32008880864652656,
+          "signal": "2",
+          "selection": "2",
+          "constant": "1",
+          "local": "1"
+        },
+        "HTFT": {
+          "pick": "2/2",
+          "probability": 0.3636589617282002,
+          "relative": "2/2",
+          "relative_p": 0.3636589617282002,
+          "base": 0.18150899215217228,
+          "signal": "2/2",
+          "selection": "2/2",
+          "constant": "1/1",
+          "local": "1/1"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5593875052262905,
+          "relative": "yes",
+          "relative_p": 0.5593875052262905,
+          "base": 0.49124642271277574,
+          "signal": "yes",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "no"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.8027985955357767,
+          "relative": "over",
+          "relative_p": 0.8027985955357767,
+          "base": 0.7146740779484987,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over"
+        },
+        "OU 2.5": {
+          "pick": "over",
+          "probability": 0.5697193167343673,
+          "relative": "over",
+          "relative_p": 0.5697193167343673,
+          "base": 0.5126212858101984,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.648935756027012,
+          "relative": "over",
+          "relative_p": 0.35106424397298797,
+          "base": 0.2932530267871506,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.6754186332831362,
+          "relative": "over",
+          "relative_p": 0.6754186332831362,
+          "base": 0.6623219062425648,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.5512576177894055,
+          "relative": "over",
+          "relative_p": 0.5512576177894055,
+          "base": 0.5470853356990869,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over"
+        },
+        "CORNER 10.5": {
+          "pick": "under",
+          "probability": 0.5738186005458303,
+          "relative": "under",
+          "relative_p": 0.5738186005458303,
+          "base": 0.566277945223557,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under"
+        }
+      },
+      "x": false,
+      "captured": "2026-12-28T08:18:21.556316+03:00",
+      "checksum": "280a1c9269e31c5454b51d46ed4a0f3bb18b92b0beac3e36d3f0c31ff2c4f9b9"
+    },
+    {
+      "fixture": {
+        "date": "2026-12-28",
+        "time": "21:45",
+        "home": "Gil Vicente",
+        "away": "Arouca",
+        "league_code": "P1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "protocol": "bb8096c7ac5062744cd4aa6853d67e5c693008373db5876a9709298e249638af",
+      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
+      "rc8_time": "2026-12-28T08:18:13.486859+03:00",
+      "rc8_sha": "bd591463c877f036be94a71269fd18f9862e288dae27e79774150502f3084a34",
+      "q": {
+        "1X2": {
+          "1": 0.4627494457542426,
+          "X": 0.27455479035001046,
+          "2": 0.26269576389574695
+        },
+        "HTFT": {
+          "1/1": 0.25402917680410064,
+          "1/X": 0.054224946216176746,
+          "1/2": 0.022936881481746513,
+          "X/1": 0.18404091425983984,
+          "X/X": 0.1697975958277229,
+          "X/2": 0.10483618733904702,
+          "2/1": 0.024679354690302083,
+          "2/X": 0.050532248306110805,
+          "2/2": 0.13492269507495339
+        },
+        "BTTS": {
+          "no": 0.4930003222607543,
+          "yes": 0.5069996777392457
+        },
+        "OU 1.5": {
+          "under": 0.27811551431526327,
+          "over": 0.7218844856847367
+        },
+        "OU 2.5": {
+          "under": 0.5388033608880909,
+          "over": 0.4611966391119091
+        },
+        "OU 3.5": {
+          "under": 0.7519565467472799,
+          "over": 0.24804345325272015
+        },
+        "CORNER 8.5": {
+          "under": 0.42604797418338325,
+          "over": 0.5739520258166168
+        },
+        "CORNER 9.5": {
+          "under": 0.5574307884160079,
+          "over": 0.44256921158399215
+        },
+        "CORNER 10.5": {
+          "under": 0.6786674197385067,
+          "over": 0.3213325802614933
         }
       },
       "choices": {
         "1X2": {
           "pick": "1",
-          "probability": 0.5425286604789943,
-          "relative": "1",
-          "relative_p": 0.5425286604789943,
-          "base": 0.4574838416999481,
-          "signal": "1",
-          "selection": "1",
+          "probability": 0.4627494457542426,
+          "relative": "X",
+          "relative_p": 0.27455479035001046,
+          "base": 0.22242734965352542,
+          "signal": "X",
+          "selection": "PAS",
           "constant": "1",
           "local": "1"
         },
         "HTFT": {
           "pick": "1/1",
-          "probability": 0.33197293563050195,
-          "relative": "1/1",
-          "relative_p": 0.33197293563050195,
-          "base": 0.2622061276108286,
-          "signal": "PAS",
+          "probability": 0.25402917680410064,
+          "relative": "X/X",
+          "relative_p": 0.1697975958277229,
+          "base": 0.13397741192552146,
+          "signal": "X/X",
           "selection": "PAS",
           "constant": "1/1",
           "local": "1/1"
         },
         "BTTS": {
           "pick": "yes",
-          "probability": 0.5133687789540835,
+          "probability": 0.5069996777392457,
           "relative": "yes",
-          "relative_p": 0.5133687789540835,
+          "relative_p": 0.5069996777392457,
           "base": 0.49124642271277574,
           "signal": "PAS",
           "selection": "PAS",
@@ -1417,9 +269,9 @@
         },
         "OU 1.5": {
           "pick": "over",
-          "probability": 0.7515249546013282,
+          "probability": 0.7218844856847367,
           "relative": "over",
-          "relative_p": 0.7515249546013282,
+          "relative_p": 0.7218844856847367,
           "base": 0.7146740779484987,
           "signal": "PAS",
           "selection": "PAS",
@@ -1428,9 +280,9 @@
         },
         "OU 2.5": {
           "pick": "under",
-          "probability": 0.5001437345448696,
+          "probability": 0.5388033608880909,
           "relative": "under",
-          "relative_p": 0.5001437345448696,
+          "relative_p": 0.5388033608880909,
           "base": 0.4873787141898016,
           "signal": "PAS",
           "selection": "PAS",
@@ -1439,9 +291,9 @@
         },
         "OU 3.5": {
           "pick": "under",
-          "probability": 0.7180919676133672,
+          "probability": 0.7519565467472799,
           "relative": "under",
-          "relative_p": 0.7180919676133672,
+          "relative_p": 0.7519565467472799,
           "base": 0.7067469732128495,
           "signal": "PAS",
           "selection": "PAS",
@@ -1450,9 +302,9 @@
         },
         "CORNER 8.5": {
           "pick": "over",
-          "probability": 0.6308234549071661,
+          "probability": 0.5739520258166168,
           "relative": "under",
-          "relative_p": 0.36917654509283393,
+          "relative_p": 0.42604797418338325,
           "base": 0.3376780937574351,
           "signal": "under",
           "selection": "PAS",
@@ -1460,21 +312,21 @@
           "local": "over"
         },
         "CORNER 9.5": {
-          "pick": "over",
-          "probability": 0.5023127636178597,
+          "pick": "under",
+          "probability": 0.5574307884160079,
           "relative": "under",
-          "relative_p": 0.4976872363821403,
+          "relative_p": 0.5574307884160079,
           "base": 0.4529146643009131,
           "signal": "under",
-          "selection": "PAS",
+          "selection": "under",
           "constant": "over",
           "local": "over"
         },
         "CORNER 10.5": {
           "pick": "under",
-          "probability": 0.622171686435407,
+          "probability": 0.6786674197385067,
           "relative": "under",
-          "relative_p": 0.622171686435407,
+          "relative_p": 0.6786674197385067,
           "base": 0.566277945223557,
           "signal": "under",
           "selection": "PAS",
@@ -1482,306 +334,142 @@
           "local": "under"
         }
       },
-      "x": false,
-      "captured": "2026-12-27T08:00:36.819591+03:00",
-      "checksum": "9d18a58f66b0ada15ac373321052c2ab11b2963c7e08b75d9b09494d25f83f35"
-    },
-    {
-      "fixture": {
-        "date": "2026-12-27",
-        "time": "19:15",
-        "home": "Cesena",
-        "away": "Pisa",
-        "league_code": "I2",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "protocol": "bb8096c7ac5062744cd4aa6853d67e5c693008373db5876a9709298e249638af",
-      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
-      "rc8_time": "2026-12-27T08:00:30.270653+03:00",
-      "rc8_sha": "3e3f7098d5847c99131d322f3e01969dfbcc1caa58d33df0cdbd9ef57e2d15c0",
-      "q": {
-        "1X2": {
-          "1": 0.24705492480896726,
-          "X": 0.2640073959207334,
-          "2": 0.48893767927029946
-        },
-        "HTFT": {
-          "1/1": 0.1420340039894742,
-          "1/X": 0.05806988798139563,
-          "1/2": 0.034112878164791714,
-          "X/1": 0.08381227865985011,
-          "X/X": 0.13695260147825553,
-          "X/2": 0.1445911081399485,
-          "2/1": 0.021208642159642962,
-          "2/X": 0.06898490646108228,
-          "2/2": 0.3102336929655593
-        },
-        "BTTS": {
-          "no": 0.374557958884986,
-          "yes": 0.625442041115014
-        },
-        "OU 1.5": {
-          "under": 0.1725876389257225,
-          "over": 0.8274123610742775
-        },
-        "OU 2.5": {
-          "under": 0.39684053201156666,
-          "over": 0.6031594679884333
-        },
-        "OU 3.5": {
-          "under": 0.6102387090140426,
-          "over": 0.3897612909859574
-        },
-        "CORNER 8.5": {
-          "under": 0.2744753700812408,
-          "over": 0.7255246299187592
-        },
-        "CORNER 9.5": {
-          "under": 0.39135849896846964,
-          "over": 0.6086415010315304
-        },
-        "CORNER 10.5": {
-          "under": 0.5146611287124969,
-          "over": 0.485338871287503
-        }
-      },
-      "choices": {
-        "1X2": {
-          "pick": "2",
-          "probability": 0.48893767927029946,
-          "relative": "2",
-          "relative_p": 0.48893767927029946,
-          "base": 0.2946832176903462,
-          "signal": "2",
-          "selection": "2",
-          "constant": "1",
-          "local": "1"
-        },
-        "HTFT": {
-          "pick": "2/2",
-          "probability": 0.3102336929655593,
-          "relative": "2/2",
-          "relative_p": 0.3102336929655593,
-          "base": 0.15557058906682283,
-          "signal": "2/2",
-          "selection": "2/2",
-          "constant": "1/1",
-          "local": "1/1"
-        },
-        "BTTS": {
-          "pick": "yes",
-          "probability": 0.625442041115014,
-          "relative": "yes",
-          "relative_p": 0.625442041115014,
-          "base": 0.5252633025372423,
-          "signal": "yes",
-          "selection": "PAS",
-          "constant": "yes",
-          "local": "yes"
-        },
-        "OU 1.5": {
-          "pick": "over",
-          "probability": 0.8274123610742775,
-          "relative": "over",
-          "relative_p": 0.8274123610742775,
-          "base": 0.7084004219306967,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "OU 2.5": {
-          "pick": "over",
-          "probability": 0.6031594679884333,
-          "relative": "over",
-          "relative_p": 0.6031594679884333,
-          "base": 0.45733003548421,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "under"
-        },
-        "OU 3.5": {
-          "pick": "under",
-          "probability": 0.6102387090140426,
-          "relative": "over",
-          "relative_p": 0.3897612909859574,
-          "base": 0.23520797465182636,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        },
-        "CORNER 8.5": {
-          "pick": "over",
-          "probability": 0.7255246299187592,
-          "relative": "over",
-          "relative_p": 0.7255246299187592,
-          "base": 0.6362092517600654,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 9.5": {
-          "pick": "over",
-          "probability": 0.6086415010315304,
-          "relative": "over",
-          "relative_p": 0.6086415010315304,
-          "base": 0.5047281295214077,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 10.5": {
-          "pick": "under",
-          "probability": 0.5146611287124969,
-          "relative": "over",
-          "relative_p": 0.485338871287503,
-          "base": 0.37590589813849346,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        }
-      },
       "x": true,
-      "captured": "2026-12-27T08:00:36.820130+03:00",
-      "checksum": "c468403f6f045ef6c97a2c56d250e7a836c777ad9e43c382ca07a6b282c2640e"
+      "captured": "2026-12-28T08:18:21.557193+03:00",
+      "checksum": "497bcd5841ddafd93b44e81a9b646b1961603e37e03852648c322c6c8b73c0bf"
     },
     {
       "fixture": {
-        "date": "2026-12-27",
-        "time": "19:30",
-        "home": "Man United",
-        "away": "Nott'm Forest",
-        "league_code": "E0",
+        "date": "2026-12-28",
+        "time": "23:45",
+        "home": "Porto",
+        "away": "Nacional",
+        "league_code": "P1",
         "source": "Football-data.co.uk"
       },
       "protocol": "bb8096c7ac5062744cd4aa6853d67e5c693008373db5876a9709298e249638af",
       "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
-      "rc8_time": "2026-12-27T08:00:30.268864+03:00",
-      "rc8_sha": "755cd5e4a4f5358e93717e32b153a26d600711f741fd4d85cff0da5bafae12a7",
+      "rc8_time": "2026-12-28T08:18:13.488269+03:00",
+      "rc8_sha": "0906c04f1b3fdf7259f9e2fbae082642a83905578ad9a5b4433fcd37361703c6",
       "q": {
         "1X2": {
-          "1": 0.4232373327067844,
-          "X": 0.24974994183208155,
-          "2": 0.32701272546113413
+          "1": 0.8476961048249896,
+          "X": 0.11449980480457554,
+          "2": 0.03780409037043557
         },
         "HTFT": {
-          "1/1": 0.2672167922359279,
-          "1/X": 0.05727021342031034,
-          "1/2": 0.041783948127011555,
-          "X/1": 0.13114832815916025,
-          "X/X": 0.1513295392109299,
-          "X/2": 0.11205925755882067,
-          "2/1": 0.024872212311696208,
-          "2/X": 0.041150189200841326,
-          "2/2": 0.1731695197753019
+          "1/1": 0.5054901881686623,
+          "1/X": 0.04051478008119957,
+          "1/2": 0.004135463628533823,
+          "X/1": 0.27440263426241535,
+          "X/X": 0.0545425780115004,
+          "X/2": 0.0173430248398389,
+          "2/1": 0.06780328239391195,
+          "2/X": 0.019442446711875585,
+          "2/2": 0.016325601902062843
         },
         "BTTS": {
-          "no": 0.44460350085475,
-          "yes": 0.55539649914525
+          "no": 0.5242686535903213,
+          "yes": 0.47573134640967873
         },
         "OU 1.5": {
-          "under": 0.23649892744469136,
-          "over": 0.7635010725553086
+          "under": 0.092719806357356,
+          "over": 0.907280193642644
         },
         "OU 2.5": {
-          "under": 0.4786195021382622,
-          "over": 0.5213804978617378
+          "under": 0.24824605599594296,
+          "over": 0.751753944004057
         },
         "OU 3.5": {
-          "under": 0.7036605302453685,
-          "over": 0.29633946975463155
+          "under": 0.43719519278713515,
+          "over": 0.5628048072128649
         },
         "CORNER 8.5": {
-          "under": 0.3210713535772569,
-          "over": 0.6789286464227431
+          "under": 0.2640623468618557,
+          "over": 0.7359376531381443
         },
         "CORNER 9.5": {
-          "under": 0.4448074364387049,
-          "over": 0.5551925635612951
+          "under": 0.3790920911852099,
+          "over": 0.6209079088147901
         },
         "CORNER 10.5": {
-          "under": 0.5698484074589185,
-          "over": 0.43015159254108154
+          "under": 0.5016563169129853,
+          "over": 0.49834368308701477
         }
       },
       "choices": {
         "1X2": {
           "pick": "1",
-          "probability": 0.4232373327067844,
-          "relative": "X",
-          "relative_p": 0.24974994183208155,
-          "base": 0.2290368629701322,
-          "signal": "X",
-          "selection": "PAS",
+          "probability": 0.8476961048249896,
+          "relative": "1",
+          "relative_p": 0.8476961048249896,
+          "base": 0.4574838416999481,
+          "signal": "1",
+          "selection": "1",
           "constant": "1",
           "local": "1"
         },
         "HTFT": {
           "pick": "1/1",
-          "probability": 0.2672167922359279,
-          "relative": "1/2",
-          "relative_p": 0.041783948127011555,
-          "base": 0.024723338516529008,
-          "signal": "1/2",
+          "probability": 0.5054901881686623,
+          "relative": "2/1",
+          "relative_p": 0.06780328239391195,
+          "base": 0.034215421787649,
+          "signal": "PAS",
           "selection": "PAS",
           "constant": "1/1",
           "local": "1/1"
         },
         "BTTS": {
-          "pick": "yes",
-          "probability": 0.55539649914525,
+          "pick": "no",
+          "probability": 0.5242686535903213,
           "relative": "no",
-          "relative_p": 0.44460350085475,
-          "base": 0.4421280018105838,
+          "relative_p": 0.5242686535903213,
+          "base": 0.5087535772872243,
           "signal": "PAS",
           "selection": "PAS",
           "constant": "yes",
-          "local": "yes"
+          "local": "no"
         },
         "OU 1.5": {
           "pick": "over",
-          "probability": 0.7635010725553086,
-          "relative": "under",
-          "relative_p": 0.23649892744469136,
-          "base": 0.20355609980843375,
-          "signal": "PAS",
+          "probability": 0.907280193642644,
+          "relative": "over",
+          "relative_p": 0.907280193642644,
+          "base": 0.7146740779484987,
+          "signal": "over",
           "selection": "PAS",
           "constant": "over",
           "local": "over"
         },
         "OU 2.5": {
           "pick": "over",
-          "probability": 0.5213804978617378,
-          "relative": "under",
-          "relative_p": 0.4786195021382622,
-          "base": 0.4274525732114422,
-          "signal": "PAS",
+          "probability": 0.751753944004057,
+          "relative": "over",
+          "relative_p": 0.751753944004057,
+          "base": 0.5126212858101984,
+          "signal": "over",
           "selection": "PAS",
           "constant": "over",
           "local": "over"
         },
         "OU 3.5": {
-          "pick": "under",
-          "probability": 0.7036605302453685,
-          "relative": "under",
-          "relative_p": 0.7036605302453685,
-          "base": 0.6387050688264345,
-          "signal": "under",
-          "selection": "under",
+          "pick": "over",
+          "probability": 0.5628048072128649,
+          "relative": "over",
+          "relative_p": 0.5628048072128649,
+          "base": 0.2932530267871506,
+          "signal": "over",
+          "selection": "over",
           "constant": "under",
           "local": "under"
         },
         "CORNER 8.5": {
           "pick": "over",
-          "probability": 0.6789286464227431,
-          "relative": "under",
-          "relative_p": 0.3210713535772569,
-          "base": 0.3148777047616738,
+          "probability": 0.7359376531381443,
+          "relative": "over",
+          "relative_p": 0.7359376531381443,
+          "base": 0.6623219062425648,
           "signal": "PAS",
           "selection": "PAS",
           "constant": "over",
@@ -1789,366 +477,38 @@
         },
         "CORNER 9.5": {
           "pick": "over",
-          "probability": 0.5551925635612951,
-          "relative": "under",
-          "relative_p": 0.4448074364387049,
-          "base": 0.43331534873946187,
-          "signal": "under",
+          "probability": 0.6209079088147901,
+          "relative": "over",
+          "relative_p": 0.6209079088147901,
+          "base": 0.5470853356990869,
+          "signal": "PAS",
           "selection": "PAS",
           "constant": "over",
           "local": "over"
         },
         "CORNER 10.5": {
           "pick": "under",
-          "probability": 0.5698484074589185,
-          "relative": "under",
-          "relative_p": 0.5698484074589185,
-          "base": 0.5371375801223761,
-          "signal": "under",
+          "probability": 0.5016563169129853,
+          "relative": "over",
+          "relative_p": 0.49834368308701477,
+          "base": 0.433722054776443,
+          "signal": "over",
           "selection": "PAS",
           "constant": "under",
           "local": "under"
         }
       },
       "x": false,
-      "captured": "2026-12-27T08:00:36.820676+03:00",
-      "checksum": "c06ec7f38b039f4d1772a54c95b1bccb2ae2dab25bfab008e2ba9e62157b9c58"
-    },
-    {
-      "fixture": {
-        "date": "2026-12-27",
-        "time": "21:30",
-        "home": "Sampdoria",
-        "away": "Verona",
-        "league_code": "I2",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "protocol": "bb8096c7ac5062744cd4aa6853d67e5c693008373db5876a9709298e249638af",
-      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
-      "rc8_time": "2026-12-27T08:00:30.265541+03:00",
-      "rc8_sha": "10103a77a0cd499337e9751ac5af26d3b6323dc357e58d08d89625bc402176a2",
-      "q": {
-        "1X2": {
-          "1": 0.3141566804028954,
-          "X": 0.26062995515658244,
-          "2": 0.42521336444052255
-        },
-        "HTFT": {
-          "1/1": 0.16839289637064575,
-          "1/X": 0.05016453176550413,
-          "1/2": 0.026630146139357682,
-          "X/1": 0.1143555131609929,
-          "X/X": 0.1592079327852806,
-          "X/2": 0.1325015773365215,
-          "2/1": 0.031408270871256784,
-          "2/X": 0.05125749060579772,
-          "2/2": 0.2660816409646434
-        },
-        "BTTS": {
-          "no": 0.44428073988357997,
-          "yes": 0.55571926011642
-        },
-        "OU 1.5": {
-          "under": 0.23812970098905573,
-          "over": 0.7618702990109443
-        },
-        "OU 2.5": {
-          "under": 0.48415447885367535,
-          "over": 0.5158455211463246
-        },
-        "OU 3.5": {
-          "under": 0.7057201352453695,
-          "over": 0.2942798647546305
-        },
-        "CORNER 8.5": {
-          "under": 0.3107827156624319,
-          "over": 0.6892172843375681
-        },
-        "CORNER 9.5": {
-          "under": 0.43320134155873324,
-          "over": 0.5667986584412668
-        },
-        "CORNER 10.5": {
-          "under": 0.5580652961298962,
-          "over": 0.44193470387010386
-        }
-      },
-      "choices": {
-        "1X2": {
-          "pick": "2",
-          "probability": 0.42521336444052255,
-          "relative": "2",
-          "relative_p": 0.42521336444052255,
-          "base": 0.2946832176903462,
-          "signal": "2",
-          "selection": "2",
-          "constant": "1",
-          "local": "1"
-        },
-        "HTFT": {
-          "pick": "2/2",
-          "probability": 0.2660816409646434,
-          "relative": "2/2",
-          "relative_p": 0.2660816409646434,
-          "base": 0.15557058906682283,
-          "signal": "2/2",
-          "selection": "2/2",
-          "constant": "1/1",
-          "local": "1/1"
-        },
-        "BTTS": {
-          "pick": "yes",
-          "probability": 0.55571926011642,
-          "relative": "yes",
-          "relative_p": 0.55571926011642,
-          "base": 0.5252633025372423,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "yes",
-          "local": "yes"
-        },
-        "OU 1.5": {
-          "pick": "over",
-          "probability": 0.7618702990109443,
-          "relative": "over",
-          "relative_p": 0.7618702990109443,
-          "base": 0.7084004219306967,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "OU 2.5": {
-          "pick": "over",
-          "probability": 0.5158455211463246,
-          "relative": "over",
-          "relative_p": 0.5158455211463246,
-          "base": 0.45733003548421,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "under"
-        },
-        "OU 3.5": {
-          "pick": "under",
-          "probability": 0.7057201352453695,
-          "relative": "over",
-          "relative_p": 0.2942798647546305,
-          "base": 0.23520797465182636,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        },
-        "CORNER 8.5": {
-          "pick": "over",
-          "probability": 0.6892172843375681,
-          "relative": "over",
-          "relative_p": 0.6892172843375681,
-          "base": 0.6362092517600654,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 9.5": {
-          "pick": "over",
-          "probability": 0.5667986584412668,
-          "relative": "over",
-          "relative_p": 0.5667986584412668,
-          "base": 0.5047281295214077,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 10.5": {
-          "pick": "under",
-          "probability": 0.5580652961298962,
-          "relative": "over",
-          "relative_p": 0.44193470387010386,
-          "base": 0.37590589813849346,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        }
-      },
-      "x": true,
-      "captured": "2026-12-27T08:00:36.821211+03:00",
-      "checksum": "c6244d55210c38ed07fd3c84f874cb8a5d6884fe33132d4311b23332e91f4fdd"
-    },
-    {
-      "fixture": {
-        "date": "2026-12-27",
-        "time": "22:00",
-        "home": "Crystal Palace",
-        "away": "Arsenal",
-        "league_code": "E0",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "protocol": "bb8096c7ac5062744cd4aa6853d67e5c693008373db5876a9709298e249638af",
-      "inputs": "e9ef03d742220e33d36397b0609b2357d01c229b1902f59fb317517f557b555f",
-      "rc8_time": "2026-12-27T08:00:30.268408+03:00",
-      "rc8_sha": "b0f5ee4a460b3b0e7c2dfae621d280134d6877dada447fbf21fbbec3fd23cc5a",
-      "q": {
-        "1X2": {
-          "1": 0.1442508908894526,
-          "X": 0.2101167510074868,
-          "2": 0.6456323581030612
-        },
-        "HTFT": {
-          "1/1": 0.07097146378411956,
-          "1/X": 0.04706808930857068,
-          "1/2": 0.034082027874002725,
-          "X/1": 0.06011822291353913,
-          "X/X": 0.11875233115023516,
-          "X/2": 0.20468251752199929,
-          "2/1": 0.013161204191793906,
-          "2/X": 0.04429633054868097,
-          "2/2": 0.40686781270705924
-        },
-        "BTTS": {
-          "no": 0.43185469988716907,
-          "yes": 0.5681453001128309
-        },
-        "OU 1.5": {
-          "under": 0.16357726250930538,
-          "over": 0.8364227374906946
-        },
-        "OU 2.5": {
-          "under": 0.37678474296638553,
-          "over": 0.6232152570336145
-        },
-        "OU 3.5": {
-          "under": 0.5938485705142146,
-          "over": 0.4061514294857854
-        },
-        "CORNER 8.5": {
-          "under": 0.3196901242603083,
-          "over": 0.6803098757396917
-        },
-        "CORNER 9.5": {
-          "under": 0.44325559004319803,
-          "over": 0.556744409956802
-        },
-        "CORNER 10.5": {
-          "under": 0.568279222122813,
-          "over": 0.431720777877187
-        }
-      },
-      "choices": {
-        "1X2": {
-          "pick": "2",
-          "probability": 0.6456323581030612,
-          "relative": "2",
-          "relative_p": 0.6456323581030612,
-          "base": 0.3044658263859984,
-          "signal": "2",
-          "selection": "2",
-          "constant": "1",
-          "local": "1"
-        },
-        "HTFT": {
-          "pick": "2/2",
-          "probability": 0.40686781270705924,
-          "relative": "2/2",
-          "relative_p": 0.40686781270705924,
-          "base": 0.17187493689290978,
-          "signal": "2/2",
-          "selection": "2/2",
-          "constant": "1/1",
-          "local": "1/1"
-        },
-        "BTTS": {
-          "pick": "yes",
-          "probability": 0.5681453001128309,
-          "relative": "yes",
-          "relative_p": 0.5681453001128309,
-          "base": 0.5578719981894161,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "yes",
-          "local": "yes"
-        },
-        "OU 1.5": {
-          "pick": "over",
-          "probability": 0.8364227374906946,
-          "relative": "over",
-          "relative_p": 0.8364227374906946,
-          "base": 0.7964439001915663,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "OU 2.5": {
-          "pick": "over",
-          "probability": 0.6232152570336145,
-          "relative": "over",
-          "relative_p": 0.6232152570336145,
-          "base": 0.5725474267885577,
-          "signal": "over",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "OU 3.5": {
-          "pick": "under",
-          "probability": 0.5938485705142146,
-          "relative": "over",
-          "relative_p": 0.4061514294857854,
-          "base": 0.3612949311735655,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        },
-        "CORNER 8.5": {
-          "pick": "over",
-          "probability": 0.6803098757396917,
-          "relative": "under",
-          "relative_p": 0.3196901242603083,
-          "base": 0.3148777047616738,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 9.5": {
-          "pick": "over",
-          "probability": 0.556744409956802,
-          "relative": "under",
-          "relative_p": 0.44325559004319803,
-          "base": 0.43331534873946187,
-          "signal": "PAS",
-          "selection": "PAS",
-          "constant": "over",
-          "local": "over"
-        },
-        "CORNER 10.5": {
-          "pick": "under",
-          "probability": 0.568279222122813,
-          "relative": "under",
-          "relative_p": 0.568279222122813,
-          "base": 0.5371375801223761,
-          "signal": "under",
-          "selection": "PAS",
-          "constant": "under",
-          "local": "under"
-        }
-      },
-      "x": false,
-      "captured": "2026-12-27T08:00:36.821764+03:00",
-      "checksum": "a9e3335e93bccb87694d1d36b3dd7db674b28d436d17acde2dded4d30f68a642"
+      "captured": "2026-12-28T08:18:21.557985+03:00",
+      "checksum": "f11419b0e1c05f7c51d81e2b60816ee145283395b6e5f82c8c9ec619785259aa"
     }
   ],
-  "settled": 317,
+  "settled": 335,
   "missing": 0,
   "live_draw": {
-    "n": 36,
-    "signals": 14,
-    "observed": 11,
+    "n": 38,
+    "signals": 15,
+    "observed": 12,
     "hits": 4
   },
   "scores": [
@@ -2984,239 +1344,239 @@
       "scope": "live",
       "market": "1X2",
       "mode": "top",
-      "total": 36,
-      "n": 36,
+      "total": 38,
+      "n": 38,
       "coverage": 1.0,
-      "hits": 15,
-      "accuracy": 0.4166666666666667,
+      "hits": 16,
+      "accuracy": 0.42105263157894735,
       "constant": "1",
       "fixed_hits": 15,
       "local_hits": 15,
-      "net": 0,
-      "net_local": 0,
-      "macro_recall": 0.38888888888888884,
+      "net": 1,
+      "net_local": 1,
+      "macro_recall": 0.404040404040404,
       "distinct": 2,
       "dominant": "1",
-      "share": 0.6666666666666666,
-      "entropy": 0.5793801642856949,
+      "share": 0.631578947368421,
+      "entropy": 0.599037526096642,
       "warning": false,
-      "logloss": 1.0927341849953407,
-      "base_loss": 1.080128690055641
+      "logloss": 1.0987812317753232,
+      "base_loss": 1.094219986701967
     },
     {
       "scope": "live",
       "market": "1X2",
       "mode": "relative",
-      "total": 36,
-      "n": 36,
+      "total": 38,
+      "n": 38,
       "coverage": 1.0,
-      "hits": 13,
-      "accuracy": 0.3611111111111111,
+      "hits": 14,
+      "accuracy": 0.3684210526315789,
       "constant": "1",
       "fixed_hits": 15,
       "local_hits": 15,
-      "net": -2,
-      "net_local": -2,
-      "macro_recall": 0.3525252525252525,
+      "net": -1,
+      "net_local": -1,
+      "macro_recall": 0.36515151515151517,
       "distinct": 3,
       "dominant": "1",
-      "share": 0.5,
-      "entropy": 0.920619835714305,
+      "share": 0.47368421052631576,
+      "entropy": 0.9223172148184828,
       "warning": false,
-      "logloss": 1.0927341849953407,
-      "base_loss": 1.080128690055641
+      "logloss": 1.0987812317753232,
+      "base_loss": 1.094219986701967
     },
     {
       "scope": "live",
       "market": "1X2",
       "mode": "signal",
-      "total": 36,
-      "n": 28,
-      "coverage": 0.7777777777777778,
-      "hits": 10,
-      "accuracy": 0.35714285714285715,
+      "total": 38,
+      "n": 30,
+      "coverage": 0.7894736842105263,
+      "hits": 11,
+      "accuracy": 0.36666666666666664,
       "constant": "1",
       "fixed_hits": 11,
       "local_hits": 11,
-      "net": -1,
-      "net_local": -1,
-      "macro_recall": 0.27777777777777773,
+      "net": 0,
+      "net_local": 0,
+      "macro_recall": 0.2929292929292929,
       "distinct": 3,
-      "dominant": "1",
-      "share": 0.4642857142857143,
-      "entropy": 0.8726160477735769,
+      "dominant": "2",
+      "share": 0.4666666666666667,
+      "entropy": 0.8631780479091637,
       "warning": false,
-      "logloss": 1.1067948570565183,
-      "base_loss": 1.0948599070146203
+      "logloss": 1.1135170715070841,
+      "base_loss": 1.1117268016360349
     },
     {
       "scope": "live",
       "market": "1X2",
       "mode": "selection",
-      "total": 36,
-      "n": 25,
-      "coverage": 0.6944444444444444,
-      "hits": 10,
-      "accuracy": 0.4,
+      "total": 38,
+      "n": 27,
+      "coverage": 0.7105263157894737,
+      "hits": 11,
+      "accuracy": 0.4074074074074074,
       "constant": "1",
       "fixed_hits": 10,
       "local_hits": 10,
-      "net": 0,
-      "net_local": 0,
-      "macro_recall": 0.27777777777777773,
+      "net": 1,
+      "net_local": 1,
+      "macro_recall": 0.2929292929292929,
       "distinct": 2,
-      "dominant": "1",
-      "share": 0.52,
-      "entropy": 0.6302013678814029,
+      "dominant": "2",
+      "share": 0.5185185185185185,
+      "entropy": 0.6303053040219769,
       "warning": false,
-      "logloss": 1.1013392217911362,
-      "base_loss": 1.102262939432967
+      "logloss": 1.1092124700892008,
+      "base_loss": 1.1204555606850315
     },
     {
       "scope": "live",
       "market": "HTFT",
       "mode": "top",
-      "total": 35,
-      "n": 35,
+      "total": 37,
+      "n": 37,
       "coverage": 1.0,
       "hits": 9,
-      "accuracy": 0.2571428571428571,
+      "accuracy": 0.24324324324324326,
       "constant": "1/1",
       "fixed_hits": 9,
       "local_hits": 9,
       "net": 0,
       "net_local": 0,
-      "macro_recall": 0.15079365079365079,
+      "macro_recall": 0.13194444444444445,
       "distinct": 2,
       "dominant": "1/1",
-      "share": 0.6571428571428571,
-      "entropy": 0.2926020609350859,
+      "share": 0.6216216216216216,
+      "entropy": 0.3018647650163452,
       "warning": false,
-      "logloss": 1.8826784351793708,
-      "base_loss": 1.848497838540627
+      "logloss": 1.9364911304918642,
+      "base_loss": 1.9037586618867528
     },
     {
       "scope": "live",
       "market": "HTFT",
       "mode": "relative",
-      "total": 35,
-      "n": 35,
+      "total": 37,
+      "n": 37,
       "coverage": 1.0,
       "hits": 5,
-      "accuracy": 0.14285714285714285,
+      "accuracy": 0.13513513513513514,
       "constant": "1/1",
       "fixed_hits": 9,
       "local_hits": 9,
       "net": -4,
       "net_local": -4,
-      "macro_recall": 0.1388888888888889,
+      "macro_recall": 0.12152777777777778,
       "distinct": 8,
       "dominant": "2/1",
-      "share": 0.2857142857142857,
-      "entropy": 0.8848038010103154,
+      "share": 0.2702702702702703,
+      "entropy": 0.8773445108747935,
       "warning": false,
-      "logloss": 1.8826784351793708,
-      "base_loss": 1.848497838540627
+      "logloss": 1.9364911304918642,
+      "base_loss": 1.9037586618867528
     },
     {
       "scope": "live",
       "market": "HTFT",
       "mode": "signal",
-      "total": 35,
-      "n": 15,
-      "coverage": 0.42857142857142855,
+      "total": 37,
+      "n": 17,
+      "coverage": 0.4594594594594595,
       "hits": 3,
-      "accuracy": 0.2,
+      "accuracy": 0.17647058823529413,
       "constant": "1/1",
       "fixed_hits": 4,
       "local_hits": 4,
       "net": -1,
       "net_local": -1,
-      "macro_recall": 0.10515873015873016,
+      "macro_recall": 0.0920138888888889,
       "distinct": 5,
       "dominant": "2/2",
-      "share": 0.26666666666666666,
-      "entropy": 0.7221768425018111,
+      "share": 0.35294117647058826,
+      "entropy": 0.6998204313291753,
       "warning": false,
-      "logloss": 1.7012074897603873,
-      "base_loss": 1.746808009884277
+      "logloss": 1.839678761372165,
+      "base_loss": 1.8790450758324746
     },
     {
       "scope": "live",
       "market": "HTFT",
       "mode": "selection",
-      "total": 35,
-      "n": 7,
-      "coverage": 0.2,
+      "total": 37,
+      "n": 9,
+      "coverage": 0.24324324324324326,
       "hits": 2,
-      "accuracy": 0.2857142857142857,
+      "accuracy": 0.2222222222222222,
       "constant": "1/1",
       "fixed_hits": 3,
       "local_hits": 3,
       "net": -1,
       "net_local": -1,
-      "macro_recall": 0.03373015873015873,
+      "macro_recall": 0.029513888888888888,
       "distinct": 2,
       "dominant": "2/2",
-      "share": 0.5714285714285714,
-      "entropy": 0.3108048725398783,
+      "share": 0.6666666666666666,
+      "entropy": 0.28969008214284747,
       "warning": false,
-      "logloss": 1.6908165167339517,
-      "base_loss": 1.6770378807116433
+      "logloss": 1.9546824682287403,
+      "base_loss": 1.9423234784299348
     },
     {
       "scope": "live",
       "market": "BTTS",
       "mode": "top",
-      "total": 36,
-      "n": 36,
+      "total": 38,
+      "n": 38,
       "coverage": 1.0,
-      "hits": 16,
-      "accuracy": 0.4444444444444444,
+      "hits": 18,
+      "accuracy": 0.47368421052631576,
       "constant": "yes",
-      "fixed_hits": 17,
-      "local_hits": 18,
+      "fixed_hits": 19,
+      "local_hits": 20,
       "net": -1,
       "net_local": -2,
-      "macro_recall": 0.47058823529411764,
+      "macro_recall": 0.47368421052631576,
       "distinct": 2,
       "dominant": "yes",
-      "share": 0.9722222222222222,
-      "entropy": 0.1831220683013728,
+      "share": 0.9736842105263158,
+      "entropy": 0.17556502585750278,
       "warning": true,
-      "logloss": 0.6974694061346808,
-      "base_loss": 0.7031615828989612
+      "logloss": 0.6910991774701108,
+      "base_loss": 0.6984552193335689
     },
     {
       "scope": "live",
       "market": "BTTS",
       "mode": "relative",
-      "total": 36,
-      "n": 36,
+      "total": 38,
+      "n": 38,
       "coverage": 1.0,
-      "hits": 21,
-      "accuracy": 0.5833333333333334,
+      "hits": 23,
+      "accuracy": 0.6052631578947368,
       "constant": "yes",
-      "fixed_hits": 17,
-      "local_hits": 18,
+      "fixed_hits": 19,
+      "local_hits": 20,
       "net": 4,
       "net_local": 3,
-      "macro_recall": 0.5990712074303406,
+      "macro_recall": 0.6052631578947368,
       "distinct": 2,
       "dominant": "yes",
-      "share": 0.7777777777777778,
-      "entropy": 0.7642045065086203,
+      "share": 0.7894736842105263,
+      "entropy": 0.7424875695421236,
       "warning": false,
-      "logloss": 0.6974694061346808,
-      "base_loss": 0.7031615828989612
+      "logloss": 0.6910991774701108,
+      "base_loss": 0.6984552193335689
     },
     {
       "scope": "live",
       "market": "BTTS",
       "mode": "signal",
-      "total": 36,
+      "total": 38,
       "n": 17,
-      "coverage": 0.4722222222222222,
+      "coverage": 0.4473684210526316,
       "hits": 9,
       "accuracy": 0.5294117647058824,
       "constant": "yes",
@@ -3224,7 +1584,7 @@
       "local_hits": 8,
       "net": 0,
       "net_local": 1,
-      "macro_recall": 0.2647058823529412,
+      "macro_recall": 0.23684210526315788,
       "distinct": 1,
       "dominant": "yes",
       "share": 1.0,
@@ -3237,7 +1597,7 @@
       "scope": "live",
       "market": "BTTS",
       "mode": "selection",
-      "total": 36,
+      "total": 38,
       "n": 0,
       "coverage": 0.0,
       "hits": 0,
@@ -3260,14 +1620,14 @@
       "scope": "live",
       "market": "OU 1.5",
       "mode": "top",
-      "total": 36,
-      "n": 36,
+      "total": 38,
+      "n": 38,
       "coverage": 1.0,
-      "hits": 30,
-      "accuracy": 0.8333333333333334,
+      "hits": 32,
+      "accuracy": 0.8421052631578947,
       "constant": "over",
-      "fixed_hits": 30,
-      "local_hits": 30,
+      "fixed_hits": 32,
+      "local_hits": 32,
       "net": 0,
       "net_local": 0,
       "macro_recall": 0.5,
@@ -3276,60 +1636,60 @@
       "share": 1.0,
       "entropy": -0.0,
       "warning": true,
-      "logloss": 0.4698905418704601,
-      "base_loss": 0.47840432356994367
+      "logloss": 0.45701735745369215,
+      "base_loss": 0.46828684239468016
     },
     {
       "scope": "live",
       "market": "OU 1.5",
       "mode": "relative",
-      "total": 36,
-      "n": 36,
+      "total": 38,
+      "n": 38,
       "coverage": 1.0,
-      "hits": 25,
-      "accuracy": 0.6944444444444444,
+      "hits": 27,
+      "accuracy": 0.7105263157894737,
       "constant": "over",
-      "fixed_hits": 30,
-      "local_hits": 30,
+      "fixed_hits": 32,
+      "local_hits": 32,
       "net": -5,
       "net_local": -5,
-      "macro_recall": 0.48333333333333334,
+      "macro_recall": 0.4895833333333333,
       "distinct": 2,
       "dominant": "over",
-      "share": 0.8055555555555556,
-      "entropy": 0.7106768538561229,
+      "share": 0.8157894736842105,
+      "entropy": 0.6892019851173655,
       "warning": false,
-      "logloss": 0.4698905418704601,
-      "base_loss": 0.47840432356994367
+      "logloss": 0.45701735745369215,
+      "base_loss": 0.46828684239468016
     },
     {
       "scope": "live",
       "market": "OU 1.5",
       "mode": "signal",
-      "total": 36,
-      "n": 16,
-      "coverage": 0.4444444444444444,
-      "hits": 12,
-      "accuracy": 0.75,
+      "total": 38,
+      "n": 17,
+      "coverage": 0.4473684210526316,
+      "hits": 13,
+      "accuracy": 0.7647058823529411,
       "constant": "over",
-      "fixed_hits": 13,
-      "local_hits": 13,
+      "fixed_hits": 14,
+      "local_hits": 14,
       "net": -1,
       "net_local": -1,
-      "macro_recall": 0.2,
+      "macro_recall": 0.203125,
       "distinct": 2,
       "dominant": "over",
-      "share": 0.9375,
-      "entropy": 0.3372900666170139,
+      "share": 0.9411764705882353,
+      "entropy": 0.3227569588973983,
       "warning": false,
-      "logloss": 0.4900041010151275,
-      "base_loss": 0.49170460747109235
+      "logloss": 0.47717909207628456,
+      "base_loss": 0.48305997041178267
     },
     {
       "scope": "live",
       "market": "OU 1.5",
       "mode": "selection",
-      "total": 36,
+      "total": 38,
       "n": 0,
       "coverage": 0.0,
       "hits": 0,
@@ -3352,76 +1712,76 @@
       "scope": "live",
       "market": "OU 2.5",
       "mode": "top",
-      "total": 36,
-      "n": 36,
+      "total": 38,
+      "n": 38,
       "coverage": 1.0,
-      "hits": 16,
-      "accuracy": 0.4444444444444444,
+      "hits": 17,
+      "accuracy": 0.4473684210526316,
       "constant": "over",
-      "fixed_hits": 15,
+      "fixed_hits": 16,
       "local_hits": 20,
       "net": 1,
-      "net_local": -4,
-      "macro_recall": 0.47619047619047616,
+      "net_local": -3,
+      "macro_recall": 0.48011363636363635,
       "distinct": 2,
       "dominant": "over",
-      "share": 0.6944444444444444,
-      "entropy": 0.887976319515135,
+      "share": 0.7105263157894737,
+      "entropy": 0.8680403986166402,
       "warning": false,
-      "logloss": 0.7069730995121817,
-      "base_loss": 0.6910539683801281
+      "logloss": 0.7128700196460661,
+      "base_loss": 0.6976369675981912
     },
     {
       "scope": "live",
       "market": "OU 2.5",
       "mode": "relative",
-      "total": 36,
-      "n": 36,
+      "total": 38,
+      "n": 38,
       "coverage": 1.0,
-      "hits": 14,
-      "accuracy": 0.3888888888888889,
+      "hits": 15,
+      "accuracy": 0.39473684210526316,
       "constant": "over",
-      "fixed_hits": 15,
+      "fixed_hits": 16,
       "local_hits": 20,
       "net": -1,
-      "net_local": -6,
-      "macro_recall": 0.42857142857142855,
+      "net_local": -5,
+      "macro_recall": 0.43465909090909094,
       "distinct": 2,
       "dominant": "over",
-      "share": 0.75,
-      "entropy": 0.8112781244591328,
+      "share": 0.7631578947368421,
+      "entropy": 0.7897492536625224,
       "warning": false,
-      "logloss": 0.7069730995121817,
-      "base_loss": 0.6910539683801281
+      "logloss": 0.7128700196460661,
+      "base_loss": 0.6976369675981912
     },
     {
       "scope": "live",
       "market": "OU 2.5",
       "mode": "signal",
-      "total": 36,
-      "n": 22,
-      "coverage": 0.6111111111111112,
-      "hits": 10,
-      "accuracy": 0.45454545454545453,
+      "total": 38,
+      "n": 24,
+      "coverage": 0.631578947368421,
+      "hits": 11,
+      "accuracy": 0.4583333333333333,
       "constant": "over",
-      "fixed_hits": 8,
+      "fixed_hits": 9,
       "local_hits": 12,
       "net": 2,
-      "net_local": -2,
-      "macro_recall": 0.3142857142857143,
+      "net_local": -1,
+      "macro_recall": 0.32670454545454547,
       "distinct": 2,
       "dominant": "over",
-      "share": 0.9090909090909091,
-      "entropy": 0.43949698692151334,
+      "share": 0.9166666666666666,
+      "entropy": 0.4138168503036338,
       "warning": false,
-      "logloss": 0.7119097141814739,
-      "base_loss": 0.6926977585597343
+      "logloss": 0.7208351198376833,
+      "base_loss": 0.7029838581400337
     },
     {
       "scope": "live",
       "market": "OU 2.5",
       "mode": "selection",
-      "total": 36,
+      "total": 38,
       "n": 0,
       "coverage": 0.0,
       "hits": 0,
@@ -3444,14 +1804,14 @@
       "scope": "live",
       "market": "OU 3.5",
       "mode": "top",
-      "total": 36,
-      "n": 36,
+      "total": 38,
+      "n": 38,
       "coverage": 1.0,
-      "hits": 28,
-      "accuracy": 0.7777777777777778,
+      "hits": 29,
+      "accuracy": 0.7631578947368421,
       "constant": "under",
-      "fixed_hits": 28,
-      "local_hits": 28,
+      "fixed_hits": 29,
+      "local_hits": 29,
       "net": 0,
       "net_local": 0,
       "macro_recall": 0.5,
@@ -3460,62 +1820,62 @@
       "share": 1.0,
       "entropy": -0.0,
       "warning": true,
-      "logloss": 0.5394810985895395,
-      "base_loss": 0.5426268580638305
+      "logloss": 0.5569914346483303,
+      "base_loss": 0.5639516981653213
     },
     {
       "scope": "live",
       "market": "OU 3.5",
       "mode": "relative",
-      "total": 36,
-      "n": 36,
+      "total": 38,
+      "n": 38,
       "coverage": 1.0,
-      "hits": 12,
-      "accuracy": 0.3333333333333333,
+      "hits": 13,
+      "accuracy": 0.34210526315789475,
       "constant": "under",
-      "fixed_hits": 28,
-      "local_hits": 28,
+      "fixed_hits": 29,
+      "local_hits": 29,
       "net": -16,
       "net_local": -16,
-      "macro_recall": 0.48214285714285715,
+      "macro_recall": 0.49233716475095785,
       "distinct": 2,
       "dominant": "over",
-      "share": 0.7777777777777778,
-      "entropy": 0.7642045065086203,
+      "share": 0.7894736842105263,
+      "entropy": 0.7424875695421236,
       "warning": false,
-      "logloss": 0.5394810985895395,
-      "base_loss": 0.5426268580638305
+      "logloss": 0.5569914346483303,
+      "base_loss": 0.5639516981653213
     },
     {
       "scope": "live",
       "market": "OU 3.5",
       "mode": "signal",
-      "total": 36,
-      "n": 19,
-      "coverage": 0.5277777777777778,
-      "hits": 8,
-      "accuracy": 0.42105263157894735,
+      "total": 38,
+      "n": 20,
+      "coverage": 0.5263157894736842,
+      "hits": 9,
+      "accuracy": 0.45,
       "constant": "under",
       "fixed_hits": 14,
       "local_hits": 14,
-      "net": -6,
-      "net_local": -6,
-      "macro_recall": 0.36607142857142855,
+      "net": -5,
+      "net_local": -5,
+      "macro_recall": 0.3850574712643678,
       "distinct": 2,
       "dominant": "over",
-      "share": 0.8421052631578947,
-      "entropy": 0.6292492238560347,
+      "share": 0.85,
+      "entropy": 0.6098403047164005,
       "warning": false,
-      "logloss": 0.5717970594517091,
-      "base_loss": 0.598490416157702
+      "logloss": 0.604368408654061,
+      "base_loss": 0.64093015323481
     },
     {
       "scope": "live",
       "market": "OU 3.5",
       "mode": "selection",
-      "total": 36,
+      "total": 38,
       "n": 3,
-      "coverage": 0.08333333333333333,
+      "coverage": 0.07894736842105263,
       "hits": 3,
       "accuracy": 1.0,
       "constant": "under",
@@ -3523,7 +1883,7 @@
       "local_hits": 3,
       "net": 0,
       "net_local": 0,
-      "macro_recall": 0.05357142857142857,
+      "macro_recall": 0.05172413793103448,
       "distinct": 1,
       "dominant": "under",
       "share": 1.0,
@@ -3536,14 +1896,14 @@
       "scope": "live",
       "market": "CORNER 8.5",
       "mode": "top",
-      "total": 34,
-      "n": 34,
+      "total": 36,
+      "n": 36,
       "coverage": 1.0,
-      "hits": 20,
-      "accuracy": 0.5882352941176471,
+      "hits": 22,
+      "accuracy": 0.6111111111111112,
       "constant": "over",
-      "fixed_hits": 20,
-      "local_hits": 20,
+      "fixed_hits": 22,
+      "local_hits": 22,
       "net": 0,
       "net_local": 0,
       "macro_recall": 0.5,
@@ -3552,39 +1912,39 @@
       "share": 1.0,
       "entropy": -0.0,
       "warning": true,
-      "logloss": 0.6848541095912632,
-      "base_loss": 0.6883124225124377
+      "logloss": 0.6678457029694056,
+      "base_loss": 0.673139112401017
     },
     {
       "scope": "live",
       "market": "CORNER 8.5",
       "mode": "relative",
-      "total": 34,
-      "n": 34,
+      "total": 36,
+      "n": 36,
       "coverage": 1.0,
-      "hits": 19,
-      "accuracy": 0.5588235294117647,
+      "hits": 20,
+      "accuracy": 0.5555555555555556,
       "constant": "over",
-      "fixed_hits": 20,
-      "local_hits": 20,
-      "net": -1,
-      "net_local": -1,
-      "macro_recall": 0.5285714285714286,
+      "fixed_hits": 22,
+      "local_hits": 22,
+      "net": -2,
+      "net_local": -2,
+      "macro_recall": 0.5194805194805194,
       "distinct": 2,
       "dominant": "over",
-      "share": 0.6764705882352942,
-      "entropy": 0.9081783472997053,
+      "share": 0.6666666666666666,
+      "entropy": 0.9182958340544894,
       "warning": false,
-      "logloss": 0.6848541095912632,
-      "base_loss": 0.6883124225124377
+      "logloss": 0.6678457029694056,
+      "base_loss": 0.673139112401017
     },
     {
       "scope": "live",
       "market": "CORNER 8.5",
       "mode": "signal",
-      "total": 34,
+      "total": 36,
       "n": 10,
-      "coverage": 0.29411764705882354,
+      "coverage": 0.2777777777777778,
       "hits": 5,
       "accuracy": 0.5,
       "constant": "over",
@@ -3605,7 +1965,7 @@
       "scope": "live",
       "market": "CORNER 8.5",
       "mode": "selection",
-      "total": 34,
+      "total": 36,
       "n": 0,
       "coverage": 0.0,
       "hits": 0,
@@ -3628,55 +1988,55 @@
       "scope": "live",
       "market": "CORNER 9.5",
       "mode": "top",
-      "total": 34,
-      "n": 34,
+      "total": 36,
+      "n": 36,
       "coverage": 1.0,
-      "hits": 20,
-      "accuracy": 0.5882352941176471,
+      "hits": 22,
+      "accuracy": 0.6111111111111112,
       "constant": "over",
-      "fixed_hits": 17,
-      "local_hits": 17,
+      "fixed_hits": 19,
+      "local_hits": 19,
       "net": 3,
       "net_local": 3,
-      "macro_recall": 0.5882352941176471,
+      "macro_recall": 0.5944272445820433,
       "distinct": 2,
       "dominant": "over",
-      "share": 0.7941176470588235,
-      "entropy": 0.7335379291086666,
+      "share": 0.8055555555555556,
+      "entropy": 0.7106768538561229,
       "warning": false,
-      "logloss": 0.6628813304935806,
-      "base_loss": 0.6911830015935877
+      "logloss": 0.6580934830065442,
+      "base_loss": 0.687553047411929
     },
     {
       "scope": "live",
       "market": "CORNER 9.5",
       "mode": "relative",
-      "total": 34,
-      "n": 34,
+      "total": 36,
+      "n": 36,
       "coverage": 1.0,
-      "hits": 21,
-      "accuracy": 0.6176470588235294,
+      "hits": 22,
+      "accuracy": 0.6111111111111112,
       "constant": "over",
-      "fixed_hits": 17,
-      "local_hits": 17,
-      "net": 4,
-      "net_local": 4,
-      "macro_recall": 0.6176470588235294,
+      "fixed_hits": 19,
+      "local_hits": 19,
+      "net": 3,
+      "net_local": 3,
+      "macro_recall": 0.6037151702786377,
       "distinct": 2,
       "dominant": "over",
-      "share": 0.6470588235294118,
-      "entropy": 0.9366673818775625,
+      "share": 0.6388888888888888,
+      "entropy": 0.943601631299382,
       "warning": false,
-      "logloss": 0.6628813304935806,
-      "base_loss": 0.6911830015935877
+      "logloss": 0.6580934830065442,
+      "base_loss": 0.687553047411929
     },
     {
       "scope": "live",
       "market": "CORNER 9.5",
       "mode": "signal",
-      "total": 34,
+      "total": 36,
       "n": 21,
-      "coverage": 0.6176470588235294,
+      "coverage": 0.5833333333333334,
       "hits": 14,
       "accuracy": 0.6666666666666666,
       "constant": "over",
@@ -3684,7 +2044,7 @@
       "local_hits": 11,
       "net": 3,
       "net_local": 3,
-      "macro_recall": 0.4117647058823529,
+      "macro_recall": 0.3900928792569659,
       "distinct": 2,
       "dominant": "under",
       "share": 0.5238095238095238,
@@ -3697,9 +2057,9 @@
       "scope": "live",
       "market": "CORNER 9.5",
       "mode": "selection",
-      "total": 34,
+      "total": 36,
       "n": 7,
-      "coverage": 0.20588235294117646,
+      "coverage": 0.19444444444444445,
       "hits": 5,
       "accuracy": 0.7142857142857143,
       "constant": "over",
@@ -3720,76 +2080,76 @@
       "scope": "live",
       "market": "CORNER 10.5",
       "mode": "top",
-      "total": 34,
-      "n": 34,
+      "total": 36,
+      "n": 36,
       "coverage": 1.0,
-      "hits": 22,
-      "accuracy": 0.6470588235294118,
+      "hits": 23,
+      "accuracy": 0.6388888888888888,
       "constant": "under",
-      "fixed_hits": 21,
-      "local_hits": 21,
+      "fixed_hits": 22,
+      "local_hits": 22,
       "net": 1,
       "net_local": 1,
-      "macro_recall": 0.5970695970695971,
+      "macro_recall": 0.5876623376623377,
       "distinct": 2,
       "dominant": "under",
-      "share": 0.7352941176470589,
-      "entropy": 0.833764907210665,
+      "share": 0.75,
+      "entropy": 0.8112781244591328,
       "warning": false,
-      "logloss": 0.6445513568727371,
-      "base_loss": 0.6713815116903556
+      "logloss": 0.6471244906416016,
+      "base_loss": 0.6785246903121559
     },
     {
       "scope": "live",
       "market": "CORNER 10.5",
       "mode": "relative",
-      "total": 34,
-      "n": 34,
+      "total": 36,
+      "n": 36,
       "coverage": 1.0,
-      "hits": 22,
-      "accuracy": 0.6470588235294118,
+      "hits": 24,
+      "accuracy": 0.6666666666666666,
       "constant": "under",
-      "fixed_hits": 21,
-      "local_hits": 21,
-      "net": 1,
-      "net_local": 1,
-      "macro_recall": 0.6703296703296704,
+      "fixed_hits": 22,
+      "local_hits": 22,
+      "net": 2,
+      "net_local": 2,
+      "macro_recall": 0.6883116883116883,
       "distinct": 2,
       "dominant": "over",
-      "share": 0.5588235294117647,
-      "entropy": 0.9899927915575186,
+      "share": 0.5555555555555556,
+      "entropy": 0.9910760598382222,
       "warning": false,
-      "logloss": 0.6445513568727371,
-      "base_loss": 0.6713815116903556
+      "logloss": 0.6471244906416016,
+      "base_loss": 0.6785246903121559
     },
     {
       "scope": "live",
       "market": "CORNER 10.5",
       "mode": "signal",
-      "total": 34,
-      "n": 30,
-      "coverage": 0.8823529411764706,
-      "hits": 19,
-      "accuracy": 0.6333333333333333,
+      "total": 36,
+      "n": 32,
+      "coverage": 0.8888888888888888,
+      "hits": 21,
+      "accuracy": 0.65625,
       "constant": "under",
-      "fixed_hits": 19,
-      "local_hits": 19,
-      "net": 0,
-      "net_local": 0,
-      "macro_recall": 0.5842490842490842,
+      "fixed_hits": 20,
+      "local_hits": 20,
+      "net": 1,
+      "net_local": 1,
+      "macro_recall": 0.6071428571428572,
       "distinct": 2,
       "dominant": "over",
-      "share": 0.6,
-      "entropy": 0.9709505944546688,
+      "share": 0.59375,
+      "entropy": 0.9744894033980523,
       "warning": false,
-      "logloss": 0.6343164062848438,
-      "base_loss": 0.6640779091099253
+      "logloss": 0.6378508661865597,
+      "base_loss": 0.6725704602207273
     },
     {
       "scope": "live",
       "market": "CORNER 10.5",
       "mode": "selection",
-      "total": 34,
+      "total": 36,
       "n": 0,
       "coverage": 0.0,
       "hits": 0,
@@ -3812,34 +2172,34 @@
       "scope": "Package3",
       "market": "1X2",
       "mode": "top",
-      "total": 157,
-      "n": 157,
+      "total": 159,
+      "n": 159,
       "coverage": 1.0,
       "hits": 82,
-      "accuracy": 0.5222929936305732,
+      "accuracy": 0.5157232704402516,
       "constant": "1",
       "fixed_hits": 66,
       "local_hits": 66,
       "net": 16,
       "net_local": 16,
-      "macro_recall": 0.46527777777777785,
+      "macro_recall": 0.46145124716553293,
       "distinct": 2,
       "dominant": "1",
-      "share": 0.7006369426751592,
-      "entropy": 0.5555405322245102,
+      "share": 0.6981132075471698,
+      "entropy": 0.5574801206358023,
       "warning": false,
-      "logloss": 0.992043628797793,
-      "base_loss": 1.0801756087725842
+      "logloss": 0.9960388127110351,
+      "base_loss": 1.0835427498740087
     },
     {
       "scope": "Package3",
       "market": "HTFT",
       "mode": "top",
-      "total": 156,
-      "n": 156,
+      "total": 158,
+      "n": 158,
       "coverage": 1.0,
       "hits": 49,
-      "accuracy": 0.3141025641025641,
+      "accuracy": 0.310126582278481,
       "constant": "1/1",
       "fixed_hits": 37,
       "local_hits": 37,
@@ -3848,47 +2208,47 @@
       "macro_recall": 0.16371543957750856,
       "distinct": 2,
       "dominant": "1/1",
-      "share": 0.6923076923076923,
-      "entropy": 0.2809188355605633,
+      "share": 0.6835443037974683,
+      "entropy": 0.2840715263196154,
       "warning": false,
-      "logloss": 1.9442249777609366,
-      "base_loss": 2.0383192775369627
+      "logloss": 1.9570443982341734,
+      "base_loss": 2.0488573002319876
     },
     {
       "scope": "Package3",
       "market": "BTTS",
       "mode": "top",
-      "total": 157,
-      "n": 157,
+      "total": 159,
+      "n": 159,
       "coverage": 1.0,
-      "hits": 90,
-      "accuracy": 0.5732484076433121,
+      "hits": 92,
+      "accuracy": 0.5786163522012578,
       "constant": "yes",
-      "fixed_hits": 90,
-      "local_hits": 84,
+      "fixed_hits": 92,
+      "local_hits": 86,
       "net": 0,
       "net_local": 6,
-      "macro_recall": 0.5019071310116087,
+      "macro_recall": 0.5020279039584685,
       "distinct": 2,
       "dominant": "yes",
-      "share": 0.9872611464968153,
-      "entropy": 0.09844697298394024,
+      "share": 0.9874213836477987,
+      "entropy": 0.09743982587564191,
       "warning": true,
-      "logloss": 0.6742075498898769,
-      "base_loss": 0.6872232851427289
+      "logloss": 0.6728248280058359,
+      "base_loss": 0.6862989755831538
     },
     {
       "scope": "Package3",
       "market": "OU 1.5",
       "mode": "top",
-      "total": 157,
-      "n": 157,
+      "total": 159,
+      "n": 159,
       "coverage": 1.0,
-      "hits": 130,
-      "accuracy": 0.8280254777070064,
+      "hits": 132,
+      "accuracy": 0.8301886792452831,
       "constant": "over",
-      "fixed_hits": 130,
-      "local_hits": 130,
+      "fixed_hits": 132,
+      "local_hits": 132,
       "net": 0,
       "net_local": 0,
       "macro_recall": 0.5,
@@ -3897,67 +2257,67 @@
       "share": 1.0,
       "entropy": -0.0,
       "warning": true,
-      "logloss": 0.4562397926104772,
-      "base_loss": 0.47713976624360366
+      "logloss": 0.4534818350696983,
+      "base_loss": 0.47473765825613623
     },
     {
       "scope": "Package3",
       "market": "OU 2.5",
       "mode": "top",
-      "total": 157,
-      "n": 157,
+      "total": 159,
+      "n": 159,
       "coverage": 1.0,
-      "hits": 90,
-      "accuracy": 0.5732484076433121,
+      "hits": 91,
+      "accuracy": 0.5723270440251572,
       "constant": "over",
-      "fixed_hits": 79,
+      "fixed_hits": 80,
       "local_hits": 86,
       "net": 11,
-      "net_local": 4,
-      "macro_recall": 0.5713242453748782,
+      "net_local": 5,
+      "macro_recall": 0.5704113924050633,
       "distinct": 2,
       "dominant": "over",
-      "share": 0.802547770700637,
-      "entropy": 0.7168031948598906,
+      "share": 0.8050314465408805,
+      "entropy": 0.7117503413095558,
       "warning": false,
-      "logloss": 0.6794469303933017,
-      "base_loss": 0.6879409454599036
+      "logloss": 0.6808188002375963,
+      "base_loss": 0.689553398391519
     },
     {
       "scope": "Package3",
       "market": "OU 3.5",
       "mode": "top",
-      "total": 157,
-      "n": 157,
+      "total": 159,
+      "n": 159,
       "coverage": 1.0,
-      "hits": 106,
-      "accuracy": 0.6751592356687898,
+      "hits": 107,
+      "accuracy": 0.6729559748427673,
       "constant": "under",
-      "fixed_hits": 107,
-      "local_hits": 107,
+      "fixed_hits": 108,
+      "local_hits": 108,
       "net": -1,
       "net_local": -1,
-      "macro_recall": 0.5006542056074766,
+      "macro_recall": 0.5005446623093682,
       "distinct": 2,
       "dominant": "under",
-      "share": 0.9808917197452229,
-      "entropy": 0.13640409431087364,
+      "share": 0.9811320754716981,
+      "entropy": 0.1350362028021276,
       "warning": true,
-      "logloss": 0.5975100302797021,
-      "base_loss": 0.6338546721832735
+      "logloss": 0.6007771863047178,
+      "base_loss": 0.6378036551745802
     },
     {
       "scope": "Package3",
       "market": "CORNER 8.5",
       "mode": "top",
-      "total": 155,
-      "n": 155,
+      "total": 157,
+      "n": 157,
       "coverage": 1.0,
-      "hits": 100,
-      "accuracy": 0.6451612903225806,
+      "hits": 102,
+      "accuracy": 0.6496815286624203,
       "constant": "over",
-      "fixed_hits": 100,
-      "local_hits": 100,
+      "fixed_hits": 102,
+      "local_hits": 102,
       "net": 0,
       "net_local": 0,
       "macro_recall": 0.5,
@@ -3966,54 +2326,54 @@
       "share": 1.0,
       "entropy": -0.0,
       "warning": true,
-      "logloss": 0.6405511850300337,
-      "base_loss": 0.6515113755650892
+      "logloss": 0.6376706099512802,
+      "base_loss": 0.6485009483668953
     },
     {
       "scope": "Package3",
       "market": "CORNER 9.5",
       "mode": "top",
-      "total": 155,
-      "n": 155,
+      "total": 157,
+      "n": 157,
       "coverage": 1.0,
-      "hits": 86,
-      "accuracy": 0.5548387096774193,
+      "hits": 88,
+      "accuracy": 0.5605095541401274,
       "constant": "over",
-      "fixed_hits": 83,
-      "local_hits": 83,
+      "fixed_hits": 85,
+      "local_hits": 85,
       "net": 3,
       "net_local": 3,
-      "macro_recall": 0.5392402945113788,
+      "macro_recall": 0.5420751633986928,
       "distinct": 2,
       "dominant": "over",
-      "share": 0.7225806451612903,
-      "entropy": 0.8519106264184837,
+      "share": 0.7261146496815286,
+      "entropy": 0.8469847866816221,
       "warning": false,
-      "logloss": 0.6861630842323553,
-      "base_loss": 0.6902215487613117
+      "logloss": 0.6850752160402933,
+      "base_loss": 0.6894014503863106
     },
     {
       "scope": "Package3",
       "market": "CORNER 10.5",
       "mode": "top",
-      "total": 155,
-      "n": 155,
+      "total": 157,
+      "n": 157,
       "coverage": 1.0,
-      "hits": 97,
-      "accuracy": 0.6258064516129033,
+      "hits": 98,
+      "accuracy": 0.6242038216560509,
       "constant": "under",
-      "fixed_hits": 90,
-      "local_hits": 90,
+      "fixed_hits": 91,
+      "local_hits": 91,
       "net": 7,
       "net_local": 7,
-      "macro_recall": 0.5623931623931624,
+      "macro_recall": 0.5613553113553114,
       "distinct": 2,
       "dominant": "under",
-      "share": 0.9032258064516129,
-      "entropy": 0.45868581620054033,
+      "share": 0.9044585987261147,
+      "entropy": 0.4547006858101453,
       "warning": true,
-      "logloss": 0.6706665513815459,
-      "base_loss": 0.6701081727504822
+      "logloss": 0.6715351330074273,
+      "base_loss": 0.6717623199368806
     }
   ],
   "classes": [
@@ -5479,12 +3839,12 @@
       "mode": "top",
       "label": "1",
       "observed": 15,
-      "expected": 16.133920093364797,
+      "expected": 16.592327664657144,
       "picks": 24,
       "hits": 10,
       "precision": 0.4166666666666667,
       "recall": 0.6666666666666666,
-      "brier": 0.2588777946560143,
+      "brier": 0.24839745649949163,
       "mean_p": 0.5291173685461458
     },
     {
@@ -5492,13 +3852,13 @@
       "market": "1X2",
       "mode": "top",
       "label": "X",
-      "observed": 11,
-      "expected": 8.96680744979756,
+      "observed": 12,
+      "expected": 9.43755415596163,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.21703402498663618,
+      "brier": 0.22381759000217882,
       "mean_p": null
     },
     {
@@ -5506,14 +3866,14 @@
       "market": "1X2",
       "mode": "top",
       "label": "2",
-      "observed": 10,
-      "expected": 10.899272456837638,
-      "picks": 12,
-      "hits": 5,
-      "precision": 0.4166666666666667,
-      "recall": 0.5,
-      "brier": 0.1956785783692344,
-      "mean_p": 0.4511074208735049
+      "observed": 11,
+      "expected": 11.970118179381222,
+      "picks": 14,
+      "hits": 6,
+      "precision": 0.42857142857142855,
+      "recall": 0.5454545454545454,
+      "brier": 0.2050434115668406,
+      "mean_p": 0.4631524837875459
     },
     {
       "scope": "live",
@@ -5521,12 +3881,12 @@
       "mode": "relative",
       "label": "1",
       "observed": 15,
-      "expected": 16.133920093364797,
+      "expected": 16.592327664657144,
       "picks": 18,
       "hits": 7,
       "precision": 0.3888888888888889,
       "recall": 0.4666666666666667,
-      "brier": 0.2588777946560143,
+      "brier": 0.24839745649949163,
       "mean_p": 0.5587967829168864
     },
     {
@@ -5534,13 +3894,13 @@
       "market": "1X2",
       "mode": "relative",
       "label": "X",
-      "observed": 11,
-      "expected": 8.96680744979756,
+      "observed": 12,
+      "expected": 9.43755415596163,
       "picks": 6,
       "hits": 1,
       "precision": 0.16666666666666666,
-      "recall": 0.09090909090909091,
-      "brier": 0.21703402498663618,
+      "recall": 0.08333333333333333,
+      "brier": 0.22381759000217882,
       "mean_p": 0.2661939359720962
     },
     {
@@ -5548,14 +3908,14 @@
       "market": "1X2",
       "mode": "relative",
       "label": "2",
-      "observed": 10,
-      "expected": 10.899272456837638,
-      "picks": 12,
-      "hits": 5,
-      "precision": 0.4166666666666667,
-      "recall": 0.5,
-      "brier": 0.1956785783692344,
-      "mean_p": 0.4511074208735049
+      "observed": 11,
+      "expected": 11.970118179381222,
+      "picks": 14,
+      "hits": 6,
+      "precision": 0.42857142857142855,
+      "recall": 0.5454545454545454,
+      "brier": 0.2050434115668406,
+      "mean_p": 0.4631524837875459
     },
     {
       "scope": "live",
@@ -5563,12 +3923,12 @@
       "mode": "signal",
       "label": "1",
       "observed": 15,
-      "expected": 16.133920093364797,
+      "expected": 16.592327664657144,
       "picks": 13,
       "hits": 5,
       "precision": 0.38461538461538464,
       "recall": 0.3333333333333333,
-      "brier": 0.2588777946560143,
+      "brier": 0.24839745649949163,
       "mean_p": 0.5983615587247558
     },
     {
@@ -5576,13 +3936,13 @@
       "market": "1X2",
       "mode": "signal",
       "label": "X",
-      "observed": 11,
-      "expected": 8.96680744979756,
+      "observed": 12,
+      "expected": 9.43755415596163,
       "picks": 3,
       "hits": 0,
       "precision": 0.0,
       "recall": 0.0,
-      "brier": 0.21703402498663618,
+      "brier": 0.22381759000217882,
       "mean_p": 0.26567224902372877
     },
     {
@@ -5590,14 +3950,14 @@
       "market": "1X2",
       "mode": "signal",
       "label": "2",
-      "observed": 10,
-      "expected": 10.899272456837638,
-      "picks": 12,
-      "hits": 5,
-      "precision": 0.4166666666666667,
-      "recall": 0.5,
-      "brier": 0.1956785783692344,
-      "mean_p": 0.4511074208735049
+      "observed": 11,
+      "expected": 11.970118179381222,
+      "picks": 14,
+      "hits": 6,
+      "precision": 0.42857142857142855,
+      "recall": 0.5454545454545454,
+      "brier": 0.2050434115668406,
+      "mean_p": 0.4631524837875459
     },
     {
       "scope": "live",
@@ -5605,12 +3965,12 @@
       "mode": "selection",
       "label": "1",
       "observed": 15,
-      "expected": 16.133920093364797,
+      "expected": 16.592327664657144,
       "picks": 13,
       "hits": 5,
       "precision": 0.38461538461538464,
       "recall": 0.3333333333333333,
-      "brier": 0.2588777946560143,
+      "brier": 0.24839745649949163,
       "mean_p": 0.5983615587247558
     },
     {
@@ -5618,13 +3978,13 @@
       "market": "1X2",
       "mode": "selection",
       "label": "X",
-      "observed": 11,
-      "expected": 8.96680744979756,
+      "observed": 12,
+      "expected": 9.43755415596163,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.21703402498663618,
+      "brier": 0.22381759000217882,
       "mean_p": null
     },
     {
@@ -5632,14 +3992,14 @@
       "market": "1X2",
       "mode": "selection",
       "label": "2",
-      "observed": 10,
-      "expected": 10.899272456837638,
-      "picks": 12,
-      "hits": 5,
-      "precision": 0.4166666666666667,
-      "recall": 0.5,
-      "brier": 0.1956785783692344,
-      "mean_p": 0.4511074208735049
+      "observed": 11,
+      "expected": 11.970118179381222,
+      "picks": 14,
+      "hits": 6,
+      "precision": 0.42857142857142855,
+      "recall": 0.5454545454545454,
+      "brier": 0.2050434115668406,
+      "mean_p": 0.4631524837875459
     },
     {
       "scope": "live",
@@ -5647,12 +4007,12 @@
       "mode": "top",
       "label": "1/1",
       "observed": 9,
-      "expected": 9.387499923949784,
+      "expected": 9.626864284104549,
       "picks": 23,
       "hits": 5,
       "precision": 0.21739130434782608,
       "recall": 0.5555555555555556,
-      "brier": 0.21000941260282746,
+      "brier": 0.19956006911672208,
       "mean_p": 0.3262106567264828
     },
     {
@@ -5661,12 +4021,12 @@
       "mode": "top",
       "label": "1/X",
       "observed": 2,
-      "expected": 1.6481568741052333,
+      "expected": 1.7453894951793079,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.05474884239305692,
+      "brier": 0.051917334298254174,
       "mean_p": null
     },
     {
@@ -5674,13 +4034,13 @@
       "market": "HTFT",
       "mode": "top",
       "label": "1/2",
-      "observed": 0,
-      "expected": 0.8097397710031267,
+      "observed": 1,
+      "expected": 0.870451945016487,
       "picks": 0,
       "hits": 0,
       "precision": null,
-      "recall": null,
-      "brier": 0.0005945580190358307,
+      "recall": 0.0,
+      "brier": 0.026200540207971527,
       "mean_p": null
     },
     {
@@ -5689,12 +4049,12 @@
       "mode": "top",
       "label": "X/1",
       "observed": 5,
-      "expected": 5.168036445360891,
+      "expected": 5.342510181435422,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.12371416259361474,
+      "brier": 0.1174780290511652,
       "mean_p": null
     },
     {
@@ -5702,13 +4062,13 @@
       "market": "HTFT",
       "mode": "top",
       "label": "X/X",
-      "observed": 7,
-      "expected": 5.217043065415104,
+      "observed": 8,
+      "expected": 5.49500332935062,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.16065294928458865,
+      "brier": 0.17364318499123,
       "mean_p": null
     },
     {
@@ -5717,12 +4077,12 @@
       "mode": "top",
       "label": "X/2",
       "observed": 2,
-      "expected": 3.790626989479147,
+      "expected": 4.12781108433767,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.0563927979542875,
+      "brier": 0.05495133863178033,
       "mean_p": null
     },
     {
@@ -5731,12 +4091,12 @@
       "mode": "top",
       "label": "2/1",
       "observed": 0,
-      "expected": 1.0732846572241155,
+      "expected": 1.117854132287166,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": null,
-      "brier": 0.0009999181520709253,
+      "brier": 0.0009772116783076411,
       "mean_p": null
     },
     {
@@ -5745,12 +4105,12 @@
       "mode": "top",
       "label": "2/X",
       "observed": 2,
-      "expected": 1.843241599644854,
+      "expected": 1.9387954207993328,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.054518617338350145,
+      "brier": 0.05169570546177126,
       "mean_p": null
     },
     {
@@ -5759,13 +4119,13 @@
       "mode": "top",
       "label": "2/2",
       "observed": 8,
-      "expected": 6.062370673817738,
-      "picks": 12,
+      "expected": 6.73532012748944,
+      "picks": 14,
       "hits": 4,
-      "precision": 0.3333333333333333,
+      "precision": 0.2857142857142857,
       "recall": 0.5,
-      "brier": 0.1717021696682397,
-      "mean_p": 0.2741677812300037
+      "brier": 0.1688085620287528,
+      "mean_p": 0.28306877345941045
     },
     {
       "scope": "live",
@@ -5773,12 +4133,12 @@
       "mode": "relative",
       "label": "1/1",
       "observed": 9,
-      "expected": 9.387499923949784,
+      "expected": 9.626864284104549,
       "picks": 5,
       "hits": 2,
       "precision": 0.4,
       "recall": 0.2222222222222222,
-      "brier": 0.21000941260282746,
+      "brier": 0.19956006911672208,
       "mean_p": 0.4217254178933489
     },
     {
@@ -5787,12 +4147,12 @@
       "mode": "relative",
       "label": "1/X",
       "observed": 2,
-      "expected": 1.6481568741052333,
+      "expected": 1.7453894951793079,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.05474884239305692,
+      "brier": 0.051917334298254174,
       "mean_p": null
     },
     {
@@ -5800,13 +4160,13 @@
       "market": "HTFT",
       "mode": "relative",
       "label": "1/2",
-      "observed": 0,
-      "expected": 0.8097397710031267,
+      "observed": 1,
+      "expected": 0.870451945016487,
       "picks": 3,
       "hits": 0,
       "precision": 0.0,
-      "recall": null,
-      "brier": 0.0005945580190358307,
+      "recall": 0.0,
+      "brier": 0.026200540207971527,
       "mean_p": 0.033012201348493836
     },
     {
@@ -5815,12 +4175,12 @@
       "mode": "relative",
       "label": "X/1",
       "observed": 5,
-      "expected": 5.168036445360891,
+      "expected": 5.342510181435422,
       "picks": 3,
       "hits": 0,
       "precision": 0.0,
       "recall": 0.0,
-      "brier": 0.12371416259361474,
+      "brier": 0.1174780290511652,
       "mean_p": 0.175861003549617
     },
     {
@@ -5828,13 +4188,13 @@
       "market": "HTFT",
       "mode": "relative",
       "label": "X/X",
-      "observed": 7,
-      "expected": 5.217043065415104,
+      "observed": 8,
+      "expected": 5.49500332935062,
       "picks": 3,
       "hits": 0,
       "precision": 0.0,
       "recall": 0.0,
-      "brier": 0.16065294928458865,
+      "brier": 0.17364318499123,
       "mean_p": 0.17402950727890018
     },
     {
@@ -5843,12 +4203,12 @@
       "mode": "relative",
       "label": "X/2",
       "observed": 2,
-      "expected": 3.790626989479147,
+      "expected": 4.12781108433767,
       "picks": 3,
       "hits": 1,
       "precision": 0.3333333333333333,
       "recall": 0.5,
-      "brier": 0.0563927979542875,
+      "brier": 0.05495133863178033,
       "mean_p": 0.16543939679609154
     },
     {
@@ -5857,12 +4217,12 @@
       "mode": "relative",
       "label": "2/1",
       "observed": 0,
-      "expected": 1.0732846572241155,
+      "expected": 1.117854132287166,
       "picks": 10,
       "hits": 0,
       "precision": 0.0,
       "recall": null,
-      "brier": 0.0009999181520709253,
+      "brier": 0.0009772116783076411,
       "mean_p": 0.038491740172050065
     },
     {
@@ -5871,12 +4231,12 @@
       "mode": "relative",
       "label": "2/X",
       "observed": 2,
-      "expected": 1.843241599644854,
+      "expected": 1.9387954207993328,
       "picks": 2,
       "hits": 0,
       "precision": 0.0,
       "recall": 0.0,
-      "brier": 0.054518617338350145,
+      "brier": 0.05169570546177126,
       "mean_p": 0.05921638522354258
     },
     {
@@ -5885,13 +4245,13 @@
       "mode": "relative",
       "label": "2/2",
       "observed": 8,
-      "expected": 6.062370673817738,
-      "picks": 6,
+      "expected": 6.73532012748944,
+      "picks": 8,
       "hits": 2,
-      "precision": 0.3333333333333333,
+      "precision": 0.25,
       "recall": 0.25,
-      "brier": 0.1717021696682397,
-      "mean_p": 0.29475473289251636
+      "brier": 0.1688085620287528,
+      "mean_p": 0.3051847313783501
     },
     {
       "scope": "live",
@@ -5899,12 +4259,12 @@
       "mode": "signal",
       "label": "1/1",
       "observed": 9,
-      "expected": 9.387499923949784,
+      "expected": 9.626864284104549,
       "picks": 3,
       "hits": 1,
       "precision": 0.3333333333333333,
       "recall": 0.1111111111111111,
-      "brier": 0.21000941260282746,
+      "brier": 0.19956006911672208,
       "mean_p": 0.4803268369479954
     },
     {
@@ -5913,12 +4273,12 @@
       "mode": "signal",
       "label": "1/X",
       "observed": 2,
-      "expected": 1.6481568741052333,
+      "expected": 1.7453894951793079,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.05474884239305692,
+      "brier": 0.051917334298254174,
       "mean_p": null
     },
     {
@@ -5926,13 +4286,13 @@
       "market": "HTFT",
       "mode": "signal",
       "label": "1/2",
-      "observed": 0,
-      "expected": 0.8097397710031267,
+      "observed": 1,
+      "expected": 0.870451945016487,
       "picks": 2,
       "hits": 0,
       "precision": 0.0,
-      "recall": null,
-      "brier": 0.0005945580190358307,
+      "recall": 0.0,
+      "brier": 0.026200540207971527,
       "mean_p": 0.0352244369795191
     },
     {
@@ -5941,12 +4301,12 @@
       "mode": "signal",
       "label": "X/1",
       "observed": 5,
-      "expected": 5.168036445360891,
+      "expected": 5.342510181435422,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.12371416259361474,
+      "brier": 0.1174780290511652,
       "mean_p": null
     },
     {
@@ -5954,13 +4314,13 @@
       "market": "HTFT",
       "mode": "signal",
       "label": "X/X",
-      "observed": 7,
-      "expected": 5.217043065415104,
+      "observed": 8,
+      "expected": 5.49500332935062,
       "picks": 3,
       "hits": 0,
       "precision": 0.0,
       "recall": 0.0,
-      "brier": 0.16065294928458865,
+      "brier": 0.17364318499123,
       "mean_p": 0.17402950727890018
     },
     {
@@ -5969,12 +4329,12 @@
       "mode": "signal",
       "label": "X/2",
       "observed": 2,
-      "expected": 3.790626989479147,
+      "expected": 4.12781108433767,
       "picks": 3,
       "hits": 1,
       "precision": 0.3333333333333333,
       "recall": 0.5,
-      "brier": 0.0563927979542875,
+      "brier": 0.05495133863178033,
       "mean_p": 0.16543939679609154
     },
     {
@@ -5983,12 +4343,12 @@
       "mode": "signal",
       "label": "2/1",
       "observed": 0,
-      "expected": 1.0732846572241155,
+      "expected": 1.117854132287166,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": null,
-      "brier": 0.0009999181520709253,
+      "brier": 0.0009772116783076411,
       "mean_p": null
     },
     {
@@ -5997,12 +4357,12 @@
       "mode": "signal",
       "label": "2/X",
       "observed": 2,
-      "expected": 1.843241599644854,
+      "expected": 1.9387954207993328,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.054518617338350145,
+      "brier": 0.05169570546177126,
       "mean_p": null
     },
     {
@@ -6011,13 +4371,13 @@
       "mode": "signal",
       "label": "2/2",
       "observed": 8,
-      "expected": 6.062370673817738,
-      "picks": 4,
+      "expected": 6.73532012748944,
+      "picks": 6,
       "hits": 1,
-      "precision": 0.25,
+      "precision": 0.16666666666666666,
       "recall": 0.125,
-      "brier": 0.1717021696682397,
-      "mean_p": 0.31560259284264247
+      "brier": 0.1688085620287528,
+      "mean_p": 0.32255997084037874
     },
     {
       "scope": "live",
@@ -6025,12 +4385,12 @@
       "mode": "selection",
       "label": "1/1",
       "observed": 9,
-      "expected": 9.387499923949784,
+      "expected": 9.626864284104549,
       "picks": 3,
       "hits": 1,
       "precision": 0.3333333333333333,
       "recall": 0.1111111111111111,
-      "brier": 0.21000941260282746,
+      "brier": 0.19956006911672208,
       "mean_p": 0.4803268369479954
     },
     {
@@ -6039,12 +4399,12 @@
       "mode": "selection",
       "label": "1/X",
       "observed": 2,
-      "expected": 1.6481568741052333,
+      "expected": 1.7453894951793079,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.05474884239305692,
+      "brier": 0.051917334298254174,
       "mean_p": null
     },
     {
@@ -6052,13 +4412,13 @@
       "market": "HTFT",
       "mode": "selection",
       "label": "1/2",
-      "observed": 0,
-      "expected": 0.8097397710031267,
+      "observed": 1,
+      "expected": 0.870451945016487,
       "picks": 0,
       "hits": 0,
       "precision": null,
-      "recall": null,
-      "brier": 0.0005945580190358307,
+      "recall": 0.0,
+      "brier": 0.026200540207971527,
       "mean_p": null
     },
     {
@@ -6067,12 +4427,12 @@
       "mode": "selection",
       "label": "X/1",
       "observed": 5,
-      "expected": 5.168036445360891,
+      "expected": 5.342510181435422,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.12371416259361474,
+      "brier": 0.1174780290511652,
       "mean_p": null
     },
     {
@@ -6080,13 +4440,13 @@
       "market": "HTFT",
       "mode": "selection",
       "label": "X/X",
-      "observed": 7,
-      "expected": 5.217043065415104,
+      "observed": 8,
+      "expected": 5.49500332935062,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.16065294928458865,
+      "brier": 0.17364318499123,
       "mean_p": null
     },
     {
@@ -6095,12 +4455,12 @@
       "mode": "selection",
       "label": "X/2",
       "observed": 2,
-      "expected": 3.790626989479147,
+      "expected": 4.12781108433767,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.0563927979542875,
+      "brier": 0.05495133863178033,
       "mean_p": null
     },
     {
@@ -6109,12 +4469,12 @@
       "mode": "selection",
       "label": "2/1",
       "observed": 0,
-      "expected": 1.0732846572241155,
+      "expected": 1.117854132287166,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": null,
-      "brier": 0.0009999181520709253,
+      "brier": 0.0009772116783076411,
       "mean_p": null
     },
     {
@@ -6123,12 +4483,12 @@
       "mode": "selection",
       "label": "2/X",
       "observed": 2,
-      "expected": 1.843241599644854,
+      "expected": 1.9387954207993328,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.054518617338350145,
+      "brier": 0.05169570546177126,
       "mean_p": null
     },
     {
@@ -6137,13 +4497,13 @@
       "mode": "selection",
       "label": "2/2",
       "observed": 8,
-      "expected": 6.062370673817738,
-      "picks": 4,
+      "expected": 6.73532012748944,
+      "picks": 6,
       "hits": 1,
-      "precision": 0.25,
+      "precision": 0.16666666666666666,
       "recall": 0.125,
-      "brier": 0.1717021696682397,
-      "mean_p": 0.31560259284264247
+      "brier": 0.1688085620287528,
+      "mean_p": 0.32255997084037874
     },
     {
       "scope": "live",
@@ -6151,12 +4511,12 @@
       "mode": "top",
       "label": "no",
       "observed": 19,
-      "expected": 16.28243722100844,
+      "expected": 17.15857266077919,
       "picks": 1,
       "hits": 0,
       "precision": 0.0,
       "recall": 0.0,
-      "brier": 0.25210678047470897,
+      "brier": 0.24894020933514896,
       "mean_p": 0.5103621545102106
     },
     {
@@ -6164,14 +4524,14 @@
       "market": "BTTS",
       "mode": "top",
       "label": "yes",
-      "observed": 17,
-      "expected": 19.71756277899156,
-      "picks": 35,
-      "hits": 16,
-      "precision": 0.45714285714285713,
-      "recall": 0.9411764705882353,
-      "brier": 0.25210678047470897,
-      "mean_p": 0.5493692838143363
+      "observed": 19,
+      "expected": 20.841427339220807,
+      "picks": 37,
+      "hits": 18,
+      "precision": 0.4864864864864865,
+      "recall": 0.9473684210526315,
+      "brier": 0.24894020933514896,
+      "mean_p": 0.5500483646954331
     },
     {
       "scope": "live",
@@ -6179,12 +4539,12 @@
       "mode": "relative",
       "label": "no",
       "observed": 19,
-      "expected": 16.28243722100844,
+      "expected": 17.15857266077919,
       "picks": 8,
       "hits": 6,
       "precision": 0.75,
       "recall": 0.3157894736842105,
-      "brier": 0.25210678047470897,
+      "brier": 0.24894020933514896,
       "mean_p": 0.4843559820045347
     },
     {
@@ -6192,14 +4552,14 @@
       "market": "BTTS",
       "mode": "relative",
       "label": "yes",
-      "observed": 17,
-      "expected": 19.71756277899156,
-      "picks": 28,
-      "hits": 15,
-      "precision": 0.5357142857142857,
-      "recall": 0.8823529411764706,
-      "brier": 0.25210678047470897,
-      "mean_p": 0.5568718083938513
+      "observed": 19,
+      "expected": 20.841427339220807,
+      "picks": 30,
+      "hits": 17,
+      "precision": 0.5666666666666667,
+      "recall": 0.8947368421052632,
+      "brier": 0.24894020933514896,
+      "mean_p": 0.5572091731752362
     },
     {
       "scope": "live",
@@ -6207,12 +4567,12 @@
       "mode": "signal",
       "label": "no",
       "observed": 19,
-      "expected": 16.28243722100844,
+      "expected": 17.15857266077919,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.25210678047470897,
+      "brier": 0.24894020933514896,
       "mean_p": null
     },
     {
@@ -6220,13 +4580,13 @@
       "market": "BTTS",
       "mode": "signal",
       "label": "yes",
-      "observed": 17,
-      "expected": 19.71756277899156,
+      "observed": 19,
+      "expected": 20.841427339220807,
       "picks": 17,
       "hits": 9,
       "precision": 0.5294117647058824,
-      "recall": 0.5294117647058824,
-      "brier": 0.25210678047470897,
+      "recall": 0.47368421052631576,
+      "brier": 0.24894020933514896,
       "mean_p": 0.575753389565528
     },
     {
@@ -6235,12 +4595,12 @@
       "mode": "selection",
       "label": "no",
       "observed": 19,
-      "expected": 16.28243722100844,
+      "expected": 17.15857266077919,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.25210678047470897,
+      "brier": 0.24894020933514896,
       "mean_p": null
     },
     {
@@ -6248,13 +4608,13 @@
       "market": "BTTS",
       "mode": "selection",
       "label": "yes",
-      "observed": 17,
-      "expected": 19.71756277899156,
+      "observed": 19,
+      "expected": 20.841427339220807,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.25210678047470897,
+      "brier": 0.24894020933514896,
       "mean_p": null
     },
     {
@@ -6263,12 +4623,12 @@
       "mode": "top",
       "label": "under",
       "observed": 6,
-      "expected": 8.071034111733052,
+      "expected": 8.472741075231411,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.14582862546506886,
+      "brier": 0.14034983663278036,
       "mean_p": null
     },
     {
@@ -6276,14 +4636,14 @@
       "market": "OU 1.5",
       "mode": "top",
       "label": "over",
-      "observed": 30,
-      "expected": 27.928965888266948,
-      "picks": 36,
-      "hits": 30,
-      "precision": 0.8333333333333334,
+      "observed": 32,
+      "expected": 29.52725892476859,
+      "picks": 38,
+      "hits": 32,
+      "precision": 0.8421052631578947,
       "recall": 1.0,
-      "brier": 0.14582862546506886,
-      "mean_p": 0.7758046080074152
+      "brier": 0.14034983663278036,
+      "mean_p": 0.7770331295991734
     },
     {
       "scope": "live",
@@ -6291,12 +4651,12 @@
       "mode": "relative",
       "label": "under",
       "observed": 6,
-      "expected": 8.071034111733052,
+      "expected": 8.472741075231411,
       "picks": 7,
       "hits": 1,
       "precision": 0.14285714285714285,
       "recall": 0.16666666666666666,
-      "brier": 0.14582862546506886,
+      "brier": 0.14034983663278036,
       "mean_p": 0.26331965773182026
     },
     {
@@ -6304,14 +4664,14 @@
       "market": "OU 1.5",
       "mode": "relative",
       "label": "over",
-      "observed": 30,
-      "expected": 27.928965888266948,
-      "picks": 29,
-      "hits": 24,
-      "precision": 0.8275862068965517,
-      "recall": 0.8,
-      "brier": 0.14582862546506886,
-      "mean_p": 0.7852483962892997
+      "observed": 32,
+      "expected": 29.52725892476859,
+      "picks": 31,
+      "hits": 26,
+      "precision": 0.8387096774193549,
+      "recall": 0.8125,
+      "brier": 0.14034983663278036,
+      "mean_p": 0.7861450493190751
     },
     {
       "scope": "live",
@@ -6319,12 +4679,12 @@
       "mode": "signal",
       "label": "under",
       "observed": 6,
-      "expected": 8.071034111733052,
+      "expected": 8.472741075231411,
       "picks": 1,
       "hits": 0,
       "precision": 0.0,
       "recall": 0.0,
-      "brier": 0.14582862546506886,
+      "brier": 0.14034983663278036,
       "mean_p": 0.263815780135798
     },
     {
@@ -6332,14 +4692,14 @@
       "market": "OU 1.5",
       "mode": "signal",
       "label": "over",
-      "observed": 30,
-      "expected": 27.928965888266948,
-      "picks": 15,
-      "hits": 12,
-      "precision": 0.8,
-      "recall": 0.4,
-      "brier": 0.14582862546506886,
-      "mean_p": 0.809943917720775
+      "observed": 32,
+      "expected": 29.52725892476859,
+      "picks": 16,
+      "hits": 13,
+      "precision": 0.8125,
+      "recall": 0.40625,
+      "brier": 0.14034983663278036,
+      "mean_p": 0.8069393165514106
     },
     {
       "scope": "live",
@@ -6347,12 +4707,12 @@
       "mode": "selection",
       "label": "under",
       "observed": 6,
-      "expected": 8.071034111733052,
+      "expected": 8.472741075231411,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.14582862546506886,
+      "brier": 0.14034983663278036,
       "mean_p": null
     },
     {
@@ -6360,13 +4720,13 @@
       "market": "OU 1.5",
       "mode": "selection",
       "label": "over",
-      "observed": 30,
-      "expected": 27.928965888266948,
+      "observed": 32,
+      "expected": 29.52725892476859,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.14582862546506886,
+      "brier": 0.14034983663278036,
       "mean_p": null
     },
     {
@@ -6374,13 +4734,13 @@
       "market": "OU 2.5",
       "mode": "top",
       "label": "under",
-      "observed": 21,
-      "expected": 16.718292398980626,
+      "observed": 22,
+      "expected": 17.57923162080069,
       "picks": 11,
       "hits": 6,
       "precision": 0.5454545454545454,
-      "recall": 0.2857142857142857,
-      "brier": 0.2568919731033286,
+      "recall": 0.2727272727272727,
+      "brier": 0.2597608907292994,
       "mean_p": 0.522502269249869
     },
     {
@@ -6388,27 +4748,27 @@
       "market": "OU 2.5",
       "mode": "top",
       "label": "over",
-      "observed": 15,
-      "expected": 19.281707601019374,
-      "picks": 25,
-      "hits": 10,
-      "precision": 0.4,
-      "recall": 0.6666666666666666,
-      "brier": 0.2568919731033286,
-      "mean_p": 0.5611693025107172
+      "observed": 16,
+      "expected": 20.42076837919931,
+      "picks": 27,
+      "hits": 11,
+      "precision": 0.4074074074074074,
+      "recall": 0.6875,
+      "brier": 0.2597608907292994,
+      "mean_p": 0.5617886422573286
     },
     {
       "scope": "live",
       "market": "OU 2.5",
       "mode": "relative",
       "label": "under",
-      "observed": 21,
-      "expected": 16.718292398980626,
+      "observed": 22,
+      "expected": 17.57923162080069,
       "picks": 9,
       "hits": 4,
       "precision": 0.4444444444444444,
-      "recall": 0.19047619047619047,
-      "brier": 0.2568919731033286,
+      "recall": 0.18181818181818182,
+      "brier": 0.2597608907292994,
       "mean_p": 0.5187021312614739
     },
     {
@@ -6416,27 +4776,27 @@
       "market": "OU 2.5",
       "mode": "relative",
       "label": "over",
-      "observed": 15,
-      "expected": 19.281707601019374,
-      "picks": 27,
-      "hits": 10,
-      "precision": 0.37037037037037035,
-      "recall": 0.6666666666666666,
-      "brier": 0.2568919731033286,
-      "mean_p": 0.553704695643431
+      "observed": 16,
+      "expected": 20.42076837919931,
+      "picks": 29,
+      "hits": 11,
+      "precision": 0.3793103448275862,
+      "recall": 0.6875,
+      "brier": 0.2597608907292994,
+      "mean_p": 0.5547961227776751
     },
     {
       "scope": "live",
       "market": "OU 2.5",
       "mode": "signal",
       "label": "under",
-      "observed": 21,
-      "expected": 16.718292398980626,
+      "observed": 22,
+      "expected": 17.57923162080069,
       "picks": 2,
       "hits": 2,
       "precision": 1.0,
-      "recall": 0.09523809523809523,
-      "brier": 0.2568919731033286,
+      "recall": 0.09090909090909091,
+      "brier": 0.2597608907292994,
       "mean_p": 0.5050813518294952
     },
     {
@@ -6444,27 +4804,27 @@
       "market": "OU 2.5",
       "mode": "signal",
       "label": "over",
-      "observed": 15,
-      "expected": 19.281707601019374,
-      "picks": 20,
-      "hits": 8,
-      "precision": 0.4,
-      "recall": 0.5333333333333333,
-      "brier": 0.2568919731033286,
-      "mean_p": 0.5706229453070857
+      "observed": 16,
+      "expected": 20.42076837919931,
+      "picks": 22,
+      "hits": 9,
+      "precision": 0.4090909090909091,
+      "recall": 0.5625,
+      "brier": 0.2597608907292994,
+      "mean_p": 0.5705236220146205
     },
     {
       "scope": "live",
       "market": "OU 2.5",
       "mode": "selection",
       "label": "under",
-      "observed": 21,
-      "expected": 16.718292398980626,
+      "observed": 22,
+      "expected": 17.57923162080069,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.2568919731033286,
+      "brier": 0.2597608907292994,
       "mean_p": null
     },
     {
@@ -6472,13 +4832,13 @@
       "market": "OU 2.5",
       "mode": "selection",
       "label": "over",
-      "observed": 15,
-      "expected": 19.281707601019374,
+      "observed": 16,
+      "expected": 20.42076837919931,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.2568919731033286,
+      "brier": 0.2597608907292994,
       "mean_p": null
     },
     {
@@ -6486,27 +4846,27 @@
       "market": "OU 3.5",
       "mode": "top",
       "label": "under",
-      "observed": 28,
-      "expected": 24.59229951943065,
-      "picks": 36,
-      "hits": 28,
-      "precision": 0.7777777777777778,
+      "observed": 29,
+      "expected": 25.891868225190233,
+      "picks": 38,
+      "hits": 29,
+      "precision": 0.7631578947368421,
       "recall": 1.0,
-      "brier": 0.17658034353021634,
-      "mean_p": 0.6831194310952958
+      "brier": 0.1847340068434705,
+      "mean_p": 0.6813649532944798
     },
     {
       "scope": "live",
       "market": "OU 3.5",
       "mode": "top",
       "label": "over",
-      "observed": 8,
-      "expected": 11.40770048056935,
+      "observed": 9,
+      "expected": 12.108131774809765,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.17658034353021634,
+      "brier": 0.1847340068434705,
       "mean_p": null
     },
     {
@@ -6514,13 +4874,13 @@
       "market": "OU 3.5",
       "mode": "relative",
       "label": "under",
-      "observed": 28,
-      "expected": 24.59229951943065,
+      "observed": 29,
+      "expected": 25.891868225190233,
       "picks": 8,
       "hits": 6,
       "precision": 0.75,
-      "recall": 0.21428571428571427,
-      "brier": 0.17658034353021634,
+      "recall": 0.20689655172413793,
+      "brier": 0.1847340068434705,
       "mean_p": 0.720363986510069
     },
     {
@@ -6528,55 +4888,55 @@
       "market": "OU 3.5",
       "mode": "relative",
       "label": "over",
-      "observed": 8,
-      "expected": 11.40770048056935,
-      "picks": 28,
+      "observed": 9,
+      "expected": 12.108131774809765,
+      "picks": 30,
+      "hits": 7,
+      "precision": 0.23333333333333334,
+      "recall": 0.7777777777777778,
+      "brier": 0.1847340068434705,
+      "mean_p": 0.3290347888963439
+    },
+    {
+      "scope": "live",
+      "market": "OU 3.5",
+      "mode": "signal",
+      "label": "under",
+      "observed": 29,
+      "expected": 25.891868225190233,
+      "picks": 3,
+      "hits": 3,
+      "precision": 1.0,
+      "recall": 0.10344827586206896,
+      "brier": 0.1847340068434705,
+      "mean_p": 0.7168148161467691
+    },
+    {
+      "scope": "live",
+      "market": "OU 3.5",
+      "mode": "signal",
+      "label": "over",
+      "observed": 9,
+      "expected": 12.108131774809765,
+      "picks": 17,
       "hits": 6,
-      "precision": 0.21428571428571427,
-      "recall": 0.75,
-      "brier": 0.17658034353021634,
-      "mean_p": 0.3275218704517822
-    },
-    {
-      "scope": "live",
-      "market": "OU 3.5",
-      "mode": "signal",
-      "label": "under",
-      "observed": 28,
-      "expected": 24.59229951943065,
-      "picks": 3,
-      "hits": 3,
-      "precision": 1.0,
-      "recall": 0.10714285714285714,
-      "brier": 0.17658034353021634,
-      "mean_p": 0.7168148161467691
-    },
-    {
-      "scope": "live",
-      "market": "OU 3.5",
-      "mode": "signal",
-      "label": "over",
-      "observed": 8,
-      "expected": 11.40770048056935,
-      "picks": 16,
-      "hits": 5,
-      "precision": 0.3125,
-      "recall": 0.625,
-      "brier": 0.17658034353021634,
-      "mean_p": 0.3618987566119872
+      "precision": 0.35294117647058826,
+      "recall": 0.6666666666666666,
+      "brier": 0.1847340068434705,
+      "mean_p": 0.35792117473802504
     },
     {
       "scope": "live",
       "market": "OU 3.5",
       "mode": "selection",
       "label": "under",
-      "observed": 28,
-      "expected": 24.59229951943065,
+      "observed": 29,
+      "expected": 25.891868225190233,
       "picks": 3,
       "hits": 3,
       "precision": 1.0,
-      "recall": 0.10714285714285714,
-      "brier": 0.17658034353021634,
+      "recall": 0.10344827586206896,
+      "brier": 0.1847340068434705,
       "mean_p": 0.7168148161467691
     },
     {
@@ -6584,13 +4944,13 @@
       "market": "OU 3.5",
       "mode": "selection",
       "label": "over",
-      "observed": 8,
-      "expected": 11.40770048056935,
+      "observed": 9,
+      "expected": 12.108131774809765,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.17658034353021634,
+      "brier": 0.1847340068434705,
       "mean_p": null
     },
     {
@@ -6599,12 +4959,12 @@
       "mode": "top",
       "label": "under",
       "observed": 14,
-      "expected": 10.312709993566349,
+      "expected": 10.94318283348909,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.24515320227466758,
+      "brier": 0.23705545970118846,
       "mean_p": null
     },
     {
@@ -6612,14 +4972,14 @@
       "market": "CORNER 8.5",
       "mode": "top",
       "label": "over",
-      "observed": 20,
-      "expected": 23.68729000643365,
-      "picks": 34,
-      "hits": 20,
-      "precision": 0.5882352941176471,
+      "observed": 22,
+      "expected": 25.056817166510914,
+      "picks": 36,
+      "hits": 22,
+      "precision": 0.6111111111111112,
       "recall": 1.0,
-      "brier": 0.24515320227466758,
-      "mean_p": 0.696685000189225
+      "brier": 0.23705545970118846,
+      "mean_p": 0.6960226990697476
     },
     {
       "scope": "live",
@@ -6627,27 +4987,27 @@
       "mode": "relative",
       "label": "under",
       "observed": 14,
-      "expected": 10.312709993566349,
-      "picks": 11,
+      "expected": 10.94318283348909,
+      "picks": 12,
       "hits": 5,
-      "precision": 0.45454545454545453,
+      "precision": 0.4166666666666667,
       "recall": 0.35714285714285715,
-      "brier": 0.24515320227466758,
-      "mean_p": 0.37942894893893053
+      "brier": 0.23705545970118846,
+      "mean_p": 0.3744507135490453
     },
     {
       "scope": "live",
       "market": "CORNER 8.5",
       "mode": "relative",
       "label": "over",
-      "observed": 20,
-      "expected": 23.68729000643365,
-      "picks": 23,
-      "hits": 14,
-      "precision": 0.6086956521739131,
-      "recall": 0.7,
-      "brier": 0.24515320227466758,
-      "mean_p": 0.7330873236852995
+      "observed": 22,
+      "expected": 25.056817166510914,
+      "picks": 24,
+      "hits": 15,
+      "precision": 0.625,
+      "recall": 0.6818181818181818,
+      "brier": 0.23705545970118846,
+      "mean_p": 0.731259405379144
     },
     {
       "scope": "live",
@@ -6655,12 +5015,12 @@
       "mode": "signal",
       "label": "under",
       "observed": 14,
-      "expected": 10.312709993566349,
+      "expected": 10.94318283348909,
       "picks": 10,
       "hits": 5,
       "precision": 0.5,
       "recall": 0.35714285714285715,
-      "brier": 0.24515320227466758,
+      "brier": 0.23705545970118846,
       "mean_p": 0.38517940235741327
     },
     {
@@ -6668,13 +5028,13 @@
       "market": "CORNER 8.5",
       "mode": "signal",
       "label": "over",
-      "observed": 20,
-      "expected": 23.68729000643365,
+      "observed": 22,
+      "expected": 25.056817166510914,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.24515320227466758,
+      "brier": 0.23705545970118846,
       "mean_p": null
     },
     {
@@ -6683,12 +5043,12 @@
       "mode": "selection",
       "label": "under",
       "observed": 14,
-      "expected": 10.312709993566349,
+      "expected": 10.94318283348909,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.24515320227466758,
+      "brier": 0.23705545970118846,
       "mean_p": null
     },
     {
@@ -6696,13 +5056,13 @@
       "market": "CORNER 8.5",
       "mode": "selection",
       "label": "over",
-      "observed": 20,
-      "expected": 23.68729000643365,
+      "observed": 22,
+      "expected": 25.056817166510914,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.24515320227466758,
+      "brier": 0.23705545970118846,
       "mean_p": null
     },
     {
@@ -6711,12 +5071,12 @@
       "mode": "top",
       "label": "under",
       "observed": 17,
-      "expected": 14.355974898853047,
+      "expected": 15.232431830454978,
       "picks": 7,
       "hits": 5,
       "precision": 0.7142857142857143,
       "recall": 0.29411764705882354,
-      "brier": 0.23541864096686477,
+      "brier": 0.23301035314739524,
       "mean_p": 0.5262785400205577
     },
     {
@@ -6724,14 +5084,14 @@
       "market": "CORNER 9.5",
       "mode": "top",
       "label": "over",
-      "observed": 17,
-      "expected": 19.64402510114696,
-      "picks": 27,
-      "hits": 15,
-      "precision": 0.5555555555555556,
-      "recall": 0.8823529411764706,
-      "brier": 0.2354186409668647,
-      "mean_p": 0.60473981041818
+      "observed": 19,
+      "expected": 20.76756816954503,
+      "picks": 29,
+      "hits": 17,
+      "precision": 0.5862068965517241,
+      "recall": 0.8947368421052632,
+      "brier": 0.23301035314739524,
+      "mean_p": 0.6017764810237562
     },
     {
       "scope": "live",
@@ -6739,27 +5099,27 @@
       "mode": "relative",
       "label": "under",
       "observed": 17,
-      "expected": 14.355974898853047,
-      "picks": 12,
+      "expected": 15.232431830454978,
+      "picks": 13,
       "hits": 8,
-      "precision": 0.6666666666666666,
+      "precision": 0.6153846153846154,
       "recall": 0.47058823529411764,
-      "brier": 0.23541864096686477,
-      "mean_p": 0.5029038653464538
+      "brier": 0.23301035314739524,
+      "mean_p": 0.4983155364769726
     },
     {
       "scope": "live",
       "market": "CORNER 9.5",
       "mode": "relative",
       "label": "over",
-      "observed": 17,
-      "expected": 19.64402510114696,
-      "picks": 22,
-      "hits": 13,
-      "precision": 0.5909090909090909,
-      "recall": 0.7647058823529411,
-      "brier": 0.2354186409668647,
-      "mean_p": 0.6217668856956545
+      "observed": 19,
+      "expected": 20.76756816954503,
+      "picks": 23,
+      "hits": 14,
+      "precision": 0.6086956521739131,
+      "recall": 0.7368421052631579,
+      "brier": 0.23301035314739524,
+      "mean_p": 0.6193769627715507
     },
     {
       "scope": "live",
@@ -6767,12 +5127,12 @@
       "mode": "signal",
       "label": "under",
       "observed": 17,
-      "expected": 14.355974898853047,
+      "expected": 15.232431830454978,
       "picks": 11,
       "hits": 7,
       "precision": 0.6363636363636364,
       "recall": 0.4117647058823529,
-      "brier": 0.23541864096686477,
+      "brier": 0.23301035314739524,
       "mean_p": 0.5083272575898883
     },
     {
@@ -6780,13 +5140,13 @@
       "market": "CORNER 9.5",
       "mode": "signal",
       "label": "over",
-      "observed": 17,
-      "expected": 19.64402510114696,
+      "observed": 19,
+      "expected": 20.76756816954503,
       "picks": 10,
       "hits": 7,
       "precision": 0.7,
-      "recall": 0.4117647058823529,
-      "brier": 0.2354186409668647,
+      "recall": 0.3684210526315789,
+      "brier": 0.23301035314739524,
       "mean_p": 0.6646269094516322
     },
     {
@@ -6795,12 +5155,12 @@
       "mode": "selection",
       "label": "under",
       "observed": 17,
-      "expected": 14.355974898853047,
+      "expected": 15.232431830454978,
       "picks": 7,
       "hits": 5,
       "precision": 0.7142857142857143,
       "recall": 0.29411764705882354,
-      "brier": 0.23541864096686477,
+      "brier": 0.23301035314739524,
       "mean_p": 0.5262785400205577
     },
     {
@@ -6808,13 +5168,13 @@
       "market": "CORNER 9.5",
       "mode": "selection",
       "label": "over",
-      "observed": 17,
-      "expected": 19.64402510114696,
+      "observed": 19,
+      "expected": 20.76756816954503,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.2354186409668647,
+      "brier": 0.23301035314739524,
       "mean_p": null
     },
     {
@@ -6822,27 +5182,27 @@
       "market": "CORNER 10.5",
       "mode": "top",
       "label": "under",
-      "observed": 21,
-      "expected": 18.504775285836303,
-      "picks": 25,
-      "hits": 17,
-      "precision": 0.68,
-      "recall": 0.8095238095238095,
-      "brier": 0.22639361273819922,
-      "mean_p": 0.583163037580343
+      "observed": 22,
+      "expected": 19.631119804089014,
+      "picks": 27,
+      "hits": 18,
+      "precision": 0.6666666666666666,
+      "recall": 0.8181818181818182,
+      "brier": 0.22764451494150567,
+      "mean_p": 0.5816822391763439
     },
     {
       "scope": "live",
       "market": "CORNER 10.5",
       "mode": "top",
       "label": "over",
-      "observed": 13,
-      "expected": 15.495224714163697,
+      "observed": 14,
+      "expected": 16.368880195910986,
       "picks": 9,
       "hits": 5,
       "precision": 0.5555555555555556,
-      "recall": 0.38461538461538464,
-      "brier": 0.22639361273819922,
+      "recall": 0.35714285714285715,
+      "brier": 0.22764451494150567,
       "mean_p": 0.5638111837413634
     },
     {
@@ -6850,69 +5210,69 @@
       "market": "CORNER 10.5",
       "mode": "relative",
       "label": "under",
-      "observed": 21,
-      "expected": 18.504775285836303,
-      "picks": 15,
-      "hits": 12,
-      "precision": 0.8,
-      "recall": 0.5714285714285714,
-      "brier": 0.22639361273819922,
-      "mean_p": 0.612275374349958
+      "observed": 22,
+      "expected": 19.631119804089014,
+      "picks": 16,
+      "hits": 13,
+      "precision": 0.8125,
+      "recall": 0.5909090909090909,
+      "brier": 0.22764451494150567,
+      "mean_p": 0.6095256148357614
     },
     {
       "scope": "live",
       "market": "CORNER 10.5",
       "mode": "relative",
       "label": "over",
-      "observed": 13,
-      "expected": 15.495224714163697,
-      "picks": 19,
-      "hits": 10,
-      "precision": 0.5263157894736842,
-      "recall": 0.7692307692307693,
-      "brier": 0.22639361273819922,
-      "mean_p": 0.5094397541796352
+      "observed": 14,
+      "expected": 16.368880195910986,
+      "picks": 20,
+      "hits": 11,
+      "precision": 0.55,
+      "recall": 0.7857142857142857,
+      "brier": 0.22764451494150567,
+      "mean_p": 0.5060645016641586
     },
     {
       "scope": "live",
       "market": "CORNER 10.5",
       "mode": "signal",
       "label": "under",
-      "observed": 21,
-      "expected": 18.504775285836303,
-      "picks": 12,
-      "hits": 10,
-      "precision": 0.8333333333333334,
-      "recall": 0.47619047619047616,
-      "brier": 0.22639361273819922,
-      "mean_p": 0.6253891395899104
+      "observed": 22,
+      "expected": 19.631119804089014,
+      "picks": 13,
+      "hits": 11,
+      "precision": 0.8461538461538461,
+      "recall": 0.5,
+      "brier": 0.22764451494150567,
+      "mean_p": 0.6209960690155183
     },
     {
       "scope": "live",
       "market": "CORNER 10.5",
       "mode": "signal",
       "label": "over",
-      "observed": 13,
-      "expected": 15.495224714163697,
-      "picks": 18,
-      "hits": 9,
-      "precision": 0.5,
-      "recall": 0.6923076923076923,
-      "brier": 0.22639361273819922,
-      "mean_p": 0.5164318986614673
+      "observed": 14,
+      "expected": 16.368880195910986,
+      "picks": 19,
+      "hits": 10,
+      "precision": 0.5263157894736842,
+      "recall": 0.7142857142857143,
+      "brier": 0.22764451494150567,
+      "mean_p": 0.5125109936724482
     },
     {
       "scope": "live",
       "market": "CORNER 10.5",
       "mode": "selection",
       "label": "under",
-      "observed": 21,
-      "expected": 18.504775285836303,
+      "observed": 22,
+      "expected": 19.631119804089014,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.22639361273819922,
+      "brier": 0.22764451494150567,
       "mean_p": null
     },
     {
@@ -6920,13 +5280,13 @@
       "market": "CORNER 10.5",
       "mode": "selection",
       "label": "over",
-      "observed": 13,
-      "expected": 15.495224714163697,
+      "observed": 14,
+      "expected": 16.368880195910986,
       "picks": 0,
       "hits": 0,
       "precision": null,
       "recall": 0.0,
-      "brier": 0.22639361273819922,
+      "brier": 0.22764451494150567,
       "mean_p": null
     }
   ],
@@ -6934,218 +5294,218 @@
     {
       "market": "1X2",
       "model": "Package3",
-      "n": 36,
+      "n": 38,
       "hits": 14,
-      "accuracy": 0.3888888888888889,
-      "loss": 1.096365054232955
+      "accuracy": 0.3684210526315789,
+      "loss": 1.1075911434786172
     },
     {
       "market": "1X2",
       "model": "RC8",
-      "n": 36,
+      "n": 38,
       "hits": 14,
-      "accuracy": 0.3888888888888889,
-      "loss": 1.096365054232955
+      "accuracy": 0.3684210526315789,
+      "loss": 1.1075911434786172
     },
     {
       "market": "1X2",
       "model": "RC9",
-      "n": 36,
-      "hits": 15,
-      "accuracy": 0.4166666666666667,
-      "loss": 1.0927341849953407
-    },
-    {
-      "market": "HTFT",
-      "model": "Package3",
-      "n": 35,
-      "hits": 9,
-      "accuracy": 0.2571428571428571,
-      "loss": 1.8773548702788467
-    },
-    {
-      "market": "HTFT",
-      "model": "RC8",
-      "n": 35,
-      "hits": 9,
-      "accuracy": 0.2571428571428571,
-      "loss": 1.8773548702788467
-    },
-    {
-      "market": "HTFT",
-      "model": "RC9",
-      "n": 35,
-      "hits": 9,
-      "accuracy": 0.2571428571428571,
-      "loss": 1.8826784351793708
-    },
-    {
-      "market": "BTTS",
-      "model": "Package3",
-      "n": 36,
-      "hits": 17,
-      "accuracy": 0.4722222222222222,
-      "loss": 0.7157081346548766
-    },
-    {
-      "market": "BTTS",
-      "model": "RC8",
-      "n": 36,
-      "hits": 17,
-      "accuracy": 0.4722222222222222,
-      "loss": 0.7157081346548764
-    },
-    {
-      "market": "BTTS",
-      "model": "RC9",
-      "n": 36,
+      "n": 38,
       "hits": 16,
-      "accuracy": 0.4444444444444444,
-      "loss": 0.6974694061346808
+      "accuracy": 0.42105263157894735,
+      "loss": 1.0987812317753232
+    },
+    {
+      "market": "HTFT",
+      "model": "Package3",
+      "n": 37,
+      "hits": 9,
+      "accuracy": 0.24324324324324326,
+      "loss": 1.9357118608122408
+    },
+    {
+      "market": "HTFT",
+      "model": "RC8",
+      "n": 37,
+      "hits": 9,
+      "accuracy": 0.24324324324324326,
+      "loss": 1.9357118608122408
+    },
+    {
+      "market": "HTFT",
+      "model": "RC9",
+      "n": 37,
+      "hits": 9,
+      "accuracy": 0.24324324324324326,
+      "loss": 1.9364911304918642
+    },
+    {
+      "market": "BTTS",
+      "model": "Package3",
+      "n": 38,
+      "hits": 19,
+      "accuracy": 0.5,
+      "loss": 0.7077382938892839
+    },
+    {
+      "market": "BTTS",
+      "model": "RC8",
+      "n": 38,
+      "hits": 19,
+      "accuracy": 0.5,
+      "loss": 0.7077382938892838
+    },
+    {
+      "market": "BTTS",
+      "model": "RC9",
+      "n": 38,
+      "hits": 18,
+      "accuracy": 0.47368421052631576,
+      "loss": 0.6910991774701108
     },
     {
       "market": "OU 1.5",
       "model": "Package3",
-      "n": 36,
-      "hits": 30,
-      "accuracy": 0.8333333333333334,
-      "loss": 0.4791586960499273
+      "n": 38,
+      "hits": 32,
+      "accuracy": 0.8421052631578947,
+      "loss": 0.4664125630009077
     },
     {
       "market": "OU 1.5",
       "model": "RC8",
-      "n": 36,
-      "hits": 30,
-      "accuracy": 0.8333333333333334,
-      "loss": 0.4791586960499271
+      "n": 38,
+      "hits": 32,
+      "accuracy": 0.8421052631578947,
+      "loss": 0.4664125630009075
     },
     {
       "market": "OU 1.5",
       "model": "RC9",
-      "n": 36,
-      "hits": 30,
-      "accuracy": 0.8333333333333334,
-      "loss": 0.4698905418704601
+      "n": 38,
+      "hits": 32,
+      "accuracy": 0.8421052631578947,
+      "loss": 0.45701735745369215
     },
     {
       "market": "OU 2.5",
       "model": "Package3",
-      "n": 36,
-      "hits": 15,
-      "accuracy": 0.4166666666666667,
-      "loss": 0.7233694729955809
-    },
-    {
-      "market": "OU 2.5",
-      "model": "RC8",
-      "n": 36,
-      "hits": 15,
-      "accuracy": 0.4166666666666667,
-      "loss": 0.7233694729955809
-    },
-    {
-      "market": "OU 2.5",
-      "model": "RC9",
-      "n": 36,
+      "n": 38,
       "hits": 16,
-      "accuracy": 0.4444444444444444,
-      "loss": 0.7069730995121817
+      "accuracy": 0.42105263157894735,
+      "loss": 0.7267979524702723
+    },
+    {
+      "market": "OU 2.5",
+      "model": "RC8",
+      "n": 38,
+      "hits": 16,
+      "accuracy": 0.42105263157894735,
+      "loss": 0.7267979524702721
+    },
+    {
+      "market": "OU 2.5",
+      "model": "RC9",
+      "n": 38,
+      "hits": 17,
+      "accuracy": 0.4473684210526316,
+      "loss": 0.7128700196460661
     },
     {
       "market": "OU 3.5",
       "model": "Package3",
-      "n": 36,
-      "hits": 28,
-      "accuracy": 0.7777777777777778,
-      "loss": 0.5496323959129794
+      "n": 38,
+      "hits": 29,
+      "accuracy": 0.7631578947368421,
+      "loss": 0.5658227400369524
     },
     {
       "market": "OU 3.5",
       "model": "RC8",
-      "n": 36,
-      "hits": 28,
-      "accuracy": 0.7777777777777778,
-      "loss": 0.5496323959129795
+      "n": 38,
+      "hits": 29,
+      "accuracy": 0.7631578947368421,
+      "loss": 0.5658227400369524
     },
     {
       "market": "OU 3.5",
       "model": "RC9",
+      "n": 38,
+      "hits": 29,
+      "accuracy": 0.7631578947368421,
+      "loss": 0.5569914346483303
+    },
+    {
+      "market": "CORNER 8.5",
+      "model": "Package3",
       "n": 36,
-      "hits": 28,
-      "accuracy": 0.7777777777777778,
-      "loss": 0.5394810985895395
-    },
-    {
-      "market": "CORNER 8.5",
-      "model": "Package3",
-      "n": 34,
-      "hits": 20,
-      "accuracy": 0.5882352941176471,
-      "loss": 0.6620925994247103
-    },
-    {
-      "market": "CORNER 8.5",
-      "model": "RC8",
-      "n": 34,
-      "hits": 20,
-      "accuracy": 0.5882352941176471,
-      "loss": 0.6620925994247103
-    },
-    {
-      "market": "CORNER 8.5",
-      "model": "RC9",
-      "n": 34,
-      "hits": 20,
-      "accuracy": 0.5882352941176471,
-      "loss": 0.6848541095912632
-    },
-    {
-      "market": "CORNER 9.5",
-      "model": "Package3",
-      "n": 34,
       "hits": 22,
-      "accuracy": 0.6470588235294118,
-      "loss": 0.6647889515120836
+      "accuracy": 0.6111111111111112,
+      "loss": 0.64833334619822
     },
     {
-      "market": "CORNER 9.5",
+      "market": "CORNER 8.5",
       "model": "RC8",
-      "n": 34,
+      "n": 36,
       "hits": 22,
-      "accuracy": 0.6470588235294118,
-      "loss": 0.6647889515120836
+      "accuracy": 0.6111111111111112,
+      "loss": 0.64833334619822
+    },
+    {
+      "market": "CORNER 8.5",
+      "model": "RC9",
+      "n": 36,
+      "hits": 22,
+      "accuracy": 0.6111111111111112,
+      "loss": 0.6678457029694056
     },
     {
       "market": "CORNER 9.5",
-      "model": "RC9",
-      "n": 34,
-      "hits": 20,
-      "accuracy": 0.5882352941176471,
-      "loss": 0.6628813304935806
-    },
-    {
-      "market": "CORNER 10.5",
       "model": "Package3",
-      "n": 34,
+      "n": 36,
       "hits": 24,
-      "accuracy": 0.7058823529411765,
-      "loss": 0.6410386624762113
+      "accuracy": 0.6666666666666666,
+      "loss": 0.6612320892700512
+    },
+    {
+      "market": "CORNER 9.5",
+      "model": "RC8",
+      "n": 36,
+      "hits": 24,
+      "accuracy": 0.6666666666666666,
+      "loss": 0.6612320892700512
+    },
+    {
+      "market": "CORNER 9.5",
+      "model": "RC9",
+      "n": 36,
+      "hits": 22,
+      "accuracy": 0.6111111111111112,
+      "loss": 0.6580934830065442
+    },
+    {
+      "market": "CORNER 10.5",
+      "model": "Package3",
+      "n": 36,
+      "hits": 25,
+      "accuracy": 0.6944444444444444,
+      "loss": 0.6464726372838239
     },
     {
       "market": "CORNER 10.5",
       "model": "RC8",
-      "n": 34,
-      "hits": 24,
-      "accuracy": 0.7058823529411765,
-      "loss": 0.6410386624762113
+      "n": 36,
+      "hits": 25,
+      "accuracy": 0.6944444444444444,
+      "loss": 0.6464726372838239
     },
     {
       "market": "CORNER 10.5",
       "model": "RC9",
-      "n": 34,
-      "hits": 22,
-      "accuracy": 0.6470588235294118,
-      "loss": 0.6445513568727371
+      "n": 36,
+      "hits": 23,
+      "accuracy": 0.6388888888888888,
+      "loss": 0.6471244906416016
     }
   ],
   "model": {

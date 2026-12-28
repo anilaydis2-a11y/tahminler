@@ -1,47 +1,17 @@
 ﻿date,key,state,missing_score,missing_half,missing_corners,pending
-2026-12-26,E1|2026-12-26|Bolton|Burnley,complete,False,False,False,0
-2026-12-26,E1|2026-12-26|Sheffield United|Middlesbrough,complete,False,False,False,0
-2026-12-26,E0|2026-12-26|Aston Villa|Leeds,complete,False,False,False,0
-2026-12-26,E1|2026-12-26|Blackburn|Birmingham,complete,False,False,False,0
-2026-12-26,E1|2026-12-26|Cardiff|Millwall,complete,False,False,False,0
-2026-12-26,E1|2026-12-26|Charlton|Southampton,complete,False,False,False,0
-2026-12-26,E1|2026-12-26|Lincoln|West Brom,unmatched_or_conflict,True,True,True,9
-2026-12-26,E1|2026-12-26|Portsmouth|Watford,complete,False,False,False,0
-2026-12-26,E1|2026-12-26|Preston|Derby,complete,False,False,False,0
-2026-12-26,E1|2026-12-26|QPR|Bristol City,complete,False,False,False,0
-2026-12-26,E1|2026-12-26|Stoke|Wrexham,complete,False,False,False,0
-2026-12-26,E1|2026-12-26|West Ham|Norwich,unmatched_or_conflict,True,True,True,9
-2026-12-26,E1|2026-12-26|Wolves|Swansea,complete,False,False,False,0
-2026-12-26,E2|2026-12-26|Bradford|Stockport,complete,False,False,False,0
-2026-12-26,E2|2026-12-26|Burton|Sheffield Weds,complete,False,False,False,0
-2026-12-26,E2|2026-12-26|Doncaster|Wigan,complete,False,False,False,0
-2026-12-26,E2|2026-12-26|Huddersfield|Blackpool,complete,False,False,False,0
-2026-12-26,E2|2026-12-26|Leicester|AFC Wimbledon,complete,False,False,False,0
-2026-12-26,E2|2026-12-26|Luton|Bromley,complete,False,False,False,0
-2026-12-26,E2|2026-12-26|Mansfield|Barnsley,complete,False,False,False,0
-2026-12-26,E2|2026-12-26|Milton Keynes Dons|Leyton Orient,complete,False,False,False,0
-2026-12-26,E2|2026-12-26|Notts County|Cambridge,complete,False,False,False,0
-2026-12-26,E2|2026-12-26|Oxford|Plymouth,complete,False,False,False,0
-2026-12-26,E2|2026-12-26|Peterboro|Wycombe,complete,False,False,False,0
-2026-12-26,E2|2026-12-26|Stevenage|Reading,complete,False,False,False,0
-2026-12-26,E0|2026-12-26|Everton|Sunderland,complete,False,False,False,0
-2026-12-26,E0|2026-12-26|Fulham|Brighton,unmatched_or_conflict,True,True,True,9
-2026-12-26,E0|2026-12-26|Ipswich|Brentford,complete,False,False,False,0
-2026-12-26,E0|2026-12-26|Tottenham|Bournemouth,unmatched_or_conflict,True,True,True,9
-2026-12-26,I2|2026-12-26|Avellino|Juve Stabia,missing_fields,False,True,False,1
-2026-12-26,E0|2026-12-26|Hull|Liverpool,unmatched_or_conflict,True,True,True,9
-2026-12-26,E0|2026-12-26|Newcastle|Man City,complete,False,False,False,0
 2026-12-27,I2|2026-12-27|Modena|Palermo,complete,False,False,False,0
 2026-12-27,E0|2026-12-27|Coventry|Chelsea,unmatched_or_conflict,True,True,True,9
-2026-12-27,I2|2026-12-27|Arezzo|Vicenza,ambiguous,True,True,True,9
-2026-12-27,I2|2026-12-27|Catanzaro|Empoli,missing_fields,False,True,False,1
-2026-12-27,I2|2026-12-27|Cremonese|Ascoli,missing_fields,False,True,False,1
-2026-12-27,I2|2026-12-27|Mantova|Padova,missing_fields,False,True,False,1
-2026-12-27,I2|2026-12-27|Sudtirol|Carrarese,missing_fields,False,True,False,1
-2026-12-27,I2|2026-12-27|Virtus Entella|Benevento,missing_fields,False,True,False,1
-2026-12-27,P1|2026-12-27|Santa Clara|Estrela,unmatched_or_conflict,True,True,True,9
-2026-12-27,I2|2026-12-27|Cesena|Pisa,missing_fields,False,True,False,1
+2026-12-27,I2|2026-12-27|Arezzo|Vicenza,ambiguous,False,False,True,3
+2026-12-27,I2|2026-12-27|Catanzaro|Empoli,complete,False,False,False,0
+2026-12-27,I2|2026-12-27|Cremonese|Ascoli,complete,False,False,False,0
+2026-12-27,I2|2026-12-27|Mantova|Padova,complete,False,False,False,0
+2026-12-27,I2|2026-12-27|Sudtirol|Carrarese,complete,False,False,False,0
+2026-12-27,I2|2026-12-27|Virtus Entella|Benevento,complete,False,False,False,0
+2026-12-27,P1|2026-12-27|Santa Clara|Estrela,unmatched_or_conflict,False,False,True,3
+2026-12-27,I2|2026-12-27|Cesena|Pisa,complete,False,False,False,0
 2026-12-27,E0|2026-12-27|Man United|Nott'm Forest,unmatched_or_conflict,True,True,True,9
+2026-12-27,I2|2026-12-27|Sampdoria|Verona,missing_fields,False,True,False,1
+2026-12-27,E0|2026-12-27|Crystal Palace|Arsenal,missing_fields,False,True,False,1
 2026-12-10,E2|2026-12-10|Leicester|Sheffield Weds,complete,False,False,False,0
 2026-12-11,T1|2026-12-11|Corum|Amedspor,complete,False,False,False,0
 2026-12-11,D2|2026-12-11|Magdeburg|Nurnberg,complete,False,False,False,0
@@ -356,3 +326,35 @@
 2026-12-22,E2|2026-12-22|Mansfield|Leyton Orient,complete,False,False,False,0
 2026-12-22,P1|2026-12-22|Sp Lisbon|Estoril,complete,False,False,False,0
 2026-12-22,P1|2026-12-22|Sp Braga|Academico Viseu,complete,False,False,False,0
+2026-12-26,E1|2026-12-26|Bolton|Burnley,complete,False,False,False,0
+2026-12-26,E1|2026-12-26|Sheffield United|Middlesbrough,complete,False,False,False,0
+2026-12-26,E0|2026-12-26|Aston Villa|Leeds,complete,False,False,False,0
+2026-12-26,E1|2026-12-26|Blackburn|Birmingham,complete,False,False,False,0
+2026-12-26,E1|2026-12-26|Cardiff|Millwall,complete,False,False,False,0
+2026-12-26,E1|2026-12-26|Charlton|Southampton,complete,False,False,False,0
+2026-12-26,E1|2026-12-26|Lincoln|West Brom,unmatched_or_conflict,True,True,True,9
+2026-12-26,E1|2026-12-26|Portsmouth|Watford,complete,False,False,False,0
+2026-12-26,E1|2026-12-26|Preston|Derby,complete,False,False,False,0
+2026-12-26,E1|2026-12-26|QPR|Bristol City,complete,False,False,False,0
+2026-12-26,E1|2026-12-26|Stoke|Wrexham,complete,False,False,False,0
+2026-12-26,E1|2026-12-26|West Ham|Norwich,unmatched_or_conflict,True,True,True,9
+2026-12-26,E1|2026-12-26|Wolves|Swansea,complete,False,False,False,0
+2026-12-26,E2|2026-12-26|Bradford|Stockport,complete,False,False,False,0
+2026-12-26,E2|2026-12-26|Burton|Sheffield Weds,complete,False,False,False,0
+2026-12-26,E2|2026-12-26|Doncaster|Wigan,complete,False,False,False,0
+2026-12-26,E2|2026-12-26|Huddersfield|Blackpool,complete,False,False,False,0
+2026-12-26,E2|2026-12-26|Leicester|AFC Wimbledon,complete,False,False,False,0
+2026-12-26,E2|2026-12-26|Luton|Bromley,complete,False,False,False,0
+2026-12-26,E2|2026-12-26|Mansfield|Barnsley,complete,False,False,False,0
+2026-12-26,E2|2026-12-26|Milton Keynes Dons|Leyton Orient,complete,False,False,False,0
+2026-12-26,E2|2026-12-26|Notts County|Cambridge,complete,False,False,False,0
+2026-12-26,E2|2026-12-26|Oxford|Plymouth,complete,False,False,False,0
+2026-12-26,E2|2026-12-26|Peterboro|Wycombe,complete,False,False,False,0
+2026-12-26,E2|2026-12-26|Stevenage|Reading,complete,False,False,False,0
+2026-12-26,E0|2026-12-26|Everton|Sunderland,complete,False,False,False,0
+2026-12-26,E0|2026-12-26|Fulham|Brighton,unmatched_or_conflict,True,True,True,9
+2026-12-26,E0|2026-12-26|Ipswich|Brentford,complete,False,False,False,0
+2026-12-26,E0|2026-12-26|Tottenham|Bournemouth,unmatched_or_conflict,True,True,True,9
+2026-12-26,I2|2026-12-26|Avellino|Juve Stabia,missing_fields,False,True,False,1
+2026-12-26,E0|2026-12-26|Hull|Liverpool,unmatched_or_conflict,True,True,True,9
+2026-12-26,E0|2026-12-26|Newcastle|Man City,complete,False,False,False,0

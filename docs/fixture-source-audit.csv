@@ -1,28 +1,7 @@
 ﻿league,home,away,canonical_home,canonical_away,time,source,status
-E0,Coventry City,Chelsea,,Chelsea,17:00,PitchAPI,unmatched_team
-E0,Manchester United,Nottingham Forest,,,19:30,PitchAPI,unmatched_team
-E0,Crystal Palace,Arsenal,Crystal Palace,Arsenal,22:00,PitchAPI,started
-E0,Coventry,Chelsea,Coventry,Chelsea,17:00,Football-data,candidate
-E0,Man United,Nott'm Forest,Man United,Nott'm Forest,19:30,Football-data,candidate
-E0,Crystal Palace,Arsenal,Crystal Palace,Arsenal,22:00,Football-data,candidate
-I2,Modena,Palermo,Modena,Palermo,14:30,PitchAPI,provider_not_started_false
-I2,Arezzo,LR Vicenza,Arezzo,Vicenza,17:00,PitchAPI,started
-I2,Arezzo,Vicenza,Arezzo,Vicenza,17:00,PitchAPI,provider_not_started_false
-I2,Catanzaro,Empoli,Catanzaro,Empoli,17:00,PitchAPI,provider_not_started_false
-I2,Cremonese,Ascoli,Cremonese,Ascoli,17:00,PitchAPI,provider_not_started_false
-I2,Mantova,Padova,Mantova,Padova,17:00,PitchAPI,provider_not_started_false
-I2,Südtirol,Carrarese,Sudtirol,Carrarese,17:00,PitchAPI,provider_not_started_false
-I2,Virtus Entella,Benevento,Virtus Entella,Benevento,17:00,PitchAPI,provider_not_started_false
-I2,Cesena,Pisa,Cesena,Pisa,19:15,PitchAPI,provider_not_started_false
-I2,Sampdoria,Hellas Verona,Sampdoria,Verona,21:30,PitchAPI,started
-I2,Modena,Palermo,Modena,Palermo,14:30,Football-data,candidate
-I2,Arezzo,Vicenza,Arezzo,Vicenza,17:00,Football-data,candidate
-I2,Catanzaro,Empoli,Catanzaro,Empoli,17:00,Football-data,candidate
-I2,Cremonese,Ascoli,Cremonese,Ascoli,17:00,Football-data,candidate
-I2,Mantova,Padova,Mantova,Padova,17:00,Football-data,candidate
-I2,Sudtirol,Carrarese,Sudtirol,Carrarese,17:00,Football-data,candidate
-I2,Virtus Entella,Benevento,Virtus Entella,Benevento,17:00,Football-data,candidate
-I2,Cesena,Pisa,Cesena,Pisa,19:15,Football-data,candidate
-I2,Sampdoria,Verona,Sampdoria,Verona,21:30,Football-data,candidate
-P1,Santa Clara,Estrela da Amadora,Santa Clara,,18:30,PitchAPI,unmatched_team
-P1,Santa Clara,Estrela,Santa Clara,Estrela,18:30,Football-data,candidate
+P1,Marítimo,Braga,Maritimo,Sp Braga,21:00,PitchAPI,candidate
+P1,Gil Vicente,Arouca,Gil Vicente,Arouca,21:45,PitchAPI,candidate
+P1,FC Porto,Nacional,,Nacional,23:45,PitchAPI,unmatched_team
+P1,Maritimo,Sp Braga,Maritimo,Sp Braga,21:00,Football-data,candidate
+P1,Gil Vicente,Arouca,Gil Vicente,Arouca,21:45,Football-data,candidate
+P1,Porto,Nacional,Porto,Nacional,23:45,Football-data,candidate

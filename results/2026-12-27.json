@@ -322,6 +322,74 @@
       "score": null,
       "half": null,
       "corners": null
+    },
+    {
+      "key": "I2|2026-12-27|Sampdoria|Verona",
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "21:30",
+        "home": "Sampdoria",
+        "away": "Verona",
+        "league_code": "I2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        2,
+        3
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        6,
+        8
+      ],
+      "match_id": "m_1flKd2",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 605786,
+        "SportAPI": 19456583
+      }
+    },
+    {
+      "key": "E0|2026-12-27|Crystal Palace|Arsenal",
+      "fixture": {
+        "date": "2026-12-27",
+        "time": "22:00",
+        "home": "Crystal Palace",
+        "away": "Arsenal",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        1,
+        9
+      ],
+      "match_id": "m_0QC6gL",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 209697,
+        "SportAPI": 19444063
+      }
     }
   ]
 }

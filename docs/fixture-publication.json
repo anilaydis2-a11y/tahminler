@@ -1,6 +1,22 @@
 {
-  "date": "2026-12-27",
-  "matches": [],
+  "date": "2026-12-28",
+  "matches": [
+    [
+      "P1",
+      "Maritimo",
+      "Sp Braga"
+    ],
+    [
+      "P1",
+      "Gil Vicente",
+      "Arouca"
+    ],
+    [
+      "P1",
+      "Porto",
+      "Nacional"
+    ]
+  ],
   "source_errors": [],
   "diagnostics": [
     {
@@ -8,7 +24,7 @@
       "history": 1483,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi",
+      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -16,7 +32,7 @@
       "history": 1349,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi",
+      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -24,7 +40,7 @@
       "history": 1368,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi",
+      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -32,31 +48,31 @@
       "history": 1680,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi",
+      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
       "league": "İtalya Serie B",
       "history": 1700,
-      "fixtures": 1,
+      "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi",
-      "status": "baslamis veya gecmis veri yetersiz"
+      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
+      "status": "gunluk fikstur yok"
     },
     {
       "league": "İngiltere Premier League",
       "history": 1680,
-      "fixtures": 3,
+      "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi; Eslesmedi: Coventry City - Chelsea; Eslesmedi: Manchester United - Nottingham Forest",
-      "status": "baslamis veya gecmis veri yetersiz"
+      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
+      "status": "gunluk fikstur yok"
     },
     {
       "league": "İngiltere Championship",
       "history": 2472,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi",
+      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -64,7 +80,7 @@
       "history": 2440,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi",
+      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -72,7 +88,7 @@
       "history": 1692,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi",
+      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -80,7 +96,7 @@
       "history": 2057,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi",
+      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -88,7 +104,7 @@
       "history": 1424,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi",
+      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -96,23 +112,23 @@
       "history": 1504,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi",
+      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
       "league": "Portekiz Primeira Liga",
       "history": 1358,
-      "fixtures": 1,
-      "usable": 0,
-      "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi; Eslesmedi: Santa Clara - Estrela da Amadora",
-      "status": "baslamis veya gecmis veri yetersiz"
+      "fixtures": 3,
+      "usable": 3,
+      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi; Eslesmedi: FC Porto - Nacional",
+      "status": "ok"
     },
     {
       "league": "Hollanda Eredivisie",
       "history": 1375,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-26: 59 API kaydi; 2026-12-27: 27 API kaydi",
+      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
       "status": "gunluk fikstur yok"
     }
   ]
