@@ -1,6 +1,6 @@
 {
   "day": "2026-12-28",
-  "generated": "2026-12-28T19:59:41+03:00",
+  "generated": "2026-12-28T22:56:29+03:00",
   "preview": false,
   "matches": [
     {
@@ -9,7 +9,7 @@
       "league_code": "P1",
       "home": "Maritimo",
       "away": "Sp Braga",
-      "started": false,
+      "started": true,
       "rows": [
         {
           "site": "Bilyoner",
@@ -195,7 +195,7 @@
       "league_code": "P1",
       "home": "Gil Vicente",
       "away": "Arouca",
-      "started": false,
+      "started": true,
       "rows": []
     },
     {
@@ -213,15 +213,15 @@
       "mode": "Otomatik",
       "status": "Alındı",
       "rejected": 0,
-      "read": 9,
-      "linked": 2,
+      "read": 5,
+      "linked": 0,
       "unverified": 0
     },
     "Misli": {
       "mode": "Otomatik",
       "status": "Alındı",
       "rejected": 0,
-      "read": 4,
+      "read": 9,
       "linked": 0,
       "unverified": 0
     },
@@ -231,14 +231,14 @@
       "rejected": 0,
       "read": 20,
       "linked": 0,
-      "unverified": 13
+      "unverified": 0
     },
     "İddaa": {
       "mode": "Otomatik",
       "status": "Alındı",
       "rejected": 0,
-      "read": 156,
-      "linked": 20,
+      "read": 144,
+      "linked": 0,
       "unverified": 0
     },
     "Oley": {

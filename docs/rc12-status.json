@@ -1,6 +1,6 @@
 {
   "day": "2026-12-28",
-  "generated": "2026-12-28T19:59:17.630311+03:00",
+  "generated": "2026-12-28T22:55:54.478390+03:00",
   "active": "Package3",
   "promotion": false,
   "protocol": "fce16420ce36b08f752e249e36c42d15afbc244dbabb3a3a5e8ba035525ea45e",
@@ -52,7 +52,7 @@
       "T1": "updated",
       "fixtures": "updated"
     },
-    "updated": "2026-12-28T16:57:46.439356+00:00",
+    "updated": "2026-12-28T19:53:42.623426+00:00",
     "price_rows": 96,
     "absence_rows": 0,
     "lineup_rows": 0
@@ -743,20 +743,6 @@
   ],
   "ranked": [
     {
-      "time": "21:00",
-      "league": "P1",
-      "home": "Maritimo",
-      "away": "Sp Braga",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5635935773780288,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +4.3 puan"
-    },
-    {
       "time": "23:45",
       "league": "P1",
       "home": "Porto",
@@ -769,34 +755,6 @@
       "confidence": "Orta",
       "rank": 0.5270236238751648,
       "reason": "RC10 · eşik %50.0 · ligler geneli fark +10.6 puan"
-    },
-    {
-      "time": "21:00",
-      "league": "P1",
-      "home": "Maritimo",
-      "away": "Sp Braga",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5512576177894055,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +3.7 puan"
-    },
-    {
-      "time": "21:45",
-      "league": "P1",
-      "home": "Gil Vicente",
-      "away": "Arouca",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "under",
-      "top": "under",
-      "prob": 0.5574307884160079,
-      "confidence": "Orta",
-      "rank": 0.5059988859633828,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +7.2 puan"
     },
     {
       "time": "23:45",
@@ -825,20 +783,6 @@
       "confidence": "Orta",
       "rank": 0.46651131401663987,
       "reason": "RC10 · eşik %50.0 · ligler geneli fark +5.6 puan"
-    },
-    {
-      "time": "21:45",
-      "league": "P1",
-      "home": "Gil Vicente",
-      "away": "Arouca",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "no",
-      "top": "no",
-      "prob": 0.501477940765894,
-      "confidence": "Orta",
-      "rank": 0.46651131401663987,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +2.2 puan"
     },
     {
       "time": "23:45",

@@ -2224,9 +2224,9 @@
   },
   "bootstrap": [],
   "fixtures": {
-    "matched": 2,
-    "local": 3,
-    "external": 3,
+    "matched": 0,
+    "local": 1,
+    "external": 1,
     "errors": [
       [
         "local",
@@ -2251,42 +2251,6 @@
         "league": "P1",
         "local": [
           [
-            "Gil Vicente",
-            "Arouca",
-            "21:45"
-          ]
-        ],
-        "espn": [
-          [
-            "Gil Vicente",
-            "Arouca",
-            "21:45"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "P1",
-        "local": [
-          [
-            "Maritimo",
-            "Sp Braga",
-            "21:00"
-          ]
-        ],
-        "espn": [
-          [
-            "Maritimo",
-            "Braga",
-            "21:00"
-          ]
-        ],
-        "state": "matched"
-      },
-      {
-        "league": "P1",
-        "local": [
-          [
             "Porto",
             "Nacional",
             "23:45"
@@ -2297,10 +2261,10 @@
       }
     ],
     "all_agree": false,
-    "reference": "2026-12-28T19:57:46.440323+03:00",
+    "reference": "2026-12-28T22:53:42.624724+03:00",
     "provider": "ESPN",
     "leagues": 14,
-    "checked": "2026-12-28T19:58:05.697004+03:00"
+    "checked": "2026-12-28T22:54:09.196211+03:00"
   },
   "results": [
     {
