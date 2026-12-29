@@ -343,6 +343,11 @@ jobs:
           done
           python -c "import json; d=json.load(open('docs/piyasa.json')); print('### Piyasa Tahminleri'); print('Maç',len(d['matches']),'· Veri bulunan',sum(bool(m['rows']) for m in d['matches'])); [print('-',k,v['status'],v['linked']) for k,v in d['sources'].items()]" >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Piyasa temasini tum raporlara uygula
+        run: |
+          python -m unittest test_site_tema
+          python site_tema.py
+
       - name: Raporlari depoya kaydet
         run: |
           git config user.name "rapor-bot"
@@ -355,8 +360,9 @@ jobs:
         if: steps.rc13.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc13-1-piyasa
+          name: v40-rc13-1-tema
           path: |
+            docs/*.html
             docs/piyasa.*
             docs/rc13*
             docs/rc12*
