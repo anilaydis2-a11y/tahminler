@@ -2,6 +2,9 @@
 E0,Tottenham Hotspur,Brighton & Hove Albion,Tottenham,Brighton,22:30,PitchAPI,candidate
 E0,Hull City,Leeds United,Hull,Leeds,22:30,PitchAPI,candidate
 E0,Everton,Manchester City,Everton,Man City,23:15,PitchAPI,candidate
+E0,Hull,Leeds,Hull,Leeds,22:30,Football-data,candidate
+E0,Tottenham,Brighton,Tottenham,Brighton,22:30,Football-data,candidate
+E0,Everton,Man City,Everton,Man City,23:15,Football-data,candidate
 E1,Wrexham,Blackburn Rovers,Wrexham,Blackburn,21:00,PitchAPI,candidate
 E1,Bristol City,Stoke City,Bristol City,Stoke,22:45,PitchAPI,candidate
 E1,Burnley,Lincoln City,Burnley,Lincoln,22:45,PitchAPI,candidate
@@ -14,6 +17,18 @@ E1,Watford,Wolverhampton Wanderers,Watford,Wolves,22:45,PitchAPI,candidate
 E1,West Bromwich Albion,Preston North End,West Brom,Preston,22:45,PitchAPI,candidate
 E1,Birmingham City,Cardiff City,Birmingham,Cardiff,23:00,PitchAPI,candidate
 E1,Southampton,West Ham United,Southampton,West Ham,23:15,PitchAPI,candidate
+E1,Wrexham,Blackburn,Wrexham,Blackburn,21:00,Football-data,candidate
+E1,Bristol City,Stoke,Bristol City,Stoke,22:45,Football-data,candidate
+E1,Burnley,Lincoln,Burnley,Lincoln,22:45,Football-data,candidate
+E1,Derby,Sheffield United,Derby,Sheffield United,22:45,Football-data,candidate
+E1,Middlesbrough,Bolton,Middlesbrough,Bolton,22:45,Football-data,candidate
+E1,Millwall,Portsmouth,Millwall,Portsmouth,22:45,Football-data,candidate
+E1,Norwich,Charlton,Norwich,Charlton,22:45,Football-data,candidate
+E1,Swansea,QPR,Swansea,QPR,22:45,Football-data,candidate
+E1,Watford,Wolves,Watford,Wolves,22:45,Football-data,candidate
+E1,West Brom,Preston,West Brom,Preston,22:45,Football-data,candidate
+E1,Birmingham,Cardiff,Birmingham,Cardiff,23:00,Football-data,candidate
+E1,Southampton,West Ham,Southampton,West Ham,23:15,Football-data,candidate
 E2,Wigan Athletic,Notts County,Wigan,Notts County,22:45,PitchAPI,candidate
 E2,Cambridge United,Doncaster Rovers,Cambridge,Doncaster,22:45,PitchAPI,candidate
 E2,Leyton Orient,Leicester City,Leyton Orient,Leicester,22:45,PitchAPI,candidate
@@ -26,5 +41,19 @@ E2,Barnsley,Burton Albion,Barnsley,Burton,22:45,PitchAPI,candidate
 E2,Blackpool,Bradford City,Blackpool,Bradford,22:45,PitchAPI,candidate
 E2,Bromley,Oxford United,Bromley,Oxford,22:45,PitchAPI,candidate
 E2,Reading,Peterborough United,Reading,Peterboro,23:00,PitchAPI,candidate
+E2,AFC Wimbledon,Luton,AFC Wimbledon,Luton,22:45,Football-data,candidate
+E2,Barnsley,Burton,Barnsley,Burton,22:45,Football-data,candidate
+E2,Blackpool,Bradford,Blackpool,Bradford,22:45,Football-data,candidate
+E2,Bromley,Oxford,Bromley,Oxford,22:45,Football-data,candidate
+E2,Cambridge,Doncaster,Cambridge,Doncaster,22:45,Football-data,candidate
+E2,Leyton Orient,Leicester,Leyton Orient,Leicester,22:45,Football-data,candidate
+E2,Plymouth,Milton Keynes Dons,Plymouth,Milton Keynes Dons,22:45,Football-data,candidate
+E2,Sheffield Weds,Mansfield,Sheffield Weds,Mansfield,22:45,Football-data,candidate
+E2,Stockport,Huddersfield,Stockport,Huddersfield,22:45,Football-data,candidate
+E2,Wigan,Notts County,Wigan,Notts County,22:45,Football-data,candidate
+E2,Wycombe,Stevenage,Wycombe,Stevenage,22:45,Football-data,candidate
+E2,Reading,Peterboro,Reading,Peterboro,23:00,Football-data,candidate
 P1,Casa Pia AC,Famalicão,Casa Pia,Famalicao,21:45,PitchAPI,candidate
 P1,Benfica,Sporting CP,Benfica,Sp Lisbon,23:45,PitchAPI,candidate
+P1,Casa Pia,Famalicao,Casa Pia,Famalicao,21:45,Football-data,candidate
+P1,Benfica,Sp Lisbon,Benfica,Sp Lisbon,23:45,Football-data,candidate
