@@ -1,14 +1,8 @@
 {
-  "matched": 24,
-  "local": 24,
+  "matched": 29,
+  "local": 29,
   "external": 29,
-  "errors": [
-    [
-      "local",
-      "2026-12-29",
-      "source_warning"
-    ]
-  ],
+  "errors": [],
   "rows": [
     {
       "league": "E0",
@@ -30,7 +24,13 @@
     },
     {
       "league": "E0",
-      "local": [],
+      "local": [
+        [
+          "Hull",
+          "Leeds",
+          "22:30"
+        ]
+      ],
       "espn": [
         [
           "Hull City",
@@ -38,11 +38,17 @@
           "22:30"
         ]
       ],
-      "state": "external_only"
+      "state": "matched"
     },
     {
       "league": "E0",
-      "local": [],
+      "local": [
+        [
+          "Tottenham",
+          "Brighton",
+          "22:30"
+        ]
+      ],
       "espn": [
         [
           "Tottenham Hotspur",
@@ -50,7 +56,7 @@
           "22:30"
         ]
       ],
-      "state": "external_only"
+      "state": "matched"
     },
     {
       "league": "E1",
@@ -90,7 +96,13 @@
     },
     {
       "league": "E1",
-      "local": [],
+      "local": [
+        [
+          "Burnley",
+          "Lincoln",
+          "22:45"
+        ]
+      ],
       "espn": [
         [
           "Burnley",
@@ -98,7 +110,7 @@
           "22:45"
         ]
       ],
-      "state": "external_only"
+      "state": "matched"
     },
     {
       "league": "E1",
@@ -156,7 +168,13 @@
     },
     {
       "league": "E1",
-      "local": [],
+      "local": [
+        [
+          "Norwich",
+          "Charlton",
+          "22:45"
+        ]
+      ],
       "espn": [
         [
           "Norwich City",
@@ -164,7 +182,7 @@
           "22:45"
         ]
       ],
-      "state": "external_only"
+      "state": "matched"
     },
     {
       "league": "E1",
@@ -492,7 +510,13 @@
     },
     {
       "league": "P1",
-      "local": [],
+      "local": [
+        [
+          "Casa Pia",
+          "Famalicao",
+          "21:45"
+        ]
+      ],
       "espn": [
         [
           "Casa Pia",
@@ -500,12 +524,12 @@
           "21:45"
         ]
       ],
-      "state": "external_only"
+      "state": "matched"
     }
   ],
-  "all_agree": false,
-  "reference": "2026-12-29T09:03:18.284447+03:00",
+  "all_agree": true,
+  "reference": "2026-12-29T09:45:12.935121+03:00",
   "provider": "ESPN",
   "leagues": 14,
-  "checked": "2026-12-29T09:06:35.878315+03:00"
+  "checked": "2026-12-29T09:49:01.265223+03:00"
 }

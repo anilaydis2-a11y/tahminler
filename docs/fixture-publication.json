@@ -7,9 +7,29 @@
       "Blackburn"
     ],
     [
+      "P1",
+      "Casa Pia",
+      "Famalicao"
+    ],
+    [
+      "E0",
+      "Tottenham",
+      "Brighton"
+    ],
+    [
+      "E0",
+      "Hull",
+      "Leeds"
+    ],
+    [
       "E1",
       "Bristol City",
       "Stoke"
+    ],
+    [
+      "E1",
+      "Burnley",
+      "Lincoln"
     ],
     [
       "E1",
@@ -25,6 +45,11 @@
       "E1",
       "Millwall",
       "Portsmouth"
+    ],
+    [
+      "E1",
+      "Norwich",
+      "Charlton"
     ],
     [
       "E1",
@@ -167,17 +192,17 @@
     {
       "league": "İngiltere Premier League",
       "history": 1690,
-      "fixtures": 1,
-      "usable": 1,
-      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi; Eslesmedi: Tottenham Hotspur - Brighton & Hove Albion; Eslesmedi: Hull City - Leeds United",
+      "fixtures": 3,
+      "usable": 3,
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi",
       "status": "ok"
     },
     {
       "league": "İngiltere Championship",
       "history": 2484,
-      "fixtures": 10,
-      "usable": 10,
-      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi; Eslesmedi: Burnley - Lincoln City; Eslesmedi: Norwich City - Charlton Athletic",
+      "fixtures": 12,
+      "usable": 12,
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi",
       "status": "ok"
     },
     {
@@ -223,9 +248,9 @@
     {
       "league": "Portekiz Primeira Liga",
       "history": 1362,
-      "fixtures": 1,
-      "usable": 1,
-      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi; Eslesmedi: Casa Pia AC - Famalicão",
+      "fixtures": 2,
+      "usable": 2,
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi",
       "status": "ok"
     },
     {

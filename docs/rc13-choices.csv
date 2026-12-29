@@ -1,217 +1,46 @@
 ﻿time,league,home,away,market,model,top,prob,pick,listed,rank,reason
-21:00,E1,Wrexham,Blackburn,1X2,Geçiş,1,0.5004955724709105,PAS,False,-1.0,Olasılık eşik altında
-21:00,E1,Wrexham,Blackburn,HTFT,Geçiş,1/1,0.28455413217503533,PAS,False,-1.0,Olasılık eşik altında
-21:00,E1,Wrexham,Blackburn,BTTS,RC12,yes,0.5463037858652254,yes,False,-0.018539969940211322,Aynı maçta daha yüksek puanlı seçim var
-21:00,E1,Wrexham,Blackburn,OU 1.5,RC12,over,0.7631810040063797,PAS,False,-1.0,Olasılık eşik altında
-21:00,E1,Wrexham,Blackburn,OU 2.5,RC12,over,0.5095290398646557,PAS,False,-1.0,Son 30 günde negatif net fark
-21:00,E1,Wrexham,Blackburn,OU 3.5,RC12,under,0.7039944829989659,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-21:00,E1,Wrexham,Blackburn,CORNER 8.5,RC12,over,0.62440132537064,PAS,False,-1.0,Olasılık eşik altında
-21:00,E1,Wrexham,Blackburn,CORNER 9.5,RC12,under,0.5045802433628639,under,True,0.02434090177222472,İki dönemde doğrulandı
-21:00,E1,Wrexham,Blackburn,CORNER 10.5,RC12,under,0.6184704314864226,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,AFC Wimbledon,Luton,1X2,Geçiş,2,0.656277839276772,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,AFC Wimbledon,Luton,HTFT,Geçiş,2/2,0.38654619655281436,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,AFC Wimbledon,Luton,BTTS,RC12,yes,0.5273462353509287,yes,False,-0.026122990145930003,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,AFC Wimbledon,Luton,OU 1.5,RC12,over,0.8171548039797935,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,AFC Wimbledon,Luton,OU 2.5,RC12,over,0.5714539710702187,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E2,AFC Wimbledon,Luton,OU 3.5,RC12,under,0.626465128845593,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E2,AFC Wimbledon,Luton,CORNER 8.5,RC12,over,0.7867788805734668,over,True,0.1012497103722773,İki dönemde doğrulandı
-22:45,E2,AFC Wimbledon,Luton,CORNER 9.5,RC12,over,0.6826478602142425,over,False,0.09556794851277617,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,AFC Wimbledon,Luton,CORNER 10.5,RC12,over,0.5446398298268438,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Stockport,Huddersfield,1X2,Geçiş,1,0.538038037175167,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Stockport,Huddersfield,HTFT,Geçiş,1/1,0.32126863226567853,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Stockport,Huddersfield,BTTS,RC12,yes,0.5923670533324734,yes,False,-0.0001146629533121269,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Stockport,Huddersfield,OU 1.5,RC12,over,0.8105014135782812,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Stockport,Huddersfield,OU 2.5,RC12,over,0.5862230453582317,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E2,Stockport,Huddersfield,OU 3.5,RC12,under,0.6375255821139463,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E2,Stockport,Huddersfield,CORNER 8.5,RC12,over,0.6434333169464155,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Stockport,Huddersfield,CORNER 9.5,RC12,over,0.5159592064654874,over,True,0.028892487013274133,İki dönemde doğrulandı
-22:45,E2,Stockport,Huddersfield,CORNER 10.5,RC12,under,0.6048534705689663,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Plymouth,Milton Keynes Dons,1X2,Geçiş,1,0.4291874267341098,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Plymouth,Milton Keynes Dons,HTFT,Geçiş,1/1,0.25930419481383776,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Plymouth,Milton Keynes Dons,BTTS,RC12,yes,0.6066737723237583,yes,False,0.005608024643201828,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Plymouth,Milton Keynes Dons,OU 1.5,RC12,over,0.804360114297235,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Plymouth,Milton Keynes Dons,OU 2.5,RC12,over,0.5575862376962752,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E2,Plymouth,Milton Keynes Dons,OU 3.5,RC12,under,0.6471585205093926,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E2,Plymouth,Milton Keynes Dons,CORNER 8.5,RC12,over,0.7340294663377707,over,True,0.08014994467799885,İki dönemde doğrulandı
-22:45,E2,Plymouth,Milton Keynes Dons,CORNER 9.5,RC12,over,0.6186509056191583,over,False,0.06996916667474247,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Plymouth,Milton Keynes Dons,CORNER 10.5,RC12,over,0.5118437554960946,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Sheffield Weds,Mansfield,1X2,Geçiş,1,0.5088830668858622,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Sheffield Weds,Mansfield,HTFT,Geçiş,1/1,0.3227134411976227,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Sheffield Weds,Mansfield,BTTS,RC12,yes,0.5761299411438566,yes,False,-0.006609507828758842,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Sheffield Weds,Mansfield,OU 1.5,RC12,over,0.7855657590607831,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Sheffield Weds,Mansfield,OU 2.5,RC12,over,0.5418532623774844,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E2,Sheffield Weds,Mansfield,OU 3.5,RC12,under,0.6742992381798443,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E2,Sheffield Weds,Mansfield,CORNER 8.5,RC12,over,0.7210972038277161,over,True,0.07497703967397704,İki dönemde doğrulandı
-22:45,E2,Sheffield Weds,Mansfield,CORNER 9.5,RC12,over,0.6034628376941831,over,False,0.06389393950475239,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Sheffield Weds,Mansfield,CORNER 10.5,RC12,over,0.5006014491306151,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Swansea,QPR,1X2,Geçiş,1,0.45655276196530437,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Swansea,QPR,HTFT,Geçiş,1/1,0.27051981413191056,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Swansea,QPR,BTTS,RC12,yes,0.5694938207762922,yes,False,-0.00926395597578462,Aynı maçta daha yüksek puanlı seçim var
-22:45,E1,Swansea,QPR,OU 1.5,RC12,over,0.7710053773085904,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Swansea,QPR,OU 2.5,RC12,over,0.5304170833700451,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E1,Swansea,QPR,OU 3.5,RC12,under,0.6940465805780976,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E1,Swansea,QPR,CORNER 8.5,RC12,over,0.7167275408668308,over,True,0.0732291744896229,İki dönemde doğrulandı
-22:45,E1,Swansea,QPR,CORNER 9.5,RC12,over,0.5983729304746185,over,False,0.06185797661692656,Aynı maçta daha yüksek puanlı seçim var
-22:45,E1,Swansea,QPR,CORNER 10.5,RC12,under,0.5413898059123883,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Leyton Orient,Leicester,1X2,Geçiş,2,0.44388415394226394,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Leyton Orient,Leicester,HTFT,Geçiş,2/2,0.25425319708547267,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Leyton Orient,Leicester,BTTS,RC12,yes,0.5708538453246801,yes,False,-0.008719946156429459,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Leyton Orient,Leicester,OU 1.5,RC12,over,0.7828957474637699,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Leyton Orient,Leicester,OU 2.5,RC12,over,0.5376840903322245,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E2,Leyton Orient,Leicester,OU 3.5,RC12,under,0.6780775130360143,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E2,Leyton Orient,Leicester,CORNER 8.5,RC12,over,0.6568421492111352,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Leyton Orient,Leicester,CORNER 9.5,RC12,over,0.5306358435065205,over,True,0.03476314182968736,İki dönemde doğrulandı
-22:45,E2,Leyton Orient,Leicester,CORNER 10.5,RC12,under,0.5984515551890759,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Barnsley,Burton,1X2,Geçiş,1,0.4099221378462705,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Barnsley,Burton,HTFT,Geçiş,1/1,0.2162527472476921,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Barnsley,Burton,BTTS,RC12,yes,0.5840182927176555,yes,False,-0.003454167199239298,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Barnsley,Burton,OU 1.5,RC12,over,0.7870201899481869,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Barnsley,Burton,OU 2.5,RC12,over,0.5460546896222089,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E2,Barnsley,Burton,OU 3.5,RC12,under,0.6723729754414742,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E2,Barnsley,Burton,CORNER 8.5,RC12,over,0.773228597239138,over,True,0.09582959703854577,İki dönemde doğrulandı
-22:45,E2,Barnsley,Burton,CORNER 9.5,RC12,over,0.6658787941452307,over,False,0.08886032208517143,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Barnsley,Burton,CORNER 10.5,RC12,under,0.5008391800920026,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Cambridge,Doncaster,1X2,Geçiş,1,0.45434044512139027,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Cambridge,Doncaster,HTFT,Geçiş,1/1,0.2227666098306106,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Cambridge,Doncaster,BTTS,RC12,yes,0.5187408687283775,yes,False,-0.029565136794950476,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Cambridge,Doncaster,OU 1.5,RC12,over,0.7440336365268881,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Cambridge,Doncaster,OU 2.5,RC12,under,0.5114179733838627,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E2,Cambridge,Doncaster,OU 3.5,RC12,under,0.727195510382739,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E2,Cambridge,Doncaster,CORNER 8.5,RC12,over,0.6792290119558881,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Cambridge,Doncaster,CORNER 9.5,RC12,over,0.5555298680624492,over,True,0.04472075165205884,İki dönemde doğrulandı
-22:45,E2,Cambridge,Doncaster,CORNER 10.5,RC12,under,0.5611984364378689,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Wycombe,Stevenage,1X2,Geçiş,1,0.47791289395485015,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Wycombe,Stevenage,HTFT,Geçiş,1/1,0.28555437620944857,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Wycombe,Stevenage,BTTS,RC12,yes,0.5080207848450806,yes,False,-0.03385317034826925,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Wycombe,Stevenage,OU 1.5,RC12,over,0.7293586454927691,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Wycombe,Stevenage,OU 2.5,RC12,under,0.5272586103617625,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E2,Wycombe,Stevenage,OU 3.5,RC12,under,0.7438904746042124,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E2,Wycombe,Stevenage,CORNER 8.5,RC12,over,0.6743631337198213,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Wycombe,Stevenage,CORNER 9.5,RC12,over,0.5500767534413935,over,True,0.042539505803636565,İki dönemde doğrulandı
-22:45,E2,Wycombe,Stevenage,CORNER 10.5,RC12,under,0.5898219235446647,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,West Brom,Preston,1X2,Geçiş,1,0.6972154003699054,1,True,0.23836586642554392,İki dönemde doğrulandı
-22:45,E1,West Brom,Preston,HTFT,Geçiş,1/1,0.46274199442127706,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,West Brom,Preston,BTTS,RC12,yes,0.515709760473476,yes,False,-0.030777580096911072,Aynı maçta daha yüksek puanlı seçim var
-22:45,E1,West Brom,Preston,OU 1.5,RC12,over,0.8296971836024358,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,West Brom,Preston,OU 2.5,RC12,over,0.6039256792568526,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E1,West Brom,Preston,OU 3.5,RC12,under,0.6062232055658245,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E1,West Brom,Preston,CORNER 8.5,RC12,over,0.8242768439106254,over,False,0.11624889570714075,Aynı maçta daha yüksek puanlı seçim var
-22:45,E1,West Brom,Preston,CORNER 9.5,RC12,over,0.7303651837715371,over,False,0.11465487793569402,Aynı maçta daha yüksek puanlı seçim var
-22:45,E1,West Brom,Preston,CORNER 10.5,RC12,over,0.5877081007422278,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Bristol City,Stoke,1X2,Geçiş,2,0.4742801083336016,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Bristol City,Stoke,HTFT,Geçiş,2/2,0.25881639497808745,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Bristol City,Stoke,BTTS,RC12,yes,0.5337702622170483,yes,False,-0.02355337939948219,Aynı maçta daha yüksek puanlı seçim var
-22:45,E1,Bristol City,Stoke,OU 1.5,RC12,over,0.751049292188357,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Bristol City,Stoke,OU 2.5,RC12,over,0.5202548744103388,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E1,Bristol City,Stoke,OU 3.5,RC12,under,0.7187968314735779,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E1,Bristol City,Stoke,CORNER 8.5,RC12,over,0.7224460100823091,over,True,0.07551656217581423,İki dönemde doğrulandı
-22:45,E1,Bristol City,Stoke,CORNER 9.5,RC12,over,0.6050382072577738,over,False,0.06452408733018869,Aynı maçta daha yüksek puanlı seçim var
-22:45,E1,Bristol City,Stoke,CORNER 10.5,RC12,under,0.5085426684383705,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Blackpool,Bradford,1X2,Geçiş,2,0.46115820059344403,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Blackpool,Bradford,HTFT,Geçiş,2/2,0.26726573090635447,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Blackpool,Bradford,BTTS,RC12,yes,0.5329804383685357,yes,False,-0.023869308938887213,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Blackpool,Bradford,OU 1.5,RC12,over,0.7505467405477191,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Blackpool,Bradford,OU 2.5,RC12,over,0.5002750914732688,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E2,Blackpool,Bradford,OU 3.5,RC12,under,0.7195394062866913,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E2,Blackpool,Bradford,CORNER 8.5,RC12,over,0.7666228520969369,over,True,0.09318729898166536,İki dönemde doğrulandı
-22:45,E2,Blackpool,Bradford,CORNER 9.5,RC12,over,0.6577892168336144,over,False,0.08562449116052491,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Blackpool,Bradford,CORNER 10.5,RC12,over,0.5158592709336105,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Wigan,Notts County,1X2,Geçiş,2,0.39787066287258116,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Wigan,Notts County,HTFT,Geçiş,2/2,0.21320322106342154,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Wigan,Notts County,BTTS,RC12,no,0.5377567254420904,no,False,-0.02195879410946533,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Wigan,Notts County,OU 1.5,RC12,over,0.6714559286966347,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Wigan,Notts County,OU 2.5,RC12,under,0.5867666810849959,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E2,Wigan,Notts County,OU 3.5,RC12,under,0.8009269690097852,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E2,Wigan,Notts County,CORNER 8.5,RC12,over,0.61781803295132,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Wigan,Notts County,CORNER 9.5,RC12,under,0.511606759047688,under,True,0.02715150804615438,İki dönemde doğrulandı
-22:45,E2,Wigan,Notts County,CORNER 10.5,RC12,under,0.6284920144969813,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Middlesbrough,Bolton,1X2,Geçiş,1,0.583284831479228,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Middlesbrough,Bolton,HTFT,Geçiş,1/1,0.35461818382283766,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Middlesbrough,Bolton,BTTS,RC12,yes,0.5791334684958495,yes,False,-0.00540809688796171,Aynı maçta daha yüksek puanlı seçim var
-22:45,E1,Middlesbrough,Bolton,OU 1.5,RC12,over,0.81929138032672,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Middlesbrough,Bolton,OU 2.5,RC12,over,0.601665351806019,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E1,Middlesbrough,Bolton,OU 3.5,RC12,under,0.6235069829133182,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E1,Middlesbrough,Bolton,CORNER 8.5,RC12,over,0.7318249980853715,over,True,0.07926815737703918,İki dönemde doğrulandı
-22:45,E1,Middlesbrough,Bolton,CORNER 9.5,RC12,over,0.6160486181904277,over,False,0.06892825170325023,Aynı maçta daha yüksek puanlı seçim var
-22:45,E1,Middlesbrough,Bolton,CORNER 10.5,RC12,under,0.5233223067318624,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Bromley,Oxford,1X2,Geçiş,2,0.7009873262651688,2,True,0.2398746367836493,İki dönemde doğrulandı
-22:45,E2,Bromley,Oxford,HTFT,Geçiş,2/2,0.4191037213245997,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Bromley,Oxford,BTTS,RC12,no,0.5254212073036453,no,False,-0.026893001364843384,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Bromley,Oxford,OU 1.5,RC12,over,0.7983028865541408,PAS,False,-1.0,Olasılık eşik altında
-22:45,E2,Bromley,Oxford,OU 2.5,RC12,over,0.5558066688604618,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E2,Bromley,Oxford,OU 3.5,RC12,under,0.6557194157784587,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E2,Bromley,Oxford,CORNER 8.5,RC12,over,0.774902830045859,over,False,0.0964992901612342,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Bromley,Oxford,CORNER 9.5,RC12,over,0.6679378761750143,over,False,0.08968395489708489,Aynı maçta daha yüksek puanlı seçim var
-22:45,E2,Bromley,Oxford,CORNER 10.5,RC12,over,0.524866059369002,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Derby,Sheffield United,1X2,Geçiş,2,0.4451895145565629,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Derby,Sheffield United,HTFT,Geçiş,2/2,0.26035064965157656,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Derby,Sheffield United,BTTS,RC12,yes,0.5437768237189682,yes,False,-0.01955075479871422,Aynı maçta daha yüksek puanlı seçim var
-22:45,E1,Derby,Sheffield United,OU 1.5,RC12,over,0.7564623618752443,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Derby,Sheffield United,OU 2.5,RC12,over,0.5143223045410715,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E1,Derby,Sheffield United,OU 3.5,RC12,under,0.7124537642299467,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E1,Derby,Sheffield United,CORNER 8.5,RC12,over,0.6986038473182006,over,True,0.06597969707017082,İki dönemde doğrulandı
-22:45,E1,Derby,Sheffield United,CORNER 9.5,RC12,over,0.5774821066586175,over,False,0.05350164709052618,Aynı maçta daha yüksek puanlı seçim var
-22:45,E1,Derby,Sheffield United,CORNER 10.5,RC12,under,0.5499648540500905,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Millwall,Portsmouth,1X2,Geçiş,1,0.47021166389455954,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Millwall,Portsmouth,HTFT,Geçiş,1/1,0.2727294116656676,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Millwall,Portsmouth,BTTS,RC12,yes,0.5428049171907937,yes,False,-0.01993951740998401,Aynı maçta daha yüksek puanlı seçim var
-22:45,E1,Millwall,Portsmouth,OU 1.5,RC12,over,0.7496720635876275,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Millwall,Portsmouth,OU 2.5,RC12,under,0.5034284988664428,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E1,Millwall,Portsmouth,OU 3.5,RC12,under,0.7206660301255756,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E1,Millwall,Portsmouth,CORNER 8.5,RC12,over,0.7084718769790617,over,True,0.06992690893451525,İki dönemde doğrulandı
-22:45,E1,Millwall,Portsmouth,CORNER 9.5,RC12,over,0.5888132062330579,over,False,0.05803408692030232,Aynı maçta daha yüksek puanlı seçim var
-22:45,E1,Millwall,Portsmouth,CORNER 10.5,RC12,under,0.5455840928377025,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Watford,Wolves,1X2,Geçiş,2,0.6033562740032167,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Watford,Wolves,HTFT,Geçiş,2/2,0.3659077600996527,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Watford,Wolves,BTTS,RC12,no,0.5023981973644414,no,False,-0.036102205340524954,Aynı maçta daha yüksek puanlı seçim var
-22:45,E1,Watford,Wolves,OU 1.5,RC12,over,0.7919773177875444,PAS,False,-1.0,Olasılık eşik altında
-22:45,E1,Watford,Wolves,OU 2.5,RC12,over,0.549981819932191,PAS,False,-1.0,Son 30 günde negatif net fark
-22:45,E1,Watford,Wolves,OU 3.5,RC12,under,0.664559213654633,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-22:45,E1,Watford,Wolves,CORNER 8.5,RC12,over,0.7415212025158393,over,True,0.08314663914922632,İki dönemde doğrulandı
-22:45,E1,Watford,Wolves,CORNER 9.5,RC12,over,0.6275361245264305,over,False,0.07352325423765135,Aynı maçta daha yüksek puanlı seçim var
-22:45,E1,Watford,Wolves,CORNER 10.5,RC12,over,0.5124209539904592,PAS,False,-1.0,Olasılık eşik altında
-23:00,E1,Birmingham,Cardiff,1X2,Geçiş,1,0.5209873318187231,PAS,False,-1.0,Olasılık eşik altında
-23:00,E1,Birmingham,Cardiff,HTFT,Geçiş,1/1,0.30396797270793885,PAS,False,-1.0,Olasılık eşik altında
-23:00,E1,Birmingham,Cardiff,BTTS,RC12,yes,0.6612002724765744,yes,False,0.027418624704328282,Aynı maçta daha yüksek puanlı seçim var
-23:00,E1,Birmingham,Cardiff,OU 1.5,RC12,over,0.8569901766035445,PAS,False,-1.0,Olasılık eşik altında
-23:00,E1,Birmingham,Cardiff,OU 2.5,RC12,over,0.6518271639425416,PAS,False,-1.0,Son 30 günde negatif net fark
-23:00,E1,Birmingham,Cardiff,OU 3.5,RC12,under,0.5565819646267278,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-23:00,E1,Birmingham,Cardiff,CORNER 8.5,RC12,over,0.7669072458149044,over,True,0.09330105646885237,İki dönemde doğrulandı
-23:00,E1,Birmingham,Cardiff,CORNER 9.5,RC12,over,0.6581363652325263,over,False,0.08576335052008967,Aynı maçta daha yüksek puanlı seçim var
-23:00,E1,Birmingham,Cardiff,CORNER 10.5,RC12,over,0.5035125714373602,PAS,False,-1.0,Olasılık eşik altında
-23:00,E2,Reading,Peterboro,1X2,Geçiş,1,0.6550242141980935,PAS,False,-1.0,Olasılık eşik altında
-23:00,E2,Reading,Peterboro,HTFT,Geçiş,1/1,0.4083797418697146,PAS,False,-1.0,Olasılık eşik altında
-23:00,E2,Reading,Peterboro,BTTS,RC12,yes,0.5241796343429055,yes,False,-0.027389630549139298,Aynı maçta daha yüksek puanlı seçim var
-23:00,E2,Reading,Peterboro,OU 1.5,RC12,over,0.7867138723692005,PAS,False,-1.0,Olasılık eşik altında
-23:00,E2,Reading,Peterboro,OU 2.5,RC12,over,0.5661556571988641,PAS,False,-1.0,Son 30 günde negatif net fark
-23:00,E2,Reading,Peterboro,OU 3.5,RC12,under,0.6725166150387554,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-23:00,E2,Reading,Peterboro,CORNER 8.5,RC12,over,0.7035060929933852,over,True,0.06794059534024466,İki dönemde doğrulandı
-23:00,E2,Reading,Peterboro,CORNER 9.5,RC12,over,0.5830982792966573,over,False,0.05574811614574207,Aynı maçta daha yüksek puanlı seçim var
-23:00,E2,Reading,Peterboro,CORNER 10.5,RC12,under,0.5385699772856041,PAS,False,-1.0,Olasılık eşik altında
-23:15,E0,Everton,Man City,1X2,Geçiş,2,0.6340467438709536,PAS,False,-1.0,Olasılık eşik altında
-23:15,E0,Everton,Man City,HTFT,Geçiş,2/2,0.39055575934047304,PAS,False,-1.0,Olasılık eşik altında
-23:15,E0,Everton,Man City,BTTS,RC12,yes,0.5609312980361553,yes,False,-0.012688965071839385,Aynı maçta daha yüksek puanlı seçim var
-23:15,E0,Everton,Man City,OU 1.5,RC12,over,0.8244830099768486,PAS,False,-1.0,Olasılık eşik altında
-23:15,E0,Everton,Man City,OU 2.5,RC12,over,0.5955852842045143,PAS,False,-1.0,Son 30 günde negatif net fark
-23:15,E0,Everton,Man City,OU 3.5,RC12,under,0.6145235680771672,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-23:15,E0,Everton,Man City,CORNER 8.5,RC12,over,0.7403370287295024,over,True,0.08267296963469153,İki dönemde doğrulandı
-23:15,E0,Everton,Man City,CORNER 9.5,RC12,over,0.6261273905998145,over,False,0.07295976066700496,Aynı maçta daha yüksek puanlı seçim var
-23:15,E0,Everton,Man City,CORNER 10.5,RC12,over,0.5037818681565174,PAS,False,-1.0,Olasılık eşik altında
-23:15,E1,Southampton,West Ham,1X2,Geçiş,1,0.40390315385285946,PAS,False,-1.0,Olasılık eşik altında
-23:15,E1,Southampton,West Ham,HTFT,Geçiş,1/1,0.22992517158100706,PAS,False,-1.0,Olasılık eşik altında
-23:15,E1,Southampton,West Ham,BTTS,RC12,yes,0.6874584727178048,yes,False,0.03792190480082043,Aynı maçta daha yüksek puanlı seçim var
-23:15,E1,Southampton,West Ham,OU 1.5,RC12,over,0.8656557808379111,over,False,0.05818473445392869,Aynı maçta daha yüksek puanlı seçim var
-23:15,E1,Southampton,West Ham,OU 2.5,RC12,over,0.6607693604043925,PAS,False,-1.0,Son 30 günde negatif net fark
-23:15,E1,Southampton,West Ham,OU 3.5,RC12,under,0.5393482005235385,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-23:15,E1,Southampton,West Ham,CORNER 8.5,RC12,over,0.7744600520572518,over,True,0.0963221789657913,İki dönemde doğrulandı
-23:15,E1,Southampton,West Ham,CORNER 9.5,RC12,over,0.66739297075979,over,False,0.08946599273099516,Aynı maçta daha yüksek puanlı seçim var
-23:15,E1,Southampton,West Ham,CORNER 10.5,RC12,over,0.5296850896798153,PAS,False,-1.0,Olasılık eşik altında
-23:45,P1,Benfica,Sp Lisbon,1X2,Geçiş,1,0.5503341673867003,PAS,False,-1.0,Olasılık eşik altında
-23:45,P1,Benfica,Sp Lisbon,HTFT,Geçiş,1/1,0.31036293832633755,PAS,False,-1.0,Olasılık eşik altında
-23:45,P1,Benfica,Sp Lisbon,BTTS,RC12,yes,0.6088326326219178,yes,False,0.006471568762465619,Aynı maçta daha yüksek puanlı seçim var
-23:45,P1,Benfica,Sp Lisbon,OU 1.5,RC12,over,0.834747120685566,PAS,False,-1.0,Olasılık eşik altında
-23:45,P1,Benfica,Sp Lisbon,OU 2.5,RC12,over,0.6232008973267148,PAS,False,-1.0,Son 30 günde negatif net fark
-23:45,P1,Benfica,Sp Lisbon,OU 3.5,RC12,under,0.5974900367939903,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
-23:45,P1,Benfica,Sp Lisbon,CORNER 8.5,RC12,over,0.5637715882732979,PAS,False,-1.0,Olasılık eşik altında
-23:45,P1,Benfica,Sp Lisbon,CORNER 9.5,RC12,under,0.5678240564404964,under,True,0.04963842700327772,İki dönemde doğrulandı
-23:45,P1,Benfica,Sp Lisbon,CORNER 10.5,RC12,under,0.6685173248880574,PAS,False,-1.0,Olasılık eşik altında
+21:45,P1,Casa Pia,Famalicao,1X2,Geçiş,2,0.4529825231130318,PAS,False,-1.0,Olasılık eşik altında
+21:45,P1,Casa Pia,Famalicao,HTFT,Geçiş,2/2,0.2627912923305369,PAS,False,-1.0,Olasılık eşik altında
+21:45,P1,Casa Pia,Famalicao,BTTS,RC12,yes,0.5160458656237957,yes,False,-0.030643138036783202,Aynı maçta daha yüksek puanlı seçim var
+21:45,P1,Casa Pia,Famalicao,OU 1.5,RC12,over,0.7261576286673997,PAS,False,-1.0,Olasılık eşik altında
+21:45,P1,Casa Pia,Famalicao,OU 2.5,RC12,under,0.5428235962509096,under,False,0.00906722668401898,Aynı maçta daha yüksek puanlı seçim var
+21:45,P1,Casa Pia,Famalicao,OU 3.5,RC12,under,0.7473702819332609,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+21:45,P1,Casa Pia,Famalicao,CORNER 8.5,RC12,over,0.6579185756510322,PAS,False,-1.0,Olasılık eşik altında
+21:45,P1,Casa Pia,Famalicao,CORNER 9.5,RC12,over,0.5318215519675161,over,True,0.03523742521408561,İki dönemde doğrulandı
+21:45,P1,Casa Pia,Famalicao,CORNER 10.5,RC12,under,0.5965556091535389,PAS,False,-1.0,Olasılık eşik altında
+22:30,E0,Hull,Leeds,1X2,Geçiş,1,0.35749812218163224,PAS,False,-1.0,Olasılık eşik altında
+22:30,E0,Hull,Leeds,HTFT,Geçiş,X/X,0.20928636246820792,PAS,False,-1.0,Olasılık eşik altında
+22:30,E0,Hull,Leeds,BTTS,RC12,yes,0.5256806474772165,yes,False,-0.026789225295414876,Aynı maçta daha yüksek puanlı seçim var
+22:30,E0,Hull,Leeds,OU 1.5,RC12,over,0.7230149446534265,PAS,False,-1.0,Olasılık eşik altında
+22:30,E0,Hull,Leeds,OU 2.5,RC12,under,0.5516099265109203,under,False,0.012581758788023277,Aynı maçta daha yüksek puanlı seçim var
+22:30,E0,Hull,Leeds,OU 3.5,RC12,under,0.7508733224819755,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+22:30,E0,Hull,Leeds,CORNER 8.5,RC12,over,0.5615839067591453,PAS,False,-1.0,Olasılık eşik altında
+22:30,E0,Hull,Leeds,CORNER 9.5,RC12,under,0.5700458310444609,under,True,0.05052713684486354,İki dönemde doğrulandı
+22:30,E0,Hull,Leeds,CORNER 10.5,RC12,under,0.6817426810574363,PAS,False,-1.0,Olasılık eşik altında
+22:30,E0,Tottenham,Brighton,1X2,Geçiş,2,0.4630864750620385,PAS,False,-1.0,Olasılık eşik altında
+22:30,E0,Tottenham,Brighton,HTFT,Geçiş,2/2,0.2684997387391491,PAS,False,-1.0,Olasılık eşik altında
+22:30,E0,Tottenham,Brighton,BTTS,RC12,yes,0.569257496094544,yes,False,-0.009358485848483887,Aynı maçta daha yüksek puanlı seçim var
+22:30,E0,Tottenham,Brighton,OU 1.5,RC12,over,0.7779115032148355,PAS,False,-1.0,Olasılık eşik altında
+22:30,E0,Tottenham,Brighton,OU 2.5,RC12,over,0.5288634896668131,over,False,0.003483184050380372,Aynı maçta daha yüksek puanlı seçim var
+22:30,E0,Tottenham,Brighton,OU 3.5,RC12,under,0.6848894665487625,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+22:30,E0,Tottenham,Brighton,CORNER 8.5,RC12,over,0.6922682200824841,over,True,0.06344544617588424,İki dönemde doğrulandı
+22:30,E0,Tottenham,Brighton,CORNER 9.5,RC12,over,0.5702610984338871,over,False,0.05061324380063399,Aynı maçta daha yüksek puanlı seçim var
+22:30,E0,Tottenham,Brighton,CORNER 10.5,RC12,under,0.5596743668756126,PAS,False,-1.0,Olasılık eşik altında
+22:45,E1,Burnley,Lincoln,1X2,Geçiş,1,0.5563125671880123,PAS,False,-1.0,Olasılık eşik altında
+22:45,E1,Burnley,Lincoln,HTFT,Geçiş,1/1,0.3550101324468256,PAS,False,-1.0,Olasılık eşik altında
+22:45,E1,Burnley,Lincoln,BTTS,RC12,yes,0.5479723014976201,yes,False,-0.01787256368725345,Aynı maçta daha yüksek puanlı seçim var
+22:45,E1,Burnley,Lincoln,OU 1.5,RC12,over,0.7755994882348726,PAS,False,-1.0,Olasılık eşik altında
+22:45,E1,Burnley,Lincoln,OU 2.5,RC12,over,0.5285321942732591,over,False,0.0033506658929588033,Aynı maçta daha yüksek puanlı seçim var
+22:45,E1,Burnley,Lincoln,OU 3.5,RC12,under,0.6877843239704211,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+22:45,E1,Burnley,Lincoln,CORNER 8.5,RC12,over,0.7397559116702137,over,True,0.08244052281097608,İki dönemde doğrulandı
+22:45,E1,Burnley,Lincoln,CORNER 9.5,RC12,over,0.6254366673342806,over,False,0.07268347136079141,Aynı maçta daha yüksek puanlı seçim var
+22:45,E1,Burnley,Lincoln,CORNER 10.5,RC12,under,0.5098488654567552,PAS,False,-1.0,Olasılık eşik altında
+22:45,E1,Norwich,Charlton,1X2,Geçiş,1,0.6688795838731468,PAS,False,-1.0,Olasılık eşik altında
+22:45,E1,Norwich,Charlton,HTFT,Geçiş,1/1,0.41829922119040414,PAS,False,-1.0,Olasılık eşik altında
+22:45,E1,Norwich,Charlton,BTTS,RC12,no,0.5021887190287375,no,False,-0.036185996674806487,Aynı maçta daha yüksek puanlı seçim var
+22:45,E1,Norwich,Charlton,OU 1.5,RC12,over,0.8102493872259263,PAS,False,-1.0,Olasılık eşik altında
+22:45,E1,Norwich,Charlton,OU 2.5,RC12,over,0.5687203528458273,over,False,0.019425929321986078,Aynı maçta daha yüksek puanlı seçim var
+22:45,E1,Norwich,Charlton,OU 3.5,RC12,under,0.6372719883548899,PAS,False,-1.0,Doğrulama koşulları sağlanmadı
+22:45,E1,Norwich,Charlton,CORNER 8.5,RC12,over,0.7396148502209284,over,True,0.08238409823126197,İki dönemde doğrulandı
+22:45,E1,Norwich,Charlton,CORNER 9.5,RC12,over,0.6252690587180045,over,False,0.07261642791428098,Aynı maçta daha yüksek puanlı seçim var
+22:45,E1,Norwich,Charlton,CORNER 10.5,RC12,over,0.5090829899792131,PAS,False,-1.0,Olasılık eşik altında

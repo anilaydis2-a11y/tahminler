@@ -2121,69 +2121,69 @@
   ],
   "settled": 1521,
   "correct": 897,
-  "total": 1737,
+  "total": 1782,
   "pairs": [
     {
       "market": "1X2",
-      "n": 159,
-      "package3": 0.9960388127110353,
-      "package4": 0.9960388127110351,
-      "delta": 2.220446049250313e-16
+      "n": 169,
+      "package3": 0.9933905366872583,
+      "package4": 0.9933905366872583,
+      "delta": 0.0
     },
     {
       "market": "BTTS",
-      "n": 159,
-      "package3": 0.6728248280058359,
-      "package4": 0.6728248280058358,
+      "n": 169,
+      "package3": 0.6756749402314983,
+      "package4": 0.6756749402314982,
       "delta": 1.1102230246251565e-16
     },
     {
       "market": "CORNER10.5",
-      "n": 157,
-      "package3": 0.6715351330074273,
-      "package4": 0.6715351330074273,
+      "n": 169,
+      "package3": 0.6700051375373965,
+      "package4": 0.6700051375373965,
       "delta": 0.0
     },
     {
       "market": "CORNER8.5",
-      "n": 157,
-      "package3": 0.6376706099512802,
-      "package4": 0.6376706099512802,
+      "n": 169,
+      "package3": 0.6383489513390344,
+      "package4": 0.6383489513390344,
       "delta": 0.0
     },
     {
       "market": "CORNER9.5",
-      "n": 157,
-      "package3": 0.6850752160402934,
-      "package4": 0.6850752160402934,
+      "n": 169,
+      "package3": 0.687691810862723,
+      "package4": 0.687691810862723,
       "delta": 0.0
     },
     {
       "market": "HTFT",
-      "n": 158,
-      "package3": 1.9570443982341734,
-      "package4": 1.9570443982341734,
+      "n": 169,
+      "package3": 1.9364322027290493,
+      "package4": 1.9364322027290493,
       "delta": 0.0
     },
     {
       "market": "OU1.5",
-      "n": 159,
-      "package3": 0.4534818350696983,
-      "package4": 0.45348183506969814,
+      "n": 169,
+      "package3": 0.45511124994673985,
+      "package4": 0.4551112499467397,
       "delta": 1.6653345369377348e-16
     },
     {
       "market": "OU2.5",
-      "n": 159,
-      "package3": 0.6808188002375963,
-      "package4": 0.6808188002375962,
+      "n": 169,
+      "package3": 0.6818751493013344,
+      "package4": 0.6818751493013343,
       "delta": 1.1102230246251565e-16
     },
     {
       "market": "OU3.5",
-      "n": 159,
-      "package3": 0.6007771863047179,
-      "package4": 0.6007771863047178,
+      "n": 169,
+      "package3": 0.5983112153330857,
+      "package4": 0.5983112153330856,
       "delta": 1.1102230246251565e-16
     }
   ],
@@ -2208,33 +2208,27 @@
   "promotion": false,
   "gaps": {
     "champion": {
-      "n": 211,
+      "n": 216,
       "mismatches": 0,
       "max_gap": 2.087284442509052e-08
     },
     "challenger": {
-      "n": 211,
-      "mismatches": 211,
+      "n": 216,
+      "mismatches": 216,
       "max_gap": 0.13828894105790474
     },
     "production": {
-      "n": 193,
+      "n": 198,
       "mismatches": 0,
       "max_gap": 1.1102230246251565e-16
     }
   },
   "bootstrap": [],
   "fixtures": {
-    "matched": 24,
-    "local": 24,
+    "matched": 29,
+    "local": 29,
     "external": 29,
-    "errors": [
-      [
-        "local",
-        "2026-12-29",
-        "source_warning"
-      ]
-    ],
+    "errors": [],
     "rows": [
       {
         "league": "E0",
@@ -2256,7 +2250,13 @@
       },
       {
         "league": "E0",
-        "local": [],
+        "local": [
+          [
+            "Hull",
+            "Leeds",
+            "22:30"
+          ]
+        ],
         "espn": [
           [
             "Hull City",
@@ -2264,11 +2264,17 @@
             "22:30"
           ]
         ],
-        "state": "external_only"
+        "state": "matched"
       },
       {
         "league": "E0",
-        "local": [],
+        "local": [
+          [
+            "Tottenham",
+            "Brighton",
+            "22:30"
+          ]
+        ],
         "espn": [
           [
             "Tottenham Hotspur",
@@ -2276,7 +2282,7 @@
             "22:30"
           ]
         ],
-        "state": "external_only"
+        "state": "matched"
       },
       {
         "league": "E1",
@@ -2316,7 +2322,13 @@
       },
       {
         "league": "E1",
-        "local": [],
+        "local": [
+          [
+            "Burnley",
+            "Lincoln",
+            "22:45"
+          ]
+        ],
         "espn": [
           [
             "Burnley",
@@ -2324,7 +2336,7 @@
             "22:45"
           ]
         ],
-        "state": "external_only"
+        "state": "matched"
       },
       {
         "league": "E1",
@@ -2382,7 +2394,13 @@
       },
       {
         "league": "E1",
-        "local": [],
+        "local": [
+          [
+            "Norwich",
+            "Charlton",
+            "22:45"
+          ]
+        ],
         "espn": [
           [
             "Norwich City",
@@ -2390,7 +2408,7 @@
             "22:45"
           ]
         ],
-        "state": "external_only"
+        "state": "matched"
       },
       {
         "league": "E1",
@@ -2718,7 +2736,13 @@
       },
       {
         "league": "P1",
-        "local": [],
+        "local": [
+          [
+            "Casa Pia",
+            "Famalicao",
+            "21:45"
+          ]
+        ],
         "espn": [
           [
             "Casa Pia",
@@ -2726,14 +2750,14 @@
             "21:45"
           ]
         ],
-        "state": "external_only"
+        "state": "matched"
       }
     ],
-    "all_agree": false,
-    "reference": "2026-12-29T09:03:18.284447+03:00",
+    "all_agree": true,
+    "reference": "2026-12-29T09:45:12.935121+03:00",
     "provider": "ESPN",
     "leagues": 14,
-    "checked": "2026-12-29T09:06:35.878315+03:00"
+    "checked": "2026-12-29T09:49:01.265223+03:00"
   },
   "results": [
     {
@@ -2794,7 +2818,7 @@
     {
       "check": "HTFT marginal consistency",
       "status": "WARN",
-      "detail": "211 mismatches; max=0.138289"
+      "detail": "216 mismatches; max=0.138289"
     },
     {
       "check": "Historical input provenance",

@@ -1,14 +1,14 @@
 ﻿league,home,away,canonical_home,canonical_away,time,source,status
-E0,Tottenham Hotspur,Brighton & Hove Albion,,,22:30,PitchAPI,unmatched_team
-E0,Hull City,Leeds United,,Leeds,22:30,PitchAPI,unmatched_team
+E0,Tottenham Hotspur,Brighton & Hove Albion,Tottenham,Brighton,22:30,PitchAPI,candidate
+E0,Hull City,Leeds United,Hull,Leeds,22:30,PitchAPI,candidate
 E0,Everton,Manchester City,Everton,Man City,23:15,PitchAPI,candidate
 E1,Wrexham,Blackburn Rovers,Wrexham,Blackburn,21:00,PitchAPI,candidate
 E1,Bristol City,Stoke City,Bristol City,Stoke,22:45,PitchAPI,candidate
-E1,Burnley,Lincoln City,Burnley,,22:45,PitchAPI,unmatched_team
+E1,Burnley,Lincoln City,Burnley,Lincoln,22:45,PitchAPI,candidate
 E1,Derby County,Sheffield United,Derby,Sheffield United,22:45,PitchAPI,candidate
 E1,Middlesbrough,Bolton Wanderers,Middlesbrough,Bolton,22:45,PitchAPI,candidate
 E1,Millwall,Portsmouth,Millwall,Portsmouth,22:45,PitchAPI,candidate
-E1,Norwich City,Charlton Athletic,,Charlton,22:45,PitchAPI,unmatched_team
+E1,Norwich City,Charlton Athletic,Norwich,Charlton,22:45,PitchAPI,candidate
 E1,Swansea City,Queens Park Rangers,Swansea,QPR,22:45,PitchAPI,candidate
 E1,Watford,Wolverhampton Wanderers,Watford,Wolves,22:45,PitchAPI,candidate
 E1,West Bromwich Albion,Preston North End,West Brom,Preston,22:45,PitchAPI,candidate
@@ -26,5 +26,5 @@ E2,Barnsley,Burton Albion,Barnsley,Burton,22:45,PitchAPI,candidate
 E2,Blackpool,Bradford City,Blackpool,Bradford,22:45,PitchAPI,candidate
 E2,Bromley,Oxford United,Bromley,Oxford,22:45,PitchAPI,candidate
 E2,Reading,Peterborough United,Reading,Peterboro,23:00,PitchAPI,candidate
-P1,Casa Pia AC,Famalicão,,Famalicao,21:45,PitchAPI,unmatched_team
+P1,Casa Pia AC,Famalicão,Casa Pia,Famalicao,21:45,PitchAPI,candidate
 P1,Benfica,Sporting CP,Benfica,Sp Lisbon,23:45,PitchAPI,candidate

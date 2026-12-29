@@ -1614,5 +1614,21 @@
     "probability": 0.8394698366702765,
     "captured_at": "2026-12-29T09:06:27.610958+03:00",
     "kickoff": "2026-12-29T23:45:00+03:00"
+  },
+  "[\"E1\", \"2026-12-29\", \"Norwich\", \"Charlton\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-29",
+      "time": "22:45",
+      "home": "Norwich",
+      "away": "Charlton",
+      "league_code": "E1",
+      "source": "PitchAPI"
+    },
+    "league": "İngiltere Championship",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8064851998637472,
+    "captured_at": "2026-12-29T09:48:52.776520+03:00",
+    "kickoff": "2026-12-29T22:45:00+03:00"
   }
 }
