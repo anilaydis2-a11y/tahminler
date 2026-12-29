@@ -1,10 +1,125 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "matches": [
     [
+      "E1",
+      "Wrexham",
+      "Blackburn"
+    ],
+    [
+      "E1",
+      "Bristol City",
+      "Stoke"
+    ],
+    [
+      "E1",
+      "Derby",
+      "Sheffield United"
+    ],
+    [
+      "E1",
+      "Middlesbrough",
+      "Bolton"
+    ],
+    [
+      "E1",
+      "Millwall",
+      "Portsmouth"
+    ],
+    [
+      "E1",
+      "Swansea",
+      "QPR"
+    ],
+    [
+      "E1",
+      "Watford",
+      "Wolves"
+    ],
+    [
+      "E1",
+      "West Brom",
+      "Preston"
+    ],
+    [
+      "E2",
+      "Wigan",
+      "Notts County"
+    ],
+    [
+      "E2",
+      "Cambridge",
+      "Doncaster"
+    ],
+    [
+      "E2",
+      "Leyton Orient",
+      "Leicester"
+    ],
+    [
+      "E2",
+      "Plymouth",
+      "Milton Keynes Dons"
+    ],
+    [
+      "E2",
+      "Sheffield Weds",
+      "Mansfield"
+    ],
+    [
+      "E2",
+      "Stockport",
+      "Huddersfield"
+    ],
+    [
+      "E2",
+      "Wycombe",
+      "Stevenage"
+    ],
+    [
+      "E2",
+      "AFC Wimbledon",
+      "Luton"
+    ],
+    [
+      "E2",
+      "Barnsley",
+      "Burton"
+    ],
+    [
+      "E2",
+      "Blackpool",
+      "Bradford"
+    ],
+    [
+      "E2",
+      "Bromley",
+      "Oxford"
+    ],
+    [
+      "E1",
+      "Birmingham",
+      "Cardiff"
+    ],
+    [
+      "E2",
+      "Reading",
+      "Peterboro"
+    ],
+    [
+      "E1",
+      "Southampton",
+      "West Ham"
+    ],
+    [
+      "E0",
+      "Everton",
+      "Man City"
+    ],
+    [
       "P1",
-      "Porto",
-      "Nacional"
+      "Benfica",
+      "Sp Lisbon"
     ]
   ],
   "source_errors": [],
@@ -14,7 +129,7 @@
       "history": 1483,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -22,7 +137,7 @@
       "history": 1349,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -30,7 +145,7 @@
       "history": 1368,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -38,47 +153,47 @@
       "history": 1680,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
       "league": "İtalya Serie B",
-      "history": 1700,
+      "history": 1710,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
       "league": "İngiltere Premier League",
-      "history": 1680,
-      "fixtures": 0,
-      "usable": 0,
-      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
-      "status": "gunluk fikstur yok"
+      "history": 1690,
+      "fixtures": 1,
+      "usable": 1,
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi; Eslesmedi: Tottenham Hotspur - Brighton & Hove Albion; Eslesmedi: Hull City - Leeds United",
+      "status": "ok"
     },
     {
       "league": "İngiltere Championship",
-      "history": 2472,
-      "fixtures": 0,
-      "usable": 0,
-      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
-      "status": "gunluk fikstur yok"
+      "history": 2484,
+      "fixtures": 10,
+      "usable": 10,
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi; Eslesmedi: Burnley - Lincoln City; Eslesmedi: Norwich City - Charlton Athletic",
+      "status": "ok"
     },
     {
       "league": "İngiltere League One",
-      "history": 2440,
-      "fixtures": 0,
-      "usable": 0,
-      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
-      "status": "gunluk fikstur yok"
+      "history": 2452,
+      "fixtures": 12,
+      "usable": 12,
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi",
+      "status": "ok"
     },
     {
       "league": "İspanya La Liga",
       "history": 1692,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -86,7 +201,7 @@
       "history": 2057,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -94,7 +209,7 @@
       "history": 1424,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -102,15 +217,15 @@
       "history": 1504,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
       "league": "Portekiz Primeira Liga",
-      "history": 1358,
-      "fixtures": 3,
+      "history": 1362,
+      "fixtures": 1,
       "usable": 1,
-      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi; Eslesmedi: FC Porto - Nacional",
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi; Eslesmedi: Casa Pia AC - Famalicão",
       "status": "ok"
     },
     {
@@ -118,7 +233,7 @@
       "history": 1375,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-27: 27 API kaydi; 2026-12-28: 11 API kaydi",
+      "source_notes": "2026-12-28: 11 API kaydi; 2026-12-29: 56 API kaydi",
       "status": "gunluk fikstur yok"
     }
   ]

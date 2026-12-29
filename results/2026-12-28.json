@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-28",
+  "rows": [
+    {
+      "key": "P1|2026-12-28|Maritimo|Sp Braga",
+      "fixture": {
+        "date": "2026-12-28",
+        "time": "21:00",
+        "home": "Maritimo",
+        "away": "Sp Braga",
+        "league_code": "P1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        0,
+        2
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        4,
+        3
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "P1_2627.csv"
+    },
+    {
+      "key": "P1|2026-12-28|Gil Vicente|Arouca",
+      "fixture": {
+        "date": "2026-12-28",
+        "time": "21:45",
+        "home": "Gil Vicente",
+        "away": "Arouca",
+        "league_code": "P1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        1,
+        1
+      ],
+      "corners": [
+        8,
+        4
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "P1_2627.csv"
+    },
+    {
+      "key": "P1|2026-12-28|Porto|Nacional",
+      "fixture": {
+        "date": "2026-12-28",
+        "time": "23:45",
+        "home": "Porto",
+        "away": "Nacional",
+        "league_code": "P1",
+        "source": "Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        3,
+        1
+      ],
+      "half": [
+        2,
+        1
+      ],
+      "corners": [
+        8,
+        2
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "P1_2627.csv"
+    }
+  ]
+}

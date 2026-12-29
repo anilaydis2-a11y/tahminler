@@ -45,10 +45,24 @@
         "league_code": "E0",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        1,
+        3
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        5,
+        1
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "E0_2627.csv"
     },
     {
       "key": "I2|2026-12-27|Arezzo|Vicenza",
@@ -69,13 +83,19 @@
         1,
         1
       ],
-      "corners": null,
+      "corners": [
+        5,
+        5
+      ],
       "score_source": "BSD",
       "half_source": "BSD",
       "supplementary_ids": {
         "BSD": 605780,
         "SportAPI": 19456576
-      }
+      },
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "I2_2627.csv"
     },
     {
       "key": "I2|2026-12-27|Catanzaro|Empoli",
@@ -266,13 +286,19 @@
         1,
         0
       ],
-      "corners": null,
+      "corners": [
+        6,
+        2
+      ],
       "score_source": "SportAPI",
       "supplementary_ids": {
         "SportAPI": 19444059
       },
       "half_source": "ESPN",
-      "rc8_event": "401885351"
+      "rc8_event": "401885351",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "P1_2627.csv"
     },
     {
       "key": "I2|2026-12-27|Cesena|Pisa",
@@ -318,10 +344,24 @@
         "league_code": "E0",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        7,
+        2
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "E0_2627.csv"
     },
     {
       "key": "I2|2026-12-27|Sampdoria|Verona",

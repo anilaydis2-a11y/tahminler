@@ -1,43 +1,511 @@
 {
-  "matched": 0,
-  "local": 1,
-  "external": 1,
+  "matched": 24,
+  "local": 24,
+  "external": 29,
   "errors": [
     [
       "local",
-      "2026-12-28",
+      "2026-12-29",
       "source_warning"
     ]
   ],
   "rows": [
     {
-      "league": "P1",
+      "league": "E0",
+      "local": [
+        [
+          "Everton",
+          "Man City",
+          "23:15"
+        ]
+      ],
+      "espn": [
+        [
+          "Everton",
+          "Manchester City",
+          "23:15"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E0",
       "local": [],
       "espn": [
         [
-          "FC Porto",
-          "C.D. Nacional",
-          "23:45"
+          "Hull City",
+          "Leeds United",
+          "22:30"
         ]
       ],
       "state": "external_only"
     },
     {
+      "league": "E0",
+      "local": [],
+      "espn": [
+        [
+          "Tottenham Hotspur",
+          "Brighton & Hove Albion",
+          "22:30"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "E1",
+      "local": [
+        [
+          "Birmingham",
+          "Cardiff",
+          "23:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Birmingham City",
+          "Cardiff City",
+          "23:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E1",
+      "local": [
+        [
+          "Bristol City",
+          "Stoke",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Bristol City",
+          "Stoke City",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E1",
+      "local": [],
+      "espn": [
+        [
+          "Burnley",
+          "Lincoln City",
+          "22:45"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "E1",
+      "local": [
+        [
+          "Derby",
+          "Sheffield United",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Derby County",
+          "Sheffield United",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E1",
+      "local": [
+        [
+          "Middlesbrough",
+          "Bolton",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Middlesbrough",
+          "Bolton Wanderers",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E1",
+      "local": [
+        [
+          "Millwall",
+          "Portsmouth",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Millwall",
+          "Portsmouth",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E1",
+      "local": [],
+      "espn": [
+        [
+          "Norwich City",
+          "Charlton Athletic",
+          "22:45"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "E1",
+      "local": [
+        [
+          "Southampton",
+          "West Ham",
+          "23:15"
+        ]
+      ],
+      "espn": [
+        [
+          "Southampton",
+          "West Ham United",
+          "23:15"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E1",
+      "local": [
+        [
+          "Swansea",
+          "QPR",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Swansea City",
+          "Queens Park Rangers",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E1",
+      "local": [
+        [
+          "Watford",
+          "Wolves",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Watford",
+          "Wolverhampton Wanderers",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E1",
+      "local": [
+        [
+          "West Brom",
+          "Preston",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "West Bromwich Albion",
+          "Preston North End",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E1",
+      "local": [
+        [
+          "Wrexham",
+          "Blackburn",
+          "21:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Wrexham",
+          "Blackburn Rovers",
+          "21:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E2",
+      "local": [
+        [
+          "AFC Wimbledon",
+          "Luton",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "AFC Wimbledon",
+          "Luton Town",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E2",
+      "local": [
+        [
+          "Barnsley",
+          "Burton",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Barnsley",
+          "Burton Albion",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E2",
+      "local": [
+        [
+          "Blackpool",
+          "Bradford",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Blackpool",
+          "Bradford City",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E2",
+      "local": [
+        [
+          "Bromley",
+          "Oxford",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Bromley",
+          "Oxford United",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E2",
+      "local": [
+        [
+          "Cambridge",
+          "Doncaster",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Cambridge United",
+          "Doncaster Rovers",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E2",
+      "local": [
+        [
+          "Leyton Orient",
+          "Leicester",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Leyton Orient",
+          "Leicester City",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E2",
+      "local": [
+        [
+          "Plymouth",
+          "Milton Keynes Dons",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Plymouth Argyle",
+          "Milton Keynes Dons",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E2",
+      "local": [
+        [
+          "Reading",
+          "Peterboro",
+          "23:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Reading",
+          "Peterborough United",
+          "23:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E2",
+      "local": [
+        [
+          "Sheffield Weds",
+          "Mansfield",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Sheffield Wednesday",
+          "Mansfield Town",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E2",
+      "local": [
+        [
+          "Stockport",
+          "Huddersfield",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Stockport County",
+          "Huddersfield Town",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E2",
+      "local": [
+        [
+          "Wigan",
+          "Notts County",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Wigan Athletic",
+          "Notts County",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E2",
+      "local": [
+        [
+          "Wycombe",
+          "Stevenage",
+          "22:45"
+        ]
+      ],
+      "espn": [
+        [
+          "Wycombe Wanderers",
+          "Stevenage",
+          "22:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
       "league": "P1",
       "local": [
         [
-          "Porto",
-          "Nacional",
+          "Benfica",
+          "Sp Lisbon",
           "23:45"
         ]
       ],
-      "espn": [],
-      "state": "local_only"
+      "espn": [
+        [
+          "Benfica",
+          "Sporting CP",
+          "23:45"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "P1",
+      "local": [],
+      "espn": [
+        [
+          "Casa Pia",
+          "FC Famalicao",
+          "21:45"
+        ]
+      ],
+      "state": "external_only"
     }
   ],
   "all_agree": false,
-  "reference": "2026-12-28T22:53:42.624724+03:00",
+  "reference": "2026-12-29T09:03:18.284447+03:00",
   "provider": "ESPN",
   "leagues": 14,
-  "checked": "2026-12-28T22:54:09.196211+03:00"
+  "checked": "2026-12-29T09:06:35.878315+03:00"
 }

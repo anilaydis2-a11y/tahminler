@@ -1,7 +1,30 @@
 ﻿league,home,away,canonical_home,canonical_away,time,source,status
-P1,Marítimo,Braga,Maritimo,Sp Braga,21:00,PitchAPI,started
-P1,Gil Vicente,Arouca,Gil Vicente,Arouca,21:45,PitchAPI,started
-P1,FC Porto,Nacional,,Nacional,23:45,PitchAPI,unmatched_team
-P1,Maritimo,Sp Braga,Maritimo,Sp Braga,21:00,Football-data,candidate
-P1,Gil Vicente,Arouca,Gil Vicente,Arouca,21:45,Football-data,candidate
-P1,Porto,Nacional,Porto,Nacional,23:45,Football-data,candidate
+E0,Tottenham Hotspur,Brighton & Hove Albion,,,22:30,PitchAPI,unmatched_team
+E0,Hull City,Leeds United,,Leeds,22:30,PitchAPI,unmatched_team
+E0,Everton,Manchester City,Everton,Man City,23:15,PitchAPI,candidate
+E1,Wrexham,Blackburn Rovers,Wrexham,Blackburn,21:00,PitchAPI,candidate
+E1,Bristol City,Stoke City,Bristol City,Stoke,22:45,PitchAPI,candidate
+E1,Burnley,Lincoln City,Burnley,,22:45,PitchAPI,unmatched_team
+E1,Derby County,Sheffield United,Derby,Sheffield United,22:45,PitchAPI,candidate
+E1,Middlesbrough,Bolton Wanderers,Middlesbrough,Bolton,22:45,PitchAPI,candidate
+E1,Millwall,Portsmouth,Millwall,Portsmouth,22:45,PitchAPI,candidate
+E1,Norwich City,Charlton Athletic,,Charlton,22:45,PitchAPI,unmatched_team
+E1,Swansea City,Queens Park Rangers,Swansea,QPR,22:45,PitchAPI,candidate
+E1,Watford,Wolverhampton Wanderers,Watford,Wolves,22:45,PitchAPI,candidate
+E1,West Bromwich Albion,Preston North End,West Brom,Preston,22:45,PitchAPI,candidate
+E1,Birmingham City,Cardiff City,Birmingham,Cardiff,23:00,PitchAPI,candidate
+E1,Southampton,West Ham United,Southampton,West Ham,23:15,PitchAPI,candidate
+E2,Wigan Athletic,Notts County,Wigan,Notts County,22:45,PitchAPI,candidate
+E2,Cambridge United,Doncaster Rovers,Cambridge,Doncaster,22:45,PitchAPI,candidate
+E2,Leyton Orient,Leicester City,Leyton Orient,Leicester,22:45,PitchAPI,candidate
+E2,Plymouth Argyle,Milton Keynes Dons,Plymouth,Milton Keynes Dons,22:45,PitchAPI,candidate
+E2,Sheffield Wednesday,Mansfield Town,Sheffield Weds,Mansfield,22:45,PitchAPI,candidate
+E2,Stockport County,Huddersfield Town,Stockport,Huddersfield,22:45,PitchAPI,candidate
+E2,Wycombe Wanderers,Stevenage,Wycombe,Stevenage,22:45,PitchAPI,candidate
+E2,AFC Wimbledon,Luton Town,AFC Wimbledon,Luton,22:45,PitchAPI,candidate
+E2,Barnsley,Burton Albion,Barnsley,Burton,22:45,PitchAPI,candidate
+E2,Blackpool,Bradford City,Blackpool,Bradford,22:45,PitchAPI,candidate
+E2,Bromley,Oxford United,Bromley,Oxford,22:45,PitchAPI,candidate
+E2,Reading,Peterborough United,Reading,Peterboro,23:00,PitchAPI,candidate
+P1,Casa Pia AC,Famalicão,,Famalicao,21:45,PitchAPI,unmatched_team
+P1,Benfica,Sporting CP,Benfica,Sp Lisbon,23:45,PitchAPI,candidate

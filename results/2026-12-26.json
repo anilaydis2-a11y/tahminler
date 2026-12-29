@@ -215,10 +215,24 @@
         "league_code": "E1",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        0,
+        0
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        1,
+        5
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "E1_2627.csv"
     },
     {
       "key": "E1|2026-12-26|Portsmouth|Watford",
@@ -366,10 +380,24 @@
         "league_code": "E1",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        1,
+        1
+      ],
+      "corners": [
+        8,
+        3
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "E1_2627.csv"
     },
     {
       "key": "E1|2026-12-26|Wolves|Swansea",
@@ -854,10 +882,24 @@
         "league_code": "E0",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        0,
+        4
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        4,
+        11
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "E0_2627.csv"
     },
     {
       "key": "E0|2026-12-26|Ipswich|Brentford",
@@ -903,10 +945,24 @@
         "league_code": "E0",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        5,
+        4
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "E0_2627.csv"
     },
     {
       "key": "I2|2026-12-26|Avellino|Juve Stabia",
@@ -923,7 +979,10 @@
         6,
         0
       ],
-      "half": null,
+      "half": [
+        3,
+        0
+      ],
       "corners": [
         3,
         5
@@ -932,7 +991,9 @@
       "provider_status": "finished",
       "source": "PitchAPI",
       "score_source": "PitchAPI",
-      "corners_source": "PitchAPI"
+      "corners_source": "PitchAPI",
+      "half_source": "Football-data.co.uk",
+      "coverage_csv_file": "I2_2627.csv"
     },
     {
       "key": "E0|2026-12-26|Hull|Liverpool",
@@ -944,10 +1005,24 @@
         "league_code": "E0",
         "source": "Football-data.co.uk"
       },
-      "status": "unmatched",
-      "score": null,
-      "half": null,
-      "corners": null
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        2,
+        8
+      ],
+      "score_source": "Football-data.co.uk",
+      "half_source": "Football-data.co.uk",
+      "corners_source": "Football-data.co.uk",
+      "source": "Football-data.co.uk",
+      "coverage_csv_file": "E0_2627.csv"
     },
     {
       "key": "E0|2026-12-26|Newcastle|Man City",

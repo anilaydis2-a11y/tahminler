@@ -1,39 +1,68 @@
 ﻿league,provider_league,home,away,time,reason
-,l_4MPd7x,Melbourne City FC,Auckland FC,2026-12-27T07:00:00Z,other_date
-,l_4MPd7x,Adelaide United,Central Coast Mariners,2026-12-27T09:00:00Z,other_date
-,l_3hW1NO,Chonburi FC,Sukhothai FC,2026-12-27T11:00:00Z,other_date
-,l_3hW1NO,Ratchaburi FC,Rasisalai United,2026-12-27T11:00:00Z,other_date
-I2,l_0jy5yE,Modena,Palermo,2026-12-27T11:30:00Z,other_date
-,l_3hW1NO,Sisaket United,Pattani FC,2026-12-27T11:30:00Z,other_date
-SC0,l_1LMdEO,Heart of Midlothian,Hibernian,2026-12-27T12:00:00Z,other_date
-,l_3hW1NO,BG Pathum United,Lamphun Warrior,2026-12-27T12:00:00Z,other_date
-B1,l_2L6d1F,Anderlecht,St.Truiden,2026-12-27T12:30:00Z,other_date
-I2,l_0jy5yE,Arezzo,LR Vicenza,2026-12-27T14:00:00Z,other_date
-E0,l_4WFCIZ,Coventry City,Chelsea,2026-12-27T14:00:00Z,other_date
-I2,l_0jy5yE,Arezzo,Vicenza,2026-12-27T14:00:00Z,other_date
-I2,l_0jy5yE,Catanzaro,Empoli,2026-12-27T14:00:00Z,other_date
-I2,l_0jy5yE,Cremonese,Ascoli,2026-12-27T14:00:00Z,other_date
-I2,l_0jy5yE,Mantova,Padova,2026-12-27T14:00:00Z,other_date
-I2,l_0jy5yE,Südtirol,Carrarese,2026-12-27T14:00:00Z,other_date
-I2,l_0jy5yE,Virtus Entella,Benevento,2026-12-27T14:00:00Z,other_date
-B1,l_2L6d1F,Genk,Lommel,2026-12-27T15:00:00Z,other_date
-,l_46aZMC,Al Sharkeyah-ENPPI,National Bank,2026-12-27T15:00:00Z,other_date
-P1,l_4QexZg,Santa Clara,Estrela da Amadora,2026-12-27T15:30:00Z,other_date
-I2,l_0jy5yE,Cesena,Pisa,2026-12-27T16:15:00Z,other_date
-E0,l_4WFCIZ,Manchester United,Nottingham Forest,2026-12-27T16:30:00Z,other_date
-B1,l_2L6d1F,Gent,Royal Antwerp,2026-12-27T17:30:00Z,other_date
-,l_46aZMC,Pyramids FC,Zamalek SC,2026-12-27T18:00:00Z,other_date
-B1,l_2L6d1F,KV Mechelen,Zulte Waregem,2026-12-27T18:15:00Z,other_date
-I2,l_0jy5yE,Sampdoria,Hellas Verona,2026-12-27T18:30:00Z,other_date
-E0,l_4WFCIZ,Crystal Palace,Arsenal,2026-12-27T19:00:00Z,other_date
-,l_4MPd7x,Sydney FC,Macarthur FC,2026-12-28T08:00:00Z,outside_scope
-,l_3CB6qX,Al-Jandal,Al-Ula FC,2026-12-28T12:30:00Z,outside_scope
-,l_3CB6qX,Al Taee,Al Jeel,2026-12-28T12:30:00Z,outside_scope
-,l_3CB6qX,Al Anwar,Al-Raed,2026-12-28T14:50:00Z,outside_scope
-,l_46aZMC,Al Mokawloon Al Arab,Abo Qir Semad,2026-12-28T15:00:00Z,outside_scope
-,l_46aZMC,El Gouna FC,Ghazl Al Mahalla,2026-12-28T15:00:00Z,outside_scope
-P1,l_4QexZg,Marítimo,Braga,2026-12-28T18:00:00Z,started
-,l_46aZMC,Olympic El Qanah FC,Suez Petrojet,2026-12-28T18:00:00Z,outside_scope
-,l_46aZMC,Al Ahly SC,Al Ittihad Alexandria,2026-12-28T18:00:00Z,outside_scope
-P1,l_4QexZg,Gil Vicente,Arouca,2026-12-28T18:45:00Z,started
-P1,l_4QexZg,FC Porto,Nacional,2026-12-28T20:45:00Z,candidate_before_team_matching
+,l_4MPd7x,Sydney FC,Macarthur FC,2026-12-28T08:00:00Z,other_date
+,l_3CB6qX,Al-Jandal,Al-Ula FC,2026-12-28T12:30:00Z,other_date
+,l_3CB6qX,Al Taee,Al Jeel,2026-12-28T12:30:00Z,other_date
+,l_3CB6qX,Al Anwar,Al-Raed,2026-12-28T14:50:00Z,other_date
+,l_46aZMC,Al Mokawloon Al Arab,Abo Qir Semad,2026-12-28T15:00:00Z,other_date
+,l_46aZMC,El Gouna FC,Ghazl Al Mahalla,2026-12-28T15:00:00Z,other_date
+,l_46aZMC,Olympic El Qanah FC,Suez Petrojet,2026-12-28T18:00:00Z,other_date
+,l_46aZMC,Al Ahly SC,Al Ittihad Alexandria,2026-12-28T18:00:00Z,other_date
+P1,l_4QexZg,Marítimo,Braga,2026-12-28T18:00:00Z,other_date
+P1,l_4QexZg,Gil Vicente,Arouca,2026-12-28T18:45:00Z,other_date
+P1,l_4QexZg,FC Porto,Nacional,2026-12-28T20:45:00Z,other_date
+,l_4MPd7x,Melbourne Victory,Wellington Phoenix,2026-12-29T08:45:00Z,outside_scope
+,l_3CB6qX,Al Bukayriyah,Al Najma,2026-12-29T12:25:00Z,outside_scope
+,l_3CB6qX,Al Akhdoud,Al-Orobah FC,2026-12-29T12:45:00Z,outside_scope
+,l_0aEfof,Sharjah,Al Nasr,2026-12-29T12:55:00Z,outside_scope
+,l_0aEfof,Dubai United,Khorfakkan,2026-12-29T12:55:00Z,outside_scope
+,l_46aZMC,Tala'ea El Gaish,Ceramica Cleopatra,2026-12-29T15:00:00Z,outside_scope
+,l_46aZMC,Wadi Degla FC,Asyut Petroleum,2026-12-29T15:00:00Z,outside_scope
+,l_3CB6qX,Al-Wehda,Jeddah,2026-12-29T15:25:00Z,outside_scope
+,l_0aEfof,Al Ain,Ajman,2026-12-29T15:45:00Z,outside_scope
+,l_16Sq13,Ironi Kiryat Shmona,Hapoel Jerusalem,2026-12-29T17:30:00Z,outside_scope
+,l_16Sq13,Ironi Tiberias,Maccabi Petah Tikva,2026-12-29T17:30:00Z,outside_scope
+,l_16Sq13,Hapoel Petah Tikva,Maccabi Haifa,2026-12-29T17:45:00Z,outside_scope
+,l_46aZMC,Modern Sport FC,Al Masry SC,2026-12-29T18:00:00Z,outside_scope
+,l_46aZMC,ZED FC,Smouha SC,2026-12-29T18:00:00Z,outside_scope
+,l_16Sq13,Beitar Jerusalem,Bnei Sakhnin,2026-12-29T18:00:00Z,outside_scope
+E1,l_4DWyTT,Wrexham,Blackburn Rovers,2026-12-29T18:00:00Z,candidate_before_team_matching
+P1,l_4QexZg,Casa Pia AC,Famalicão,2026-12-29T18:45:00Z,candidate_before_team_matching
+E0,l_4WFCIZ,Tottenham Hotspur,Brighton & Hove Albion,2026-12-29T19:30:00Z,candidate_before_team_matching
+E0,l_4WFCIZ,Hull City,Leeds United,2026-12-29T19:30:00Z,candidate_before_team_matching
+E2,l_0ahLw8,Wigan Athletic,Notts County,2026-12-29T19:45:00Z,candidate_before_team_matching
+E2,l_0ahLw8,Cambridge United,Doncaster Rovers,2026-12-29T19:45:00Z,candidate_before_team_matching
+E2,l_0ahLw8,Leyton Orient,Leicester City,2026-12-29T19:45:00Z,candidate_before_team_matching
+E2,l_0ahLw8,Plymouth Argyle,Milton Keynes Dons,2026-12-29T19:45:00Z,candidate_before_team_matching
+E2,l_0ahLw8,Sheffield Wednesday,Mansfield Town,2026-12-29T19:45:00Z,candidate_before_team_matching
+E2,l_0ahLw8,Stockport County,Huddersfield Town,2026-12-29T19:45:00Z,candidate_before_team_matching
+E2,l_0ahLw8,Wycombe Wanderers,Stevenage,2026-12-29T19:45:00Z,candidate_before_team_matching
+E3,l_1W6idJ,Accrington Stanley,Rotherham United,2026-12-29T19:45:00Z,outside_scope
+E3,l_1W6idJ,Crewe Alexandra,Tranmere Rovers,2026-12-29T19:45:00Z,outside_scope
+E3,l_1W6idJ,Gillingham,Barnet,2026-12-29T19:45:00Z,outside_scope
+E3,l_1W6idJ,Grimsby Town,Oldham Athletic,2026-12-29T19:45:00Z,outside_scope
+E3,l_1W6idJ,Newport County,Shrewsbury Town,2026-12-29T19:45:00Z,outside_scope
+E3,l_1W6idJ,Northampton Town,Cheltenham Town,2026-12-29T19:45:00Z,outside_scope
+E3,l_1W6idJ,Port Vale,Bristol Rovers,2026-12-29T19:45:00Z,outside_scope
+E3,l_1W6idJ,Rochdale,Salford City,2026-12-29T19:45:00Z,outside_scope
+E3,l_1W6idJ,Swindon Town,Exeter City,2026-12-29T19:45:00Z,outside_scope
+E3,l_1W6idJ,Walsall,Chesterfield,2026-12-29T19:45:00Z,outside_scope
+E3,l_1W6idJ,York City,Fleetwood Town,2026-12-29T19:45:00Z,outside_scope
+E1,l_4DWyTT,Bristol City,Stoke City,2026-12-29T19:45:00Z,candidate_before_team_matching
+E1,l_4DWyTT,Burnley,Lincoln City,2026-12-29T19:45:00Z,candidate_before_team_matching
+E1,l_4DWyTT,Derby County,Sheffield United,2026-12-29T19:45:00Z,candidate_before_team_matching
+E1,l_4DWyTT,Middlesbrough,Bolton Wanderers,2026-12-29T19:45:00Z,candidate_before_team_matching
+E1,l_4DWyTT,Millwall,Portsmouth,2026-12-29T19:45:00Z,candidate_before_team_matching
+E1,l_4DWyTT,Norwich City,Charlton Athletic,2026-12-29T19:45:00Z,candidate_before_team_matching
+E1,l_4DWyTT,Swansea City,Queens Park Rangers,2026-12-29T19:45:00Z,candidate_before_team_matching
+E1,l_4DWyTT,Watford,Wolverhampton Wanderers,2026-12-29T19:45:00Z,candidate_before_team_matching
+E1,l_4DWyTT,West Bromwich Albion,Preston North End,2026-12-29T19:45:00Z,candidate_before_team_matching
+E2,l_0ahLw8,AFC Wimbledon,Luton Town,2026-12-29T19:45:00Z,candidate_before_team_matching
+E2,l_0ahLw8,Barnsley,Burton Albion,2026-12-29T19:45:00Z,candidate_before_team_matching
+E2,l_0ahLw8,Blackpool,Bradford City,2026-12-29T19:45:00Z,candidate_before_team_matching
+E2,l_0ahLw8,Bromley,Oxford United,2026-12-29T19:45:00Z,candidate_before_team_matching
+E3,l_1W6idJ,Colchester United,Crawley Town,2026-12-29T19:45:00Z,outside_scope
+E2,l_0ahLw8,Reading,Peterborough United,2026-12-29T20:00:00Z,candidate_before_team_matching
+E1,l_4DWyTT,Birmingham City,Cardiff City,2026-12-29T20:00:00Z,candidate_before_team_matching
+E0,l_4WFCIZ,Everton,Manchester City,2026-12-29T20:15:00Z,candidate_before_team_matching
+E1,l_4DWyTT,Southampton,West Ham United,2026-12-29T20:15:00Z,candidate_before_team_matching
+P1,l_4QexZg,Benfica,Sporting CP,2026-12-29T20:45:00Z,candidate_before_team_matching

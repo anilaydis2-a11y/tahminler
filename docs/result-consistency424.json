@@ -52,50 +52,40 @@
     },
     {
       "date": "2026-12-26",
-      "status": "Bekleyen/eşleşmeyen",
-      "count": 45
-    },
-    {
-      "date": "2026-12-26",
       "status": "Doğru",
-      "count": 144
-    },
-    {
-      "date": "2026-12-26",
-      "status": "Veri eksik",
-      "count": 1
+      "count": 167
     },
     {
       "date": "2026-12-26",
       "status": "Yanlış",
-      "count": 98
-    },
-    {
-      "date": "2026-12-27",
-      "status": "Bekleyen/eşleşmeyen",
-      "count": 18
+      "count": 121
     },
     {
       "date": "2026-12-27",
       "status": "Doğru",
-      "count": 46
-    },
-    {
-      "date": "2026-12-27",
-      "status": "Veri eksik",
-      "count": 6
+      "count": 61
     },
     {
       "date": "2026-12-27",
       "status": "Yanlış",
-      "count": 47
+      "count": 56
     },
     {
       "date": "2026-12-28",
+      "status": "Doğru",
+      "count": 18
+    },
+    {
+      "date": "2026-12-28",
+      "status": "Yanlış",
+      "count": 9
+    },
+    {
+      "date": "2026-12-29",
       "status": "Bekleyen/eşleşmeyen",
-      "count": 27
+      "count": 216
     }
   ],
-  "cache_incomplete_rows": 10,
+  "cache_incomplete_rows": 0,
   "note": "Cache and report have different coverage; local CSV may settle report independently. No result modified."
 }
