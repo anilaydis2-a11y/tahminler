@@ -1,77 +1,131 @@
 {
-  "matched": 5,
-  "local": 5,
-  "external": 5,
+  "matched": 8,
+  "local": 8,
+  "external": 8,
   "errors": [],
   "rows": [
     {
       "league": "E0",
       "local": [
         [
-          "Everton",
-          "Man City",
+          "Aston Villa",
+          "Liverpool",
           "23:15"
         ]
       ],
       "espn": [
         [
-          "Everton",
-          "Manchester City",
-          "23:15"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "E1",
-      "local": [
-        [
-          "Birmingham",
-          "Cardiff",
-          "23:00"
-        ]
-      ],
-      "espn": [
-        [
-          "Birmingham City",
-          "Cardiff City",
-          "23:00"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "E1",
-      "local": [
-        [
-          "Southampton",
-          "West Ham",
-          "23:15"
-        ]
-      ],
-      "espn": [
-        [
-          "Southampton",
-          "West Ham United",
+          "Aston Villa",
+          "Liverpool",
           "23:15"
         ]
       ],
       "state": "matched"
     },
     {
-      "league": "E2",
+      "league": "E0",
       "local": [
         [
-          "Reading",
-          "Peterboro",
-          "23:00"
+          "Coventry",
+          "Brentford",
+          "22:30"
         ]
       ],
       "espn": [
         [
-          "Reading",
-          "Peterborough United",
-          "23:00"
+          "Coventry City",
+          "Brentford",
+          "22:30"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E0",
+      "local": [
+        [
+          "Crystal Palace",
+          "Bournemouth",
+          "22:30"
+        ]
+      ],
+      "espn": [
+        [
+          "Crystal Palace",
+          "AFC Bournemouth",
+          "22:30"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E0",
+      "local": [
+        [
+          "Fulham",
+          "Arsenal",
+          "22:30"
+        ]
+      ],
+      "espn": [
+        [
+          "Fulham",
+          "Arsenal",
+          "22:30"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E0",
+      "local": [
+        [
+          "Ipswich",
+          "Chelsea",
+          "23:15"
+        ]
+      ],
+      "espn": [
+        [
+          "Ipswich Town",
+          "Chelsea",
+          "23:15"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E0",
+      "local": [
+        [
+          "Man United",
+          "Sunderland",
+          "22:30"
+        ]
+      ],
+      "espn": [
+        [
+          "Manchester United",
+          "Sunderland",
+          "22:30"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E0",
+      "local": [
+        [
+          "Newcastle",
+          "Nott'm Forest",
+          "22:30"
+        ]
+      ],
+      "espn": [
+        [
+          "Newcastle United",
+          "Nottingham Forest",
+          "22:30"
         ]
       ],
       "state": "matched"
@@ -80,24 +134,24 @@
       "league": "P1",
       "local": [
         [
-          "Benfica",
-          "Sp Lisbon",
-          "23:45"
+          "Estoril",
+          "Alverca",
+          "23:15"
         ]
       ],
       "espn": [
         [
-          "Benfica",
-          "Sporting CP",
-          "23:45"
+          "Estoril",
+          "Alverca",
+          "23:15"
         ]
       ],
       "state": "matched"
     }
   ],
   "all_agree": true,
-  "reference": "2026-12-29T22:56:29.910519+03:00",
+  "reference": "2026-12-30T08:01:23.393238+03:00",
   "provider": "ESPN",
   "leagues": 14,
-  "checked": "2026-12-29T22:56:56.225479+03:00"
+  "checked": "2026-12-30T08:05:20.940513+03:00"
 }

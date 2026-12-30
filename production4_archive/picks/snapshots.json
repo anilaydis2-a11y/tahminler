@@ -1630,5 +1630,53 @@
     "probability": 0.8064851998637472,
     "captured_at": "2026-12-29T09:48:52.776520+03:00",
     "kickoff": "2026-12-29T22:45:00+03:00"
+  },
+  "[\"E0\", \"2026-12-30\", \"Man United\", \"Sunderland\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-30",
+      "time": "22:30",
+      "home": "Man United",
+      "away": "Sunderland",
+      "league_code": "E0",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "İngiltere Premier League",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8064402209441618,
+    "captured_at": "2026-12-30T08:05:11.855211+03:00",
+    "kickoff": "2026-12-30T22:30:00+03:00"
+  },
+  "[\"E0\", \"2026-12-30\", \"Aston Villa\", \"Liverpool\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-30",
+      "time": "23:15",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "league_code": "E0",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "İngiltere Premier League",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.8287781907672078,
+    "captured_at": "2026-12-30T08:05:11.855211+03:00",
+    "kickoff": "2026-12-30T23:15:00+03:00"
+  },
+  "[\"E0\", \"2026-12-30\", \"Ipswich\", \"Chelsea\", \"Toplam gol\", \"1,5 Üst\"]": {
+    "fixture": {
+      "date": "2026-12-30",
+      "time": "23:15",
+      "home": "Ipswich",
+      "away": "Chelsea",
+      "league_code": "E0",
+      "source": "PitchAPI + Football-data.co.uk"
+    },
+    "league": "İngiltere Premier League",
+    "market": "Toplam gol",
+    "option": "1,5 Üst",
+    "probability": 0.815992494098235,
+    "captured_at": "2026-12-30T08:05:11.855211+03:00",
+    "kickoff": "2026-12-30T23:15:00+03:00"
   }
 }
