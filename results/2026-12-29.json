@@ -867,7 +867,10 @@
         1,
         1
       ],
-      "corners": null,
+      "corners": [
+        3,
+        4
+      ],
       "match_id": "m_4ZQFCF",
       "provider_status": "finished",
       "source": "PitchAPI",
@@ -876,7 +879,8 @@
       "supplementary_ids": {
         "BSD": 209714,
         "SportAPI": 19515358
-      }
+      },
+      "corners_source": "PitchAPI"
     },
     {
       "key": "E0|2026-12-29|Hull|Leeds",
@@ -897,7 +901,10 @@
         0,
         3
       ],
-      "corners": null,
+      "corners": [
+        2,
+        7
+      ],
       "match_id": "m_0lC93S",
       "provider_status": "finished",
       "source": "PitchAPI",
@@ -906,7 +913,8 @@
       "supplementary_ids": {
         "BSD": 209710,
         "SportAPI": 19515357
-      }
+      },
+      "corners_source": "PitchAPI"
     },
     {
       "key": "E1|2026-12-29|Burnley|Lincoln",
@@ -927,7 +935,10 @@
         0,
         0
       ],
-      "corners": null,
+      "corners": [
+        4,
+        3
+      ],
       "match_id": "m_0nOexJ",
       "provider_status": "finished",
       "source": "PitchAPI",
@@ -936,7 +947,8 @@
       "supplementary_ids": {
         "BSD": 214252,
         "SportAPI": 19515363
-      }
+      },
+      "corners_source": "PitchAPI"
     },
     {
       "key": "E1|2026-12-29|Norwich|Charlton",
@@ -957,7 +969,10 @@
         1,
         0
       ],
-      "corners": null,
+      "corners": [
+        8,
+        6
+      ],
       "match_id": "m_261zqM",
       "provider_status": "finished",
       "source": "PitchAPI",
@@ -966,7 +981,8 @@
       "supplementary_ids": {
         "BSD": 214256,
         "SportAPI": 19515367
-      }
+      },
+      "corners_source": "PitchAPI"
     }
   ]
 }

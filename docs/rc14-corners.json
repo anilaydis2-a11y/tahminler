@@ -1,0 +1,38 @@
+[
+  {
+    "key": "E0|2026-12-29|Tottenham|Brighton",
+    "status": "confirmed",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879186",
+    "corners": [
+      3,
+      4
+    ]
+  },
+  {
+    "key": "E0|2026-12-29|Hull|Leeds",
+    "status": "confirmed",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879190",
+    "corners": [
+      2,
+      7
+    ]
+  },
+  {
+    "key": "E1|2026-12-29|Burnley|Lincoln",
+    "status": "confirmed",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401879675",
+    "corners": [
+      4,
+      3
+    ]
+  },
+  {
+    "key": "E1|2026-12-29|Norwich|Charlton",
+    "status": "confirmed",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401879671",
+    "corners": [
+      8,
+      6
+    ]
+  }
+]
