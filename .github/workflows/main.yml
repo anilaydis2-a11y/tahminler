@@ -367,6 +367,31 @@ jobs:
         run: |
           echo '<meta charset="utf-8"><h1>RC14</h1><p>Güncel deney raporu oluşturulamadı. Günlük analiz ve Package3 çalışmaya devam ediyor.</p>' > docs/rc14.html
 
+      - name: RC15 yon, beraberlik, IY-MS ve kadro
+        id: rc15
+        if: steps.rc14.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python -m unittest test_rc15
+          python rc15_daily.py
+          for f in rc15.html rc15-status.json rc15-choices.csv; do
+            test -s "docs/$f"
+          done
+          if compgen -G 'rc15_shadow/*.json' > /dev/null; then git add rc15_shadow; fi
+          python -c "import json; d=json.load(open('docs/rc15-status.json')); print('### RC15'); print('Aktif',d['active'],'· Maç',len(d['today']),'· Deneme',d['selected'],'· FPL',d['fpl'])" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: RC15 rapor denetimi
+        if: steps.rc15.outcome != 'success'
+        run: |
+          echo '::warning::RC15 günlük deney raporu hazırlanamadı'
+          echo '<meta charset="utf-8"><h1>RC15</h1><p>Bugünkü deney raporu alınamadı. <a href="index.html">Günlük analize dön</a></p>' > docs/rc15.html
+          echo '{"available":false}' > docs/rc15-status.json
+          echo 'unavailable' > docs/rc15-choices.csv
+
       - name: Piyasa temasini tum raporlara uygula
         run: |
           python -m unittest test_site_tema
@@ -380,14 +405,15 @@ jobs:
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
 
-      - name: RC14 daily artifact
+      - name: RC15 daily artifact
         if: steps.rc13.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc14-p0-p1-p2
+          name: v40-rc15-kritik
           path: |
             docs/*.html
             docs/piyasa.*
+            docs/rc15*
             docs/rc14*
             docs/rc13*
             docs/rc12*
