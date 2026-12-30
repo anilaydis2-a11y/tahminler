@@ -164,11 +164,42 @@ def nav(s,rc=False):
         raise ValueError("Sekme konumu bulunamadı")
     return s.replace(mark,mark+link if rc else link+mark,1)
 
+def published(now):
+    """Use the published Package3 fixtures, regardless of RC13 selection or protocol."""
+    day=str(now.date())
+    status=json.loads((DOC/'production4-status.json').read_text(encoding='utf8'))
+    pub=json.loads((DOC/'fixture-publication.json').read_text(encoding='utf8'))
+    if status['date']!=day or pub['date']!=day or status['model']!='v4-package3-integrated-production':
+        raise ValueError('Yayın tarihi veya sürümü uyumsuz')
+    keys={tuple(k) for k in pub['matches']}
+    skipped={tuple(k) for k,reason in status['skipped']}
+    if len(keys)!=len(pub['matches']) or len(keys)!=status['candidates']:
+        raise ValueError('Yayın adayı uyuşmazlığı')
+    if status['published']==0 and not (keys-skipped):
+        return []
+    archive=json.loads((Path('production4_archive')/(day+'.json')).read_text(encoding='utf8'))
+    games=[]
+    for k in sorted(keys-skipped):
+        rec=archive['|'.join(k)]
+        f={n:rec['fixture'][n] for n in FIELDS}
+        t=datetime.fromisoformat(rec['captured_at'])
+        if (rec['model_version']!=status['model'] or f['date']!=day or not t.tzinfo or
+            t>now or t>=kickoff(f) or (f['league_code'],f['home'],f['away'])!=k):
+            raise ValueError('Geçersiz yayın kaydı')
+        games.append(f)
+    if len(games)!=status['published']:
+        raise ValueError('Eksik yayın kaydı')
+    return sorted(games,key=key)
+
 def run(clock=lambda:datetime.now(TR),reader=collect):
     from piyasa_view import render
-    state=json.loads((DOC/"rc13-status.json").read_text(encoding="utf8"))
     now=clock()
-    games=fixtures(state,now)
+    if (DOC/"production4-status.json").exists() or (DOC/"fixture-publication.json").exists():
+        games=published(now)
+        state={"protocol":"Package3-publication-v1"}
+    else:
+        state=json.loads((DOC/"rc13-status.json").read_text(encoding="utf8"))
+        games=fixtures(state,now)
     aliases=json.loads(Path("team_aliases.json").read_text(encoding="utf8"))
     path=DOC/"piyasa.json"
     try:
@@ -189,7 +220,12 @@ def run(clock=lambda:datetime.now(TR),reader=collect):
            DOC/"piyasa.csv":csv_text(data)}
     for name in ("index.html","rc13.html"):
         html=DOC/name
-        files[html]=nav(html.read_text(encoding="utf8"),name=="rc13.html")
+        if name=="rc13.html" and not html.exists():
+            continue
+        old=html.read_text(encoding="utf8")
+        if name=="rc13.html" and '<nav>' not in old and 'href="piyasa.html"' not in old:
+            continue
+        files[html]=nav(old,name=="rc13.html")
     for p,s in files.items():
         put(p,s)
     print("Piyasa Tahminleri",len(games),"maç",sum(bool(x["rows"]) for x in data["matches"]),"verili maç")

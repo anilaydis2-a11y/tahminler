@@ -20,6 +20,16 @@ ARCH=Path('rc13_shadow')
 FILES=('rc13_daily.py','rc13_model.py','rc13_policy.py','rc13_audit.py')
 ten=parent.prev.ten
 
+LEGACY_PROTOCOLS=(
+    "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
+    "5cfb39ae80d3d60dcf02a427eece89508e05ea4314910fa45f8270d83e75297f",
+)
+
+def policy_id(parent_id,files,rules,method):
+    # Identity describes the algorithm. Each fit has its own fingerprint and input snapshot.
+    routing={m:(v['model'],bool(v['enabled'])) for m,v in rules.items()}
+    return digest(['RC13-policy-v2',parent_id,files,routing,method])
+
 def capture(row,now):
     key=fixture_key(row['fixture'])
     path=ARCH/(digest(key)+'.json')
@@ -140,7 +150,8 @@ def execute():
     method='RC13' if trial['enabled'] else 'RC12'
     draw=trial if trial['enabled'] else signal(xd12,y['1X2']==1,learn,a,b,test)
     rates=xd if trial['enabled'] else xd12
-    protocol=digest([old['protocol'],{f:sha(Path(f)) for f in FILES},rules,method,draw['cut'],offsets])
+    protocol=policy_id(old['protocol'],{f:sha(Path(f)) for f in FILES},rules,method)
+    fit_id=digest([protocol,old['snapshot'],rules,method,draw['cut'],offsets])
     ARCH.mkdir(exist_ok=True)
     before,_,_=archive(matches,day,states,protocol)
     watch=monitor(before,day)
@@ -164,18 +175,28 @@ def execute():
             continue
         choices=explain(i,q,rules,masks,blocked,*live)
         trial_picks={m:labels[int(raw[m][i])] if raw[m][i]>=0 else 'PAS' for m,labels in LABELS.items()}
-        row=dict(fixture=f,protocol=protocol,parent_sha=sha(path),parent_time=p['captured'],inputs=p['inputs'],
+        row=dict(fixture=f,protocol=protocol,fit_id=fit_id,parent_sha=sha(path),parent_time=p['captured'],inputs=p['inputs'],
             snapshot=p['snapshot'],q=encode(q,i),trial=trial_picks,choices=choices,health=health(f,seen),
             draw=bool(draw['enabled'] and rates[i]>=draw['cut']),draw_p=float(rates[i]),method=method)
         added+=int(capture(row,datetime.now(TR)))
     events,today,counts=archive(matches,day,states,protocol)
+    groups={}
+    for prior in LEGACY_PROTOCOLS:
+        prior_events,prior_today,prior_counts=archive(matches,day,states,prior)
+        groups[prior]=dict(fixtures=prior_counts['fixtures'],settled=len(prior_events),
+                           pending=prior_counts['pending'],today=len(prior_today))
+        today.extend(prior_today)
+    today.sort(key=lambda r:fixture_key(r['fixture'])[4])
+    visible={fixture_key(r['fixture'])[:4] for r in today}
+    if len(visible)!=len(today):
+        raise ValueError("Duplicate RC13 daily fixture")
     current=datetime.now(TR)
     if str(current.date())!=day:
         raise ValueError('Day changed')
     ranked,candidates,allrows=lists(today,current)
-    data=dict(day=day,generated=current.isoformat(),protocol=protocol,active='Package3',promotion=False,
+    data=dict(day=day,generated=current.isoformat(),fit_id=fit_id,prior_groups=groups,protocol=protocol,active='Package3',promotion=False,
         inputs=old['inputs'],snapshot=old['snapshot'],counts=counts,settled=len(events),monitor=watch,
-        missing=sum(not (ARCH/(digest(matches[k]['key'])+'.json')).exists() for k in pending),
+        missing=len(set(pending)-visible),
         today=today,ranked=ranked,candidates=candidates,choices=allrows,recent=recent(events,day),
         test=result,draw=draw,method=method,draw_trial=trial,offsets=offsets,rules=rules,checks=checks,
         blocks=old['blocks'],legacy=legacy(),draw_live=[e for e in events if e['market']=='1X2' and e['draw']])

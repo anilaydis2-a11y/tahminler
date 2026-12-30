@@ -7,7 +7,7 @@ HERE=Path(__file__).resolve().parent
 MARK='data-site-tema="piyasa-v1"'
 NAV=[
     ("index","Günlük analiz"),("piyasa","Piyasa Tahminleri"),("daily-picks","Günün Önerileri"),
-    ("bulletin","Bülten"),("live-audit","Gerçekleşen Tahminler"),("rc13","RC13"),("reports","Raporlar")
+    ("bulletin","Bülten"),("live-audit","Gerçekleşen Tahminler"),("rc14","RC14"),("rc13","RC13"),("reports","Raporlar")
 ]
 TITLES={
     'index':'Günün maçları ve model olasılıkları',
@@ -149,7 +149,9 @@ def body_parts(page,body,context):
     return top,lead+links+body
 
 def theme(source,page,css,context=None):
-    if MARK in source or re.search(r'http-equiv=["\x27]?refresh',source,re.I):
+    if MARK in source:
+        return re.sub(r'<nav class="pt-nav"[^>]*>.*?</nav>',navigation(page),source,count=1,flags=re.S)
+    if re.search(r'http-equiv=["\x27]?refresh',source,re.I):
         return source
     # The legacy table builder iterates its header as a data row.
     # Only real numbers can be assigned to HTMLMeterElement.value.
@@ -191,7 +193,11 @@ def counters(folder):
         result['picks']=len(re.findall(r'<article\b[^>]*class="card pick"',(folder/'daily-picks.html').read_text(encoding='utf8')))
     try:
         data=json.loads((folder/'piyasa.json').read_text(encoding='utf8'))
-        state=json.loads((folder/'rc13-status.json').read_text(encoding='utf8'))
+        if data.get('protocol')=='Package3-publication-v1':
+            status=json.loads((folder/'production4-status.json').read_text(encoding='utf8'))
+            state={'day':status['date'],'protocol':data['protocol']}
+        else:
+            state=json.loads((folder/'rc13-status.json').read_text(encoding='utf8'))
         if data['day']==state['day'] and data['protocol']==state['protocol'] and not data['preview']:
             result['market']=sum(bool(m['rows']) for m in data['matches'])
     except (OSError,KeyError,TypeError,ValueError):

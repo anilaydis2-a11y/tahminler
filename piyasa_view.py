@@ -111,7 +111,7 @@ def render(d):
         add('<div class="note"><b id="count" aria-live="polite"></b> <span class="help">Birden çok kaynakta görünen seçenekler yeşil renkle öne çıkar. Kaynak filtresi, eşleşen seçeneğin diğer kaynaklarını da gösterir.</span></div>')
         add('<div id="none" class="empty" hidden>Bu filtrelere uyan maç bulunamadı.</div>')
     else:
-        add('<div class="empty"><h2>Bugün için analiz edilmiş maç bulunmuyor</h2><p>RC13 maç öncesi tahmin kaydettiğinde, eşleşen piyasa tercihleri burada görünecek.</p></div>')
+        add('<div class="empty"><h2>Bugün için analiz edilmiş maç bulunmuyor</h2><p>Günlük analiz yayımlandığında, eşleşen piyasa tercihleri burada görünecek.</p></div>')
     add('<details'+(' open' if not present else '')+'><summary>Kaynak durumu ve verilerin anlamı</summary><div class="sources">')
     for site,v in d["sources"].items():
         cls="ok" if v["status"]=="Alındı" else "wait"

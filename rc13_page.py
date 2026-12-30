@@ -57,7 +57,7 @@ tbody tr:hover{background:#f5fbf9}summary{cursor:pointer;font-weight:650;padding
         add(table('İY / MS|1|X|2',[[v]+[pct(row['q']['HTFT'][v+'/'+k]) for k in '1X2'] for v in '1X2']))
         add('<p>Doğrulanmış ilk 11 sayısı {lineups}/2 · Sakat {injury} · Cezalı {suspension} · Kadro dışı {excluded}</p>'.format(**health))
         add('<p>Sıfır, doğrulanmış bildirim bulunmadığını gösterir. Kadro verisi olasılıkları değiştirmez.</p></details>')
-    add('</section><section id="canli"><h2>Canlı sonuçlar</h2><p>Yalnızca maçtan önce arşivlenen ve sonucu kesinleşen kayıtlar. Eksik maç '+str(d['missing'])+' · Diğer protokol '+str(d['counts']['other'])+'</p>')
+    add('</section><section id="canli"><h2>Canlı sonuçlar</h2><p>Bu ölçüm yalnızca güncel protokolü kapsar. Günlük listede doğrulanmış eski kayıtlar da yer alır. Eksik maç '+str(d['missing'])+' · Diğer protokol '+str(d['counts']['other'])+'</p>')
     for days in (7,30,90):
         add('<details><summary>Son '+str(days)+' gün</summary>')
         add(table('Market|Kapsam|Model|Adet|Doğru|Başarı',[[r['market'],r['mode'],r['model'],r['n'],r['hits'],pct(r['accuracy'])] for r in d['recent'] if r['days']==days],'Henüz sonuçlanmış canlı tahmin yok.'))
