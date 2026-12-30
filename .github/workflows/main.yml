@@ -75,6 +75,9 @@ jobs:
           python rc8_results.py
           test -s docs/rc8-sources.json
 
+      - name: Dogrulanmis korner kayitlari
+        run: python rc14_results.py
+
       - name: Sonuc kapsami ve yerel CSV tamamlama
         run: python result_coverage.py
 
@@ -274,6 +277,7 @@ jobs:
         run: |
           python -m unittest test_rc10
           python rc10_daily.py
+          python rc14_gate.py
           for f in rc10.html rc10-status.json rc10-directions.csv rc10-classes.csv rc10-paired.csv rc10-weekly.csv rc10-picks.csv rc10-audit.csv; do
             test -s "docs/$f"
           done
@@ -331,7 +335,6 @@ jobs:
 
       - name: Piyasa Tahminleri
         id: piyasa
-        if: steps.rc13.outcome == 'success'
         continue-on-error: true
         env:
           PIYASA_OLEY_URL: ${{ secrets.PIYASA_OLEY_URL }}
@@ -342,6 +345,27 @@ jobs:
             test -s "docs/$f"
           done
           python -c "import json; d=json.load(open('docs/piyasa.json')); print('### Piyasa Tahminleri'); print('Maç',len(d['matches']),'· Veri bulunan',sum(bool(m['rows']) for m in d['matches'])); [print('-',k,v['status'],v['linked']) for k,v in d['sources'].items()]" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: RC14 kategori bazli paralel test
+        id: rc14
+        if: steps.rc13.outcome == 'success'
+        continue-on-error: true
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python -m unittest test_rc14
+          python rc14_daily.py
+          test -s docs/rc14-status.json
+          test -s docs/rc14.html
+          test -s docs/rc14-choices.csv
+          if compgen -G 'rc14_shadow/*.json' > /dev/null; then git add rc14_shadow; fi
+          python -c "import json; d=json.load(open('docs/rc14-status.json')); print('### RC14'); print('Aktif',d['active'],'· Maç',len(d['today']),'· Seçim',len(d['picks']),'· Eksik',d['missing'])" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: RC14 eksik rapor uyarisi
+        if: steps.rc14.outcome != 'success'
+        run: |
+          echo '<meta charset="utf-8"><h1>RC14</h1><p>Güncel deney raporu oluşturulamadı. Günlük analiz ve Package3 çalışmaya devam ediyor.</p>' > docs/rc14.html
 
       - name: Piyasa temasini tum raporlara uygula
         run: |
@@ -356,14 +380,15 @@ jobs:
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
 
-      - name: RC13 daily artifact
+      - name: RC14 daily artifact
         if: steps.rc13.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc13-1-tema
+          name: v40-rc14-p0-p1-p2
           path: |
             docs/*.html
             docs/piyasa.*
+            docs/rc14*
             docs/rc13*
             docs/rc12*
             docs/rc11*
@@ -457,6 +482,12 @@ jobs:
         if: steps.rc13.outcome == 'failure'
         run: |
           echo "::error::RC13 tamamlanamadi. Package3 aktif kaldi."
+          exit 1
+
+      - name: RC14 deney durumunu bildir
+        if: steps.rc14.outcome == 'failure'
+        run: |
+          echo "::error::RC14 tamamlanamadi. Aktif model degistirilmedi."
           exit 1
 
       - name: Piyasa raporu kontrolu
