@@ -1,0 +1,2661 @@
+{
+  "day": "2026-12-30",
+  "generated": "2026-12-30T14:37:10.514078+03:00",
+  "active": "Package3",
+  "promotion": false,
+  "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
+  "rules": {
+    "1X2": {
+      "n": 2385,
+      "hits": 1163,
+      "fixed": "1",
+      "fixed_hits": 1024,
+      "dominant": 0.6982790186744782,
+      "delta": 172,
+      "gain": 0.06384269337360393,
+      "test_gain": 0.05814833893484649,
+      "enabled": true,
+      "reasons": [],
+      "signals": {
+        "1": {
+          "cut": 0.5615677883638398,
+          "enabled": true,
+          "validation_n": 645,
+          "validation_hits": 420,
+          "reference": 0.43720248993042843,
+          "n": 542,
+          "hits": 339,
+          "actual": 1024,
+          "first": 1663
+        },
+        "X": {
+          "cut": 0.29082748795444696,
+          "enabled": true,
+          "validation_n": 444,
+          "validation_hits": 131,
+          "reference": 0.26949835225192237,
+          "n": 409,
+          "hits": 123,
+          "actual": 615,
+          "first": 9
+        },
+        "2": {
+          "cut": 0.3991152560890952,
+          "enabled": true,
+          "validation_n": 628,
+          "validation_hits": 314,
+          "reference": 0.2932991578176492,
+          "n": 550,
+          "hits": 276,
+          "actual": 746,
+          "first": 713
+        }
+      }
+    },
+    "HTFT": {
+      "n": 2385,
+      "hits": 707,
+      "fixed": "1/1",
+      "fixed_hits": 626,
+      "dominant": 0.6774075430245331,
+      "delta": 114,
+      "gain": 0.06474178303859081,
+      "test_gain": 0.05771570689405756,
+      "enabled": true,
+      "reasons": [],
+      "signals": {
+        "1/1": {
+          "cut": 0.33528137286611503,
+          "enabled": true,
+          "validation_n": 660,
+          "validation_hits": 283,
+          "reference": 0.26180886122299524,
+          "n": 557,
+          "hits": 223,
+          "actual": 626,
+          "first": 1604
+        },
+        "1/X": {
+          "cut": 0.06157638311910474,
+          "enabled": false,
+          "validation_n": 386,
+          "validation_hits": 25,
+          "reference": 0.0567557671182717,
+          "n": 474,
+          "hits": 20,
+          "actual": 125,
+          "first": 0
+        },
+        "1/2": {
+          "cut": 0.029369730876717206,
+          "enabled": false,
+          "validation_n": 504,
+          "validation_hits": 16,
+          "reference": 0.020505309410472353,
+          "n": 509,
+          "hits": 14,
+          "actual": 60,
+          "first": 0
+        },
+        "X/1": {
+          "cut": 0.19101072290012275,
+          "enabled": true,
+          "validation_n": 561,
+          "validation_hits": 98,
+          "reference": 0.14610032954961552,
+          "n": 411,
+          "hits": 77,
+          "actual": 334,
+          "first": 1
+        },
+        "X/X": {
+          "cut": 0.1834369798088258,
+          "enabled": true,
+          "validation_n": 454,
+          "validation_hits": 84,
+          "reference": 0.16294397656536067,
+          "n": 361,
+          "hits": 61,
+          "actual": 349,
+          "first": 80
+        },
+        "X/2": {
+          "cut": 0.14694085916594335,
+          "enabled": true,
+          "validation_n": 660,
+          "validation_hits": 103,
+          "reference": 0.10801904064445259,
+          "n": 503,
+          "hits": 79,
+          "actual": 249,
+          "first": 0
+        },
+        "2/1": {
+          "cut": 0.034817343073309664,
+          "enabled": false,
+          "validation_n": 573,
+          "validation_hits": 25,
+          "reference": 0.02929329915781765,
+          "n": 563,
+          "hits": 14,
+          "actual": 64,
+          "first": 0
+        },
+        "2/X": {
+          "cut": 0.06027234021138795,
+          "enabled": false,
+          "validation_n": 503,
+          "validation_hits": 28,
+          "reference": 0.049798608568290006,
+          "n": 566,
+          "hits": 38,
+          "actual": 141,
+          "first": 0
+        },
+        "2/2": {
+          "cut": 0.2296984161627499,
+          "enabled": true,
+          "validation_n": 590,
+          "validation_hits": 183,
+          "reference": 0.16477480776272427,
+          "n": 542,
+          "hits": 179,
+          "actual": 437,
+          "first": 700
+        }
+      }
+    },
+    "BTTS": {
+      "n": 2385,
+      "hits": 1301,
+      "fixed": "yes",
+      "fixed_hits": 1348,
+      "dominant": 0.6942511900402782,
+      "delta": -29,
+      "gain": 0.0019118465401779228,
+      "test_gain": 0.0023396363521783945,
+      "enabled": false,
+      "reasons": [
+        "Sabit tercihe karşı yetersiz fark"
+      ],
+      "signals": {
+        "no": {
+          "cut": 0.5215416611116543,
+          "enabled": false,
+          "validation_n": 438,
+          "validation_hits": 205,
+          "reference": 0.43939948736726475,
+          "n": 311,
+          "hits": 139,
+          "actual": 1037,
+          "first": 585
+        },
+        "yes": {
+          "cut": 0.5663013966312841,
+          "enabled": true,
+          "validation_n": 588,
+          "validation_hits": 367,
+          "reference": 0.5606005126327352,
+          "n": 649,
+          "hits": 395,
+          "actual": 1348,
+          "first": 1800
+        }
+      }
+    },
+    "OU 1.5": {
+      "n": 2385,
+      "hits": 1873,
+      "fixed": "over",
+      "fixed_hits": 1873,
+      "dominant": 1.0,
+      "delta": 0,
+      "gain": 0.009847399587710602,
+      "test_gain": 0.01183817382585562,
+      "enabled": false,
+      "reasons": [
+        "Tek yön yoğunluğu",
+        "Sabit tercihe karşı yetersiz fark"
+      ],
+      "signals": {
+        "under": {
+          "cut": 0.314029222930052,
+          "enabled": true,
+          "validation_n": 430,
+          "validation_hits": 134,
+          "reference": 0.2270230684730868,
+          "n": 306,
+          "hits": 97,
+          "actual": 512,
+          "first": 0
+        },
+        "over": {
+          "cut": 0.7995803578135576,
+          "enabled": true,
+          "validation_n": 581,
+          "validation_hits": 491,
+          "reference": 0.7729769315269133,
+          "n": 636,
+          "hits": 546,
+          "actual": 1873,
+          "first": 2385
+        }
+      }
+    },
+    "OU 2.5": {
+      "n": 2385,
+      "hits": 1332,
+      "fixed": "over",
+      "fixed_hits": 1325,
+      "dominant": 0.5159282314170633,
+      "delta": 49,
+      "gain": 0.010561595293731045,
+      "test_gain": 0.014819950539309847,
+      "enabled": true,
+      "reasons": [],
+      "signals": {
+        "under": {
+          "cut": 0.5691292043920118,
+          "enabled": true,
+          "validation_n": 416,
+          "validation_hits": 229,
+          "reference": 0.4621017942145734,
+          "n": 295,
+          "hits": 166,
+          "actual": 1060,
+          "first": 1031
+        },
+        "over": {
+          "cut": 0.5746954035485505,
+          "enabled": true,
+          "validation_n": 580,
+          "validation_hits": 358,
+          "reference": 0.5378982057854266,
+          "n": 651,
+          "hits": 426,
+          "actual": 1325,
+          "first": 1354
+        }
+      }
+    },
+    "OU 3.5": {
+      "n": 2385,
+      "hits": 1571,
+      "fixed": "under",
+      "fixed_hits": 1565,
+      "dominant": 0.975100695715855,
+      "delta": 16,
+      "gain": 0.010413306245003855,
+      "test_gain": 0.01991080388763677,
+      "enabled": false,
+      "reasons": [
+        "Tek yön yoğunluğu"
+      ],
+      "signals": {
+        "under": {
+          "cut": 0.7814690176642987,
+          "enabled": true,
+          "validation_n": 440,
+          "validation_hits": 346,
+          "reference": 0.7059685097034053,
+          "n": 264,
+          "hits": 203,
+          "actual": 1565,
+          "first": 2313
+        },
+        "over": {
+          "cut": 0.35044284764870365,
+          "enabled": true,
+          "validation_n": 542,
+          "validation_hits": 205,
+          "reference": 0.29403149029659464,
+          "n": 597,
+          "hits": 273,
+          "actual": 820,
+          "first": 72
+        }
+      }
+    },
+    "CORNER 8.5": {
+      "n": 2385,
+      "hits": 1523,
+      "fixed": "over",
+      "fixed_hits": 1529,
+      "dominant": 0.9831563529842549,
+      "delta": 4,
+      "gain": 0.007285665456252846,
+      "test_gain": 0.008948157614783434,
+      "enabled": false,
+      "reasons": [
+        "Tek yön yoğunluğu",
+        "Sabit tercihe karşı yetersiz fark"
+      ],
+      "signals": {
+        "under": {
+          "cut": 0.4235912892610858,
+          "enabled": true,
+          "validation_n": 525,
+          "validation_hits": 245,
+          "reference": 0.38410838520688395,
+          "n": 400,
+          "hits": 185,
+          "actual": 856,
+          "first": 26
+        },
+        "over": {
+          "cut": 0.6755573075077381,
+          "enabled": true,
+          "validation_n": 631,
+          "validation_hits": 443,
+          "reference": 0.615891614793116,
+          "n": 739,
+          "hits": 522,
+          "actual": 1529,
+          "first": 2359
+        }
+      }
+    },
+    "CORNER 9.5": {
+      "n": 2385,
+      "hits": 1340,
+      "fixed": "under",
+      "fixed_hits": 1118,
+      "dominant": 0.5507140241669718,
+      "delta": 152,
+      "gain": 0.007703630808164917,
+      "test_gain": 0.010512187730572324,
+      "enabled": true,
+      "reasons": [],
+      "signals": {
+        "under": {
+          "cut": 0.545953718937479,
+          "enabled": true,
+          "validation_n": 516,
+          "validation_hits": 312,
+          "reference": 0.49322592456975467,
+          "n": 390,
+          "hits": 221,
+          "actual": 1118,
+          "first": 929
+        },
+        "over": {
+          "cut": 0.5600342775833986,
+          "enabled": true,
+          "validation_n": 620,
+          "validation_hits": 368,
+          "reference": 0.5067740754302453,
+          "n": 719,
+          "hits": 427,
+          "actual": 1267,
+          "first": 1456
+        }
+      }
+    },
+    "CORNER 10.5": {
+      "n": 2385,
+      "hits": 1382,
+      "fixed": "under",
+      "fixed_hits": 1383,
+      "dominant": 0.947638227755401,
+      "delta": 1,
+      "gain": 0.008169983536298185,
+      "test_gain": 0.009629458360934597,
+      "enabled": false,
+      "reasons": [
+        "Sabit tercihe karşı yetersiz fark"
+      ],
+      "signals": {
+        "under": {
+          "cut": 0.6623430705907705,
+          "enabled": true,
+          "validation_n": 537,
+          "validation_hits": 382,
+          "reference": 0.6103991212010252,
+          "n": 390,
+          "hits": 262,
+          "actual": 1383,
+          "first": 2192
+        },
+        "over": {
+          "cut": 0.44236093182440794,
+          "enabled": true,
+          "validation_n": 639,
+          "validation_hits": 297,
+          "reference": 0.38960087879897476,
+          "n": 770,
+          "hits": 392,
+          "actual": 1002,
+          "first": 193
+        }
+      }
+    }
+  },
+  "periods": [
+    {
+      "n": 16018,
+      "start": "2022-07-15",
+      "end": "2025-06-01"
+    },
+    {
+      "n": 2496,
+      "start": "2025-08-01",
+      "end": "2025-12-30"
+    },
+    {
+      "n": 2731,
+      "start": "2026-01-01",
+      "end": "2026-05-31"
+    },
+    {
+      "n": 2385,
+      "start": "2026-08-07",
+      "end": "2026-12-28"
+    }
+  ],
+  "baseline": {
+    "1X2": {
+      "n": 2385,
+      "logloss": 1.0112382318132742,
+      "brier": 0.6053449076708382,
+      "accuracy": 0.4914046121593291,
+      "auc": null,
+      "baseline": {
+        "n": 2385,
+        "logloss": 1.0129906608466317,
+        "brier": 0.6066131424605816,
+        "accuracy": 0.4918238993710692,
+        "auc": null
+      },
+      "directions": {
+        "1": 1629,
+        "X": 0,
+        "2": 756
+      }
+    },
+    "HTFT": {
+      "n": 2385,
+      "logloss": 1.897406563135908,
+      "brier": 0.8109990924924937,
+      "accuracy": 0.30230607966457024,
+      "auc": null,
+      "baseline": {
+        "n": 2385,
+        "logloss": 1.8985191129692105,
+        "brier": 0.8110314031479403,
+        "accuracy": 0.3031446540880503,
+        "auc": null
+      },
+      "directions": {
+        "1/1": 1587,
+        "1/X": 0,
+        "1/2": 0,
+        "X/1": 0,
+        "X/X": 30,
+        "X/2": 0,
+        "2/1": 0,
+        "2/X": 0,
+        "2/2": 768
+      }
+    },
+    "BTTS": {
+      "n": 2385,
+      "logloss": 0.6793632753806043,
+      "brier": 0.2432197424976958,
+      "accuracy": 0.5681341719077568,
+      "auc": 0.5581095891194927,
+      "baseline": {
+        "n": 2385,
+        "logloss": 0.6793632753806043,
+        "brier": 0.2432197424976958,
+        "accuracy": 0.5681341719077568,
+        "auc": 0.5581095891194927
+      },
+      "directions": {
+        "no": 387,
+        "yes": 1998
+      }
+    },
+    "OU 1.5": {
+      "n": 2385,
+      "logloss": 0.5093160994381366,
+      "brier": 0.16502766798299234,
+      "accuracy": 0.7853249475890985,
+      "auc": 0.6038190736785904,
+      "baseline": {
+        "n": 2385,
+        "logloss": 0.5093160994381366,
+        "brier": 0.16502766798299234,
+        "accuracy": 0.7853249475890985,
+        "auc": 0.6038190736785904
+      },
+      "directions": {
+        "under": 0,
+        "over": 2385
+      }
+    },
+    "OU 2.5": {
+      "n": 2385,
+      "logloss": 0.6710638577411291,
+      "brier": 0.23916863452363168,
+      "accuracy": 0.5828092243186582,
+      "auc": 0.6028180847276611,
+      "baseline": {
+        "n": 2385,
+        "logloss": 0.6694767685039998,
+        "brier": 0.23842502007887278,
+        "accuracy": 0.579454926624738,
+        "auc": 0.6063068707725169
+      },
+      "directions": {
+        "under": 865,
+        "over": 1520
+      }
+    },
+    "OU 3.5": {
+      "n": 2385,
+      "logloss": 0.6291945980404564,
+      "brier": 0.2191133382044275,
+      "accuracy": 0.6612159329140461,
+      "auc": 0.6031520299228551,
+      "baseline": {
+        "n": 2385,
+        "logloss": 0.6299968494439137,
+        "brier": 0.219473140255446,
+        "accuracy": 0.6637316561844864,
+        "auc": 0.599851944206343
+      },
+      "directions": {
+        "under": 2281,
+        "over": 104
+      }
+    },
+    "CORNER 8.5": {
+      "n": 2385,
+      "logloss": 0.6474353464053485,
+      "brier": 0.22754372353785451,
+      "accuracy": 0.6381551362683439,
+      "auc": 0.5720830302622812,
+      "baseline": {
+        "n": 2385,
+        "logloss": 0.6474353464053485,
+        "brier": 0.22754372353785451,
+        "accuracy": 0.6381551362683439,
+        "auc": 0.5720830302622812
+      },
+      "directions": {
+        "under": 25,
+        "over": 2360
+      }
+    },
+    "CORNER 9.5": {
+      "n": 2385,
+      "logloss": 0.6853032948369434,
+      "brier": 0.24606212031425928,
+      "accuracy": 0.5584905660377358,
+      "auc": 0.5695824797071103,
+      "baseline": {
+        "n": 2385,
+        "logloss": 0.6853032948369434,
+        "brier": 0.24606212031425928,
+        "accuracy": 0.5584905660377358,
+        "auc": 0.5695824797071103
+      },
+      "directions": {
+        "under": 757,
+        "over": 1628
+      }
+    },
+    "CORNER 10.5": {
+      "n": 2385,
+      "logloss": 0.6737584184517071,
+      "brier": 0.24036792429556983,
+      "accuracy": 0.580293501048218,
+      "auc": 0.570623034480569,
+      "baseline": {
+        "n": 2385,
+        "logloss": 0.6736035929525636,
+        "brier": 0.24028076998628684,
+        "accuracy": 0.5861635220125786,
+        "auc": 0.570442628842099
+      },
+      "directions": {
+        "under": 2040,
+        "over": 345
+      }
+    }
+  },
+  "live": {
+    "1X2": {},
+    "HTFT": {},
+    "BTTS": {},
+    "OU 1.5": {},
+    "OU 2.5": {},
+    "OU 3.5": {},
+    "CORNER 8.5": {},
+    "CORNER 9.5": {},
+    "CORNER 10.5": {}
+  },
+  "fpl": "7/7 eşleşme",
+  "today": [
+    {
+      "fixture": {
+        "date": "2026-12-30",
+        "time": "22:30",
+        "home": "Coventry",
+        "away": "Brentford",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
+      "inputs": "90e7d03e96157fb6a1fdbd471e2b787c8f22e9f637d4df0470f1ca0d35313522",
+      "snapshot": "569bc7f156149a1f86e5d1cf759cad75a5da2ebbf6ec05fdf6b0c08917677010",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "parent_time": "2026-12-30T10:24:59.391241+03:00",
+      "parent": "d0e266dcab81d324dcdebc3169a9e30dfae8c17464af060c22754e162590d434",
+      "q": {
+        "1X2": {
+          "1": 0.28584876665515896,
+          "X": 0.2515139272198897,
+          "2": 0.4626373061249514
+        },
+        "HTFT": {
+          "1/1": 0.1358654904567891,
+          "1/X": 0.04432057162601159,
+          "1/2": 0.03919761673111787,
+          "X/1": 0.13388058842138673,
+          "X/X": 0.16331556208235082,
+          "X/2": 0.19046754197680443,
+          "2/1": 0.016102687776983118,
+          "2/X": 0.043877793511527256,
+          "2/2": 0.23297214741702912
+        },
+        "BTTS": {
+          "no": 0.5336542005282521,
+          "yes": 0.46634579947174787
+        },
+        "OU 1.5": {
+          "under": 0.29315058863530796,
+          "over": 0.706849411364692
+        },
+        "OU 2.5": {
+          "under": 0.5605659799077751,
+          "over": 0.4394340200922248
+        },
+        "OU 3.5": {
+          "under": 0.7665547000304106,
+          "over": 0.2334452999695894
+        },
+        "CORNER 8.5": {
+          "under": 0.31325688145272146,
+          "over": 0.6867431185472785
+        },
+        "CORNER 9.5": {
+          "under": 0.44562794860780164,
+          "over": 0.5543720513921984
+        },
+        "CORNER 10.5": {
+          "under": 0.5803898479593852,
+          "over": 0.41961015204061475
+        }
+      },
+      "choices": {
+        "1X2": {
+          "top": "2",
+          "selection": "2",
+          "signals": [
+            "2"
+          ],
+          "why": "İki model aynı yönde"
+        },
+        "HTFT": {
+          "top": "2/2",
+          "selection": "2/2",
+          "signals": [
+            "X/2",
+            "2/2"
+          ],
+          "why": "İki model aynı yönde"
+        },
+        "BTTS": {
+          "top": "no",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 1.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 2.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "OU 3.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu"
+        },
+        "CORNER 8.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "CORNER 9.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "CORNER 10.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        }
+      },
+      "captured": "2026-12-30T14:37:10.050454+03:00",
+      "checksum": "a54cdcdd2ec35dd7e4c64fa3cce9599bc9ba016cc00e8ef759e6dc2a7ca69153",
+      "context": {
+        "fpl": {
+          "event": 172,
+          "home": {
+            "flags": [
+              {
+                "name": "Awoniyi",
+                "code": "i",
+                "reported": "2026-11-21T16:30:05.778377Z"
+              },
+              {
+                "name": "Yirenkyi",
+                "code": "s",
+                "reported": "2026-12-27T16:00:07.032676Z"
+              }
+            ],
+            "regulars": [
+              "Rudoni",
+              "Torp",
+              "Rushworth",
+              "Sakamoto",
+              "Gboho",
+              "Mfuni",
+              "Pinnock",
+              "van Ewijk",
+              "Grimes",
+              "Thomas-Asante",
+              "Thomas"
+            ],
+            "samples": [
+              {
+                "id": 137,
+                "time": "2026-12-05T16:35:00Z",
+                "xg": 1.19
+              },
+              {
+                "id": 125,
+                "time": "2026-12-01T20:00:00Z",
+                "xg": 2.12
+              },
+              {
+                "id": 94,
+                "time": "2026-11-06T20:00:00Z",
+                "xg": 1.21
+              }
+            ],
+            "xg": 1.507
+          },
+          "away": {
+            "flags": [
+              {
+                "name": "Collins",
+                "code": "i",
+                "reported": "2026-11-16T19:00:05.204970Z"
+              },
+              {
+                "name": "Henry",
+                "code": "i",
+                "reported": "2026-10-27T16:30:09.444144Z"
+              },
+              {
+                "name": "Hickey",
+                "code": "i",
+                "reported": "2026-11-17T11:00:05.107723Z"
+              },
+              {
+                "name": "Schuster",
+                "code": "i",
+                "reported": "2026-12-11T15:00:06.153300Z"
+              },
+              {
+                "name": "Jensen",
+                "code": "i",
+                "reported": "2026-12-29T14:30:06.694813Z"
+              },
+              {
+                "name": "Wilson",
+                "code": "i",
+                "reported": "2026-11-28T16:30:05.448452Z"
+              }
+            ],
+            "regulars": [
+              "Van den Berg",
+              "Kayode",
+              "Lewis-Potter",
+              "Janelt",
+              "O.Dango",
+              "Ajer",
+              "Damsgaard",
+              "Anthony",
+              "Thiago",
+              "Kelleher",
+              "Yarmoliuk",
+              "M.Sangaré"
+            ],
+            "samples": [
+              {
+                "id": 167,
+                "time": "2026-12-26T15:00:00Z",
+                "xg": 1.04
+              },
+              {
+                "id": 145,
+                "time": "2026-12-12T15:00:00Z",
+                "xg": 1.77
+              },
+              {
+                "id": 133,
+                "time": "2026-12-05T20:00:00Z",
+                "xg": 2.23
+              },
+              {
+                "id": 103,
+                "time": "2026-11-23T20:00:00Z",
+                "xg": 2.56
+              },
+              {
+                "id": 92,
+                "time": "2026-11-08T14:00:00Z",
+                "xg": 0.58
+              }
+            ],
+            "xg": 1.636
+          }
+        },
+        "espn": {},
+        "status": "Kadro saati bekleniyor",
+        "manual": {
+          "xg": null,
+          "lineups": 0,
+          "probable": 0,
+          "absences": 0
+        }
+      }
+    },
+    {
+      "fixture": {
+        "date": "2026-12-30",
+        "time": "22:30",
+        "home": "Crystal Palace",
+        "away": "Bournemouth",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
+      "inputs": "90e7d03e96157fb6a1fdbd471e2b787c8f22e9f637d4df0470f1ca0d35313522",
+      "snapshot": "569bc7f156149a1f86e5d1cf759cad75a5da2ebbf6ec05fdf6b0c08917677010",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "parent_time": "2026-12-30T10:24:59.392373+03:00",
+      "parent": "3d3ba22858ea95124d8241b2ed6be253712ffa5325c5666285b0487c36ea2721",
+      "q": {
+        "1X2": {
+          "1": 0.16144288971271326,
+          "X": 0.22709690490988935,
+          "2": 0.6114602053773974
+        },
+        "HTFT": {
+          "1/1": 0.09788614505379915,
+          "1/X": 0.04903697895888376,
+          "1/2": 0.038769374036228384,
+          "X/1": 0.04934495083239951,
+          "X/X": 0.11202610457532289,
+          "X/2": 0.18918031238295033,
+          "2/1": 0.01421179382651461,
+          "2/X": 0.0660338213756827,
+          "2/2": 0.3835105189582187
+        },
+        "BTTS": {
+          "no": 0.44721756758389153,
+          "yes": 0.5527824324161085
+        },
+        "OU 1.5": {
+          "under": 0.23948149672450258,
+          "over": 0.7605185032754974
+        },
+        "OU 2.5": {
+          "under": 0.49657071586190027,
+          "over": 0.5034292841380997
+        },
+        "OU 3.5": {
+          "under": 0.7046309520652934,
+          "over": 0.29536904793470664
+        },
+        "CORNER 8.5": {
+          "under": 0.3462336208363569,
+          "over": 0.6537663791636431
+        },
+        "CORNER 9.5": {
+          "under": 0.4357056633055514,
+          "over": 0.5642943366944486
+        },
+        "CORNER 10.5": {
+          "under": 0.5369624390523355,
+          "over": 0.4630375609476644
+        }
+      },
+      "choices": {
+        "1X2": {
+          "top": "2",
+          "selection": "2",
+          "signals": [
+            "2"
+          ],
+          "why": "İki model aynı yönde"
+        },
+        "HTFT": {
+          "top": "2/2",
+          "selection": "2/2",
+          "signals": [
+            "X/2",
+            "2/2"
+          ],
+          "why": "İki model aynı yönde"
+        },
+        "BTTS": {
+          "top": "yes",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 1.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 2.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "OU 3.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu"
+        },
+        "CORNER 8.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "CORNER 9.5": {
+          "top": "over",
+          "selection": "over",
+          "signals": [],
+          "why": "İki model aynı yönde"
+        },
+        "CORNER 10.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        }
+      },
+      "captured": "2026-12-30T14:37:10.051095+03:00",
+      "checksum": "477f74e3b128ca6eb7546dbd89e87ed07b8b1924629820b73c33382ebbb91fa7",
+      "context": {
+        "fpl": {
+          "event": 173,
+          "home": {
+            "flags": [
+              {
+                "name": "Sarr",
+                "code": "i",
+                "reported": "2026-10-27T10:30:09.385934Z"
+              },
+              {
+                "name": "Doucouré",
+                "code": "d",
+                "reported": "2026-12-18T16:00:07.962804Z"
+              },
+              {
+                "name": "Mateta",
+                "code": "i",
+                "reported": "2026-12-20T16:00:07.049290Z"
+              },
+              {
+                "name": "Ahanor",
+                "code": "i",
+                "reported": "2026-12-18T15:00:06.993291Z"
+              },
+              {
+                "name": "Chilwell",
+                "code": "d",
+                "reported": "2026-12-20T16:00:07.509779Z"
+              },
+              {
+                "name": "Timber",
+                "code": "i",
+                "reported": "2026-12-18T15:00:07.016936Z"
+              }
+            ],
+            "regulars": [
+              "Kamada",
+              "Henderson",
+              "Canvot",
+              "Yeremy",
+              "Wharton",
+              "Richards",
+              "Mitchell",
+              "Disasi"
+            ],
+            "samples": [
+              {
+                "id": 163,
+                "time": "2026-12-27T19:00:00Z",
+                "xg": 0.54
+              },
+              {
+                "id": 144,
+                "time": "2026-12-13T19:00:00Z",
+                "xg": 1.89
+              },
+              {
+                "id": 124,
+                "time": "2026-12-02T19:30:00Z",
+                "xg": 1.23
+              },
+              {
+                "id": 90,
+                "time": "2026-10-31T17:30:00Z",
+                "xg": 0.15
+              }
+            ],
+            "xg": 0.953
+          },
+          "away": {
+            "flags": [
+              {
+                "name": "Truffert",
+                "code": "s",
+                "reported": "2026-12-26T16:30:06.788154Z"
+              },
+              {
+                "name": "Tóth.A",
+                "code": "i",
+                "reported": "2026-10-23T11:30:09.133819Z"
+              },
+              {
+                "name": "Sanchez",
+                "code": "i",
+                "reported": "2026-11-05T21:30:08.441541Z"
+              }
+            ],
+            "regulars": [
+              "Adams",
+              "Hill",
+              "Petrović",
+              "Silva",
+              "Rayan",
+              "Smith",
+              "Tavernier",
+              "Evanilson",
+              "Scott",
+              "Kluivert",
+              "Kroupi.Jr"
+            ],
+            "samples": [
+              {
+                "id": 170,
+                "time": "2026-12-26T15:00:00Z",
+                "xg": 0.96
+              },
+              {
+                "id": 141,
+                "time": "2026-12-13T14:00:00Z",
+                "xg": 1.74
+              },
+              {
+                "id": 122,
+                "time": "2026-12-02T20:15:00Z",
+                "xg": 1.45
+              },
+              {
+                "id": 115,
+                "time": "2026-11-29T14:05:00Z",
+                "xg": 1.86
+              },
+              {
+                "id": 96,
+                "time": "2026-11-08T14:00:00Z",
+                "xg": 2.23
+              }
+            ],
+            "xg": 1.648
+          }
+        },
+        "espn": {},
+        "status": "Kadro saati bekleniyor",
+        "manual": {
+          "xg": null,
+          "lineups": 0,
+          "probable": 0,
+          "absences": 0
+        }
+      }
+    },
+    {
+      "fixture": {
+        "date": "2026-12-30",
+        "time": "22:30",
+        "home": "Fulham",
+        "away": "Arsenal",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
+      "inputs": "90e7d03e96157fb6a1fdbd471e2b787c8f22e9f637d4df0470f1ca0d35313522",
+      "snapshot": "569bc7f156149a1f86e5d1cf759cad75a5da2ebbf6ec05fdf6b0c08917677010",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "parent_time": "2026-12-30T10:24:59.393395+03:00",
+      "parent": "e891e685c2acf0e29754cb974b4022daa5a90f93ccb04377c3d4b7e02f861342",
+      "q": {
+        "1X2": {
+          "1": 0.20047531585844172,
+          "X": 0.20813390067331466,
+          "2": 0.5913907834682436
+        },
+        "HTFT": {
+          "1/1": 0.11650503940924248,
+          "1/X": 0.043550708838982884,
+          "1/2": 0.036814769985434155,
+          "X/1": 0.06862357043634487,
+          "X/X": 0.1168636021055124,
+          "X/2": 0.23918889886960482,
+          "2/1": 0.0153467060128544,
+          "2/X": 0.04771958972881939,
+          "2/2": 0.3153871146132046
+        },
+        "BTTS": {
+          "no": 0.5583160672423291,
+          "yes": 0.44168393275767087
+        },
+        "OU 1.5": {
+          "under": 0.2441072789348414,
+          "over": 0.7558927210651586
+        },
+        "OU 2.5": {
+          "under": 0.46706936194823656,
+          "over": 0.5329306380517634
+        },
+        "OU 3.5": {
+          "under": 0.6902137595237476,
+          "over": 0.3097862404762524
+        },
+        "CORNER 8.5": {
+          "under": 0.352801552415161,
+          "over": 0.647198447584839
+        },
+        "CORNER 9.5": {
+          "under": 0.4786447432237647,
+          "over": 0.5213552567762353
+        },
+        "CORNER 10.5": {
+          "under": 0.5625515624662445,
+          "over": 0.43744843753375545
+        }
+      },
+      "choices": {
+        "1X2": {
+          "top": "2",
+          "selection": "2",
+          "signals": [
+            "2"
+          ],
+          "why": "İki model aynı yönde"
+        },
+        "HTFT": {
+          "top": "2/2",
+          "selection": "2/2",
+          "signals": [
+            "X/2",
+            "2/2"
+          ],
+          "why": "İki model aynı yönde"
+        },
+        "BTTS": {
+          "top": "no",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 1.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 2.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "OU 3.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu"
+        },
+        "CORNER 8.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "CORNER 9.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "CORNER 10.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        }
+      },
+      "captured": "2026-12-30T14:37:10.051729+03:00",
+      "checksum": "5661586dd8e2c8e64b1faef050c75224f7dd036ed19b5bc4aeb51c35bbf2a468",
+      "context": {
+        "fpl": {
+          "event": 175,
+          "home": {
+            "flags": [
+              {
+                "name": "Lecomte",
+                "code": "i",
+                "reported": "2026-11-20T11:30:05.525769Z"
+              },
+              {
+                "name": "Bobb",
+                "code": "i",
+                "reported": "2026-11-28T23:00:06.007355Z"
+              },
+              {
+                "name": "King",
+                "code": "i",
+                "reported": "2026-12-06T17:00:06.555944Z"
+              },
+              {
+                "name": "Sessegnon",
+                "code": "i",
+                "reported": "2026-12-06T14:30:06.458086Z"
+              }
+            ],
+            "regulars": [
+              "Berge",
+              "Leno",
+              "Muniz",
+              "Affengruber",
+              "Iwobi",
+              "Tete",
+              "Bassey",
+              "Charles",
+              "Robinson",
+              "Castagne"
+            ],
+            "samples": [
+              {
+                "id": 165,
+                "time": "2026-12-26T15:00:00Z",
+                "xg": 0.3
+              },
+              {
+                "id": 156,
+                "time": "2026-12-19T15:00:00Z",
+                "xg": 0.32
+              },
+              {
+                "id": 145,
+                "time": "2026-12-12T15:00:00Z",
+                "xg": 2.02
+              },
+              {
+                "id": 135,
+                "time": "2026-12-06T14:00:00Z",
+                "xg": 1.63
+              },
+              {
+                "id": 130,
+                "time": "2026-12-03T20:00:00Z",
+                "xg": 0.84
+              }
+            ],
+            "xg": 1.022
+          },
+          "away": {
+            "flags": [
+              {
+                "name": "Saka",
+                "code": "i",
+                "reported": "2026-10-21T20:30:09.540957Z"
+              }
+            ],
+            "regulars": [
+              "Havertz",
+              "Ødegaard",
+              "Rice",
+              "Gabriel",
+              "Calafiori",
+              "Raya",
+              "Bruno G.",
+              "Madueke",
+              "Tzolis",
+              "Konsa",
+              "J.Timber"
+            ],
+            "samples": [
+              {
+                "id": 163,
+                "time": "2026-12-27T19:00:00Z",
+                "xg": 1.34
+              },
+              {
+                "id": 141,
+                "time": "2026-12-13T14:00:00Z",
+                "xg": 3.71
+              },
+              {
+                "id": 140,
+                "time": "2026-12-06T16:30:00Z",
+                "xg": 0.92
+              },
+              {
+                "id": 109,
+                "time": "2026-11-21T17:30:00Z",
+                "xg": 1.49
+              },
+              {
+                "id": 91,
+                "time": "2026-11-07T15:00:00Z",
+                "xg": 1.27
+              }
+            ],
+            "xg": 1.746
+          }
+        },
+        "espn": {},
+        "status": "Kadro saati bekleniyor",
+        "manual": {
+          "xg": null,
+          "lineups": 0,
+          "probable": 0,
+          "absences": 0
+        }
+      }
+    },
+    {
+      "fixture": {
+        "date": "2026-12-30",
+        "time": "22:30",
+        "home": "Man United",
+        "away": "Sunderland",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
+      "inputs": "90e7d03e96157fb6a1fdbd471e2b787c8f22e9f637d4df0470f1ca0d35313522",
+      "snapshot": "569bc7f156149a1f86e5d1cf759cad75a5da2ebbf6ec05fdf6b0c08917677010",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "parent_time": "2026-12-30T10:24:59.395320+03:00",
+      "parent": "028095e19408b52fb205eafcdbcf48c3e28e4f83010c91c5500549c9a2ef99ca",
+      "q": {
+        "1X2": {
+          "1": 0.5745286219032395,
+          "X": 0.2316434355773722,
+          "2": 0.19382794251938829
+        },
+        "HTFT": {
+          "1/1": 0.36036594712437553,
+          "1/X": 0.05811844340225552,
+          "1/2": 0.018894173715596256,
+          "X/1": 0.18627702372289487,
+          "X/X": 0.12426996761630059,
+          "X/2": 0.08230279517756492,
+          "2/1": 0.027885651055969084,
+          "2/X": 0.04925502455881606,
+          "2/2": 0.09263097362622712
+        },
+        "BTTS": {
+          "no": 0.4579637858825587,
+          "yes": 0.5420362141174413
+        },
+        "OU 1.5": {
+          "under": 0.20194276305115877,
+          "over": 0.7980572369488412
+        },
+        "OU 2.5": {
+          "under": 0.4358117891235007,
+          "over": 0.5641882108764993
+        },
+        "OU 3.5": {
+          "under": 0.6620109244937724,
+          "over": 0.33798907550622764
+        },
+        "CORNER 8.5": {
+          "under": 0.3344713467444378,
+          "over": 0.6655286532555622
+        },
+        "CORNER 9.5": {
+          "under": 0.4240317871115331,
+          "over": 0.5759682128884669
+        },
+        "CORNER 10.5": {
+          "under": 0.5421718259052462,
+          "over": 0.4578281740947538
+        }
+      },
+      "choices": {
+        "1X2": {
+          "top": "1",
+          "selection": "1",
+          "signals": [
+            "1"
+          ],
+          "why": "İki model aynı yönde"
+        },
+        "HTFT": {
+          "top": "1/1",
+          "selection": "1/1",
+          "signals": [
+            "1/1"
+          ],
+          "why": "İki model aynı yönde"
+        },
+        "BTTS": {
+          "top": "yes",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 1.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 2.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "OU 3.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu"
+        },
+        "CORNER 8.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "CORNER 9.5": {
+          "top": "over",
+          "selection": "over",
+          "signals": [],
+          "why": "İki model aynı yönde"
+        },
+        "CORNER 10.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        }
+      },
+      "captured": "2026-12-30T14:37:10.052975+03:00",
+      "checksum": "8a5691240e5020d1b553ebc86a5f03300ee50cfaf0d999db9d66ced7de9822da",
+      "context": {
+        "fpl": {
+          "event": 178,
+          "home": {
+            "flags": [
+              {
+                "name": "Baleba",
+                "code": "i",
+                "reported": "2026-11-03T22:00:07.995956Z"
+              },
+              {
+                "name": "Dorgu",
+                "code": "d",
+                "reported": "2026-12-27T20:30:06.417195Z"
+              },
+              {
+                "name": "De Ligt",
+                "code": "d",
+                "reported": "2026-12-13T19:00:06.276940Z"
+              },
+              {
+                "name": "Martinez",
+                "code": "d",
+                "reported": "2026-12-07T15:00:06.115927Z"
+              },
+              {
+                "name": "Yoro",
+                "code": "i",
+                "reported": "2026-12-05T17:00:06.700257Z"
+              },
+              {
+                "name": "Cunha",
+                "code": "d",
+                "reported": "2026-12-27T16:30:06.882567Z"
+              },
+              {
+                "name": "Mount",
+                "code": "d",
+                "reported": "2026-12-29T16:30:06.227838Z"
+              },
+              {
+                "name": "Zirkzee",
+                "code": "d",
+                "reported": "2026-12-29T16:30:06.259275Z"
+              }
+            ],
+            "regulars": [
+              "Tielemans",
+              "B.Fernandes",
+              "Lammens",
+              "Shaw",
+              "Mbeumo",
+              "Mainoo",
+              "Maguire",
+              "Dalot"
+            ],
+            "samples": [
+              {
+                "id": 168,
+                "time": "2026-12-27T16:30:00Z",
+                "xg": 0.62
+              },
+              {
+                "id": 144,
+                "time": "2026-12-13T19:00:00Z",
+                "xg": 2.78
+              },
+              {
+                "id": 137,
+                "time": "2026-12-05T16:35:00Z",
+                "xg": 2.22
+              },
+              {
+                "id": 129,
+                "time": "2026-12-02T20:15:00Z",
+                "xg": 1.42
+              },
+              {
+                "id": 107,
+                "time": "2026-11-22T16:30:00Z",
+                "xg": 0.64
+              }
+            ],
+            "xg": 1.536
+          },
+          "away": {
+            "flags": [
+              {
+                "name": "Alderete",
+                "code": "d",
+                "reported": "2026-11-30T18:00:06.452930Z"
+              },
+              {
+                "name": "Meunier",
+                "code": "d",
+                "reported": "2026-12-26T20:30:06.863910Z"
+              },
+              {
+                "name": "E.Le Fée",
+                "code": "d",
+                "reported": "2026-11-29T17:00:06.022267Z"
+              },
+              {
+                "name": "Xhaka",
+                "code": "i",
+                "reported": "2026-11-08T14:30:09.504002Z"
+              },
+              {
+                "name": "Rigg",
+                "code": "d",
+                "reported": "2026-12-17T06:00:06.941588Z"
+              },
+              {
+                "name": "Talbi",
+                "code": "i",
+                "reported": "2026-12-13T15:00:06.260755Z"
+              },
+              {
+                "name": "N.Angulo",
+                "code": "s",
+                "reported": "2026-12-26T16:00:06.739632Z"
+              },
+              {
+                "name": "Brobbey",
+                "code": "i",
+                "reported": "2026-12-20T13:30:07.153216Z"
+              },
+              {
+                "name": "Browne",
+                "code": "i",
+                "reported": "2026-12-15T19:00:06.448648Z"
+              }
+            ],
+            "regulars": [
+              "O'Nien",
+              "Reinildo",
+              "Roefs",
+              "Mukiele",
+              "Hume",
+              "Ahoka",
+              "Sadiki",
+              "Isidor",
+              "Danso"
+            ],
+            "samples": [
+              {
+                "id": 164,
+                "time": "2026-12-26T15:00:00Z",
+                "xg": 1.05
+              },
+              {
+                "id": 150,
+                "time": "2026-12-13T14:00:00Z",
+                "xg": 2.26
+              },
+              {
+                "id": 138,
+                "time": "2026-12-06T14:00:00Z",
+                "xg": 1.03
+              },
+              {
+                "id": 120,
+                "time": "2026-11-29T14:05:00Z",
+                "xg": 0.72
+              },
+              {
+                "id": 101,
+                "time": "2026-11-21T15:00:00Z",
+                "xg": 0.25
+              }
+            ],
+            "xg": 1.062
+          }
+        },
+        "espn": {},
+        "status": "Kadro saati bekleniyor",
+        "manual": {
+          "xg": null,
+          "lineups": 0,
+          "probable": 0,
+          "absences": 0
+        }
+      }
+    },
+    {
+      "fixture": {
+        "date": "2026-12-30",
+        "time": "22:30",
+        "home": "Newcastle",
+        "away": "Nott'm Forest",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
+      "inputs": "90e7d03e96157fb6a1fdbd471e2b787c8f22e9f637d4df0470f1ca0d35313522",
+      "snapshot": "569bc7f156149a1f86e5d1cf759cad75a5da2ebbf6ec05fdf6b0c08917677010",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "parent_time": "2026-12-30T10:24:59.396274+03:00",
+      "parent": "a0c9d1e96e27b93c870a761659562eabf47ddbfe30e92a2ec25be8d71a6d7ec9",
+      "q": {
+        "1X2": {
+          "1": 0.5105779061708187,
+          "X": 0.23640499918655225,
+          "2": 0.2530170946426291
+        },
+        "HTFT": {
+          "1/1": 0.3316058858173249,
+          "1/X": 0.05278848989133088,
+          "1/2": 0.025745038780712,
+          "X/1": 0.147397760857215,
+          "X/X": 0.1312914030886432,
+          "X/2": 0.10201837448382457,
+          "2/1": 0.031574259496278706,
+          "2/X": 0.05232510620657817,
+          "2/2": 0.12525368137809256
+        },
+        "BTTS": {
+          "no": 0.4322187316728613,
+          "yes": 0.5677812683271387
+        },
+        "OU 1.5": {
+          "under": 0.21834669798881556,
+          "over": 0.7816533020111844
+        },
+        "OU 2.5": {
+          "under": 0.44921249822470355,
+          "over": 0.5507875017752965
+        },
+        "OU 3.5": {
+          "under": 0.7219740770627812,
+          "over": 0.2780259229372188
+        },
+        "CORNER 8.5": {
+          "under": 0.3334538880113683,
+          "over": 0.6665461119886317
+        },
+        "CORNER 9.5": {
+          "under": 0.4661970222699344,
+          "over": 0.5338029777300656
+        },
+        "CORNER 10.5": {
+          "under": 0.6116957767799556,
+          "over": 0.38830422322004443
+        }
+      },
+      "choices": {
+        "1X2": {
+          "top": "1",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "HTFT": {
+          "top": "1/1",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "BTTS": {
+          "top": "yes",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 1.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 2.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "OU 3.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu"
+        },
+        "CORNER 8.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "CORNER 9.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "CORNER 10.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        }
+      },
+      "captured": "2026-12-30T14:37:10.053589+03:00",
+      "checksum": "9c96b723bc003d410ae87bb7f67af4024901e807c01fdc7690067b07fa3e449b",
+      "context": {
+        "fpl": {
+          "event": 179,
+          "home": {
+            "flags": [
+              {
+                "name": "Thiaw",
+                "code": "d",
+                "reported": "2026-12-27T08:30:06.152378Z"
+              },
+              {
+                "name": "Livramento",
+                "code": "i",
+                "reported": "2026-12-06T14:30:06.617747Z"
+              }
+            ],
+            "regulars": [
+              "Hall",
+              "Burn",
+              "Horníček",
+              "Barnes",
+              "L.Miley",
+              "J.Ramsey",
+              "Willock",
+              "Osula",
+              "Elanga"
+            ],
+            "samples": [
+              {
+                "id": 147,
+                "time": "2026-12-12T15:00:00Z",
+                "xg": 1.13
+              },
+              {
+                "id": 138,
+                "time": "2026-12-06T14:00:00Z",
+                "xg": 1.28
+              },
+              {
+                "id": 129,
+                "time": "2026-12-02T20:15:00Z",
+                "xg": 1.97
+              },
+              {
+                "id": 112,
+                "time": "2026-11-29T14:05:00Z",
+                "xg": 1.0
+              },
+              {
+                "id": 109,
+                "time": "2026-11-21T17:30:00Z",
+                "xg": 1.7
+              }
+            ],
+            "xg": 1.416
+          },
+          "away": {
+            "flags": [
+              {
+                "name": "Muñoz",
+                "code": "d",
+                "reported": "2026-12-28T16:00:06.571461Z"
+              },
+              {
+                "name": "Jair Cunha",
+                "code": "d",
+                "reported": "2026-12-28T11:00:07.441291Z"
+              },
+              {
+                "name": "Wood",
+                "code": "i",
+                "reported": "2026-12-18T15:00:06.781277Z"
+              },
+              {
+                "name": "Schlager",
+                "code": "d",
+                "reported": "2026-12-28T16:00:06.987772Z"
+              }
+            ],
+            "regulars": [
+              "Gibbs-White",
+              "Murillo",
+              "Sels",
+              "Delap",
+              "Diomande",
+              "N.Williams",
+              "Ndoye",
+              "Yates",
+              "Igor Jesus"
+            ],
+            "samples": [
+              {
+                "id": 168,
+                "time": "2026-12-27T16:30:00Z",
+                "xg": 1.09
+              },
+              {
+                "id": 150,
+                "time": "2026-12-13T14:00:00Z",
+                "xg": 2.08
+              },
+              {
+                "id": 139,
+                "time": "2026-12-05T17:30:00Z",
+                "xg": 1.73
+              },
+              {
+                "id": 126,
+                "time": "2026-12-02T19:30:00Z",
+                "xg": 1.07
+              },
+              {
+                "id": 119,
+                "time": "2026-11-27T20:00:00Z",
+                "xg": 1.36
+              }
+            ],
+            "xg": 1.466
+          }
+        },
+        "espn": {},
+        "status": "Kadro saati bekleniyor",
+        "manual": {
+          "xg": null,
+          "lineups": 0,
+          "probable": 0,
+          "absences": 0
+        }
+      }
+    },
+    {
+      "fixture": {
+        "date": "2026-12-30",
+        "time": "23:15",
+        "home": "Aston Villa",
+        "away": "Liverpool",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
+      "inputs": "90e7d03e96157fb6a1fdbd471e2b787c8f22e9f637d4df0470f1ca0d35313522",
+      "snapshot": "569bc7f156149a1f86e5d1cf759cad75a5da2ebbf6ec05fdf6b0c08917677010",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "parent_time": "2026-12-30T10:24:59.390024+03:00",
+      "parent": "72265bf3d83d9dd55196112edb6477921d2070fe729589efb09c7245ca146419",
+      "q": {
+        "1X2": {
+          "1": 0.3997459486525754,
+          "X": 0.237808732320806,
+          "2": 0.3624453190266186
+        },
+        "HTFT": {
+          "1/1": 0.24284652961538766,
+          "1/X": 0.05375755266557062,
+          "1/2": 0.03055659478211853,
+          "X/1": 0.12942848491687053,
+          "X/X": 0.1288206071990755,
+          "X/2": 0.13652585306664267,
+          "2/1": 0.027470934120317172,
+          "2/X": 0.055230572456159886,
+          "2/2": 0.1953628711778574
+        },
+        "BTTS": {
+          "no": 0.43725218251112075,
+          "yes": 0.5627478174888793
+        },
+        "OU 1.5": {
+          "under": 0.23264768411485104,
+          "over": 0.767352315885149
+        },
+        "OU 2.5": {
+          "under": 0.4394727247715786,
+          "over": 0.5605272752284214
+        },
+        "OU 3.5": {
+          "under": 0.6846833927173297,
+          "over": 0.31531660728267025
+        },
+        "CORNER 8.5": {
+          "under": 0.3265651446525619,
+          "over": 0.6734348553474381
+        },
+        "CORNER 9.5": {
+          "under": 0.4406232245235795,
+          "over": 0.5593767754764205
+        },
+        "CORNER 10.5": {
+          "under": 0.5533153711544581,
+          "over": 0.44668462884554194
+        }
+      },
+      "choices": {
+        "1X2": {
+          "top": "1",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "HTFT": {
+          "top": "1/1",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "BTTS": {
+          "top": "yes",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 1.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 2.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "OU 3.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu"
+        },
+        "CORNER 8.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "CORNER 9.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "CORNER 10.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        }
+      },
+      "captured": "2026-12-30T14:37:10.049678+03:00",
+      "checksum": "95ec60932d6fb7d4aaab5ce11384c003ca72d932379c29388a64ceaee9989040",
+      "context": {
+        "fpl": {
+          "event": 171,
+          "home": {
+            "flags": [
+              {
+                "name": "Lindelöf",
+                "code": "d",
+                "reported": "2026-12-13T18:00:05.153898Z"
+              },
+              {
+                "name": "Alysson",
+                "code": "d",
+                "reported": "2026-12-26T12:00:06.193144Z"
+              },
+              {
+                "name": "Gomes",
+                "code": "s",
+                "reported": "2026-12-21T21:30:05.731548Z"
+              },
+              {
+                "name": "Goretzka",
+                "code": "i",
+                "reported": "2026-12-13T17:00:05.801147Z"
+              }
+            ],
+            "regulars": [
+              "N.Jackson",
+              "Manzambi",
+              "Suzuki",
+              "Maatsen",
+              "Kamara",
+              "Harwood-Bellis",
+              "Cash",
+              "McGinn",
+              "Pau"
+            ],
+            "samples": [
+              {
+                "id": 161,
+                "time": "2026-12-26T12:30:00Z",
+                "xg": 1.69
+              },
+              {
+                "id": 155,
+                "time": "2026-12-21T20:00:00Z",
+                "xg": 1.41
+              },
+              {
+                "id": 121,
+                "time": "2026-12-02T20:15:00Z",
+                "xg": 1.68
+              },
+              {
+                "id": 101,
+                "time": "2026-11-21T15:00:00Z",
+                "xg": 1.04
+              }
+            ],
+            "xg": 1.455
+          },
+          "away": {
+            "flags": [
+              {
+                "name": "Virgil",
+                "code": "d",
+                "reported": "2026-12-10T07:00:06.082425Z"
+              },
+              {
+                "name": "Kerkez",
+                "code": "s",
+                "reported": "2026-12-26T19:30:06.293423Z"
+              },
+              {
+                "name": "Gakpo",
+                "code": "d",
+                "reported": "2026-12-26T17:30:06.817852Z"
+              },
+              {
+                "name": "Gravenberch",
+                "code": "i",
+                "reported": "2026-11-03T17:00:09.626695Z"
+              },
+              {
+                "name": "Endo",
+                "code": "i",
+                "reported": "2026-12-15T15:30:05.386794Z"
+              },
+              {
+                "name": "Barcola",
+                "code": "d",
+                "reported": "2026-12-26T17:30:07.157574Z"
+              }
+            ],
+            "regulars": [
+              "Szoboszlai",
+              "A.Becker",
+              "Jacquet",
+              "Isak",
+              "Mac Allister",
+              "Wirtz",
+              "Nyoni",
+              "Munoz",
+              "Araujo"
+            ],
+            "samples": [
+              {
+                "id": 166,
+                "time": "2026-12-26T17:30:00Z",
+                "xg": 2.91
+              },
+              {
+                "id": 157,
+                "time": "2026-12-19T17:30:00Z",
+                "xg": 1.65
+              },
+              {
+                "id": 148,
+                "time": "2026-12-12T15:00:00Z",
+                "xg": 2.5
+              },
+              {
+                "id": 134,
+                "time": "2026-12-05T12:30:00Z",
+                "xg": 0.65
+              },
+              {
+                "id": 114,
+                "time": "2026-11-29T12:00:00Z",
+                "xg": 1.59
+              }
+            ],
+            "xg": 1.86
+          }
+        },
+        "espn": {},
+        "status": "Kadro saati bekleniyor",
+        "manual": {
+          "xg": null,
+          "lineups": 0,
+          "probable": 0,
+          "absences": 0
+        }
+      }
+    },
+    {
+      "fixture": {
+        "date": "2026-12-30",
+        "time": "23:15",
+        "home": "Ipswich",
+        "away": "Chelsea",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
+      "inputs": "90e7d03e96157fb6a1fdbd471e2b787c8f22e9f637d4df0470f1ca0d35313522",
+      "snapshot": "569bc7f156149a1f86e5d1cf759cad75a5da2ebbf6ec05fdf6b0c08917677010",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "parent_time": "2026-12-30T10:24:59.394369+03:00",
+      "parent": "ee8d7f60f26e12cf1deed241a42dd9dec80089a1ec7b39ce191541759b5ceb4e",
+      "q": {
+        "1X2": {
+          "1": 0.18565852050060633,
+          "X": 0.23055574553614783,
+          "2": 0.5837857339632458
+        },
+        "HTFT": {
+          "1/1": 0.1049104893801279,
+          "1/X": 0.0485497307515833,
+          "1/2": 0.03313508024887501,
+          "X/1": 0.06253546862426924,
+          "X/X": 0.1277892226652668,
+          "X/2": 0.21818700703842375,
+          "2/1": 0.018212562496209193,
+          "2/X": 0.05421679211929773,
+          "2/2": 0.332463646675947
+        },
+        "BTTS": {
+          "no": 0.4635541820223241,
+          "yes": 0.5364458179776759
+        },
+        "OU 1.5": {
+          "under": 0.2029371842834492,
+          "over": 0.7970628157165508
+        },
+        "OU 2.5": {
+          "under": 0.46215842200256096,
+          "over": 0.537841577997439
+        },
+        "OU 3.5": {
+          "under": 0.6919265376349335,
+          "over": 0.3080734623650665
+        },
+        "CORNER 8.5": {
+          "under": 0.3769230061383144,
+          "over": 0.6230769938616856
+        },
+        "CORNER 9.5": {
+          "under": 0.5311473969809042,
+          "over": 0.46885260301909587
+        },
+        "CORNER 10.5": {
+          "under": 0.6292070021461296,
+          "over": 0.3707929978538704
+        }
+      },
+      "choices": {
+        "1X2": {
+          "top": "2",
+          "selection": "2",
+          "signals": [
+            "2"
+          ],
+          "why": "İki model aynı yönde"
+        },
+        "HTFT": {
+          "top": "2/2",
+          "selection": "2/2",
+          "signals": [
+            "X/2",
+            "2/2"
+          ],
+          "why": "İki model aynı yönde"
+        },
+        "BTTS": {
+          "top": "yes",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 1.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 2.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "OU 3.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu"
+        },
+        "CORNER 8.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "CORNER 9.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "CORNER 10.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        }
+      },
+      "captured": "2026-12-30T14:37:10.052367+03:00",
+      "checksum": "d83478ca7c86bfa4d049c34cc0a7b69166bb68c2d9b1bb40b2527805193f1935",
+      "context": {
+        "fpl": {
+          "event": 177,
+          "home": {
+            "flags": [
+              {
+                "name": "Furlong",
+                "code": "i",
+                "reported": "2026-12-04T14:30:06.267186Z"
+              },
+              {
+                "name": "Palacios",
+                "code": "i",
+                "reported": "2026-12-04T14:30:06.538624Z"
+              }
+            ],
+            "regulars": [
+              "Ouattara",
+              "Walton",
+              "Diop",
+              "O'Shea",
+              "Davis",
+              "Florentino",
+              "Lukić",
+              "Fatawu",
+              "Enciso",
+              "Greaves",
+              "Emersonn"
+            ],
+            "samples": [
+              {
+                "id": 167,
+                "time": "2026-12-26T15:00:00Z",
+                "xg": 1.27
+              },
+              {
+                "id": 154,
+                "time": "2026-12-20T14:00:00Z",
+                "xg": 1.39
+              },
+              {
+                "id": 147,
+                "time": "2026-12-12T15:00:00Z",
+                "xg": 0.76
+              },
+              {
+                "id": 136,
+                "time": "2026-12-05T15:00:00Z",
+                "xg": 0.44
+              },
+              {
+                "id": 125,
+                "time": "2026-12-01T20:00:00Z",
+                "xg": 1.08
+              }
+            ],
+            "xg": 0.988
+          },
+          "away": {
+            "flags": [
+              {
+                "name": "James",
+                "code": "i",
+                "reported": "2026-10-10T13:30:08.699019Z"
+              },
+              {
+                "name": "Hato",
+                "code": "i",
+                "reported": "2026-10-29T22:00:09.909621Z"
+              },
+              {
+                "name": "Palestra",
+                "code": "i",
+                "reported": "2026-12-29T14:00:06.433547Z"
+              },
+              {
+                "name": "João Pedro",
+                "code": "d",
+                "reported": "2026-12-27T15:30:06.955008Z"
+              },
+              {
+                "name": "Emegha",
+                "code": "i",
+                "reported": "2026-12-12T18:00:05.679898Z"
+              },
+              {
+                "name": "Anselmino",
+                "code": "i",
+                "reported": "2026-12-01T14:30:05.580941Z"
+              }
+            ],
+            "regulars": [
+              "Caicedo",
+              "Rogers",
+              "Lavia",
+              "Neto",
+              "Chavarria",
+              "Martinez",
+              "Acheampong",
+              "Colwill",
+              "Palmer",
+              "Welbeck"
+            ],
+            "samples": [
+              {
+                "id": 155,
+                "time": "2026-12-21T20:00:00Z",
+                "xg": 1.44
+              },
+              {
+                "id": 149,
+                "time": "2026-12-12T17:30:00Z",
+                "xg": 1.52
+              },
+              {
+                "id": 134,
+                "time": "2026-12-05T12:30:00Z",
+                "xg": 2.91
+              },
+              {
+                "id": 124,
+                "time": "2026-12-02T19:30:00Z",
+                "xg": 1.86
+              },
+              {
+                "id": 119,
+                "time": "2026-11-27T20:00:00Z",
+                "xg": 1.19
+              }
+            ],
+            "xg": 1.784
+          }
+        },
+        "espn": {},
+        "status": "Kadro saati bekleniyor",
+        "manual": {
+          "xg": null,
+          "lineups": 0,
+          "probable": 0,
+          "absences": 0
+        }
+      }
+    },
+    {
+      "fixture": {
+        "date": "2026-12-30",
+        "time": "23:15",
+        "home": "Estoril",
+        "away": "Alverca",
+        "league_code": "P1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
+      "inputs": "90e7d03e96157fb6a1fdbd471e2b787c8f22e9f637d4df0470f1ca0d35313522",
+      "snapshot": "569bc7f156149a1f86e5d1cf759cad75a5da2ebbf6ec05fdf6b0c08917677010",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "parent_time": "2026-12-30T10:24:59.397183+03:00",
+      "parent": "f3132fcc81247202a1e65cefc358e18791d213c1ee6350cb4f1b5ef73c100fac",
+      "q": {
+        "1X2": {
+          "1": 0.3554162866722178,
+          "X": 0.25431673376385633,
+          "2": 0.39026697956392586
+        },
+        "HTFT": {
+          "1/1": 0.19802120177694194,
+          "1/X": 0.058997570086536714,
+          "1/2": 0.024887211958961653,
+          "X/1": 0.13965060197956622,
+          "X/X": 0.14871659928778042,
+          "X/2": 0.12164661985880268,
+          "2/1": 0.01774448291570968,
+          "2/X": 0.046602564389539206,
+          "2/2": 0.2437331477461615
+        },
+        "BTTS": {
+          "no": 0.5280560613553452,
+          "yes": 0.4719439386446548
+        },
+        "OU 1.5": {
+          "under": 0.3210020536147459,
+          "over": 0.6789979463852541
+        },
+        "OU 2.5": {
+          "under": 0.5358571822207783,
+          "over": 0.46414281777922173
+        },
+        "OU 3.5": {
+          "under": 0.7678437996904763,
+          "over": 0.23215620030952364
+        },
+        "CORNER 8.5": {
+          "under": 0.4103743398084402,
+          "over": 0.5896256601915598
+        },
+        "CORNER 9.5": {
+          "under": 0.5343583430174561,
+          "over": 0.46564165698254384
+        },
+        "CORNER 10.5": {
+          "under": 0.6325526649675132,
+          "over": 0.36744733503248683
+        }
+      },
+      "choices": {
+        "1X2": {
+          "top": "2",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "HTFT": {
+          "top": "2/2",
+          "selection": "2/2",
+          "signals": [
+            "2/2"
+          ],
+          "why": "İki model aynı yönde"
+        },
+        "BTTS": {
+          "top": "no",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 1.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "OU 2.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "OU 3.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu"
+        },
+        "CORNER 8.5": {
+          "top": "over",
+          "selection": null,
+          "signals": [],
+          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
+        },
+        "CORNER 9.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Sinyal eşiği karşılanmadı"
+        },
+        "CORNER 10.5": {
+          "top": "under",
+          "selection": null,
+          "signals": [],
+          "why": "Sabit tercihe karşı yetersiz fark"
+        }
+      },
+      "captured": "2026-12-30T14:37:10.054189+03:00",
+      "checksum": "8ba549f3a856aaa9ce026e89a382eaf3b6bd4975113dc342b5fd665b20ed7846",
+      "context": {
+        "fpl": null,
+        "espn": {},
+        "status": "Kadro saati bekleniyor",
+        "manual": {
+          "xg": null,
+          "lineups": 0,
+          "probable": 0,
+          "absences": 0
+        }
+      }
+    }
+  ],
+  "previous": [
+    {
+      "protocol": "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb",
+      "fixtures": 72,
+      "settled": 648,
+      "pending": 0,
+      "hits": 367
+    },
+    {
+      "protocol": "5cfb39ae80d3d60dcf02a427eece89508e05ea4314910fa45f8270d83e75297f",
+      "fixtures": 13,
+      "settled": 45,
+      "pending": 72,
+      "hits": 22
+    },
+    {
+      "protocol": "3df381aad8df4f3fe09a8ad0e4fe04931dca846692d2cbcaee0b7dfcc6ba3c0d",
+      "fixtures": 0,
+      "settled": 0,
+      "pending": 0,
+      "hits": 0
+    }
+  ],
+  "selected": 13
+}
