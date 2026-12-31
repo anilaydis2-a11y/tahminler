@@ -7,7 +7,7 @@ HERE=Path(__file__).resolve().parent
 MARK='data-site-tema="piyasa-v1"'
 NAV=[
     ("index","Günlük analiz"),("piyasa","Piyasa Tahminleri"),("daily-picks","Günün Önerileri"),
-    ("bulletin","Bülten"),("live-audit","Gerçekleşen Tahminler"),("rc16","RC16"),("rc15","RC15"),("rc14","RC14"),("rc13","RC13"),("reports","Raporlar")
+    ("bulletin","Bülten"),("live-audit","Gerçekleşen Tahminler"),("rc17","RC17"),("rc16","RC16"),("rc15","RC15"),("rc14","RC14"),("rc13","RC13"),("reports","Raporlar")
 ]
 TITLES={
     'index':'Günün maçları ve model olasılıkları',
