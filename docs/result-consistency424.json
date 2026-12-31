@@ -92,8 +92,13 @@
     },
     {
       "date": "2026-12-30",
-      "status": "Bekleyen/eşleşmeyen",
-      "count": 72
+      "status": "Doğru",
+      "count": 45
+    },
+    {
+      "date": "2026-12-30",
+      "status": "Yanlış",
+      "count": 27
     }
   ],
   "cache_incomplete_rows": 0,

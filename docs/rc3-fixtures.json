@@ -1,67 +1,12 @@
 {
-  "matched": 3,
-  "local": 3,
-  "external": 3,
+  "matched": 0,
+  "local": 0,
+  "external": 0,
   "errors": [],
-  "rows": [
-    {
-      "league": "E0",
-      "local": [
-        [
-          "Aston Villa",
-          "Liverpool",
-          "23:15"
-        ]
-      ],
-      "espn": [
-        [
-          "Aston Villa",
-          "Liverpool",
-          "23:15"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "E0",
-      "local": [
-        [
-          "Ipswich",
-          "Chelsea",
-          "23:15"
-        ]
-      ],
-      "espn": [
-        [
-          "Ipswich Town",
-          "Chelsea",
-          "23:15"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "P1",
-      "local": [
-        [
-          "Estoril",
-          "Alverca",
-          "23:15"
-        ]
-      ],
-      "espn": [
-        [
-          "Estoril",
-          "Alverca",
-          "23:15"
-        ]
-      ],
-      "state": "matched"
-    }
-  ],
-  "all_agree": true,
-  "reference": "2026-12-30T22:55:21.715226+03:00",
+  "rows": [],
+  "all_agree": false,
+  "reference": "2026-12-31T08:01:00.859715+03:00",
   "provider": "ESPN",
   "leagues": 14,
-  "checked": "2026-12-30T22:55:45.913165+03:00"
+  "checked": "2026-12-31T08:01:34.705604+03:00"
 }
