@@ -1,0 +1,110 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RC17 · Yön analizi</title><style>.direction{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px}
+.direction strong{font-size:17px}.direction small{color:#466279}
+.triplet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:12px auto}
+.triplet div{border-radius:9px;background:#eff5fa;padding:10px 2px;font-size:12px;text-align:center}
+.triplet b{display:block;color:#16465b;font-size:15px;margin:4px 0}.triplet span{color:#076456}
+td,th{text-align:left;white-space:nowrap}section{scroll-margin-top:12px}summary{cursor:pointer;color:#056557;font-weight:600}
+article{padding:16px 0;border-top:1px solid #dde8ec}h3{margin-top:22px}
+@media(max-width:600px){.triplet b{font-size:12px}.triplet div{font-size:11px}
+#pt-content .joint :is(.pt-table,.scroll){padding:0!important;margin:4px 0!important}
+#pt-content .joint table{width:100%!important;min-width:0!important;table-layout:fixed}
+#pt-content .joint :is(th,td){padding:8px 1px!important;font-size:11px!important;text-align:center}
+#pt-content .joint :is(td,th):first-child{width:28%!important}}</style><style data-site-tema="piyasa-v1">/* Piyasa Tahminleri • ortak menü */
+nav.pt-nav{display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:0 22px;border:0;border-bottom:1px solid #ffffff30;margin:0;padding:0;background:transparent;font:14px/1.5 system-ui,sans-serif}
+nav.pt-nav a{margin:0;padding:14px 0;background:transparent;border:0;border-radius:0;color:#d5e3f3;text-decoration:none;font:inherit;white-space:nowrap}
+nav.pt-nav a[aria-current]{border-bottom:3px solid #60d7c5;color:white}
+nav.pt-nav a:hover,nav.pt-nav a:focus-visible{color:#95ebd6}
+:focus-visible{outline:3px solid #218ac8;outline-offset:3px}
+header :focus-visible{outline-color:#95ebd6}
+@media(max-width:860px){nav.pt-nav{gap:0 16px}nav.pt-nav a{padding:10px 0;font-size:13px}}
+@media(max-width:540px){nav.pt-nav{gap:0 14px;padding:5px 0}nav.pt-nav a{padding:7px 0;font-size:12px}}
+/* CONTENT */
+body.pt-site{--bg:#f3f6fa;--card:#fff;--tx:#152f49;--muted:#597086;--line:#dce5ed;--accent:#1c4c97;--soft:#eef4fa;--sea:#00695e;color-scheme:light;max-width:none;margin:0;padding:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.pt-site *{box-sizing:border-box}
+.pt-site header.pt-head{position:static;border:0;border-radius:0;background:#102d49;color:white;padding:0;margin:0;max-width:none;box-shadow:none}
+.pt-head>.pt-inner,#pt-content{max-width:1140px;margin:auto;padding:0 24px;width:100%}
+.pt-head .pt-title{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:26px 0 42px;overflow-wrap:anywhere}
+.pt-title h1{font-size:clamp(26px,4vw,37px);color:white;letter-spacing:-1px;line-height:1.2;margin:0;font-weight:700}
+.pt-title p{margin:6px 0 0;color:#c6d8ea;font-size:14px}
+.pt-title .pt-time{color:#95ebd6;font-size:14px}
+#pt-content{padding-bottom:48px;display:flow-root;overflow-wrap:anywhere}
+#pt-content main{width:100%;max-width:none;padding:0;margin:0}
+#pt-content [hidden]{display:none!important}
+#pt-content :is(h2,h3){color:var(--tx);line-height:1.3;margin:16px 0 8px;letter-spacing:-.3px;font-size:20px}
+#pt-content h3{font-size:16px}
+#pt-content a{color:var(--accent);text-underline-offset:3px}
+#pt-content a:hover{color:var(--sea)}
+#pt-content :is(section,article,.card,details,.pt-table,.pt-links,.filters,.pt-stats>div,.cards>div){margin:16px 0;background:white;border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:none;min-width:0;max-width:100%}
+#pt-content :is(section,article,.card)>:first-child{margin-top:0}
+#pt-content :is(section,article,.card)>:last-child{margin-bottom:0}
+#pt-content :is(.pt-stats,.cards){display:grid;grid-template-columns:repeat(auto-fit,minmax(144px,1fr));gap:10px;margin:0 0 16px}
+#pt-content :is(.pt-stats,.cards)>:is(div,article){display:flex;flex-direction:column;padding:14px 18px;margin:0;color:#627489;font-size:13px}
+#pt-content :is(.pt-stats,.cards)>*>:is(strong,b){order:-1;display:block;font-size:25px;color:var(--tx);line-height:1.2}
+#pt-content>:first-child:is(.pt-stats,.pt-links,.cards,.card,section,details),#pt-content>main:first-child>:first-child:is(.cards,section){margin-top:-20px}
+#pt-content .pt-links{display:flex;flex-wrap:wrap;gap:8px;padding:12px;align-items:center}
+#pt-content :is(.pt-links a,.navbutton,.pill){display:inline-block;background:var(--soft);border:0;border-radius:7px;font-size:13px;font-weight:600;padding:7px 11px;color:#225071;text-decoration:none}
+#pt-content :is(.pt-links a,.navbutton):hover{background:#dcf6ee;color:var(--sea)}
+#pt-content details{padding:14px 18px}
+#pt-content summary{color:var(--sea);cursor:pointer;font-weight:650;padding:0}
+#pt-content details>.pt-links{margin:14px 0 0;padding:0;border:0}
+#pt-content .pt-empty{padding:26px}
+#pt-content .pt-empty>.pt-links{border:0;padding:0}
+#pt-content .note{background:#e5eef7;color:#3b5872;font-size:13px;padding:12px 16px;border-radius:10px}
+#pt-content :is(.muted,.meta,.small,article.card[data-day]>p){color:var(--muted);font-size:13px}
+#pt-content :is(.controls,.filters,section:has(>label)){display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+#pt-content :is(.controls,.filters,section)>label{flex:1;min-width:min(145px,100%);margin:0}
+#pt-content label{display:grid;gap:5px;color:#476079;font-size:12px;font-weight:650;max-width:100%}
+#pt-content>label{max-width:270px;margin:14px 0}
+#pt-content :is(input,select,button){font:14px system-ui;min-width:0;max-width:100%;width:100%;height:39px;padding:0 10px;background:white;border:1px solid #bfcedc;color:var(--tx);border-radius:7px;margin:0}
+#pt-content input:is([type=checkbox],[type=radio]){width:17px;height:17px;accent-color:var(--sea)}
+#pt-content button{width:auto;font-weight:600;cursor:pointer;background:var(--soft);border-color:transparent}
+#pt-content button:hover{background:#dce8f5}
+#pt-content .pt-table{overflow:auto;padding:0;overflow-wrap:normal}
+#pt-content table{font:13px/1.5 system-ui;font-variant-numeric:tabular-nums;width:100%;border-collapse:collapse;border:0;color:var(--tx);background:white}
+#pt-content :is(td,th){border:0;border-bottom:1px solid #e7edf3;padding:10px 12px}
+#pt-content th{color:#405b73;background:var(--soft);font-size:12px}
+#pt-content tbody tr:hover{background:#effaf7}
+#pt-content .match{font-size:19px;color:var(--tx)}
+#pt-content article.card[data-day]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#pt-content article.card[data-day]>:not(.market){grid-column:1/-1;margin:0}
+#pt-content article.card[data-day]>h2+p{margin-top:-8px}
+#pt-content .market{padding:14px;border-radius:10px;background:#fbfcfe;border:1px solid var(--line)}
+#pt-content .market h3{margin:0 0 8px;color:#38536b;font-size:14px}
+#pt-content .market .line{padding:4px 6px;gap:8px}
+#pt-content .market .best{border-radius:5px;background:#dff6ee;color:var(--sea)}
+#pt-content .bar{background:#e2eaf2;height:5px}
+#pt-content .bar i{background:#6089b2}
+#pt-content .best+.bar i{background:#13997f}
+@media(max-width:820px){
+#pt-content article.card[data-day]{grid-template-columns:repeat(2,minmax(0,1fr))}
+#pt-content :is(.pt-stats,.cards){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+.pt-head>.pt-inner,#pt-content{padding-inline:12px}
+.pt-head .pt-title{padding:20px 0 36px;gap:8px}
+#pt-content :is(section,article,.card,details,.filters,.pt-empty){padding:14px}
+#pt-content :is(.pt-stats,.cards)>:is(div,article){padding:12px;font-size:12px}
+#pt-content article.card[data-day],#pt-content .grid{grid-template-columns:minmax(0,1fr)}
+#pt-content .pt-links{gap:6px;padding:10px}
+#pt-content .pt-links a{font-size:12px;padding:7px 9px}
+}
+#pt-content pre{max-width:100%;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.6}
+#pt-content>pre{background:white;border:1px solid var(--line);border-radius:12px;padding:16px}
+#pt-content .pt-tools{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:14px 0;background:white;padding:14px;border-radius:12px;border:1px solid var(--line)}
+#pt-content .pt-tools label{width:min(210px,100%)}
+#pt-content .pt-tools #count{margin:0;color:#546b82;font-size:13px}
+#pt-content .pt-tools .pt-links{margin:0 0 0 auto;border:0;padding:0}
+#pt-content table{overflow-wrap:normal;word-break:normal}
+#pt-content :is(#byMarket,#summary,#calibration,#decisions){max-width:100%;overflow:auto;flex-basis:100%}
+#pt-content meter{accent-color:var(--sea)}
+@media(max-width:700px){
+.pt-head>.pt-inner,#pt-content{padding-inline:12px}
+.pt-head .pt-title{padding:10px 0 28px;gap:3px}
+.pt-title p{font-size:13px}
+#pt-content :is(.pt-stats,.cards)>:is(div,article){flex-direction:row;align-items:center;gap:7px;padding:6px 8px;font-size:12px}
+#pt-content :is(.pt-stats,.cards)>*>:is(strong,b){font-size:19px}
+#pt-content .pt-tools{padding:10px;gap:8px}
+#pt-content .pt-tools label{width:100%}
+#pt-content .pt-tools .pt-links a{font-size:12px}
+}
+</style></head><body class="pt-site" data-page="rc17"><header class="pt-head"><div class="pt-inner"><nav class="pt-nav" aria-label="Ana menü"><a href="index.html">Günlük analiz</a><a href="piyasa.html">Piyasa Tahminleri</a><a href="daily-picks.html">Günün Önerileri</a><a href="bulletin.html">Bülten</a><a href="live-audit.html">Gerçekleşen Tahminler</a><a href="rc17.html" aria-current="page">RC17</a><a href="rc16.html">RC16</a><a href="rc15.html">RC15</a><a href="rc14.html">RC14</a><a href="rc13.html">RC13</a><a href="reports.html">Raporlar</a></nav><div class="pt-title"><div><h1>RC17 · Yön analizi</h1><p>Canlı model Package3 · Otomatik geçiş kapalı</p></div><span class="pt-time">2026-12-31 13:58 TSİ</span></div></div></header><div id="pt-content"><main><div class="cards"><div>Maç<strong>0</strong></div><div>Deneme<strong>0</strong></div><div>PAS<strong>0</strong></div><div>Test maçı<strong>2388</strong></div></div><div class="pt-links"><a href="#mac">Maçlar</a><a href="#test">Model testi</a><a href="#yon">Yönler</a><a href="#canli">Canlı takip</a></div><section id="mac"><h2>Günün maçları</h2><p>Üst satır en olası sonucu gösterir. Deneme seçimi doğrulanmış eşiği geçemezse PAS yazar. X beraberlik, 1 ev sahibi, 2 deplasman galibiyetidir.</p><p>Henüz başlamamış uygun maç yok.</p></section><section id="test"><h2>Geçmiş maçlarda karşılaştırma</h2><p>2026-08-07 – 2026-12-30 · 2388 maç. Her satır aynı maçları kapsar. Log kaybı ve Brier için düşük değer, makro F1 için yüksek değer daha iyidir. X sütunu beraberlik olasılığı en yüksek beşte birlik grubu ölçer.</p><h3>Maç sonucu</h3><p>RC17 olasılık kaynağı · Skor</p><div class="scroll"><div class="pt-table"><table><thead><tr><th>Model</th><th>İsabet</th><th>Log kaybı</th><th>Makro F1</th><th>X isabeti</th><th>X Brier</th></tr></thead><tbody><tr><td>Skor</td><td>1180/2388 · %49,41</td><td>1,0145</td><td>0,3649</td><td>140/477 · %29,35</td><td>0,1905</td></tr><tr><td>Tekil</td><td>1172/2388 · %49,08</td><td>1,0154</td><td>0,3652</td><td>137/477 · %28,72</td><td>0,1907</td></tr><tr><td>Dengeli</td><td>1174/2388 · %49,16</td><td>1,0154</td><td>0,3656</td><td>138/477 · %28,93</td><td>0,1907</td></tr><tr><td>Skor + Tekil</td><td>1169/2388 · %48,95</td><td>1,0136</td><td>0,3608</td><td>147/477 · %30,82</td><td>0,1904</td></tr><tr><td>Skor + Dengeli</td><td>1169/2388 · %48,95</td><td>1,0136</td><td>0,3608</td><td>141/477 · %29,56</td><td>0,1904</td></tr><tr><td>RC17</td><td>1180/2388 · %49,41</td><td>1,0145</td><td>0,3649</td><td>140/477 · %29,35</td><td>0,1905</td></tr><tr><td>RC16</td><td>1165/2388 · %48,79</td><td>1,0124</td><td>—</td><td>144/477 · %30,19</td><td>0,1899</td></tr></tbody></table></div></div><p>Sınıf sıklığına göre dengelenen karar · 1159/2388 · %48,53 · Makro F1 0,3860 · Denemede kullanılıyor</p><h3>İlk yarı</h3><p>RC17 olasılık kaynağı · Skor</p><div class="scroll"><div class="pt-table"><table><thead><tr><th>Model</th><th>İsabet</th><th>Log kaybı</th><th>Makro F1</th><th>X isabeti</th><th>X Brier</th></tr></thead><tbody><tr><td>Skor</td><td>1042/2388 · %43,63</td><td>1,0536</td><td>0,3923</td><td>208/477 · %43,61</td><td>0,2361</td></tr><tr><td>Tekil</td><td>1014/2388 · %42,46</td><td>1,0575</td><td>0,3844</td><td>199/477 · %41,72</td><td>0,2368</td></tr><tr><td>Dengeli</td><td>1009/2388 · %42,25</td><td>1,0579</td><td>0,3825</td><td>199/477 · %41,72</td><td>0,2368</td></tr><tr><td>Skor + Tekil</td><td>1036/2388 · %43,38</td><td>1,0549</td><td>0,3926</td><td>197/477 · %41,30</td><td>0,2363</td></tr><tr><td>Skor + Dengeli</td><td>1034/2388 · %43,30</td><td>1,0551</td><td>0,3904</td><td>197/477 · %41,30</td><td>0,2363</td></tr><tr><td>RC17</td><td>1042/2388 · %43,63</td><td>1,0536</td><td>0,3923</td><td>208/477 · %43,61</td><td>0,2361</td></tr></tbody></table></div></div><p>Sınıf sıklığına göre dengelenen karar · 998/2388 · %41,79 · Makro F1 0,4174 · Denemede kullanılıyor</p><h3>İY/MS</h3><p>RC17 olasılık kaynağı · Skor</p><div class="scroll"><div class="pt-table"><table><thead><tr><th>Model</th><th>İsabet</th><th>Log kaybı</th><th>Makro F1</th></tr></thead><tbody><tr><td>Skor</td><td>729/2388 · %30,53</td><td>1,9019</td><td>0,0919</td></tr><tr><td>Tekil</td><td>722/2388 · %30,23</td><td>1,9053</td><td>0,0933</td></tr><tr><td>Dengeli</td><td>721/2388 · %30,19</td><td>1,9061</td><td>0,0927</td></tr><tr><td>Skor + Tekil</td><td>727/2388 · %30,44</td><td>1,9008</td><td>0,0916</td></tr><tr><td>Skor + Dengeli</td><td>726/2388 · %30,40</td><td>1,9009</td><td>0,0914</td></tr><tr><td>RC17</td><td>729/2388 · %30,53</td><td>1,9019</td><td>0,0919</td></tr><tr><td>RC16</td><td>721/2388 · %30,19</td><td>1,8982</td><td>—</td></tr></tbody></table></div></div><p>Sınıf sıklığına göre dengelenen karar · 667/2388 · %27,93 · Makro F1 0,1161 · Denemede kullanılıyor</p></section><section id="yon"><h2>Her yönün isabeti</h2><p>Hücreler doğru sayısını ve toplamı gösterir. Aynı maçta birkaç sinyal oluşabilir. Yanlış alarm, gerçekleşmeyen sinyaldir. Deneme her alanda en fazla bir yön seçer. Sinyal modeli ve eşiği ana olasılık modelinden farklı olabilir.</p><h3>Maç sonucu · Deneme 478/800 · %59,75</h3><div class="scroll"><div class="pt-table"><table><thead><tr><th>Yön</th><th>Gerçek</th><th>En olası</th><th>Dengeli</th><th>Deneme</th><th>Sinyal</th><th>Yanlış alarm</th><th>Kaynak</th><th>Eşik</th></tr></thead><tbody><tr><td>1</td><td>1025</td><td>827/1657 · %49,91</td><td>630/1132 · %55,65</td><td>250/358 · %69,83</td><td>250/358 · %69,83</td><td>108</td><td>Skor</td><td>%59,60</td></tr><tr><td>X</td><td>617</td><td>—</td><td>16/52 · %30,77</td><td>16/52 · %30,77</td><td>256/886 · %28,89</td><td>630</td><td>Skor</td><td>%25,62</td></tr><tr><td>2</td><td>746</td><td>353/731 · %48,29</td><td>513/1204 · %42,61</td><td>212/390 · %54,36</td><td>212/390 · %54,36</td><td>178</td><td>Dengeli</td><td>%45,37</td></tr></tbody></table></div></div><h3>İlk yarı · Deneme 192/370 · %51,89</h3><div class="scroll"><div class="pt-table"><table><thead><tr><th>Yön</th><th>Gerçek</th><th>En olası</th><th>Dengeli</th><th>Deneme</th><th>Sinyal</th><th>Yanlış alarm</th><th>Kaynak</th><th>Eşik</th></tr></thead><tbody><tr><td>1</td><td>813</td><td>295/633 · %46,60</td><td>385/885 · %43,50</td><td>67/105 · %63,81</td><td>67/105 · %63,81</td><td>38</td><td>Skor + Dengeli</td><td>%52,46</td></tr><tr><td>X</td><td>933</td><td>639/1539 · %41,52</td><td>336/790 · %42,53</td><td>—</td><td>—</td><td>0</td><td>Skor</td><td>Kapalı</td></tr><tr><td>2</td><td>642</td><td>108/216 · %50,00</td><td>277/713 · %38,85</td><td>125/265 · %47,17</td><td>125/265 · %47,17</td><td>140</td><td>Skor</td><td>%37,29</td></tr></tbody></table></div></div><h3>İY/MS · Deneme 182/476 · %38,24</h3><div class="scroll"><div class="pt-table"><table><thead><tr><th>Yön</th><th>Gerçek</th><th>En olası</th><th>Dengeli</th><th>Deneme</th><th>Sinyal</th><th>Yanlış alarm</th><th>Kaynak</th><th>Eşik</th></tr></thead><tbody><tr><td>1/1</td><td>627</td><td>506/1639 · %30,87</td><td>366/1041 · %35,16</td><td>64/105 · %60,95</td><td>64/105 · %60,95</td><td>41</td><td>Skor + Tekil</td><td>%47,54</td></tr><tr><td>1/X</td><td>126</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>Tekil</td><td>Kapalı</td></tr><tr><td>1/2</td><td>60</td><td>—</td><td>0/3 · %0,00</td><td>—</td><td>—</td><td>0</td><td>Skor + Tekil</td><td>Kapalı</td></tr><tr><td>X/1</td><td>334</td><td>—</td><td>10/74 · %13,51</td><td>10/73 · %13,70</td><td>177/988 · %17,91</td><td>811</td><td>Skor</td><td>%15,63</td></tr><tr><td>X/X</td><td>350</td><td>1/2 · %50,00</td><td>10/47 · %21,28</td><td>7/33 · %21,21</td><td>90/511 · %17,61</td><td>421</td><td>Tekil</td><td>%17,00</td></tr><tr><td>X/2</td><td>249</td><td>—</td><td>12/111 · %10,81</td><td>3/16 · %18,75</td><td>57/337 · %16,91</td><td>280</td><td>Skor + Dengeli</td><td>%15,78</td></tr><tr><td>2/1</td><td>64</td><td>—</td><td>0/4 · %0,00</td><td>—</td><td>—</td><td>0</td><td>Skor</td><td>Kapalı</td></tr><tr><td>2/X</td><td>141</td><td>—</td><td>10/126 · %7,94</td><td>—</td><td>—</td><td>0</td><td>Skor</td><td>Kapalı</td></tr><tr><td>2/2</td><td>437</td><td>222/747 · %29,72</td><td>259/982 · %26,37</td><td>98/249 · %39,36</td><td>98/249 · %39,36</td><td>151</td><td>Dengeli</td><td>%30,31</td></tr></tbody></table></div></div></section><section id="canli"><h2>Maç öncesi kaydedilen tahminler</h2><p>Yalnızca bu sürümde sonucu kesinleşen maçlar sayılır. Son üç sütun aynı seçili maçları karşılaştırır.</p><div class="scroll"><div class="pt-table"><table><thead><tr><th>Alan</th><th>Maç</th><th>En olası</th><th>Dengeli</th><th>RC16</th><th>Package3</th><th>Deneme</th><th>RC16 seçili</th><th>Package3 seçili</th></tr></thead><tbody><tr><td>Maç sonucu</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>İlk yarı</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>İY/MS</td><td>0</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div></div><p><a href="rc17-directions.csv">Yönleri indir · CSV</a> · <a href="rc17-status.json">Tüm ölçümler · JSON</a></p></section></main></div></body></html>

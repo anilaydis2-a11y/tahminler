@@ -1,6 +1,6 @@
 {
   "day": "2026-12-31",
-  "generated": "2026-12-31T11:25:01.247449+03:00",
+  "generated": "2026-12-31T13:57:57.875850+03:00",
   "active": "Package3",
   "promotion": false,
   "version": "9caa8f8c5260c6f089954ebf5c17a952ff313999846406a456cc3971c532cf02",
@@ -105,37 +105,37 @@
         },
         "report": {
           "RC14": {
-            "hits": 1172,
-            "loss": 1.0112382318132742,
-            "same": 567
+            "hits": 1173,
+            "loss": 1.0112460486368027,
+            "same": 568
           },
           "RC15": {
-            "hits": 1163,
-            "loss": 1.0180009540019963,
-            "same": 567
+            "hits": 1164,
+            "loss": 1.0180885750533122,
+            "same": 568
           },
           "RC16": {
-            "hits": 1164,
-            "loss": 1.0123913890340779,
-            "same": 567
+            "hits": 1165,
+            "loss": 1.0124005389301314,
+            "same": 568
           },
           "Skor": {
-            "hits": 1179,
-            "loss": 1.0144030681177063,
-            "same": 567
+            "hits": 1180,
+            "loss": 1.0144805300814315,
+            "same": 568
           }
         },
         "directions": {
           "1": {
-            "actual": 1024,
-            "first": 1649,
-            "correct": 818,
-            "picked": 712,
+            "actual": 1025,
+            "first": 1650,
+            "correct": 819,
+            "picked": 713,
             "alerts": 448,
             "alert_hits": 300
           },
           "X": {
-            "actual": 615,
+            "actual": 617,
             "first": 0,
             "correct": 0,
             "picked": 0,
@@ -144,36 +144,36 @@
           },
           "2": {
             "actual": 746,
-            "first": 736,
+            "first": 738,
             "correct": 346,
             "picked": 207,
-            "alerts": 529,
+            "alerts": 530,
             "alert_hits": 272
           }
         },
-        "n": 2385,
-        "picked": 919,
-        "share": 0.6914046121593291,
+        "n": 2388,
+        "picked": 920,
+        "share": 0.6909547738693468,
         "equal": {
           "RC14": {
             "n": 477,
             "hits": 144,
-            "brier": 0.1897167802035384
+            "brier": 0.18992593254324813
           },
           "RC15": {
             "n": 477,
             "hits": 142,
-            "brier": 0.19054671941179005
+            "brier": 0.19078798564421345
           },
           "RC16": {
             "n": 477,
             "hits": 144,
-            "brier": 0.1897167802035384
+            "brier": 0.18992593254324813
           },
           "Skor": {
             "n": 477,
-            "hits": 138,
-            "brier": 0.19027300685702933
+            "hits": 140,
+            "brier": 0.19049767516157246
           }
         }
       },
@@ -288,37 +288,37 @@
         },
         "report": {
           "RC14": {
-            "hits": 721,
-            "loss": 1.897406563135908,
+            "hits": 722,
+            "loss": 1.8974694855430527,
             "same": 0
           },
           "RC15": {
-            "hits": 707,
-            "loss": 1.908877622863107,
+            "hits": 708,
+            "loss": 1.9089153931975373,
             "same": 0
           },
           "RC16": {
-            "hits": 720,
-            "loss": 1.8981577572121984,
+            "hits": 721,
+            "loss": 1.8981691386804287,
             "same": 0
           },
           "Skor": {
-            "hits": 728,
-            "loss": 1.901855905593625,
+            "hits": 729,
+            "loss": 1.901879479026959,
             "same": 0
           }
         },
         "directions": {
           "1/1": {
-            "actual": 626,
-            "first": 1635,
-            "correct": 500,
+            "actual": 627,
+            "first": 1636,
+            "correct": 501,
             "picked": 0,
             "alerts": 458,
             "alert_hits": 199
           },
           "1/X": {
-            "actual": 125,
+            "actual": 126,
             "first": 0,
             "correct": 0,
             "picked": 0,
@@ -342,7 +342,7 @@
             "alert_hits": 0
           },
           "X/X": {
-            "actual": 349,
+            "actual": 350,
             "first": 19,
             "correct": 4,
             "picked": 0,
@@ -362,7 +362,7 @@
             "first": 0,
             "correct": 0,
             "picked": 0,
-            "alerts": 532,
+            "alerts": 533,
             "alert_hits": 15
           },
           "2/X": {
@@ -375,16 +375,16 @@
           },
           "2/2": {
             "actual": 437,
-            "first": 731,
+            "first": 733,
             "correct": 216,
             "picked": 0,
-            "alerts": 545,
+            "alerts": 546,
             "alert_hits": 183
           }
         },
-        "n": 2385,
+        "n": 2388,
         "picked": 0,
-        "share": 0.9920335429769392
+        "share": 0.9920435510887772
       },
       "BTTS": {
         "model": "RC14",
@@ -431,24 +431,24 @@
         "signals": {},
         "report": {
           "RC14": {
-            "hits": 1355,
-            "loss": 0.6793632753806043,
-            "same": 785
+            "hits": 1358,
+            "loss": 0.6792490720374522,
+            "same": 787
           },
           "RC15": {
-            "hits": 1301,
-            "loss": 0.6845530779353833,
-            "same": 772
+            "hits": 1302,
+            "loss": 0.6845477804152625,
+            "same": 773
           },
           "RC16": {
-            "hits": 1355,
-            "loss": 0.6793632753806043,
-            "same": 785
+            "hits": 1358,
+            "loss": 0.6792490720374522,
+            "same": 787
           },
           "Skor": {
-            "hits": 1322,
-            "loss": 0.6836682227017101,
-            "same": 770
+            "hits": 1323,
+            "loss": 0.6836223820244103,
+            "same": 771
           }
         },
         "directions": {
@@ -461,17 +461,17 @@
             "alert_hits": 0
           },
           "yes": {
-            "actual": 1348,
-            "first": 1998,
-            "correct": 1158,
-            "picked": 1237,
+            "actual": 1351,
+            "first": 2001,
+            "correct": 1161,
+            "picked": 1239,
             "alerts": 0,
             "alert_hits": 0
           }
         },
-        "n": 2385,
-        "picked": 1299,
-        "share": 0.8377358490566038
+        "n": 2388,
+        "picked": 1301,
+        "share": 0.8379396984924623
       },
       "OU 1.5": {
         "model": "RC14",
@@ -521,23 +521,23 @@
         "signals": {},
         "report": {
           "RC14": {
-            "hits": 1873,
-            "loss": 0.5093160994381366,
+            "hits": 1876,
+            "loss": 0.5090082649137526,
             "same": 0
           },
           "RC15": {
-            "hits": 1873,
-            "loss": 0.5134865706886973,
+            "hits": 1876,
+            "loss": 0.513281983990021,
             "same": 0
           },
           "RC16": {
-            "hits": 1873,
-            "loss": 0.5093160994381366,
+            "hits": 1876,
+            "loss": 0.5090082649137526,
             "same": 0
           },
           "Skor": {
-            "hits": 1873,
-            "loss": 0.5121895716316011,
+            "hits": 1876,
+            "loss": 0.5119305582710424,
             "same": 0
           }
         },
@@ -551,15 +551,15 @@
             "alert_hits": 0
           },
           "over": {
-            "actual": 1873,
-            "first": 2385,
-            "correct": 1873,
+            "actual": 1876,
+            "first": 2388,
+            "correct": 1876,
             "picked": 0,
             "alerts": 0,
             "alert_hits": 0
           }
         },
-        "n": 2385,
+        "n": 2388,
         "picked": 0,
         "share": 1.0
       },
@@ -608,47 +608,47 @@
         "signals": {},
         "report": {
           "RC14": {
-            "hits": 1390,
-            "loss": 0.6710638577411291,
-            "same": 657
+            "hits": 1392,
+            "loss": 0.6709948654396983,
+            "same": 658
           },
           "RC15": {
-            "hits": 1332,
-            "loss": 0.6760872760789337,
-            "same": 656
+            "hits": 1334,
+            "loss": 0.6759850686111839,
+            "same": 657
           },
           "RC16": {
-            "hits": 1374,
-            "loss": 0.6716835094834975,
-            "same": 657
+            "hits": 1376,
+            "loss": 0.6716295448977325,
+            "same": 658
           },
           "Skor": {
-            "hits": 1362,
-            "loss": 0.6731001762876718,
-            "same": 657
+            "hits": 1364,
+            "loss": 0.6730619893027134,
+            "same": 658
           }
         },
         "directions": {
           "under": {
-            "actual": 1060,
-            "first": 953,
-            "correct": 501,
-            "picked": 233,
+            "actual": 1061,
+            "first": 955,
+            "correct": 502,
+            "picked": 234,
             "alerts": 0,
             "alert_hits": 0
           },
           "over": {
-            "actual": 1325,
-            "first": 1432,
-            "correct": 873,
-            "picked": 792,
+            "actual": 1327,
+            "first": 1433,
+            "correct": 874,
+            "picked": 793,
             "alerts": 0,
             "alert_hits": 0
           }
         },
-        "n": 2385,
-        "picked": 1025,
-        "share": 0.6004192872117401
+        "n": 2388,
+        "picked": 1027,
+        "share": 0.6000837520938024
       },
       "OU 3.5": {
         "model": "RC14",
@@ -698,37 +698,37 @@
         "signals": {},
         "report": {
           "RC14": {
-            "hits": 1577,
-            "loss": 0.6291945980404564,
+            "hits": 1578,
+            "loss": 0.6294514804064109,
             "same": 0
           },
           "RC15": {
-            "hits": 1571,
-            "loss": 0.6329923770408958,
+            "hits": 1572,
+            "loss": 0.6332678577322465,
             "same": 0
           },
           "RC16": {
-            "hits": 1577,
-            "loss": 0.6291945980404564,
+            "hits": 1578,
+            "loss": 0.6294514804064109,
             "same": 0
           },
           "Skor": {
-            "hits": 1571,
-            "loss": 0.6316858379453402,
+            "hits": 1572,
+            "loss": 0.6320315127985299,
             "same": 0
           }
         },
         "directions": {
           "under": {
-            "actual": 1565,
-            "first": 2281,
-            "correct": 1519,
+            "actual": 1566,
+            "first": 2284,
+            "correct": 1520,
             "picked": 0,
             "alerts": 0,
             "alert_hits": 0
           },
           "over": {
-            "actual": 820,
+            "actual": 822,
             "first": 104,
             "correct": 58,
             "picked": 0,
@@ -736,9 +736,9 @@
             "alert_hits": 0
           }
         },
-        "n": 2385,
+        "n": 2388,
         "picked": 0,
-        "share": 0.9563941299790356
+        "share": 0.9564489112227805
       },
       "CORNER 8.5": {
         "model": "RC14",
@@ -772,18 +772,18 @@
         "signals": {},
         "report": {
           "RC14": {
-            "hits": 1522,
-            "loss": 0.6474353464053485,
+            "hits": 1525,
+            "loss": 0.6471936173717404,
             "same": 0
           },
           "RC15": {
-            "hits": 1523,
-            "loss": 0.645347220839394,
+            "hits": 1526,
+            "loss": 0.6451884724732122,
             "same": 0
           },
           "RC16": {
-            "hits": 1522,
-            "loss": 0.6474353464053485,
+            "hits": 1525,
+            "loss": 0.6471936173717404,
             "same": 0
           }
         },
@@ -797,17 +797,17 @@
             "alert_hits": 0
           },
           "over": {
-            "actual": 1529,
-            "first": 2360,
-            "correct": 1513,
+            "actual": 1532,
+            "first": 2363,
+            "correct": 1516,
             "picked": 0,
             "alerts": 0,
             "alert_hits": 0
           }
         },
-        "n": 2385,
+        "n": 2388,
         "picked": 0,
-        "share": 0.989517819706499
+        "share": 0.9895309882747069
       },
       "CORNER 9.5": {
         "model": "RC14",
@@ -838,42 +838,42 @@
         "signals": {},
         "report": {
           "RC14": {
-            "hits": 1332,
-            "loss": 0.6853032948369434,
-            "same": 756
+            "hits": 1335,
+            "loss": 0.6851821549147082,
+            "same": 758
           },
           "RC15": {
-            "hits": 1340,
-            "loss": 0.6834574352066142,
-            "same": 753
+            "hits": 1341,
+            "loss": 0.6834879669840136,
+            "same": 754
           },
           "RC16": {
-            "hits": 1332,
-            "loss": 0.6853032948369434,
-            "same": 756
+            "hits": 1335,
+            "loss": 0.6851821549147082,
+            "same": 758
           }
         },
         "directions": {
           "under": {
-            "actual": 1118,
-            "first": 757,
-            "correct": 411,
-            "picked": 294,
+            "actual": 1119,
+            "first": 758,
+            "correct": 412,
+            "picked": 295,
             "alerts": 0,
             "alert_hits": 0
           },
           "over": {
-            "actual": 1267,
-            "first": 1628,
-            "correct": 921,
-            "picked": 990,
+            "actual": 1269,
+            "first": 1630,
+            "correct": 923,
+            "picked": 991,
             "alerts": 0,
             "alert_hits": 0
           }
         },
-        "n": 2385,
-        "picked": 1284,
-        "share": 0.6825995807127883
+        "n": 2388,
+        "picked": 1286,
+        "share": 0.6825795644891123
       },
       "CORNER 10.5": {
         "model": "14 + 15",
@@ -907,32 +907,32 @@
         "signals": {},
         "report": {
           "RC14": {
-            "hits": 1384,
-            "loss": 0.6737584184517071,
+            "hits": 1386,
+            "loss": 0.6736976919556753,
             "same": 0
           },
           "RC15": {
-            "hits": 1382,
-            "loss": 0.6734463597323974,
+            "hits": 1384,
+            "loss": 0.6733805593302121,
             "same": 0
           },
           "RC16": {
-            "hits": 1393,
-            "loss": 0.6724421829952218,
+            "hits": 1395,
+            "loss": 0.6723790962230444,
             "same": 0
           }
         },
         "directions": {
           "under": {
-            "actual": 1383,
-            "first": 2129,
-            "correct": 1260,
+            "actual": 1385,
+            "first": 2132,
+            "correct": 1262,
             "picked": 0,
             "alerts": 0,
             "alert_hits": 0
           },
           "over": {
-            "actual": 1002,
+            "actual": 1003,
             "first": 256,
             "correct": 133,
             "picked": 0,
@@ -940,9 +940,9 @@
             "alert_hits": 0
           }
         },
-        "n": 2385,
+        "n": 2388,
         "picked": 0,
-        "share": 0.8926624737945492
+        "share": 0.8927973199329984
       }
     },
     "rho": {
@@ -950,8 +950,8 @@
       "half": 0.05312268503551734
     },
     "start": "2026-08-07",
-    "end": "2026-12-28",
-    "n": 2385,
+    "end": "2026-12-30",
+    "n": 2388,
     "fit": 1723,
     "check": 1008
   },
