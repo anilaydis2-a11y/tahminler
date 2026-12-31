@@ -417,6 +417,31 @@ jobs:
           echo '{"available":false}' > docs/rc16-status.json
           echo 'unavailable' > docs/rc16-choices.csv
 
+      - name: RC17 beraberlik ve IY-MS deneyi
+        id: rc17
+        if: steps.rc16.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 12
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python -m unittest test_rc17
+          python rc17_daily.py
+          for f in rc17.html rc17-status.json rc17-directions.csv; do
+            test -s "docs/$f"
+          done
+          if compgen -G 'rc17_shadow/*.json' > /dev/null; then git add rc17_shadow; fi
+          python -c "import json; d=json.load(open('docs/rc17-status.json')); print('### RC17'); print('Aktif',d['active'],'· Maç',len(d['today']),'· Deneme',d['picked'])" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: RC17 rapor denetimi
+        if: steps.rc17.outcome != 'success'
+        run: |
+          echo '::warning::RC17 günlük deney raporu hazırlanamadı'
+          echo '<meta charset="utf-8"><h1>RC17</h1><p>Bugünkü deney raporu alınamadı. <a href="index.html">Günlük analize dön</a></p>' > docs/rc17.html
+          echo '{"available":false}' > docs/rc17-status.json
+          echo 'unavailable' > docs/rc17-directions.csv
+
       - name: Piyasa temasini tum raporlara uygula
         run: |
           python -m unittest test_site_tema
@@ -430,14 +455,15 @@ jobs:
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
 
-      - name: RC16 daily artifact
+      - name: RC17 daily artifact
         if: steps.rc13.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc16-kritik
+          name: v40-rc17-p0
           path: |
             docs/*.html
             docs/piyasa.*
+            docs/rc17*
             docs/rc16*
             docs/rc15*
             docs/rc14*
