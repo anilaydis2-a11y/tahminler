@@ -1,6 +1,6 @@
 {
   "day": "2026-12-31",
-  "generated": "2026-12-31T15:48:26.656697+03:00",
+  "generated": "2026-12-31T17:07:37.837188+03:00",
   "active": "Package3",
   "promotion": false,
   "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
@@ -632,10 +632,10 @@
       "active": 5,
       "selected": 5,
       "correct": 5,
-      "alert_1": 1,
-      "hit_1": 1,
       "alert_2": 4,
-      "hit_2": 4
+      "hit_2": 4,
+      "alert_1": 1,
+      "hit_1": 1
     },
     "HTFT": {
       "n": 8,
@@ -644,12 +644,12 @@
       "active": 4,
       "selected": 6,
       "correct": 4,
-      "alert_1/1": 1,
-      "hit_1/1": 1,
       "alert_X/2": 4,
       "hit_X/2": 1,
       "alert_2/2": 5,
-      "hit_2/2": 3
+      "hit_2/2": 3,
+      "alert_1/1": 1,
+      "hit_1/1": 1
     },
     "BTTS": {
       "n": 8,
