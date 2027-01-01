@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "rows": [
+    {
+      "key": "E1|2027-01-01|Millwall|Wolves",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "15:30",
+        "home": "Millwall",
+        "away": "Wolves",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        2,
+        0
+      ],
+      "half": [
+        2,
+        0
+      ],
+      "corners": [
+        3,
+        9
+      ],
+      "match_id": "m_0sthY8",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "ESPN",
+      "rc8_event": "401879660"
+    }
+  ]
+}

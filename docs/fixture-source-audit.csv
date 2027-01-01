@@ -1,17 +1,17 @@
 ﻿league,home,away,canonical_home,canonical_away,time,source,status
 E0,Leeds United,Everton,Leeds,Everton,23:00,PitchAPI,candidate
 E0,Leeds,Everton,Leeds,Everton,23:00,Football-data,candidate
-E1,Millwall,Wolverhampton Wanderers,Millwall,Wolves,15:30,PitchAPI,started
-E1,Swansea City,Charlton Athletic,Swansea,Charlton,18:00,PitchAPI,candidate
-E1,Watford,Queens Park Rangers,Watford,QPR,18:00,PitchAPI,candidate
-E1,Birmingham City,Portsmouth,Birmingham,Portsmouth,18:00,PitchAPI,candidate
-E1,Bristol City,West Ham United,Bristol City,West Ham,18:00,PitchAPI,candidate
-E1,Derby County,Blackburn Rovers,Derby,Blackburn,18:00,PitchAPI,candidate
-E1,Middlesbrough,Preston North End,Middlesbrough,Preston,18:00,PitchAPI,candidate
-E1,Norwich City,Lincoln City,Norwich,Lincoln,18:00,PitchAPI,candidate
-E1,Southampton,Cardiff City,Southampton,Cardiff,18:00,PitchAPI,candidate
-E1,West Bromwich Albion,Stoke City,West Brom,Stoke,18:00,PitchAPI,candidate
-E1,Wrexham,Bolton Wanderers,Wrexham,Bolton,18:00,PitchAPI,candidate
+E1,Millwall,Wolverhampton Wanderers,Millwall,Wolves,15:30,PitchAPI,provider_not_started_false
+E1,Swansea City,Charlton Athletic,Swansea,Charlton,18:00,PitchAPI,started
+E1,Watford,Queens Park Rangers,Watford,QPR,18:00,PitchAPI,started
+E1,Birmingham City,Portsmouth,Birmingham,Portsmouth,18:00,PitchAPI,started
+E1,Bristol City,West Ham United,Bristol City,West Ham,18:00,PitchAPI,started
+E1,Derby County,Blackburn Rovers,Derby,Blackburn,18:00,PitchAPI,started
+E1,Middlesbrough,Preston North End,Middlesbrough,Preston,18:00,PitchAPI,started
+E1,Norwich City,Lincoln City,Norwich,Lincoln,18:00,PitchAPI,started
+E1,Southampton,Cardiff City,Southampton,Cardiff,18:00,PitchAPI,started
+E1,West Bromwich Albion,Stoke City,West Brom,Stoke,18:00,PitchAPI,started
+E1,Wrexham,Bolton Wanderers,Wrexham,Bolton,18:00,PitchAPI,started
 E1,Burnley,Sheffield United,Burnley,Sheffield United,20:30,PitchAPI,candidate
 E1,Millwall,Wolves,Millwall,Wolves,15:30,Football-data,candidate
 E1,Birmingham,Portsmouth,Birmingham,Portsmouth,18:00,Football-data,candidate
@@ -25,15 +25,15 @@ E1,Watford,QPR,Watford,QPR,18:00,Football-data,candidate
 E1,West Brom,Stoke,West Brom,Stoke,18:00,Football-data,candidate
 E1,Wrexham,Bolton,Wrexham,Bolton,18:00,Football-data,candidate
 E1,Burnley,Sheffield United,Burnley,Sheffield United,20:30,Football-data,candidate
-E2,Sheffield Wednesday,Huddersfield Town,Sheffield Weds,Huddersfield,18:00,PitchAPI,candidate
-E2,AFC Wimbledon,Peterborough United,AFC Wimbledon,Peterboro,18:00,PitchAPI,candidate
-E2,Barnsley,Notts County,Barnsley,Notts County,18:00,PitchAPI,candidate
-E2,Blackpool,Doncaster Rovers,Blackpool,Doncaster,18:00,PitchAPI,candidate
-E2,Bromley,Stevenage,Bromley,Stevenage,18:00,PitchAPI,candidate
-E2,Leyton Orient,Oxford United,Leyton Orient,Oxford,18:00,PitchAPI,candidate
-E2,Reading,Milton Keynes Dons,Reading,Milton Keynes Dons,18:00,PitchAPI,candidate
-E2,Wigan Athletic,Bradford City,Wigan,Bradford,18:00,PitchAPI,candidate
-E2,Wycombe Wanderers,Leicester City,Wycombe,Leicester,18:00,PitchAPI,candidate
+E2,Sheffield Wednesday,Huddersfield Town,Sheffield Weds,Huddersfield,18:00,PitchAPI,started
+E2,AFC Wimbledon,Peterborough United,AFC Wimbledon,Peterboro,18:00,PitchAPI,started
+E2,Barnsley,Notts County,Barnsley,Notts County,18:00,PitchAPI,started
+E2,Blackpool,Doncaster Rovers,Blackpool,Doncaster,18:00,PitchAPI,started
+E2,Bromley,Stevenage,Bromley,Stevenage,18:00,PitchAPI,started
+E2,Leyton Orient,Oxford United,Leyton Orient,Oxford,18:00,PitchAPI,started
+E2,Reading,Milton Keynes Dons,Reading,Milton Keynes Dons,18:00,PitchAPI,started
+E2,Wigan Athletic,Bradford City,Wigan,Bradford,18:00,PitchAPI,started
+E2,Wycombe Wanderers,Leicester City,Wycombe,Leicester,18:00,PitchAPI,started
 E2,AFC Wimbledon,Peterboro,AFC Wimbledon,Peterboro,18:00,Football-data,candidate
 E2,Barnsley,Notts County,Barnsley,Notts County,18:00,Football-data,candidate
 E2,Blackpool,Doncaster,Blackpool,Doncaster,18:00,Football-data,candidate

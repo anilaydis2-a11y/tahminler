@@ -3,101 +3,6 @@
   "matches": [
     [
       "E1",
-      "Birmingham",
-      "Portsmouth"
-    ],
-    [
-      "E1",
-      "Bristol City",
-      "West Ham"
-    ],
-    [
-      "E1",
-      "Derby",
-      "Blackburn"
-    ],
-    [
-      "E1",
-      "Middlesbrough",
-      "Preston"
-    ],
-    [
-      "E1",
-      "Norwich",
-      "Lincoln"
-    ],
-    [
-      "E1",
-      "Southampton",
-      "Cardiff"
-    ],
-    [
-      "E1",
-      "Swansea",
-      "Charlton"
-    ],
-    [
-      "E1",
-      "Watford",
-      "QPR"
-    ],
-    [
-      "E1",
-      "West Brom",
-      "Stoke"
-    ],
-    [
-      "E1",
-      "Wrexham",
-      "Bolton"
-    ],
-    [
-      "E2",
-      "AFC Wimbledon",
-      "Peterboro"
-    ],
-    [
-      "E2",
-      "Barnsley",
-      "Notts County"
-    ],
-    [
-      "E2",
-      "Blackpool",
-      "Doncaster"
-    ],
-    [
-      "E2",
-      "Bromley",
-      "Stevenage"
-    ],
-    [
-      "E2",
-      "Leyton Orient",
-      "Oxford"
-    ],
-    [
-      "E2",
-      "Reading",
-      "Milton Keynes Dons"
-    ],
-    [
-      "E2",
-      "Sheffield Weds",
-      "Huddersfield"
-    ],
-    [
-      "E2",
-      "Wigan",
-      "Bradford"
-    ],
-    [
-      "E2",
-      "Wycombe",
-      "Leicester"
-    ],
-    [
-      "E1",
       "Burnley",
       "Sheffield United"
     ],
@@ -160,8 +65,8 @@
     {
       "league": "İngiltere Championship",
       "history": 2496,
-      "fixtures": 12,
-      "usable": 11,
+      "fixtures": 11,
+      "usable": 1,
       "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
       "status": "ok"
     },
@@ -169,9 +74,9 @@
       "league": "İngiltere League One",
       "history": 2464,
       "fixtures": 9,
-      "usable": 9,
+      "usable": 0,
       "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
-      "status": "ok"
+      "status": "baslamis veya gecmis veri yetersiz"
     },
     {
       "league": "İspanya La Liga",

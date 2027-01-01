@@ -1,7 +1,12 @@
 {
-  "before": 0,
-  "after": 0,
-  "states": {},
-  "calls": {},
+  "before": 1,
+  "after": 1,
+  "states": {
+    "unchanged": 1
+  },
+  "calls": {
+    "BSD": 2,
+    "SportAPI": 2
+  },
   "errors": []
 }
