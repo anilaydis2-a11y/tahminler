@@ -1,4 +1,224 @@
 ﻿date,time,league,home,away,market,prediction,probability,actual,status,score,half,corners,captured_at,version
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,1X2,1,0.7064537537810731,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,BTTS,no,0.6884241825520969,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,HTFT,1/1,0.44577965801754676,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,AH -0.5,home_minus_0_5,0.7064537537810731,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,OU 1.5,over,0.6670025504904152,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,OU 2.5,under,0.5984986094940754,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,OU 3.5,under,0.8012290840627608,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,CORNER 8.5,over,0.6577193219376577,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,CORNER 9.5,over,0.5316019846219716,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,CORNER 10.5,under,0.5934643748827504,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,1X2,2,0.4373450465959483,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,BTTS,yes,0.609881249216691,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,HTFT,2/2,0.25943784237697926,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,AH -0.5,away_plus_0_5,0.6755469244308854,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,OU 1.5,over,0.8093994439528422,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,OU 2.5,over,0.5897553777753415,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,OU 3.5,under,0.6341609459511615,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,CORNER 8.5,over,0.6671803212492811,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,CORNER 9.5,over,0.5420702855281477,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,CORNER 10.5,under,0.5830397501929856,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Birmingham,Portsmouth,1X2,1,0.44702196461623667,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868930+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Birmingham,Portsmouth,BTTS,yes,0.5716646852878431,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868930+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Birmingham,Portsmouth,HTFT,1/1,0.26374700089169795,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868930+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Birmingham,Portsmouth,AH -0.5,away_plus_0_5,0.5529780353837633,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868930+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Birmingham,Portsmouth,OU 1.5,over,0.7779891642364432,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868930+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Birmingham,Portsmouth,OU 2.5,over,0.5433628031428025,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868930+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Birmingham,Portsmouth,OU 3.5,under,0.6798599301473831,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868930+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Birmingham,Portsmouth,CORNER 8.5,over,0.5498243697075517,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868930+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Birmingham,Portsmouth,CORNER 9.5,under,0.5819186020844891,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868930+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Birmingham,Portsmouth,CORNER 10.5,under,0.7010362057464593,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868930+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Bristol City,West Ham,1X2,2,0.8216200776739498,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868933+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Bristol City,West Ham,BTTS,no,0.5041177194565919,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868933+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Bristol City,West Ham,HTFT,2/2,0.5850892007390601,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868933+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Bristol City,West Ham,AH -0.5,away_plus_0_5,0.9371542258988561,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868933+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Bristol City,West Ham,OU 1.5,over,0.8853404206491466,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868933+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Bristol City,West Ham,OU 2.5,over,0.7174242443148348,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868933+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Bristol City,West Ham,OU 3.5,over,0.5093788915989345,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868933+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Bristol City,West Ham,CORNER 8.5,over,0.7489898916003322,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868933+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Bristol City,West Ham,CORNER 9.5,over,0.6364588381304543,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868933+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Bristol City,West Ham,CORNER 10.5,over,0.5150190762608777,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868933+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Derby,Blackburn,1X2,2,0.4068460118130322,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868935+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Derby,Blackburn,BTTS,yes,0.579672486589375,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868935+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Derby,Blackburn,HTFT,2/2,0.23687315427056374,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868935+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Derby,Blackburn,AH -0.5,away_plus_0_5,0.6553212099036242,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868935+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Derby,Blackburn,OU 1.5,over,0.7808883754269884,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868935+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Derby,Blackburn,OU 2.5,over,0.5475130833040427,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868935+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Derby,Blackburn,OU 3.5,under,0.6758991101473935,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868935+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Derby,Blackburn,CORNER 8.5,over,0.7680148668325439,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868935+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Derby,Blackburn,CORNER 9.5,over,0.659489357534339,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868935+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Derby,Blackburn,CORNER 10.5,over,0.5401112973063136,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868935+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Middlesbrough,Preston,1X2,1,0.573083371952475,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868937+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Middlesbrough,Preston,BTTS,yes,0.6614229578815966,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868937+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Middlesbrough,Preston,HTFT,1/1,0.3636742680405698,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868937+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Middlesbrough,Preston,AH -0.5,home_minus_0_5,0.573083371952475,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868937+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Middlesbrough,Preston,OU 1.5,over,0.8724040352747882,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868937+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Middlesbrough,Preston,OU 2.5,over,0.693830039003591,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868937+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Middlesbrough,Preston,OU 3.5,under,0.5193128513649079,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868937+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Middlesbrough,Preston,CORNER 8.5,over,0.7680148668325439,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868937+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Middlesbrough,Preston,CORNER 9.5,over,0.659489357534339,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868937+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Middlesbrough,Preston,CORNER 10.5,over,0.5401112973063136,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868937+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Norwich,Lincoln,1X2,1,0.5572460824532102,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868939+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Norwich,Lincoln,BTTS,yes,0.5348047772703581,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868939+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Norwich,Lincoln,HTFT,1/1,0.34147154039156713,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868939+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Norwich,Lincoln,AH -0.5,home_minus_0_5,0.5572460824532102,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868939+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Norwich,Lincoln,OU 1.5,over,0.7734219666381511,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868939+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Norwich,Lincoln,OU 2.5,over,0.5368765082843392,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868939+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Norwich,Lincoln,OU 3.5,under,0.6860011651162263,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868939+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Norwich,Lincoln,CORNER 8.5,over,0.7247703486700215,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868939+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Norwich,Lincoln,CORNER 9.5,over,0.607757697612367,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868939+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Norwich,Lincoln,CORNER 10.5,under,0.5155931387109106,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868939+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Southampton,Cardiff,1X2,1,0.7193645945715609,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868941+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Southampton,Cardiff,BTTS,yes,0.6214774981963563,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868941+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Southampton,Cardiff,HTFT,1/1,0.48799852940760474,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868941+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Southampton,Cardiff,AH -0.5,home_minus_0_5,0.7193645945715609,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868941+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Southampton,Cardiff,OU 1.5,over,0.8951576952414627,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868941+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Southampton,Cardiff,OU 2.5,over,0.7359434575155013,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868941+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Southampton,Cardiff,OU 3.5,over,0.5326702839844036,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868941+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Southampton,Cardiff,CORNER 8.5,over,0.7859894203225948,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868941+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Southampton,Cardiff,CORNER 9.5,over,0.6816642761062484,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868941+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Southampton,Cardiff,CORNER 10.5,over,0.56473317696376,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868941+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Swansea,Charlton,1X2,1,0.7021715866459183,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868943+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Swansea,Charlton,BTTS,no,0.5970064981861757,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868943+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Swansea,Charlton,HTFT,1/1,0.4511974695661991,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868943+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Swansea,Charlton,AH -0.5,home_minus_0_5,0.7021715866459183,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868943+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Swansea,Charlton,OU 1.5,over,0.74085778874128,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868943+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Swansea,Charlton,OU 2.5,under,0.5076253655570073,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868943+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Swansea,Charlton,OU 3.5,under,0.7265602371874393,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868943+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Swansea,Charlton,CORNER 8.5,over,0.7120951598250356,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868943+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Swansea,Charlton,CORNER 9.5,over,0.5929997518154864,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868943+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Swansea,Charlton,CORNER 10.5,under,0.5310579648611274,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868943+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Watford,QPR,1X2,1,0.3695686775281451,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868945+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Watford,QPR,BTTS,no,0.5387665235108533,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868945+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Watford,QPR,HTFT,1/1,0.20596914832921956,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868945+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Watford,QPR,AH -0.5,away_plus_0_5,0.630431322471855,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868945+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Watford,QPR,OU 1.5,over,0.6632036330630999,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868945+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Watford,QPR,OU 2.5,under,0.602834239257795,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868945+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Watford,QPR,OU 3.5,under,0.8045278774376512,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868945+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Watford,QPR,CORNER 8.5,over,0.6718523456345086,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868945+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Watford,QPR,CORNER 9.5,over,0.5472722234597913,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868945+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Watford,QPR,CORNER 10.5,under,0.5778269825573207,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868945+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,West Brom,Stoke,1X2,1,0.38597473144325883,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868946+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,West Brom,Stoke,BTTS,yes,0.5859331081240269,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868946+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,West Brom,Stoke,HTFT,1/1,0.22336188585219816,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868946+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,West Brom,Stoke,AH -0.5,away_plus_0_5,0.6140252685567411,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868946+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,West Brom,Stoke,OU 1.5,over,0.7855546284845389,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868946+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,West Brom,Stoke,OU 2.5,over,0.5542473551964714,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868946+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,West Brom,Stoke,OU 3.5,under,0.6694198503169043,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868946+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,West Brom,Stoke,CORNER 8.5,over,0.7370692896107276,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868946+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,West Brom,Stoke,CORNER 9.5,over,0.6222483739544267,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868946+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,West Brom,Stoke,CORNER 10.5,under,0.5002272694122943,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868946+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Wrexham,Bolton,1X2,1,0.49341334567470163,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868948+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Wrexham,Bolton,BTTS,yes,0.6271434426022511,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868948+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Wrexham,Bolton,HTFT,1/1,0.3004100592816648,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868948+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Wrexham,Bolton,AH -0.5,away_plus_0_5,0.5065866543252984,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868948+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Wrexham,Bolton,OU 1.5,over,0.8311826943996953,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868948+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Wrexham,Bolton,OU 2.5,over,0.62392151912326,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868948+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Wrexham,Bolton,OU 3.5,under,0.5984277345411858,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868948+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Wrexham,Bolton,CORNER 8.5,over,0.6132912224027584,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868948+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Wrexham,Bolton,CORNER 9.5,under,0.5164153405532241,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868948+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere Championship,Wrexham,Bolton,CORNER 10.5,under,0.6401770193737241,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868948+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,AFC Wimbledon,Peterboro,1X2,2,0.39349706994101386,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868950+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,AFC Wimbledon,Peterboro,BTTS,no,0.5660952452668985,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868950+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,AFC Wimbledon,Peterboro,HTFT,2/2,0.2196905964727879,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868950+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,AFC Wimbledon,Peterboro,AH -0.5,away_plus_0_5,0.6868321577685526,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868950+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,AFC Wimbledon,Peterboro,OU 1.5,over,0.6354678221327479,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868950+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,AFC Wimbledon,Peterboro,OU 2.5,under,0.6335709928349809,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868950+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,AFC Wimbledon,Peterboro,OU 3.5,under,0.8272412163592949,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868950+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,AFC Wimbledon,Peterboro,CORNER 8.5,over,0.7859894203225949,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868950+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,AFC Wimbledon,Peterboro,CORNER 9.5,over,0.6816642761062485,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868950+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,AFC Wimbledon,Peterboro,CORNER 10.5,over,0.5647331769637602,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868950+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Barnsley,Notts County,1X2,2,0.5276983994734787,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868953+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Barnsley,Notts County,BTTS,yes,0.5761433841794453,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868953+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Barnsley,Notts County,HTFT,2/2,0.3221594918806244,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868953+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Barnsley,Notts County,AH -0.5,away_plus_0_5,0.7574518675278317,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868953+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Barnsley,Notts County,OU 1.5,over,0.7984052553075347,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868953+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Barnsley,Notts County,OU 2.5,over,0.5731501938315171,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868953+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Barnsley,Notts County,OU 3.5,under,0.6508816682026071,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868953+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Barnsley,Notts County,CORNER 8.5,over,0.8325889148847497,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868953+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Barnsley,Notts County,CORNER 9.5,over,0.741224158091872,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868953+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Barnsley,Notts County,CORNER 10.5,over,0.6332614704816215,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868953+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Blackpool,Doncaster,1X2,2,0.4238714685165683,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868955+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Blackpool,Doncaster,BTTS,yes,0.6367798072312675,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868955+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Blackpool,Doncaster,HTFT,2/2,0.25178309336800164,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868955+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Blackpool,Doncaster,AH -0.5,away_plus_0_5,0.6566581542256066,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868955+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Blackpool,Doncaster,OU 1.5,over,0.8300967870480749,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868955+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Blackpool,Doncaster,OU 2.5,over,0.6221763656452753,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868955+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Blackpool,Doncaster,OU 3.5,under,0.6002974842292268,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868955+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Blackpool,Doncaster,CORNER 8.5,over,0.7789251554000016,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868955+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Blackpool,Doncaster,CORNER 9.5,over,0.6728994836223339,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868955+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Blackpool,Doncaster,CORNER 10.5,over,0.5549459237696784,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868955+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Bromley,Stevenage,1X2,2,0.4855617862724894,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868957+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Bromley,Stevenage,BTTS,no,0.5182334696458285,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868957+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Bromley,Stevenage,HTFT,2/2,0.28471689142068485,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868957+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Bromley,Stevenage,AH -0.5,away_plus_0_5,0.7484548704369698,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868957+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Bromley,Stevenage,OU 1.5,over,0.7031414752828756,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868957+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Bromley,Stevenage,OU 2.5,under,0.5556540589412979,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868957+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Bromley,Stevenage,OU 3.5,under,0.7673527618657516,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868957+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Bromley,Stevenage,CORNER 8.5,over,0.5552751166631752,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868957+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Bromley,Stevenage,CORNER 9.5,under,0.576430012992152,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868957+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Bromley,Stevenage,CORNER 10.5,under,0.6960621724290742,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868957+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Leyton Orient,Oxford,1X2,2,0.4285534944453472,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868959+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Leyton Orient,Oxford,BTTS,yes,0.581273066850519,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868959+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Leyton Orient,Oxford,HTFT,2/2,0.2516446623426962,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868959+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Leyton Orient,Oxford,AH -0.5,away_plus_0_5,0.6748597744889024,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868959+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Leyton Orient,Oxford,OU 1.5,over,0.7841259929739629,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868959+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Leyton Orient,Oxford,OU 2.5,over,0.5521783769468456,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868959+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Leyton Orient,Oxford,OU 3.5,under,0.6714174087602948,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868959+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Leyton Orient,Oxford,CORNER 8.5,over,0.764294104015532,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868959+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Leyton Orient,Oxford,CORNER 9.5,over,0.654950387642257,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868959+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Leyton Orient,Oxford,CORNER 10.5,over,0.5351278984498765,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868959+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Reading,Milton Keynes Dons,1X2,1,0.5000812096187001,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868961+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Reading,Milton Keynes Dons,BTTS,yes,0.5132733204849242,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868961+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Reading,Milton Keynes Dons,HTFT,1/1,0.29730276240306786,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868961+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Reading,Milton Keynes Dons,AH -0.5,home_minus_0_5,0.5000812096187001,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868961+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Reading,Milton Keynes Dons,OU 1.5,over,0.7367220450341218,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868961+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Reading,Milton Keynes Dons,OU 2.5,under,0.5130686396852124,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868961+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Reading,Milton Keynes Dons,OU 3.5,under,0.7313363879727253,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868961+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Reading,Milton Keynes Dons,CORNER 8.5,over,0.764294104015532,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868961+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Reading,Milton Keynes Dons,CORNER 9.5,over,0.654950387642257,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868961+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Reading,Milton Keynes Dons,CORNER 10.5,over,0.5351278984498765,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868961+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Sheffield Weds,Huddersfield,1X2,1,0.40522334980799635,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868962+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Sheffield Weds,Huddersfield,BTTS,yes,0.6366972298841718,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868962+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Sheffield Weds,Huddersfield,HTFT,1/1,0.23906531042065005,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868962+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Sheffield Weds,Huddersfield,AH -0.5,away_plus_0_5,0.5947766501920037,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868962+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Sheffield Weds,Huddersfield,OU 1.5,over,0.829018541746884,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868962+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Sheffield Weds,Huddersfield,OU 2.5,over,0.6204480290807857,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868962+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Sheffield Weds,Huddersfield,OU 3.5,under,0.6021444040629267,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868962+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Sheffield Weds,Huddersfield,CORNER 8.5,over,0.7567262792465967,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868962+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Sheffield Weds,Huddersfield,CORNER 9.5,over,0.6457710264946517,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868962+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Sheffield Weds,Huddersfield,CORNER 10.5,over,0.5251071891269113,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868962+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wigan,Bradford,1X2,2,0.4971435266062459,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868964+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wigan,Bradford,BTTS,no,0.6574997617260996,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868964+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wigan,Bradford,HTFT,2/2,0.28278014006375257,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868964+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wigan,Bradford,AH -0.5,away_plus_0_5,0.7988455923993322,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868964+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wigan,Bradford,OU 1.5,over,0.5628958770578317,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868964+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wigan,Bradford,OU 2.5,under,0.7068978397222836,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868964+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wigan,Bradford,OU 3.5,under,0.8767083869482837,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868964+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wigan,Bradford,CORNER 8.5,over,0.8278996956621432,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868964+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wigan,Bradford,CORNER 9.5,over,0.7350848163632393,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868964+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wigan,Bradford,CORNER 10.5,over,0.6260273331870273,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868964+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wycombe,Leicester,1X2,2,0.39244676415225943,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868966+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wycombe,Leicester,BTTS,yes,0.6235799159162342,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868966+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wycombe,Leicester,HTFT,2/2,0.22973841843150247,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868966+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wycombe,Leicester,AH -0.5,away_plus_0_5,0.6300496149628623,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868966+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wycombe,Leicester,OU 1.5,over,0.8179374115905242,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868966+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wycombe,Leicester,OU 2.5,over,0.6029400440175111,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868966+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wycombe,Leicester,OU 3.5,under,0.6205869885914235,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868966+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wycombe,Leicester,CORNER 8.5,over,0.7950471555243971,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868966+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wycombe,Leicester,CORNER 9.5,over,0.6929994945427269,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868966+03:00,poisson-baseline-v3.0
+2027-01-01,18:00,İngiltere League One,Wycombe,Leicester,CORNER 10.5,over,0.5775000964316548,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868966+03:00,poisson-baseline-v3.0
+2027-01-01,15:30,İngiltere Championship,Millwall,Wolves,1X2,1,0.4027597674145924,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868925+03:00,poisson-baseline-v3.0
+2027-01-01,15:30,İngiltere Championship,Millwall,Wolves,BTTS,yes,0.5787862388451627,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868925+03:00,poisson-baseline-v3.0
+2027-01-01,15:30,İngiltere Championship,Millwall,Wolves,HTFT,1/1,0.23409042535656252,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868925+03:00,poisson-baseline-v3.0
+2027-01-01,15:30,İngiltere Championship,Millwall,Wolves,AH -0.5,away_plus_0_5,0.5972402325854076,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868925+03:00,poisson-baseline-v3.0
+2027-01-01,15:30,İngiltere Championship,Millwall,Wolves,OU 1.5,over,0.779854937094599,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868925+03:00,poisson-baseline-v3.0
+2027-01-01,15:30,İngiltere Championship,Millwall,Wolves,OU 2.5,over,0.546030744655476,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868925+03:00,poisson-baseline-v3.0
+2027-01-01,15:30,İngiltere Championship,Millwall,Wolves,OU 3.5,under,0.6773165975749471,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868925+03:00,poisson-baseline-v3.0
+2027-01-01,15:30,İngiltere Championship,Millwall,Wolves,CORNER 8.5,over,0.8094098699132797,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868925+03:00,poisson-baseline-v3.0
+2027-01-01,15:30,İngiltere Championship,Millwall,Wolves,CORNER 9.5,over,0.7112054604513287,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868925+03:00,poisson-baseline-v3.0
+2027-01-01,15:30,İngiltere Championship,Millwall,Wolves,CORNER 10.5,over,0.5982703895700852,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868925+03:00,poisson-baseline-v3.0
 2026-12-30,23:15,Portekiz Primeira Liga,Estoril,Alverca,1X2,2,0.501100426945501,X,Yanlış,1–1,1–0,10,2026-12-30T08:01:22.382327+03:00,poisson-baseline-v3.0
 2026-12-30,23:15,Portekiz Primeira Liga,Estoril,Alverca,BTTS,no,0.5697948268132003,yes,Yanlış,1–1,1–0,10,2026-12-30T08:01:22.382327+03:00,poisson-baseline-v3.0
 2026-12-30,23:15,Portekiz Primeira Liga,Estoril,Alverca,HTFT,2/2,0.29204045895636244,1/X,Yanlış,1–1,1–0,10,2026-12-30T08:01:22.382327+03:00,poisson-baseline-v3.0

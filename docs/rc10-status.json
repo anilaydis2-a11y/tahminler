@@ -1,17 +1,4110 @@
 {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "active": "Package3",
   "promotion": false,
   "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
-  "snapshot": "2b1e760570688573d3c86d1640000c57870bbb43ceae78816160f2c258a8908b",
+  "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
   "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
   "counts": {
-    "fixtures": 85,
-    "pending": 0,
+    "fixtures": 107,
+    "pending": 198,
     "other": 0,
     "gap": 1.1102230246251565e-16
   },
-  "today": [],
+  "today": [
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "15:30",
+        "home": "Millwall",
+        "away": "Wolves",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.198530+03:00",
+      "rc9_sha": "cdc689ea8d6178503de43c36cb83277251afa9c1704a761e49ae678a19dbe683",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.2430958345486474,
+          "X": 0.24114700328178235,
+          "2": 0.5157571621695703
+        },
+        "HTFT": {
+          "1/1": 0.12701147422237127,
+          "1/X": 0.037231966302190354,
+          "1/2": 0.028694657331565496,
+          "X/1": 0.08803666445213741,
+          "X/X": 0.14422056686904053,
+          "X/2": 0.11859863508782872,
+          "2/1": 0.02804769587413875,
+          "2/X": 0.05969447011055146,
+          "2/2": 0.36846386975017614
+        },
+        "BTTS": {
+          "no": 0.3920262217195223,
+          "yes": 0.6079737782804777
+        },
+        "OU 1.5": {
+          "under": 0.17848245682013697,
+          "over": 0.821517543179863
+        },
+        "OU 2.5": {
+          "under": 0.3994351678420328,
+          "over": 0.6005648321579672
+        },
+        "OU 3.5": {
+          "under": 0.6199341024016914,
+          "over": 0.38006589759830856
+        },
+        "CORNER 8.5": {
+          "under": 0.24505722625805593,
+          "over": 0.7549427737419441
+        },
+        "CORNER 9.5": {
+          "under": 0.356382121449873,
+          "over": 0.643617878550127
+        },
+        "CORNER 10.5": {
+          "under": 0.4772322724326128,
+          "over": 0.5227677275673872
+        }
+      },
+      "x": false,
+      "aux": 0.21618623865968725,
+      "goals": [
+        [
+          0.5367249419469816,
+          0.9534629047322221
+        ],
+        [
+          0.711563670551143,
+          0.8975638153312587
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "2",
+          "probability": 0.5157571621695703,
+          "relative": "2",
+          "relative_p": 0.5157571621695703,
+          "base": 0.3173327217366444,
+          "signal": "2",
+          "selection": "2",
+          "constant": "1",
+          "local": "1",
+          "confidence": "Yüksek"
+        },
+        "HTFT": {
+          "pick": "2/2",
+          "probability": 0.36846386975017614,
+          "relative": "2/2",
+          "relative_p": 0.36846386975017614,
+          "base": 0.17494061862458624,
+          "signal": "2/2",
+          "selection": "2/2",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "Yüksek"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.6079737782804777,
+          "relative": "yes",
+          "relative_p": 0.6079737782804777,
+          "base": 0.5057296189353345,
+          "signal": "yes",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "yes",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.821517543179863,
+          "relative": "over",
+          "relative_p": 0.821517543179863,
+          "base": 0.7268420792533552,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "over",
+          "probability": 0.6005648321579672,
+          "relative": "over",
+          "relative_p": 0.6005648321579672,
+          "base": 0.48397439291572236,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.6199341024016914,
+          "relative": "over",
+          "relative_p": 0.38006589759830856,
+          "base": 0.2582209942086078,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.7549427737419441,
+          "relative": "over",
+          "relative_p": 0.7549427737419441,
+          "base": 0.6790447085595412,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.643617878550127,
+          "relative": "over",
+          "relative_p": 0.643617878550127,
+          "base": 0.5580299676896322,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "over",
+          "probability": 0.5227677275673872,
+          "relative": "over",
+          "relative_p": 0.5227677275673872,
+          "base": 0.43895049548054904,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.574090+03:00",
+      "checksum": "bfd00a432554fe02243ad62d095dcaf64523ee82e4a633a08b177e7a9da63ff9"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Barnsley",
+        "away": "Notts County",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.199321+03:00",
+      "rc9_sha": "5e01605e2a9c855cd13b69bb2e89d24c8783f249745beed9492ad30c0d3c1ae1",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.3326793856440625,
+          "X": 0.25828422772475634,
+          "2": 0.4090363866311809
+        },
+        "HTFT": {
+          "1/1": 0.18519578690881583,
+          "1/X": 0.04547414327292998,
+          "1/2": 0.025739061202294487,
+          "X/1": 0.12357861410493938,
+          "X/X": 0.15550287213678904,
+          "X/2": 0.15333519452491015,
+          "2/1": 0.023904984630307335,
+          "2/X": 0.05730721231503731,
+          "2/2": 0.22996213090397621
+        },
+        "BTTS": {
+          "no": 0.48325469132853427,
+          "yes": 0.5167453086714657
+        },
+        "OU 1.5": {
+          "under": 0.27369124701810954,
+          "over": 0.7263087529818905
+        },
+        "OU 2.5": {
+          "under": 0.5269735365422247,
+          "over": 0.4730264634577753
+        },
+        "OU 3.5": {
+          "under": 0.7472946921644896,
+          "over": 0.25270530783551043
+        },
+        "CORNER 8.5": {
+          "under": 0.25045563507145063,
+          "over": 0.7495443649285494
+        },
+        "CORNER 9.5": {
+          "under": 0.36287612518783674,
+          "over": 0.6371238748121633
+        },
+        "CORNER 10.5": {
+          "under": 0.4842630417438806,
+          "over": 0.5157369582561194
+        }
+      },
+      "x": false,
+      "aux": 0.22612488664295907,
+      "goals": [
+        [
+          0.5071962663751388,
+          0.5810527831627285
+        ],
+        [
+          0.7119296924377823,
+          0.7636101813557247
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "2",
+          "probability": 0.4090363866311809,
+          "relative": "2",
+          "relative_p": 0.4090363866311809,
+          "base": 0.31812386097715073,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1",
+          "local": "1",
+          "confidence": "PAS"
+        },
+        "HTFT": {
+          "pick": "2/2",
+          "probability": 0.22996213090397621,
+          "relative": "X/2",
+          "relative_p": 0.15333519452491015,
+          "base": 0.10066539476855961,
+          "signal": "X/2",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5167453086714657,
+          "relative": "yes",
+          "relative_p": 0.5167453086714657,
+          "base": 0.4962359480492586,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "no",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.7263087529818905,
+          "relative": "under",
+          "relative_p": 0.27369124701810954,
+          "base": 0.2652465283415816,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "under",
+          "probability": 0.5269735365422247,
+          "relative": "under",
+          "relative_p": 0.5269735365422247,
+          "base": 0.5136521893627586,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.7472946921644896,
+          "relative": "under",
+          "relative_p": 0.7472946921644896,
+          "base": 0.7457347019939239,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.7495443649285494,
+          "relative": "over",
+          "relative_p": 0.7495443649285494,
+          "base": 0.6774624300785286,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.6371238748121633,
+          "relative": "over",
+          "relative_p": 0.6371238748121633,
+          "base": 0.5604033854111512,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "over",
+          "probability": 0.5157369582561194,
+          "relative": "over",
+          "relative_p": 0.5157369582561194,
+          "base": 0.44765302712611865,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.574682+03:00",
+      "checksum": "817667743cd9df9ee9c66935371694c3203ed69148a9d9bedaf7d77723f34e17"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Bromley",
+        "away": "Stevenage",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.200091+03:00",
+      "rc9_sha": "ca24e5598dd68a61ff66f11356f18cd5d98c3d7146edf55c5d3e0fe8f57ab4a1",
+      "watch": true,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.28681603756166296,
+          "X": 0.2787532583397388,
+          "2": 0.43443070409859835
+        },
+        "HTFT": {
+          "1/1": 0.16051155829674468,
+          "1/X": 0.04397249244298155,
+          "1/2": 0.03406794055945988,
+          "X/1": 0.10862754597304905,
+          "X/X": 0.19108570129208066,
+          "X/2": 0.1681203987488647,
+          "2/1": 0.017676933291869264,
+          "2/X": 0.043695064604676585,
+          "2/2": 0.2322423647902738
+        },
+        "BTTS": {
+          "no": 0.5272181539341549,
+          "yes": 0.472781846065845
+        },
+        "OU 1.5": {
+          "under": 0.3164141774011964,
+          "over": 0.6835858225988036
+        },
+        "OU 2.5": {
+          "under": 0.5822979331155345,
+          "over": 0.41770206688446554
+        },
+        "OU 3.5": {
+          "under": 0.7900184057671913,
+          "over": 0.20998159423280868
+        },
+        "CORNER 8.5": {
+          "under": 0.3692221606288997,
+          "over": 0.6307778393711003
+        },
+        "CORNER 9.5": {
+          "under": 0.4977363314149651,
+          "over": 0.5022636685850349
+        },
+        "CORNER 10.5": {
+          "under": 0.6222192423825832,
+          "over": 0.37778075761741675
+        }
+      },
+      "x": false,
+      "aux": 0.2756534852591289,
+      "goals": [
+        [
+          0.5089640400553139,
+          0.5693466741505108
+        ],
+        [
+          0.5499428569330114,
+          0.7183330815276285
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "2",
+          "probability": 0.43443070409859835,
+          "relative": "2",
+          "relative_p": 0.43443070409859835,
+          "base": 0.31812386097715073,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1",
+          "local": "1",
+          "confidence": "PAS"
+        },
+        "HTFT": {
+          "pick": "2/2",
+          "probability": 0.2322423647902738,
+          "relative": "X/2",
+          "relative_p": 0.1681203987488647,
+          "base": 0.10066539476855961,
+          "signal": "X/2",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "no",
+          "probability": 0.5272181539341549,
+          "relative": "no",
+          "relative_p": 0.5272181539341549,
+          "base": 0.5037640519507414,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "no",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.6835858225988036,
+          "relative": "under",
+          "relative_p": 0.3164141774011964,
+          "base": 0.2652465283415816,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "under",
+          "probability": 0.5822979331155345,
+          "relative": "under",
+          "relative_p": 0.5822979331155345,
+          "base": 0.5136521893627586,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.7900184057671913,
+          "relative": "under",
+          "relative_p": 0.7900184057671913,
+          "base": 0.7457347019939239,
+          "signal": "under",
+          "selection": "under",
+          "constant": "under",
+          "local": "under",
+          "confidence": "Sınırlı"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.6307778393711003,
+          "relative": "under",
+          "relative_p": 0.3692221606288997,
+          "base": 0.3225375699214715,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.5022636685850349,
+          "relative": "under",
+          "relative_p": 0.4977363314149651,
+          "base": 0.4395966145888488,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "under",
+          "probability": 0.6222192423825832,
+          "relative": "under",
+          "relative_p": 0.6222192423825832,
+          "base": 0.5523469728738813,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.575113+03:00",
+      "checksum": "c82e4e43bba6f08c5b92e9409535b3ae58d9d00bfe7546c47e7f21b3602b968f"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Norwich",
+        "away": "Lincoln",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.200713+03:00",
+      "rc9_sha": "e84dc28d7f3edf78a2dd34b524b7349bb2d2e96363dc19469b6c61bc9b3d0868",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.705023671137603,
+          "X": 0.19470798248021387,
+          "2": 0.10026834638218277
+        },
+        "HTFT": {
+          "1/1": 0.477783444679077,
+          "1/X": 0.04375985565107288,
+          "1/2": 0.0075172527234337715,
+          "X/1": 0.18895339668617986,
+          "X/X": 0.11170171862955422,
+          "X/2": 0.04763430739575779,
+          "2/1": 0.03828682977234614,
+          "2/X": 0.039246408199586746,
+          "2/2": 0.0451167862629912
+        },
+        "BTTS": {
+          "no": 0.5003354709323491,
+          "yes": 0.4996645290676509
+        },
+        "OU 1.5": {
+          "under": 0.18536936423826544,
+          "over": 0.8146306357617346
+        },
+        "OU 2.5": {
+          "under": 0.4107223630684773,
+          "over": 0.5892776369315227
+        },
+        "OU 3.5": {
+          "under": 0.6306113305977499,
+          "over": 0.3693886694022502
+        },
+        "CORNER 8.5": {
+          "under": 0.2742280290233041,
+          "over": 0.7257719709766959
+        },
+        "CORNER 9.5": {
+          "under": 0.3910685475223098,
+          "over": 0.6089314524776902
+        },
+        "CORNER 10.5": {
+          "under": 0.5143552164713316,
+          "over": 0.4856447835286683
+        }
+      },
+      "x": false,
+      "aux": 0.17310703219933685,
+      "goals": [
+        [
+          0.9221144339424073,
+          0.3453699533354659
+        ],
+        [
+          1.301283494270387,
+          0.4789376746038271
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "1",
+          "probability": 0.705023671137603,
+          "relative": "1",
+          "relative_p": 0.705023671137603,
+          "base": 0.4297290552154746,
+          "signal": "1",
+          "selection": "1",
+          "constant": "1",
+          "local": "1",
+          "confidence": "Yüksek"
+        },
+        "HTFT": {
+          "pick": "1/1",
+          "probability": 0.477783444679077,
+          "relative": "1/1",
+          "relative_p": 0.477783444679077,
+          "base": 0.24796133743319598,
+          "signal": "1/1",
+          "selection": "1/1",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "Yüksek"
+        },
+        "BTTS": {
+          "pick": "no",
+          "probability": 0.5003354709323491,
+          "relative": "no",
+          "relative_p": 0.5003354709323491,
+          "base": 0.4942703810646654,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "yes",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.8146306357617346,
+          "relative": "over",
+          "relative_p": 0.8146306357617346,
+          "base": 0.7268420792533552,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "over",
+          "probability": 0.5892776369315227,
+          "relative": "over",
+          "relative_p": 0.5892776369315227,
+          "base": 0.48397439291572236,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.6306113305977499,
+          "relative": "over",
+          "relative_p": 0.3693886694022502,
+          "base": 0.2582209942086078,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.7257719709766959,
+          "relative": "over",
+          "relative_p": 0.7257719709766959,
+          "base": 0.6790447085595412,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.6089314524776902,
+          "relative": "over",
+          "relative_p": 0.6089314524776902,
+          "base": 0.5580299676896322,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "under",
+          "probability": 0.5143552164713316,
+          "relative": "over",
+          "relative_p": 0.4856447835286683,
+          "base": 0.43895049548054904,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.575530+03:00",
+      "checksum": "f595b1e928f388caf571dea78017120ffae7fcb793fb2949db5e7e2ba2c6cb42"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Middlesbrough",
+        "away": "Preston",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.201282+03:00",
+      "rc9_sha": "a46f1c38c4f2e9c94dcda17d41e42c2b97be1333c249419d896843a197930147",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.7507207233940348,
+          "X": 0.17103470120838743,
+          "2": 0.07824457539757856
+        },
+        "HTFT": {
+          "1/1": 0.4875251772582842,
+          "1/X": 0.04351980913970084,
+          "1/2": 0.008979415636273415,
+          "X/1": 0.2094357432423293,
+          "X/X": 0.0916618811019377,
+          "X/2": 0.032265534913590854,
+          "2/1": 0.05375980289342133,
+          "2/X": 0.03585301096674891,
+          "2/2": 0.03699962484771429
+        },
+        "BTTS": {
+          "no": 0.4646019058407367,
+          "yes": 0.5353980941592633
+        },
+        "OU 1.5": {
+          "under": 0.13589194526442205,
+          "over": 0.864108054735578
+        },
+        "OU 2.5": {
+          "under": 0.3310481106793346,
+          "over": 0.6689518893206654
+        },
+        "OU 3.5": {
+          "under": 0.5416234725917701,
+          "over": 0.4583765274082298
+        },
+        "CORNER 8.5": {
+          "under": 0.19239590861463673,
+          "over": 0.8076040913853633
+        },
+        "CORNER 9.5": {
+          "under": 0.2910995717000153,
+          "over": 0.7089004282999847
+        },
+        "CORNER 10.5": {
+          "under": 0.4043776968247297,
+          "over": 0.5956223031752703
+        }
+      },
+      "x": false,
+      "aux": 0.16097056164927856,
+      "goals": [
+        [
+          1.0895491602474792,
+          0.37022100631670224
+        ],
+        [
+          1.4653904430511286,
+          0.4853795119564105
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "1",
+          "probability": 0.7507207233940348,
+          "relative": "1",
+          "relative_p": 0.7507207233940348,
+          "base": 0.4297290552154746,
+          "signal": "1",
+          "selection": "1",
+          "constant": "1",
+          "local": "1",
+          "confidence": "Yüksek"
+        },
+        "HTFT": {
+          "pick": "1/1",
+          "probability": 0.4875251772582842,
+          "relative": "2/1",
+          "relative_p": 0.05375980289342133,
+          "base": 0.025644229129798277,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5353980941592633,
+          "relative": "yes",
+          "relative_p": 0.5353980941592633,
+          "base": 0.5057296189353345,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "yes",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.864108054735578,
+          "relative": "over",
+          "relative_p": 0.864108054735578,
+          "base": 0.7268420792533552,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "over",
+          "probability": 0.6689518893206654,
+          "relative": "over",
+          "relative_p": 0.6689518893206654,
+          "base": 0.48397439291572236,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.5416234725917701,
+          "relative": "over",
+          "relative_p": 0.4583765274082298,
+          "base": 0.2582209942086078,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.8076040913853633,
+          "relative": "over",
+          "relative_p": 0.8076040913853633,
+          "base": 0.6790447085595412,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.7089004282999847,
+          "relative": "over",
+          "relative_p": 0.7089004282999847,
+          "base": 0.5580299676896322,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "over",
+          "probability": 0.5956223031752703,
+          "relative": "over",
+          "relative_p": 0.5956223031752703,
+          "base": 0.43895049548054904,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.575911+03:00",
+      "checksum": "fcfc77c410537f98aa7bcf8981039011038f4d0e1dd9915dd267bf432ea66130"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Derby",
+        "away": "Blackburn",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.201850+03:00",
+      "rc9_sha": "9e1f9aba76217c0bc727ccd16c88ffd6f14e0ce0fda1afc8e50f90ed43907f4d",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.38022588364852056,
+          "X": 0.2754458664030483,
+          "2": 0.3443282499484315
+        },
+        "HTFT": {
+          "1/1": 0.21437244073443648,
+          "1/X": 0.05397887194666819,
+          "1/2": 0.023080820877145716,
+          "X/1": 0.13348283677999984,
+          "X/X": 0.14722714571547138,
+          "X/2": 0.12273315722882876,
+          "2/1": 0.03237060613408423,
+          "2/X": 0.07423984874090868,
+          "2/2": 0.19851427184245696
+        },
+        "BTTS": {
+          "no": 0.4102773672179394,
+          "yes": 0.5897226327820606
+        },
+        "OU 1.5": {
+          "under": 0.21514947453097866,
+          "over": 0.7848505254690213
+        },
+        "OU 2.5": {
+          "under": 0.45786854355591367,
+          "over": 0.5421314564440863
+        },
+        "OU 3.5": {
+          "under": 0.6754368051716904,
+          "over": 0.32456319482830964
+        },
+        "CORNER 8.5": {
+          "under": 0.30664087962483866,
+          "over": 0.6933591203751613
+        },
+        "CORNER 9.5": {
+          "under": 0.4284985277061153,
+          "over": 0.5715014722938847
+        },
+        "CORNER 10.5": {
+          "under": 0.5532594960723796,
+          "over": 0.4467405039276205
+        }
+      },
+      "x": false,
+      "aux": 0.2816176022230624,
+      "goals": [
+        [
+          0.630512772425905,
+          0.6393417988181981
+        ],
+        [
+          0.8585515899109062,
+          0.7125082070588418
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "1",
+          "probability": 0.38022588364852056,
+          "relative": "X",
+          "relative_p": 0.2754458664030483,
+          "base": 0.25293822304788105,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1",
+          "local": "1",
+          "confidence": "PAS"
+        },
+        "HTFT": {
+          "pick": "1/1",
+          "probability": 0.21437244073443648,
+          "relative": "2/X",
+          "relative_p": 0.07423984874090868,
+          "base": 0.04434789254910722,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5897226327820606,
+          "relative": "yes",
+          "relative_p": 0.5897226327820606,
+          "base": 0.5057296189353345,
+          "signal": "yes",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "yes",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.7848505254690213,
+          "relative": "over",
+          "relative_p": 0.7848505254690213,
+          "base": 0.7268420792533552,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "over",
+          "probability": 0.5421314564440863,
+          "relative": "over",
+          "relative_p": 0.5421314564440863,
+          "base": 0.48397439291572236,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.6754368051716904,
+          "relative": "over",
+          "relative_p": 0.32456319482830964,
+          "base": 0.2582209942086078,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.6933591203751613,
+          "relative": "over",
+          "relative_p": 0.6933591203751613,
+          "base": 0.6790447085595412,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.5715014722938847,
+          "relative": "over",
+          "relative_p": 0.5715014722938847,
+          "base": 0.5580299676896322,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "under",
+          "probability": 0.5532594960723796,
+          "relative": "over",
+          "relative_p": 0.4467405039276205,
+          "base": 0.43895049548054904,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.576287+03:00",
+      "checksum": "f1dcd6dd5dbb4c44f979858d06538ac1b120c627796b0969b1330781444a8f19"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Wycombe",
+        "away": "Leicester",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.202408+03:00",
+      "rc9_sha": "2ba1704e4a6f5acab4ba5fa625f1f4be2ad13d0e0bddc561c25cef8d1f8b6141",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.3621324454474555,
+          "X": 0.24162518900414573,
+          "2": 0.3962423655483987
+        },
+        "HTFT": {
+          "1/1": 0.20654688044382527,
+          "1/X": 0.042702770079879666,
+          "1/2": 0.029284672995985073,
+          "X/1": 0.1258775968608688,
+          "X/X": 0.13696268615016532,
+          "X/2": 0.1162740729142972,
+          "2/1": 0.02970796814276137,
+          "2/X": 0.06195973277410071,
+          "2/2": 0.2506836196381164
+        },
+        "BTTS": {
+          "no": 0.39062390646467815,
+          "yes": 0.6093760935353218
+        },
+        "OU 1.5": {
+          "under": 0.19182107821429395,
+          "over": 0.808178921785706
+        },
+        "OU 2.5": {
+          "under": 0.4152434837528478,
+          "over": 0.5847565162471522
+        },
+        "OU 3.5": {
+          "under": 0.6413219880296339,
+          "over": 0.35867801197036603
+        },
+        "CORNER 8.5": {
+          "under": 0.2952751572476797,
+          "over": 0.7047248427523203
+        },
+        "CORNER 9.5": {
+          "under": 0.4155015393899115,
+          "over": 0.5844984606100885
+        },
+        "CORNER 10.5": {
+          "under": 0.5398832311491608,
+          "over": 0.4601167688508392
+        }
+      },
+      "x": false,
+      "aux": 0.2464213793998709,
+      "goals": [
+        [
+          0.678223399275523,
+          0.7234344010834678
+        ],
+        [
+          0.8005622038778039,
+          0.7786624402302308
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "2",
+          "probability": 0.3962423655483987,
+          "relative": "2",
+          "relative_p": 0.3962423655483987,
+          "base": 0.31812386097715073,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1",
+          "local": "1",
+          "confidence": "PAS"
+        },
+        "HTFT": {
+          "pick": "2/2",
+          "probability": 0.2506836196381164,
+          "relative": "2/1",
+          "relative_p": 0.02970796814276137,
+          "base": 0.021688532927266635,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.6093760935353218,
+          "relative": "yes",
+          "relative_p": 0.6093760935353218,
+          "base": 0.4962359480492586,
+          "signal": "yes",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "no",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.808178921785706,
+          "relative": "over",
+          "relative_p": 0.808178921785706,
+          "base": 0.7347534716584185,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "over",
+          "probability": 0.5847565162471522,
+          "relative": "over",
+          "relative_p": 0.5847565162471522,
+          "base": 0.48634781063724136,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.6413219880296339,
+          "relative": "over",
+          "relative_p": 0.35867801197036603,
+          "base": 0.25426529800607617,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.7047248427523203,
+          "relative": "over",
+          "relative_p": 0.7047248427523203,
+          "base": 0.6774624300785286,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.5844984606100885,
+          "relative": "over",
+          "relative_p": 0.5844984606100885,
+          "base": 0.5604033854111512,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "under",
+          "probability": 0.5398832311491608,
+          "relative": "over",
+          "relative_p": 0.4601167688508392,
+          "base": 0.44765302712611865,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.576704+03:00",
+      "checksum": "1e86b6b888ac6238ac0b7a9a23094fc6814819955599d802e60cad3e218deb64"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Wrexham",
+        "away": "Bolton",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.202948+03:00",
+      "rc9_sha": "ce77315cc60984974563252ce85991d6f21c7bd12d0a2f9d5c1205ed8498b700",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.39152962261969476,
+          "X": 0.28060111447165753,
+          "2": 0.3278692629086477
+        },
+        "HTFT": {
+          "1/1": 0.22503906242669305,
+          "1/X": 0.04926923544022927,
+          "1/2": 0.02483289612432632,
+          "X/1": 0.14225767932750014,
+          "X/X": 0.16516087359817339,
+          "X/2": 0.12280628982568281,
+          "2/1": 0.024232880865501506,
+          "2/X": 0.06617100543325488,
+          "2/2": 0.18023007695863852
+        },
+        "BTTS": {
+          "no": 0.4513713881153183,
+          "yes": 0.5486286118846817
+        },
+        "OU 1.5": {
+          "under": 0.25109014925218165,
+          "over": 0.7489098507478184
+        },
+        "OU 2.5": {
+          "under": 0.5060618680085659,
+          "over": 0.4939381319914341
+        },
+        "OU 3.5": {
+          "under": 0.7215991977129613,
+          "over": 0.2784008022870387
+        },
+        "CORNER 8.5": {
+          "under": 0.3803948171004006,
+          "over": 0.6196051828995994
+        },
+        "CORNER 9.5": {
+          "under": 0.5097032192714667,
+          "over": 0.49029678072853333
+        },
+        "CORNER 10.5": {
+          "under": 0.6337551524552085,
+          "over": 0.36624484754479153
+        }
+      },
+      "x": false,
+      "aux": 0.2738074641533389,
+      "goals": [
+        [
+          0.6105247062403012,
+          0.5803849258171373
+        ],
+        [
+          0.7891624873483819,
+          0.6922662397945878
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "1",
+          "probability": 0.39152962261969476,
+          "relative": "X",
+          "relative_p": 0.28060111447165753,
+          "base": 0.25293822304788105,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1",
+          "local": "1",
+          "confidence": "PAS"
+        },
+        "HTFT": {
+          "pick": "1/1",
+          "probability": 0.22503906242669305,
+          "relative": "2/X",
+          "relative_p": 0.06617100543325488,
+          "base": 0.04434789254910722,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5486286118846817,
+          "relative": "yes",
+          "relative_p": 0.5486286118846817,
+          "base": 0.5057296189353345,
+          "signal": "yes",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "yes",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.7489098507478184,
+          "relative": "over",
+          "relative_p": 0.7489098507478184,
+          "base": 0.7268420792533552,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "under",
+          "probability": 0.5060618680085659,
+          "relative": "over",
+          "relative_p": 0.4939381319914341,
+          "base": 0.48397439291572236,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.7215991977129613,
+          "relative": "over",
+          "relative_p": 0.2784008022870387,
+          "base": 0.2582209942086078,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.6196051828995994,
+          "relative": "under",
+          "relative_p": 0.3803948171004006,
+          "base": 0.3209552914404588,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "under",
+          "probability": 0.5097032192714667,
+          "relative": "under",
+          "relative_p": 0.5097032192714667,
+          "base": 0.4419700323103678,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "under",
+          "probability": 0.6337551524552085,
+          "relative": "under",
+          "relative_p": 0.6337551524552085,
+          "base": 0.5610495045194509,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.577072+03:00",
+      "checksum": "f0e6ef2e0d57af563e16294dc0efa0c95e458e99d4dec2da0af466d6b1ca787f"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Southampton",
+        "away": "Cardiff",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.203490+03:00",
+      "rc9_sha": "7004317694577332845e1166e471b844501a797ceb3b298a762b3cff48484f11",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.4769636847853841,
+          "X": 0.23654688217506337,
+          "2": 0.2864894330395526
+        },
+        "HTFT": {
+          "1/1": 0.26311135639824,
+          "1/X": 0.056143463219253516,
+          "1/2": 0.023792220439660745,
+          "X/1": 0.156758557117504,
+          "X/X": 0.1295667648404654,
+          "X/2": 0.09691723649226974,
+          "2/1": 0.05709377126964006,
+          "2/X": 0.05083665411534447,
+          "2/2": 0.1657799761076221
+        },
+        "BTTS": {
+          "no": 0.2776623203732037,
+          "yes": 0.7223376796267963
+        },
+        "OU 1.5": {
+          "under": 0.1050750093874071,
+          "over": 0.8949249906125929
+        },
+        "OU 2.5": {
+          "under": 0.2757535914371667,
+          "over": 0.7242464085628333
+        },
+        "OU 3.5": {
+          "under": 0.47389271715826264,
+          "over": 0.5261072828417374
+        },
+        "CORNER 8.5": {
+          "under": 0.15022609594637493,
+          "over": 0.8497739040536251
+        },
+        "CORNER 9.5": {
+          "under": 0.23597020349462838,
+          "over": 0.7640297965053716
+        },
+        "CORNER 10.5": {
+          "under": 0.3394993179531951,
+          "over": 0.6605006820468049
+        }
+      },
+      "x": false,
+      "aux": 0.2500121287565663,
+      "goals": [
+        [
+          0.8513080207510076,
+          0.7600641065356368
+        ],
+        [
+          1.2044846169207313,
+          0.8606745901594846
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "1",
+          "probability": 0.4769636847853841,
+          "relative": "1",
+          "relative_p": 0.4769636847853841,
+          "base": 0.4297290552154746,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1",
+          "local": "1",
+          "confidence": "PAS"
+        },
+        "HTFT": {
+          "pick": "1/1",
+          "probability": 0.26311135639824,
+          "relative": "2/1",
+          "relative_p": 0.05709377126964006,
+          "base": 0.025644229129798277,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.7223376796267963,
+          "relative": "yes",
+          "relative_p": 0.7223376796267963,
+          "base": 0.5057296189353345,
+          "signal": "yes",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "yes",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.8949249906125929,
+          "relative": "over",
+          "relative_p": 0.8949249906125929,
+          "base": 0.7268420792533552,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "over",
+          "probability": 0.7242464085628333,
+          "relative": "over",
+          "relative_p": 0.7242464085628333,
+          "base": 0.48397439291572236,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "over",
+          "probability": 0.5261072828417374,
+          "relative": "over",
+          "relative_p": 0.5261072828417374,
+          "base": 0.2582209942086078,
+          "signal": "over",
+          "selection": "over",
+          "constant": "under",
+          "local": "under",
+          "confidence": "Yüksek"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.8497739040536251,
+          "relative": "over",
+          "relative_p": 0.8497739040536251,
+          "base": 0.6790447085595412,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.7640297965053716,
+          "relative": "over",
+          "relative_p": 0.7640297965053716,
+          "base": 0.5580299676896322,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "over",
+          "probability": 0.6605006820468049,
+          "relative": "over",
+          "relative_p": 0.6605006820468049,
+          "base": 0.43895049548054904,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.577479+03:00",
+      "checksum": "9a3b9d7c0b199ccbe21bfdb626f49513132d116fa1c5b8f4c2aadfbd91d0e4b4"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Leyton Orient",
+        "away": "Oxford",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.204016+03:00",
+      "rc9_sha": "0aa7bfabe7b77b0b90d8859311effb776ab99994a79cf2e704b6d18b4ec1a567",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.27145610962039185,
+          "X": 0.23060367000529264,
+          "2": 0.4979402203743153
+        },
+        "HTFT": {
+          "1/1": 0.1563599185495302,
+          "1/X": 0.04432609223321726,
+          "1/2": 0.02543737908223169,
+          "X/1": 0.09102242076481433,
+          "X/X": 0.1292063647239636,
+          "X/2": 0.17868801317789398,
+          "2/1": 0.024073770306047283,
+          "2/X": 0.05707121304811177,
+          "2/2": 0.29381482811418963
+        },
+        "BTTS": {
+          "no": 0.4237530412467958,
+          "yes": 0.5762469587532042
+        },
+        "OU 1.5": {
+          "under": 0.20736157397777855,
+          "over": 0.7926384260222215
+        },
+        "OU 2.5": {
+          "under": 0.4359805316893315,
+          "over": 0.5640194683106685
+        },
+        "OU 3.5": {
+          "under": 0.6644043744833898,
+          "over": 0.3355956255166101
+        },
+        "CORNER 8.5": {
+          "under": 0.24584332518071028,
+          "over": 0.7541566748192897
+        },
+        "CORNER 9.5": {
+          "under": 0.35732992715009626,
+          "over": 0.6426700728499037
+        },
+        "CORNER 10.5": {
+          "under": 0.4782607716442918,
+          "over": 0.5217392283557082
+        }
+      },
+      "x": false,
+      "aux": 0.20928216676335692,
+      "goals": [
+        [
+          0.5563006559351169,
+          0.7757813836922745
+        ],
+        [
+          0.6802867671776059,
+          0.8789072131219918
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "2",
+          "probability": 0.4979402203743153,
+          "relative": "2",
+          "relative_p": 0.4979402203743153,
+          "base": 0.31812386097715073,
+          "signal": "2",
+          "selection": "2",
+          "constant": "1",
+          "local": "1",
+          "confidence": "Yüksek"
+        },
+        "HTFT": {
+          "pick": "2/2",
+          "probability": 0.29381482811418963,
+          "relative": "X/2",
+          "relative_p": 0.17868801317789398,
+          "base": 0.10066539476855961,
+          "signal": "X/2",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5762469587532042,
+          "relative": "yes",
+          "relative_p": 0.5762469587532042,
+          "base": 0.4962359480492586,
+          "signal": "yes",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "no",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.7926384260222215,
+          "relative": "over",
+          "relative_p": 0.7926384260222215,
+          "base": 0.7347534716584185,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "over",
+          "probability": 0.5640194683106685,
+          "relative": "over",
+          "relative_p": 0.5640194683106685,
+          "base": 0.48634781063724136,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.6644043744833898,
+          "relative": "over",
+          "relative_p": 0.3355956255166101,
+          "base": 0.25426529800607617,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.7541566748192897,
+          "relative": "over",
+          "relative_p": 0.7541566748192897,
+          "base": 0.6774624300785286,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.6426700728499037,
+          "relative": "over",
+          "relative_p": 0.6426700728499037,
+          "base": 0.5604033854111512,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "over",
+          "probability": 0.5217392283557082,
+          "relative": "over",
+          "relative_p": 0.5217392283557082,
+          "base": 0.44765302712611865,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.577855+03:00",
+      "checksum": "18bc960c1d2406249a4d69a0c94890c6daea76178fc317a2a340c23e16ed0b8b"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Wigan",
+        "away": "Bradford",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.204545+03:00",
+      "rc9_sha": "492422c5f395751e5617e608e4d2cc8dd8df22a84200989a24ec9c97beccc877",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.3122863376994188,
+          "X": 0.2603548441150504,
+          "2": 0.42735881818553095
+        },
+        "HTFT": {
+          "1/1": 0.16747726845247096,
+          "1/X": 0.051329418793203484,
+          "1/2": 0.022526610068927234,
+          "X/1": 0.11545431560963006,
+          "X/X": 0.15978731306645289,
+          "X/2": 0.14196909692810356,
+          "2/1": 0.029354753637317783,
+          "2/X": 0.04923811225539403,
+          "2/2": 0.26286311118850014
+        },
+        "BTTS": {
+          "no": 0.4950732211795059,
+          "yes": 0.5049267788204941
+        },
+        "OU 1.5": {
+          "under": 0.28344072539592347,
+          "over": 0.7165592746040765
+        },
+        "OU 2.5": {
+          "under": 0.5394295787618744,
+          "over": 0.4605704212381257
+        },
+        "OU 3.5": {
+          "under": 0.7576886319751456,
+          "over": 0.24231136802485445
+        },
+        "CORNER 8.5": {
+          "under": 0.31477590149926327,
+          "over": 0.6852240985007367
+        },
+        "CORNER 9.5": {
+          "under": 0.43771866250457336,
+          "over": 0.5622813374954266
+        },
+        "CORNER 10.5": {
+          "under": 0.5626645285330767,
+          "over": 0.43733547146692325
+        }
+      },
+      "x": false,
+      "aux": 0.23312437404270156,
+      "goals": [
+        [
+          0.5045404149439652,
+          0.617427394918013
+        ],
+        [
+          0.6431189788429709,
+          0.728720620752916
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "2",
+          "probability": 0.42735881818553095,
+          "relative": "2",
+          "relative_p": 0.42735881818553095,
+          "base": 0.31812386097715073,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1",
+          "local": "1",
+          "confidence": "PAS"
+        },
+        "HTFT": {
+          "pick": "2/2",
+          "probability": 0.26286311118850014,
+          "relative": "X/2",
+          "relative_p": 0.14196909692810356,
+          "base": 0.10066539476855961,
+          "signal": "X/2",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5049267788204941,
+          "relative": "yes",
+          "relative_p": 0.5049267788204941,
+          "base": 0.4962359480492586,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "no",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.7165592746040765,
+          "relative": "under",
+          "relative_p": 0.28344072539592347,
+          "base": 0.2652465283415816,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "under",
+          "probability": 0.5394295787618744,
+          "relative": "under",
+          "relative_p": 0.5394295787618744,
+          "base": 0.5136521893627586,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.7576886319751456,
+          "relative": "under",
+          "relative_p": 0.7576886319751456,
+          "base": 0.7457347019939239,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.6852240985007367,
+          "relative": "over",
+          "relative_p": 0.6852240985007367,
+          "base": 0.6774624300785286,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.5622813374954266,
+          "relative": "over",
+          "relative_p": 0.5622813374954266,
+          "base": 0.5604033854111512,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "under",
+          "probability": 0.5626645285330767,
+          "relative": "under",
+          "relative_p": 0.5626645285330767,
+          "base": 0.5523469728738813,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.578218+03:00",
+      "checksum": "1f6400f667ab776683bb750a874edadc643647866ee59418348c2cf756981ef2"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Watford",
+        "away": "QPR",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.205070+03:00",
+      "rc9_sha": "3b835f85a591c7ad0493257905de97f97c9ffc8cd50620adc6e850fa4e6ea073",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.29536949272431634,
+          "X": 0.27295478166403253,
+          "2": 0.43167572561165046
+        },
+        "HTFT": {
+          "1/1": 0.16262484106602126,
+          "1/X": 0.04991315959535885,
+          "1/2": 0.02734372601476946,
+          "X/1": 0.10827625410430845,
+          "X/X": 0.16908065318197135,
+          "X/2": 0.16874275223740814,
+          "2/1": 0.024468397553986644,
+          "2/X": 0.05396096888670234,
+          "2/2": 0.23558924735947287
+        },
+        "BTTS": {
+          "no": 0.46948118692035923,
+          "yes": 0.5305188130796408
+        },
+        "OU 1.5": {
+          "under": 0.2615328896033008,
+          "over": 0.7384671103966992
+        },
+        "OU 2.5": {
+          "under": 0.5174031132358444,
+          "over": 0.4825968867641556
+        },
+        "OU 3.5": {
+          "under": 0.7336796741236666,
+          "over": 0.2663203258763334
+        },
+        "CORNER 8.5": {
+          "under": 0.26909947550830304,
+          "over": 0.730900524491697
+        },
+        "CORNER 9.5": {
+          "under": 0.3850410477147349,
+          "over": 0.6149589522852651
+        },
+        "CORNER 10.5": {
+          "under": 0.5079795895519175,
+          "over": 0.49202041044808253
+        }
+      },
+      "x": false,
+      "aux": 0.23725222840874485,
+      "goals": [
+        [
+          0.5212258027235709,
+          0.6669768580040527
+        ],
+        [
+          0.6553371023742127,
+          0.7813484918485054
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "2",
+          "probability": 0.43167572561165046,
+          "relative": "2",
+          "relative_p": 0.43167572561165046,
+          "base": 0.3173327217366444,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1",
+          "local": "1",
+          "confidence": "PAS"
+        },
+        "HTFT": {
+          "pick": "2/2",
+          "probability": 0.23558924735947287,
+          "relative": "X/2",
+          "relative_p": 0.16874275223740814,
+          "base": 0.11807045805969886,
+          "signal": "X/2",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5305188130796408,
+          "relative": "yes",
+          "relative_p": 0.5305188130796408,
+          "base": 0.5057296189353345,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "yes",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.7384671103966992,
+          "relative": "over",
+          "relative_p": 0.7384671103966992,
+          "base": 0.7268420792533552,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "under",
+          "probability": 0.5174031132358444,
+          "relative": "under",
+          "relative_p": 0.5174031132358444,
+          "base": 0.5160256070842776,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.7336796741236666,
+          "relative": "over",
+          "relative_p": 0.2663203258763334,
+          "base": 0.2582209942086078,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.730900524491697,
+          "relative": "over",
+          "relative_p": 0.730900524491697,
+          "base": 0.6790447085595412,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.6149589522852651,
+          "relative": "over",
+          "relative_p": 0.6149589522852651,
+          "base": 0.5580299676896322,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "under",
+          "probability": 0.5079795895519175,
+          "relative": "over",
+          "relative_p": 0.49202041044808253,
+          "base": 0.43895049548054904,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.578594+03:00",
+      "checksum": "708d24f2557c478db1fb92b1731a70aabdc73530222c0ba9f2ba45b22f33ddea"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Bristol City",
+        "away": "West Ham",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.205601+03:00",
+      "rc9_sha": "403699fe0091081bbe7126738916f2a49c674ce335ad866ecbe0259ef69839b7",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.122417729971143,
+          "X": 0.21232062247975556,
+          "2": 0.665261647549101
+        },
+        "HTFT": {
+          "1/1": 0.06505003522407746,
+          "1/X": 0.03382071125491754,
+          "1/2": 0.03644278764388692,
+          "X/1": 0.04750707993806507,
+          "X/X": 0.12964412200604541,
+          "X/2": 0.21113595375597297,
+          "2/1": 0.009860614809000466,
+          "2/X": 0.0488557892187926,
+          "2/2": 0.4176829061492412
+        },
+        "BTTS": {
+          "no": 0.45856645023203624,
+          "yes": 0.5414335497679638
+        },
+        "OU 1.5": {
+          "under": 0.17198061798934083,
+          "over": 0.8280193820106592
+        },
+        "OU 2.5": {
+          "under": 0.3926551890132559,
+          "over": 0.6073448109867441
+        },
+        "OU 3.5": {
+          "under": 0.6080085671220049,
+          "over": 0.3919914328779951
+        },
+        "CORNER 8.5": {
+          "under": 0.22791968341176028,
+          "over": 0.7720803165882397
+        },
+        "CORNER 9.5": {
+          "under": 0.3355313749845119,
+          "over": 0.6644686250154881
+        },
+        "CORNER 10.5": {
+          "under": 0.4544000537096513,
+          "over": 0.5455999462903487
+        }
+      },
+      "x": false,
+      "aux": 0.22400334272768554,
+      "goals": [
+        [
+          0.36261181728525793,
+          0.9771723701480043
+        ],
+        [
+          0.5253778008417216,
+          1.3268598267431513
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "2",
+          "probability": 0.665261647549101,
+          "relative": "2",
+          "relative_p": 0.665261647549101,
+          "base": 0.3173327217366444,
+          "signal": "2",
+          "selection": "2",
+          "constant": "1",
+          "local": "1",
+          "confidence": "Yüksek"
+        },
+        "HTFT": {
+          "pick": "2/2",
+          "probability": 0.4176829061492412,
+          "relative": "2/2",
+          "relative_p": 0.4176829061492412,
+          "base": 0.17494061862458624,
+          "signal": "2/2",
+          "selection": "2/2",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "Yüksek"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5414335497679638,
+          "relative": "yes",
+          "relative_p": 0.5414335497679638,
+          "base": 0.5057296189353345,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "yes",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.8280193820106592,
+          "relative": "over",
+          "relative_p": 0.8280193820106592,
+          "base": 0.7268420792533552,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "over",
+          "probability": 0.6073448109867441,
+          "relative": "over",
+          "relative_p": 0.6073448109867441,
+          "base": 0.48397439291572236,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.6080085671220049,
+          "relative": "over",
+          "relative_p": 0.3919914328779951,
+          "base": 0.2582209942086078,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.7720803165882397,
+          "relative": "over",
+          "relative_p": 0.7720803165882397,
+          "base": 0.6790447085595412,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.6644686250154881,
+          "relative": "over",
+          "relative_p": 0.6644686250154881,
+          "base": 0.5580299676896322,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "over",
+          "probability": 0.5455999462903487,
+          "relative": "over",
+          "relative_p": 0.5455999462903487,
+          "base": 0.43895049548054904,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.578949+03:00",
+      "checksum": "86615de412b7d2e5c07b24e06ae2b3aa50bf8ecc982858bd685d06fe65f37df0"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "AFC Wimbledon",
+        "away": "Peterboro",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.206127+03:00",
+      "rc9_sha": "d5fd258fb94c51f67da16be89b93694696304f3772deb9a5bda3997100435b92",
+      "watch": true,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.3317788193367478,
+          "X": 0.2717475036353986,
+          "2": 0.39647367702785336
+        },
+        "HTFT": {
+          "1/1": 0.17593101626480193,
+          "1/X": 0.05261756979683441,
+          "1/2": 0.02493645949043856,
+          "X/1": 0.13211650802815098,
+          "X/X": 0.1763695503496948,
+          "X/2": 0.12597639928952528,
+          "2/1": 0.02373129504379491,
+          "2/X": 0.042760383488869416,
+          "2/2": 0.24556081824788953
+        },
+        "BTTS": {
+          "no": 0.47971222767983956,
+          "yes": 0.5202877723201604
+        },
+        "OU 1.5": {
+          "under": 0.27394465220299313,
+          "over": 0.7260553477970069
+        },
+        "OU 2.5": {
+          "under": 0.5311945888227125,
+          "over": 0.46880541117728747
+        },
+        "OU 3.5": {
+          "under": 0.7475440622034081,
+          "over": 0.2524559377965919
+        },
+        "CORNER 8.5": {
+          "under": 0.27003555505390486,
+          "over": 0.7299644449460951
+        },
+        "CORNER 9.5": {
+          "under": 0.3861434102066347,
+          "over": 0.6138565897933653
+        },
+        "CORNER 10.5": {
+          "under": 0.5091479548212691,
+          "over": 0.49085204517873093
+        }
+      },
+      "x": false,
+      "aux": 0.2812742570931429,
+      "goals": [
+        [
+          0.5223512594973136,
+          0.5854878734446961
+        ],
+        [
+          0.6833611985489331,
+          0.7727600317188623
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "2",
+          "probability": 0.39647367702785336,
+          "relative": "2",
+          "relative_p": 0.39647367702785336,
+          "base": 0.31812386097715073,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1",
+          "local": "1",
+          "confidence": "PAS"
+        },
+        "HTFT": {
+          "pick": "2/2",
+          "probability": 0.24556081824788953,
+          "relative": "2/2",
+          "relative_p": 0.24556081824788953,
+          "base": 0.1955102388777508,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5202877723201604,
+          "relative": "yes",
+          "relative_p": 0.5202877723201604,
+          "base": 0.4962359480492586,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "no",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.7260553477970069,
+          "relative": "under",
+          "relative_p": 0.27394465220299313,
+          "base": 0.2652465283415816,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "under",
+          "probability": 0.5311945888227125,
+          "relative": "under",
+          "relative_p": 0.5311945888227125,
+          "base": 0.5136521893627586,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.7475440622034081,
+          "relative": "under",
+          "relative_p": 0.7475440622034081,
+          "base": 0.7457347019939239,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.7299644449460951,
+          "relative": "over",
+          "relative_p": 0.7299644449460951,
+          "base": 0.6774624300785286,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.6138565897933653,
+          "relative": "over",
+          "relative_p": 0.6138565897933653,
+          "base": 0.5604033854111512,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "under",
+          "probability": 0.5091479548212691,
+          "relative": "over",
+          "relative_p": 0.49085204517873093,
+          "base": 0.44765302712611865,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.579326+03:00",
+      "checksum": "75a0a14a83ec9189a7c1872b75cd97a79ec83d8d99ae0a3510af5db1611e6680"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Blackpool",
+        "away": "Doncaster",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.206658+03:00",
+      "rc9_sha": "fe6fa087c8cf62af8ed2300eddbc19dd0dd4228001103f1033198012a233bffa",
+      "watch": true,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.33928202415022296,
+          "X": 0.2766330486017679,
+          "2": 0.3840849272480092
+        },
+        "HTFT": {
+          "1/1": 0.1895219597670666,
+          "1/X": 0.048658827423219427,
+          "1/2": 0.028049302987468303,
+          "X/1": 0.13159881807737892,
+          "X/X": 0.1788619910707054,
+          "X/2": 0.127279748346113,
+          "2/1": 0.018161246305777482,
+          "2/X": 0.04911223010784305,
+          "2/2": 0.2287558759144279
+        },
+        "BTTS": {
+          "no": 0.47290240839593056,
+          "yes": 0.5270975916040694
+        },
+        "OU 1.5": {
+          "under": 0.26961866075850294,
+          "over": 0.7303813392414971
+        },
+        "OU 2.5": {
+          "under": 0.5273667943255264,
+          "over": 0.47263320567447364
+        },
+        "OU 3.5": {
+          "under": 0.7428251661710381,
+          "over": 0.2571748338289619
+        },
+        "CORNER 8.5": {
+          "under": 0.2581052478686341,
+          "over": 0.7418947521313659
+        },
+        "CORNER 9.5": {
+          "under": 0.372019150639886,
+          "over": 0.627980849360114
+        },
+        "CORNER 10.5": {
+          "under": 0.4940982815924595,
+          "over": 0.5059017184075405
+        }
+      },
+      "x": false,
+      "aux": 0.29156504124486105,
+      "goals": [
+        [
+          0.538251389929291,
+          0.6066329870682224
+        ],
+        [
+          0.6997779452799591,
+          0.726854569580895
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "2",
+          "probability": 0.3840849272480092,
+          "relative": "2",
+          "relative_p": 0.3840849272480092,
+          "base": 0.31812386097715073,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1",
+          "local": "1",
+          "confidence": "PAS"
+        },
+        "HTFT": {
+          "pick": "2/2",
+          "probability": 0.2287558759144279,
+          "relative": "1/2",
+          "relative_p": 0.028049302987468303,
+          "base": 0.021950531198739468,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5270975916040694,
+          "relative": "yes",
+          "relative_p": 0.5270975916040694,
+          "base": 0.4962359480492586,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "no",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.7303813392414971,
+          "relative": "under",
+          "relative_p": 0.26961866075850294,
+          "base": 0.2652465283415816,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "under",
+          "probability": 0.5273667943255264,
+          "relative": "under",
+          "relative_p": 0.5273667943255264,
+          "base": 0.5136521893627586,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.7428251661710381,
+          "relative": "over",
+          "relative_p": 0.2571748338289619,
+          "base": 0.25426529800607617,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.7418947521313659,
+          "relative": "over",
+          "relative_p": 0.7418947521313659,
+          "base": 0.6774624300785286,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.627980849360114,
+          "relative": "over",
+          "relative_p": 0.627980849360114,
+          "base": 0.5604033854111512,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "over",
+          "probability": 0.5059017184075405,
+          "relative": "over",
+          "relative_p": 0.5059017184075405,
+          "base": 0.44765302712611865,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.579695+03:00",
+      "checksum": "37abb2e17bac68481cfef6e2424491a1079e92a69185b467fe1b3724f8ac6fc1"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Reading",
+        "away": "Milton Keynes Dons",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.207185+03:00",
+      "rc9_sha": "4724572d83e918956e13daaa2e20ada3831fd28dd9f49947d0c57264292bde7e",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.4519900991347018,
+          "X": 0.2482857081201251,
+          "2": 0.2997241927451729
+        },
+        "HTFT": {
+          "1/1": 0.2718410471440547,
+          "1/X": 0.05293305410233168,
+          "1/2": 0.02315438218428783,
+          "X/1": 0.15032791034855628,
+          "X/X": 0.14618980863406286,
+          "X/2": 0.10322790379878083,
+          "2/1": 0.029821141642090813,
+          "2/X": 0.049162845383730544,
+          "2/2": 0.17334190676210423
+        },
+        "BTTS": {
+          "no": 0.41076413337924866,
+          "yes": 0.5892358666207513
+        },
+        "OU 1.5": {
+          "under": 0.2053036992412942,
+          "over": 0.7946963007587058
+        },
+        "OU 2.5": {
+          "under": 0.4372561463537118,
+          "over": 0.5627438536462882
+        },
+        "OU 3.5": {
+          "under": 0.6614180062900437,
+          "over": 0.33858199370995634
+        },
+        "CORNER 8.5": {
+          "under": 0.3275679420155492,
+          "over": 0.6724320579844508
+        },
+        "CORNER 9.5": {
+          "under": 0.4520808005826865,
+          "over": 0.5479191994173135
+        },
+        "CORNER 10.5": {
+          "under": 0.577177142840976,
+          "over": 0.42282285715902396
+        }
+      },
+      "x": false,
+      "aux": 0.26175718366233763,
+      "goals": [
+        [
+          0.7370854822787202,
+          0.5845293536379295
+        ],
+        [
+          0.8891381897407533,
+          0.6967528151870472
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "1",
+          "probability": 0.4519900991347018,
+          "relative": "1",
+          "relative_p": 0.4519900991347018,
+          "base": 0.4313113336964873,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1",
+          "local": "1",
+          "confidence": "PAS"
+        },
+        "HTFT": {
+          "pick": "1/1",
+          "probability": 0.2718410471440547,
+          "relative": "2/1",
+          "relative_p": 0.029821141642090813,
+          "base": 0.021688532927266635,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5892358666207513,
+          "relative": "yes",
+          "relative_p": 0.5892358666207513,
+          "base": 0.4962359480492586,
+          "signal": "yes",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "no",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.7946963007587058,
+          "relative": "over",
+          "relative_p": 0.7946963007587058,
+          "base": 0.7347534716584185,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "over",
+          "probability": 0.5627438536462882,
+          "relative": "over",
+          "relative_p": 0.5627438536462882,
+          "base": 0.48634781063724136,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.6614180062900437,
+          "relative": "over",
+          "relative_p": 0.33858199370995634,
+          "base": 0.25426529800607617,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.6724320579844508,
+          "relative": "under",
+          "relative_p": 0.3275679420155492,
+          "base": 0.3225375699214715,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.5479191994173135,
+          "relative": "under",
+          "relative_p": 0.4520808005826865,
+          "base": 0.4395966145888488,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "under",
+          "probability": 0.577177142840976,
+          "relative": "under",
+          "relative_p": 0.577177142840976,
+          "base": 0.5523469728738813,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.580046+03:00",
+      "checksum": "6048118316598ae68501344c3f8067909b0cc548515e178a7b0f1a9796062001"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Swansea",
+        "away": "Charlton",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.207763+03:00",
+      "rc9_sha": "6eaae38ba863cc2edb7b39af478884a5e355b7e66d3d73283d71c160c19b129e",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.6356256099139971,
+          "X": 0.22185664224548426,
+          "2": 0.14251774784051924
+        },
+        "HTFT": {
+          "1/1": 0.4187152612983908,
+          "1/X": 0.054559106547115946,
+          "1/2": 0.010932071119698145,
+          "X/1": 0.17386380084490388,
+          "X/X": 0.1208454366329927,
+          "X/2": 0.05814253233725009,
+          "2/1": 0.04304654777070243,
+          "2/X": 0.0464520990653756,
+          "2/2": 0.07344314438357101
+        },
+        "BTTS": {
+          "no": 0.4646418734895038,
+          "yes": 0.5353581265104962
+        },
+        "OU 1.5": {
+          "under": 0.1940545424408926,
+          "over": 0.8059454575591074
+        },
+        "OU 2.5": {
+          "under": 0.4248921211222574,
+          "over": 0.5751078788777426
+        },
+        "OU 3.5": {
+          "under": 0.644181495034488,
+          "over": 0.3558185049655121
+        },
+        "CORNER 8.5": {
+          "under": 0.20797529802389259,
+          "over": 0.7920247019761074
+        },
+        "CORNER 9.5": {
+          "under": 0.3107952380772797,
+          "over": 0.6892047619227203
+        },
+        "CORNER 10.5": {
+          "under": 0.42678781320623926,
+          "over": 0.5732121867937607
+        }
+      },
+      "x": false,
+      "aux": 0.2163725577732987,
+      "goals": [
+        [
+          0.9247230203882463,
+          0.4130946767131976
+        ],
+        [
+          1.1503806214264225,
+          0.5149180576760709
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "1",
+          "probability": 0.6356256099139971,
+          "relative": "1",
+          "relative_p": 0.6356256099139971,
+          "base": 0.4297290552154746,
+          "signal": "1",
+          "selection": "1",
+          "constant": "1",
+          "local": "1",
+          "confidence": "Yüksek"
+        },
+        "HTFT": {
+          "pick": "1/1",
+          "probability": 0.4187152612983908,
+          "relative": "1/1",
+          "relative_p": 0.4187152612983908,
+          "base": 0.24796133743319598,
+          "signal": "1/1",
+          "selection": "1/1",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "Yüksek"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5353581265104962,
+          "relative": "yes",
+          "relative_p": 0.5353581265104962,
+          "base": 0.5057296189353345,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "yes",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.8059454575591074,
+          "relative": "over",
+          "relative_p": 0.8059454575591074,
+          "base": 0.7268420792533552,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "over",
+          "probability": 0.5751078788777426,
+          "relative": "over",
+          "relative_p": 0.5751078788777426,
+          "base": 0.48397439291572236,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.644181495034488,
+          "relative": "over",
+          "relative_p": 0.3558185049655121,
+          "base": 0.2582209942086078,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.7920247019761074,
+          "relative": "over",
+          "relative_p": 0.7920247019761074,
+          "base": 0.6790447085595412,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.6892047619227203,
+          "relative": "over",
+          "relative_p": 0.6892047619227203,
+          "base": 0.5580299676896322,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "over",
+          "probability": 0.5732121867937607,
+          "relative": "over",
+          "relative_p": 0.5732121867937607,
+          "base": 0.43895049548054904,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.580456+03:00",
+      "checksum": "1f14519e9a610a321a91f5aa661d780cc5cdb9242824ba3c2c8cef1294ec1640"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Sheffield Weds",
+        "away": "Huddersfield",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.208295+03:00",
+      "rc9_sha": "3b80bcc597279438387964078015de73bfa280620bc3eee4d771fdfa3816af93",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.34933323667142785,
+          "X": 0.24670850178084824,
+          "2": 0.4039582615477239
+        },
+        "HTFT": {
+          "1/1": 0.20151059834034848,
+          "1/X": 0.0526480894863478,
+          "1/2": 0.03263707835724402,
+          "X/1": 0.12146087338620931,
+          "X/X": 0.13674892742619896,
+          "X/2": 0.134109292300496,
+          "2/1": 0.026361764944870063,
+          "2/X": 0.057311484868301475,
+          "2/2": 0.2372118908899839
+        },
+        "BTTS": {
+          "no": 0.39768058245231785,
+          "yes": 0.6023194175476821
+        },
+        "OU 1.5": {
+          "under": 0.19816179440868154,
+          "over": 0.8018382055913185
+        },
+        "OU 2.5": {
+          "under": 0.42584898883997413,
+          "over": 0.5741510111600259
+        },
+        "OU 3.5": {
+          "under": 0.6509373671091956,
+          "over": 0.34906263289080436
+        },
+        "CORNER 8.5": {
+          "under": 0.31599891621043064,
+          "over": 0.6840010837895694
+        },
+        "CORNER 9.5": {
+          "under": 0.43909894572819796,
+          "over": 0.560901054271802
+        },
+        "CORNER 10.5": {
+          "under": 0.5640665262019242,
+          "over": 0.43593347379807573
+        }
+      },
+      "x": false,
+      "aux": 0.256342800260119,
+      "goals": [
+        [
+          0.6393882881304331,
+          0.7379131665686263
+        ],
+        [
+          0.7641958330382221,
+          0.822151809738368
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "2",
+          "probability": 0.4039582615477239,
+          "relative": "2",
+          "relative_p": 0.4039582615477239,
+          "base": 0.31812386097715073,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1",
+          "local": "1",
+          "confidence": "PAS"
+        },
+        "HTFT": {
+          "pick": "2/2",
+          "probability": 0.2372118908899839,
+          "relative": "1/2",
+          "relative_p": 0.03263707835724402,
+          "base": 0.021950531198739468,
+          "signal": "1/2",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.6023194175476821,
+          "relative": "yes",
+          "relative_p": 0.6023194175476821,
+          "base": 0.4962359480492586,
+          "signal": "yes",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "no",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.8018382055913185,
+          "relative": "over",
+          "relative_p": 0.8018382055913185,
+          "base": 0.7347534716584185,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "over",
+          "probability": 0.5741510111600259,
+          "relative": "over",
+          "relative_p": 0.5741510111600259,
+          "base": 0.48634781063724136,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.6509373671091956,
+          "relative": "over",
+          "relative_p": 0.34906263289080436,
+          "base": 0.25426529800607617,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.6840010837895694,
+          "relative": "over",
+          "relative_p": 0.6840010837895694,
+          "base": 0.6774624300785286,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.560901054271802,
+          "relative": "over",
+          "relative_p": 0.560901054271802,
+          "base": 0.5604033854111512,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "under",
+          "probability": 0.5640665262019242,
+          "relative": "under",
+          "relative_p": 0.5640665262019242,
+          "base": 0.5523469728738813,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.580815+03:00",
+      "checksum": "61f25fb14e23acd4a1c8d772fbdd0df7a546bdffa1f316bff5d9863a0a891ed2"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "West Brom",
+        "away": "Stoke",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.208832+03:00",
+      "rc9_sha": "0248366491e13a9dc71ad1ad23cab6a30b2e78c77ee09434c1727bc96f25b8a4",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.4829836450524813,
+          "X": 0.2693579890591904,
+          "2": 0.24765836588832849
+        },
+        "HTFT": {
+          "1/1": 0.2911072087421073,
+          "1/X": 0.061785230046636386,
+          "1/2": 0.019807950402319585,
+          "X/1": 0.15708221180358165,
+          "X/X": 0.15343144750915952,
+          "X/2": 0.09667013101217083,
+          "2/1": 0.03479422450679232,
+          "2/X": 0.054141311503394504,
+          "2/2": 0.1311802844738381
+        },
+        "BTTS": {
+          "no": 0.4535317822336298,
+          "yes": 0.5464682177663702
+        },
+        "OU 1.5": {
+          "under": 0.23970315067917602,
+          "over": 0.760296849320824
+        },
+        "OU 2.5": {
+          "under": 0.49088176491601687,
+          "over": 0.5091182350839831
+        },
+        "OU 3.5": {
+          "under": 0.7076829381084276,
+          "over": 0.29231706189157236
+        },
+        "CORNER 8.5": {
+          "under": 0.3062123947352211,
+          "over": 0.6937876052647789
+        },
+        "CORNER 9.5": {
+          "under": 0.4280109949475803,
+          "over": 0.5719890050524197
+        },
+        "CORNER 10.5": {
+          "under": 0.5527602500558086,
+          "over": 0.4472397499441914
+        }
+      },
+      "x": false,
+      "aux": 0.23414589399449276,
+      "goals": [
+        [
+          0.7416775318739418,
+          0.49966022980702784
+        ],
+        [
+          0.866704248689853,
+          0.6222605423165145
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "1",
+          "probability": 0.4829836450524813,
+          "relative": "1",
+          "relative_p": 0.4829836450524813,
+          "base": 0.4297290552154746,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1",
+          "local": "1",
+          "confidence": "PAS"
+        },
+        "HTFT": {
+          "pick": "1/1",
+          "probability": 0.2911072087421073,
+          "relative": "2/1",
+          "relative_p": 0.03479422450679232,
+          "base": 0.025644229129798277,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5464682177663702,
+          "relative": "yes",
+          "relative_p": 0.5464682177663702,
+          "base": 0.5057296189353345,
+          "signal": "yes",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "yes",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.760296849320824,
+          "relative": "over",
+          "relative_p": 0.760296849320824,
+          "base": 0.7268420792533552,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "over",
+          "probability": 0.5091182350839831,
+          "relative": "over",
+          "relative_p": 0.5091182350839831,
+          "base": 0.48397439291572236,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.7076829381084276,
+          "relative": "over",
+          "relative_p": 0.29231706189157236,
+          "base": 0.2582209942086078,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.6937876052647789,
+          "relative": "over",
+          "relative_p": 0.6937876052647789,
+          "base": 0.6790447085595412,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.5719890050524197,
+          "relative": "over",
+          "relative_p": 0.5719890050524197,
+          "base": 0.5580299676896322,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "under",
+          "probability": 0.5527602500558086,
+          "relative": "over",
+          "relative_p": 0.4472397499441914,
+          "base": 0.43895049548054904,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.581173+03:00",
+      "checksum": "09e43ee0e4c0ba45bc13a059b18efd025e0a5da4c36c771c7633b97eedc03403"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Birmingham",
+        "away": "Portsmouth",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.209368+03:00",
+      "rc9_sha": "910f85d3361d8f475ab81e782f3a0f9e96d90947bd5fad5254b94c62994322fe",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.5591919271568515,
+          "X": 0.24444825324964423,
+          "2": 0.19635981959350465
+        },
+        "HTFT": {
+          "1/1": 0.36204442950030213,
+          "1/X": 0.05684870826426338,
+          "1/2": 0.018214417656524068,
+          "X/1": 0.16838479670467876,
+          "X/X": 0.14215417570917482,
+          "X/2": 0.07660259341302235,
+          "2/1": 0.02876270095187061,
+          "2/X": 0.04544536927620602,
+          "2/2": 0.10154280852395825
+        },
+        "BTTS": {
+          "no": 0.4538201551791322,
+          "yes": 0.5461798448208678
+        },
+        "OU 1.5": {
+          "under": 0.21699408232814765,
+          "over": 0.7830059176718523
+        },
+        "OU 2.5": {
+          "under": 0.4575564227873974,
+          "over": 0.5424435772126026
+        },
+        "OU 3.5": {
+          "under": 0.6777478392966263,
+          "over": 0.32225216070337365
+        },
+        "CORNER 8.5": {
+          "under": 0.3683262675097767,
+          "over": 0.6316737324902233
+        },
+        "CORNER 9.5": {
+          "under": 0.49677174609968033,
+          "over": 0.5032282539003197
+        },
+        "CORNER 10.5": {
+          "under": 0.6212845523270032,
+          "over": 0.3787154476729968
+        }
+      },
+      "x": false,
+      "aux": 0.21654497900228414,
+      "goals": [
+        [
+          0.8459342137295845,
+          0.4634655264731669
+        ],
+        [
+          0.9862665743126506,
+          0.571066612971647
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "1",
+          "probability": 0.5591919271568515,
+          "relative": "1",
+          "relative_p": 0.5591919271568515,
+          "base": 0.4297290552154746,
+          "signal": "1",
+          "selection": "1",
+          "constant": "1",
+          "local": "1",
+          "confidence": "Orta"
+        },
+        "HTFT": {
+          "pick": "1/1",
+          "probability": 0.36204442950030213,
+          "relative": "1/1",
+          "relative_p": 0.36204442950030213,
+          "base": 0.24796133743319598,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5461798448208678,
+          "relative": "yes",
+          "relative_p": 0.5461798448208678,
+          "base": 0.5057296189353345,
+          "signal": "yes",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "yes",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.7830059176718523,
+          "relative": "over",
+          "relative_p": 0.7830059176718523,
+          "base": 0.7268420792533552,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "over",
+          "probability": 0.5424435772126026,
+          "relative": "over",
+          "relative_p": 0.5424435772126026,
+          "base": 0.48397439291572236,
+          "signal": "over",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.6777478392966263,
+          "relative": "over",
+          "relative_p": 0.32225216070337365,
+          "base": 0.2582209942086078,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.6316737324902233,
+          "relative": "under",
+          "relative_p": 0.3683262675097767,
+          "base": 0.3209552914404588,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.5032282539003197,
+          "relative": "under",
+          "relative_p": 0.49677174609968033,
+          "base": 0.4419700323103678,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "under",
+          "probability": 0.6212845523270032,
+          "relative": "under",
+          "relative_p": 0.6212845523270032,
+          "base": 0.5610495045194509,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.581542+03:00",
+      "checksum": "f3e5f8dfd1da5994bf261cc1749c0bb268088c02ea47f77135878b7fe5ed2cc3"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "20:30",
+        "home": "Burnley",
+        "away": "Sheffield United",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.209908+03:00",
+      "rc9_sha": "1c21fbeb9e31977f61ead0b214b3ce92bf83ac90a54ffc720b36782cef72bb4f",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.36204900096945175,
+          "X": 0.2845333023405234,
+          "2": 0.3534176966900249
+        },
+        "HTFT": {
+          "1/1": 0.21220263851759216,
+          "1/X": 0.06076683704466589,
+          "1/2": 0.030453270095868172,
+          "X/1": 0.1272268038451813,
+          "X/X": 0.164177749613454,
+          "X/2": 0.11436848490819726,
+          "2/1": 0.02261955860667826,
+          "2/X": 0.05958871568240349,
+          "2/2": 0.20859594168595946
+        },
+        "BTTS": {
+          "no": 0.4554546150397949,
+          "yes": 0.5445453849602051
+        },
+        "OU 1.5": {
+          "under": 0.25649872991234357,
+          "over": 0.7435012700876564
+        },
+        "OU 2.5": {
+          "under": 0.5137199756762761,
+          "over": 0.48628002432372386
+        },
+        "OU 3.5": {
+          "under": 0.7279712984343866,
+          "over": 0.27202870156561343
+        },
+        "CORNER 8.5": {
+          "under": 0.3606911202182994,
+          "over": 0.6393088797817006
+        },
+        "CORNER 9.5": {
+          "under": 0.48852073156461373,
+          "over": 0.5114792684353863
+        },
+        "CORNER 10.5": {
+          "under": 0.6132596199685665,
+          "over": 0.3867403800314335
+        }
+      },
+      "x": false,
+      "aux": 0.27161976159551704,
+      "goals": [
+        [
+          0.6108235703020949,
+          0.5923211917847732
+        ],
+        [
+          0.7147723646770098,
+          0.717822315731491
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "1",
+          "probability": 0.36204900096945175,
+          "relative": "X",
+          "relative_p": 0.2845333023405234,
+          "base": 0.25293822304788105,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1",
+          "local": "1",
+          "confidence": "PAS"
+        },
+        "HTFT": {
+          "pick": "1/1",
+          "probability": 0.21220263851759216,
+          "relative": "2/X",
+          "relative_p": 0.05958871568240349,
+          "base": 0.04434789254910722,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5445453849602051,
+          "relative": "yes",
+          "relative_p": 0.5445453849602051,
+          "base": 0.5057296189353345,
+          "signal": "yes",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "yes",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.7435012700876564,
+          "relative": "over",
+          "relative_p": 0.7435012700876564,
+          "base": 0.7268420792533552,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "under",
+          "probability": 0.5137199756762761,
+          "relative": "over",
+          "relative_p": 0.48628002432372386,
+          "base": 0.48397439291572236,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.7279712984343866,
+          "relative": "over",
+          "relative_p": 0.27202870156561343,
+          "base": 0.2582209942086078,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.6393088797817006,
+          "relative": "under",
+          "relative_p": 0.3606911202182994,
+          "base": 0.3209552914404588,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.5114792684353863,
+          "relative": "under",
+          "relative_p": 0.48852073156461373,
+          "base": 0.4419700323103678,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "under",
+          "probability": 0.6132596199685665,
+          "relative": "under",
+          "relative_p": 0.6132596199685665,
+          "base": 0.5610495045194509,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.581893+03:00",
+      "checksum": "4f886f49a31438a153173c0d5e4c50bb6bfa2d05ef0565971900beab16732078"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "23:00",
+        "home": "Leeds",
+        "away": "Everton",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "rc9_time": "2027-01-01T08:12:35.210468+03:00",
+      "rc9_sha": "62f19b8d22d52d30a724cef39b06f504e53beea5b9e2948d986d936d912f9dba",
+      "watch": false,
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
+      "q": {
+        "1X2": {
+          "1": 0.5593963539342928,
+          "X": 0.2549500139420035,
+          "2": 0.1856536321237041
+        },
+        "HTFT": {
+          "1/1": 0.34365519586919147,
+          "1/X": 0.05505477552586908,
+          "1/2": 0.013895754793446381,
+          "X/1": 0.17406256169695145,
+          "X/X": 0.15425989647873617,
+          "X/2": 0.07130337299534158,
+          "2/1": 0.04167859636814982,
+          "2/X": 0.045635341937398266,
+          "2/2": 0.10045450433491612
+        },
+        "BTTS": {
+          "no": 0.4970197097540936,
+          "yes": 0.5029802902459064
+        },
+        "OU 1.5": {
+          "under": 0.25341956696172885,
+          "over": 0.7465804330382712
+        },
+        "OU 2.5": {
+          "under": 0.5082716843397057,
+          "over": 0.49172831566029435
+        },
+        "OU 3.5": {
+          "under": 0.724103797936354,
+          "over": 0.275896202063646
+        },
+        "CORNER 8.5": {
+          "under": 0.3388237804478502,
+          "over": 0.6611762195521498
+        },
+        "CORNER 9.5": {
+          "under": 0.46458321470480635,
+          "over": 0.5354167852951937
+        },
+        "CORNER 10.5": {
+          "under": 0.5896755892802243,
+          "over": 0.4103244107197757
+        }
+      },
+      "x": false,
+      "aux": 0.24938510533531977,
+      "goals": [
+        [
+          0.8128890935476443,
+          0.4347320561988674
+        ],
+        [
+          0.9119084907370695,
+          0.4956832272442454
+        ]
+      ],
+      "choices": {
+        "1X2": {
+          "pick": "1",
+          "probability": 0.5593963539342928,
+          "relative": "1",
+          "relative_p": 0.5593963539342928,
+          "base": 0.46649731064386946,
+          "signal": "1",
+          "selection": "1",
+          "constant": "1",
+          "local": "1",
+          "confidence": "Orta"
+        },
+        "HTFT": {
+          "pick": "1/1",
+          "probability": 0.34365519586919147,
+          "relative": "2/1",
+          "relative_p": 0.04167859636814982,
+          "base": 0.03197207132615763,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "1/1",
+          "local": "1/1",
+          "confidence": "PAS"
+        },
+        "BTTS": {
+          "pick": "yes",
+          "probability": 0.5029802902459064,
+          "relative": "no",
+          "relative_p": 0.4970197097540936,
+          "base": 0.4421280018105838,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "yes",
+          "local": "yes",
+          "confidence": "PAS"
+        },
+        "OU 1.5": {
+          "pick": "over",
+          "probability": 0.7465804330382712,
+          "relative": "under",
+          "relative_p": 0.25341956696172885,
+          "base": 0.20355609980843375,
+          "signal": "PAS",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 2.5": {
+          "pick": "under",
+          "probability": 0.5082716843397057,
+          "relative": "under",
+          "relative_p": 0.5082716843397057,
+          "base": 0.4274525732114422,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "OU 3.5": {
+          "pick": "under",
+          "probability": 0.724103797936354,
+          "relative": "under",
+          "relative_p": 0.724103797936354,
+          "base": 0.6387050688264345,
+          "signal": "under",
+          "selection": "under",
+          "constant": "under",
+          "local": "under",
+          "confidence": "Orta"
+        },
+        "CORNER 8.5": {
+          "pick": "over",
+          "probability": 0.6611762195521498,
+          "relative": "under",
+          "relative_p": 0.3388237804478502,
+          "base": 0.3148777047616738,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 9.5": {
+          "pick": "over",
+          "probability": 0.5354167852951937,
+          "relative": "under",
+          "relative_p": 0.46458321470480635,
+          "base": 0.43331534873946187,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "over",
+          "local": "over",
+          "confidence": "PAS"
+        },
+        "CORNER 10.5": {
+          "pick": "under",
+          "probability": 0.5896755892802243,
+          "relative": "under",
+          "relative_p": 0.5896755892802243,
+          "base": 0.5371375801223761,
+          "signal": "under",
+          "selection": "PAS",
+          "constant": "under",
+          "local": "under",
+          "confidence": "PAS"
+        }
+      },
+      "captured": "2027-01-01T08:12:46.582244+03:00",
+      "checksum": "ba49584c581d8c8b11b7efcf2231088ca00930623faa9abafe7e0aade5f146cd"
+    }
+  ],
   "settled": 765,
   "missing": 0,
   "season": {
@@ -6341,7 +10434,7 @@
     },
     "review": false,
     "automatic": false,
-    "waiting": 0,
+    "waiting": 198,
     "overdue": 0
   }
 }

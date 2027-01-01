@@ -1,6 +1,117 @@
 {
-  "date": "2026-12-31",
-  "matches": [],
+  "date": "2027-01-01",
+  "matches": [
+    [
+      "E1",
+      "Millwall",
+      "Wolves"
+    ],
+    [
+      "E1",
+      "Birmingham",
+      "Portsmouth"
+    ],
+    [
+      "E1",
+      "Bristol City",
+      "West Ham"
+    ],
+    [
+      "E1",
+      "Derby",
+      "Blackburn"
+    ],
+    [
+      "E1",
+      "Middlesbrough",
+      "Preston"
+    ],
+    [
+      "E1",
+      "Norwich",
+      "Lincoln"
+    ],
+    [
+      "E1",
+      "Southampton",
+      "Cardiff"
+    ],
+    [
+      "E1",
+      "Swansea",
+      "Charlton"
+    ],
+    [
+      "E1",
+      "Watford",
+      "QPR"
+    ],
+    [
+      "E1",
+      "West Brom",
+      "Stoke"
+    ],
+    [
+      "E1",
+      "Wrexham",
+      "Bolton"
+    ],
+    [
+      "E2",
+      "AFC Wimbledon",
+      "Peterboro"
+    ],
+    [
+      "E2",
+      "Barnsley",
+      "Notts County"
+    ],
+    [
+      "E2",
+      "Blackpool",
+      "Doncaster"
+    ],
+    [
+      "E2",
+      "Bromley",
+      "Stevenage"
+    ],
+    [
+      "E2",
+      "Leyton Orient",
+      "Oxford"
+    ],
+    [
+      "E2",
+      "Reading",
+      "Milton Keynes Dons"
+    ],
+    [
+      "E2",
+      "Sheffield Weds",
+      "Huddersfield"
+    ],
+    [
+      "E2",
+      "Wigan",
+      "Bradford"
+    ],
+    [
+      "E2",
+      "Wycombe",
+      "Leicester"
+    ],
+    [
+      "E1",
+      "Burnley",
+      "Sheffield United"
+    ],
+    [
+      "E0",
+      "Leeds",
+      "Everton"
+    ]
+  ],
   "source_errors": [],
   "diagnostics": [
     {
@@ -8,7 +119,7 @@
       "history": 1483,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-30: 25 API kaydi; 2026-12-31: 5 API kaydi",
+      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -16,7 +127,7 @@
       "history": 1349,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-30: 25 API kaydi; 2026-12-31: 5 API kaydi",
+      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -24,7 +135,7 @@
       "history": 1368,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-30: 25 API kaydi; 2026-12-31: 5 API kaydi",
+      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -32,7 +143,7 @@
       "history": 1680,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-30: 25 API kaydi; 2026-12-31: 5 API kaydi",
+      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -40,39 +151,39 @@
       "history": 1710,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-30: 25 API kaydi; 2026-12-31: 5 API kaydi",
+      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
       "league": "İngiltere Premier League",
       "history": 1700,
-      "fixtures": 0,
-      "usable": 0,
-      "source_notes": "2026-12-30: 25 API kaydi; 2026-12-31: 5 API kaydi",
-      "status": "gunluk fikstur yok"
+      "fixtures": 1,
+      "usable": 1,
+      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
+      "status": "ok"
     },
     {
       "league": "İngiltere Championship",
       "history": 2496,
-      "fixtures": 0,
-      "usable": 0,
-      "source_notes": "2026-12-30: 25 API kaydi; 2026-12-31: 5 API kaydi",
-      "status": "gunluk fikstur yok"
+      "fixtures": 12,
+      "usable": 12,
+      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
+      "status": "ok"
     },
     {
       "league": "İngiltere League One",
       "history": 2464,
-      "fixtures": 0,
-      "usable": 0,
-      "source_notes": "2026-12-30: 25 API kaydi; 2026-12-31: 5 API kaydi",
-      "status": "gunluk fikstur yok"
+      "fixtures": 9,
+      "usable": 9,
+      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
+      "status": "ok"
     },
     {
       "league": "İspanya La Liga",
       "history": 1692,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-30: 25 API kaydi; 2026-12-31: 5 API kaydi",
+      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -80,7 +191,7 @@
       "history": 2057,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-30: 25 API kaydi; 2026-12-31: 5 API kaydi",
+      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -88,7 +199,7 @@
       "history": 1424,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-30: 25 API kaydi; 2026-12-31: 5 API kaydi",
+      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -96,7 +207,7 @@
       "history": 1504,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-30: 25 API kaydi; 2026-12-31: 5 API kaydi",
+      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -104,7 +215,7 @@
       "history": 1365,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-30: 25 API kaydi; 2026-12-31: 5 API kaydi",
+      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -112,7 +223,7 @@
       "history": 1375,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-30: 25 API kaydi; 2026-12-31: 5 API kaydi",
+      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
       "status": "gunluk fikstur yok"
     }
   ]
