@@ -1,6 +1,6 @@
 {
   "day": "2027-01-01",
-  "generated": "2027-01-01T14:05:30.118245+03:00",
+  "generated": "2027-01-01T17:10:07.798660+03:00",
   "active": "Package3",
   "promotion": false,
   "protocol": "c72ae1e94513209034ebc1a785c2adcc51a7ff21085819bf4a5e36515736a18b",
@@ -1710,264 +1710,6 @@
     {
       "fixture": {
         "date": "2027-01-01",
-        "time": "15:30",
-        "home": "Millwall",
-        "away": "Wolves",
-        "league_code": "E1",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "protocol": "c72ae1e94513209034ebc1a785c2adcc51a7ff21085819bf4a5e36515736a18b",
-      "fit_id": "bef926e9f8b4624de406d61f471f89ab49a31205ce7c8df287fae4d3242e7de0",
-      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
-      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
-      "parent_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
-      "package3": {
-        "1X2": {
-          "1": 0.29506527463770005,
-          "X": 0.24981380005833703,
-          "2": 0.45512092530396275
-        },
-        "HTFT": {
-          "1/1": 0.1700335251055634,
-          "1/X": 0.05828218958771365,
-          "1/2": 0.031040484993037448,
-          "X/1": 0.09910796734147244,
-          "X/X": 0.1401111898179516,
-          "X/2": 0.1324736702719632,
-          "2/1": 0.025923782190664175,
-          "2/X": 0.05142042065267185,
-          "2/2": 0.2916067700389622
-        },
-        "BTTS": {
-          "no": 0.3649986699893998,
-          "yes": 0.6350013300106
-        },
-        "OU 1.5": {
-          "under": 0.18245504551563707,
-          "over": 0.8175449544843627
-        },
-        "OU 2.5": {
-          "under": 0.40568217683385105,
-          "over": 0.5943178231661486
-        },
-        "OU 3.5": {
-          "under": 0.6362519166171976,
-          "over": 0.36374808338280223
-        },
-        "CORNER 8.5": {
-          "over": 0.7132522533180147,
-          "under": 0.2867477466819853
-        },
-        "CORNER 9.5": {
-          "over": 0.6076141088975459,
-          "under": 0.39238589110245414
-        },
-        "CORNER 10.5": {
-          "over": 0.4980486211370516,
-          "under": 0.5019513788629484
-        }
-      },
-      "q": {
-        "1X2": {
-          "1": 0.24298038767217325,
-          "X": 0.2326981679304442,
-          "2": 0.5243214443973827
-        },
-        "HTFT": {
-          "1/1": 0.13615582694480916,
-          "1/X": 0.04004532505548912,
-          "1/2": 0.03307017779523423,
-          "X/1": 0.08713691650210661,
-          "X/X": 0.13890920801759427,
-          "X/2": 0.14374503764731425,
-          "2/1": 0.019687644225257483,
-          "2/X": 0.05374363485736084,
-          "2/2": 0.34750622895483424
-        },
-        "BTTS": {
-          "no": 0.3920262217195223,
-          "yes": 0.6079737782804777
-        },
-        "OU 1.5": {
-          "under": 0.17848245682013697,
-          "over": 0.821517543179863
-        },
-        "OU 2.5": {
-          "under": 0.43301282531291596,
-          "over": 0.566987174687084
-        },
-        "OU 3.5": {
-          "under": 0.6628169256137584,
-          "over": 0.3371830743862416
-        },
-        "CORNER 8.5": {
-          "under": 0.24505722625805593,
-          "over": 0.7549427737419441
-        },
-        "CORNER 9.5": {
-          "under": 0.356382121449873,
-          "over": 0.643617878550127
-        },
-        "CORNER 10.5": {
-          "under": 0.47336767662289636,
-          "over": 0.5266323233771036
-        }
-      },
-      "choices": {
-        "1X2": {
-          "top": "2",
-          "prob": 0.5243214443973827,
-          "reason": "Olasılık eşik altında",
-          "listed": false
-        },
-        "HTFT": {
-          "top": "2/2",
-          "prob": 0.34750622895483424,
-          "reason": "Olasılık eşik altında",
-          "listed": false
-        },
-        "BTTS": {
-          "top": "yes",
-          "prob": 0.6079737782804777,
-          "reason": "Puan yetersiz veya daha güçlü seçim var",
-          "listed": false
-        },
-        "OU 1.5": {
-          "top": "over",
-          "prob": 0.821517543179863,
-          "reason": "Doğrulama veya yön çeşitliliği yetersiz",
-          "listed": false
-        },
-        "OU 2.5": {
-          "top": "over",
-          "prob": 0.566987174687084,
-          "reason": "Doğrulama veya yön çeşitliliği yetersiz",
-          "listed": false
-        },
-        "OU 3.5": {
-          "top": "under",
-          "prob": 0.6628169256137584,
-          "reason": "Puan yetersiz veya daha güçlü seçim var",
-          "listed": false
-        },
-        "CORNER 8.5": {
-          "top": "over",
-          "prob": 0.7549427737419441,
-          "reason": "Doğrulama veya yön çeşitliliği yetersiz",
-          "listed": false
-        },
-        "CORNER 9.5": {
-          "top": "over",
-          "prob": 0.643617878550127,
-          "reason": "",
-          "listed": true
-        },
-        "CORNER 10.5": {
-          "top": "over",
-          "prob": 0.5266323233771036,
-          "reason": "Doğrulama veya yön çeşitliliği yetersiz",
-          "listed": false
-        }
-      },
-      "draw": false,
-      "context": {
-        "odds": {
-          "source": "Avg",
-          "price": [
-            3.38,
-            3.5,
-            2.06
-          ],
-          "rate": [
-            0.2772778316181334,
-            0.2677711631055117,
-            0.45495100527635485
-          ],
-          "margin": 0.06700916708384974,
-          "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-          "observed": "2027-01-01T08:14:28.463147+03:00",
-          "difference": [
-            -0.034297443945960154,
-            -0.035072995175067484,
-            0.06937043912102786
-          ]
-        },
-        "absences": 0,
-        "lineups": 0,
-        "adjusted": false,
-        "xg": null,
-        "probable": 0,
-        "demand": [],
-        "injury": 0,
-        "suspension": 0
-      },
-      "captured": "2027-01-01T08:14:28.463241+03:00",
-      "parent_time": "2027-01-01T08:06:33.436098+03:00",
-      "checksum": "d713fb4cd0db49d5858bd0cc61c92a189431d957e7033204b016602f0be772d9",
-      "updates": {
-        "first": {
-          "source": "Avg",
-          "price": [
-            3.38,
-            3.5,
-            2.06
-          ],
-          "rate": [
-            0.2772778316181334,
-            0.2677711631055117,
-            0.45495100527635485
-          ],
-          "margin": 0.06700916708384974,
-          "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-          "observed": "2027-01-01T08:14:28.463147+03:00",
-          "difference": [
-            -0.034297443945960154,
-            -0.035072995175067484,
-            0.06937043912102786
-          ]
-        },
-        "shift": [
-          0.0,
-          0.0,
-          0.0
-        ],
-        "latest": {
-          "odds": {
-            "source": "Avg",
-            "price": [
-              3.38,
-              3.5,
-              2.06
-            ],
-            "rate": [
-              0.2772778316181334,
-              0.2677711631055117,
-              0.45495100527635485
-            ],
-            "margin": 0.06700916708384974,
-            "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.108258+03:00",
-            "difference": [
-              -0.034297443945960154,
-              -0.035072995175067484,
-              0.06937043912102786
-            ]
-          },
-          "absences": 0,
-          "lineups": 0,
-          "adjusted": false,
-          "xg": null,
-          "probable": 0,
-          "demand": [],
-          "injury": 0,
-          "suspension": 0
-        },
-        "observations": 3
-      }
-    },
-    {
-      "fixture": {
-        "date": "2027-01-01",
         "time": "18:00",
         "home": "Barnsley",
         "away": "Notts County",
@@ -2204,7 +1946,7 @@
             ],
             "margin": 0.07331118493909194,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.113385+03:00",
+            "observed": "2027-01-01T17:10:07.795007+03:00",
             "difference": [
               -0.03078333554315371,
               0.008722387029426848,
@@ -2220,7 +1962,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -2462,7 +2204,7 @@
             ],
             "margin": 0.07359194069186659,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.114593+03:00",
+            "observed": "2027-01-01T17:10:07.795909+03:00",
             "difference": [
               -0.03548179278984126,
               -0.00948868905356004,
@@ -2478,7 +2220,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -2749,7 +2491,7 @@
             ],
             "margin": 0.06808834684160825,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.108883+03:00",
+            "observed": "2027-01-01T17:10:07.791581+03:00",
             "difference": [
               0.11669320038669795,
               -0.039542622388841375,
@@ -2794,7 +2536,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -3044,7 +2786,7 @@
             ],
             "margin": 0.06274001825922615,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.107603+03:00",
+            "observed": "2027-01-01T17:10:07.791107+03:00",
             "difference": [
               0.049450228356750725,
               -0.01743428183363227,
@@ -3068,7 +2810,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -3318,7 +3060,7 @@
             ],
             "margin": 0.06831500828690151,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.106968+03:00",
+            "observed": "2027-01-01T17:10:07.790599+03:00",
             "difference": [
               -0.02522696618180642,
               0.0019472464868623973,
@@ -3332,8 +3074,15 @@
           "probable": 0,
           "demand": [
             {
-              "site": "Misli",
-              "unit": "sıra",
+              "site": "Bilyoner",
+              "unit": "adet",
+              "option": "1",
+              "same": true,
+              "choices": 1
+            },
+            {
+              "site": "İddaa",
+              "unit": "alt sınır",
               "option": "1",
               "same": true,
               "choices": 1
@@ -3342,7 +3091,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -3584,7 +3333,7 @@
             ],
             "margin": 0.07350597324088914,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.117633+03:00",
+            "observed": "2027-01-01T17:10:07.798234+03:00",
             "difference": [
               0.01871879780371999,
               -0.007215753443437556,
@@ -3600,7 +3349,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -3842,7 +3591,7 @@
             ],
             "margin": 0.06792991491267353,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.112136+03:00",
+            "observed": "2027-01-01T17:10:07.794084+03:00",
             "difference": [
               -0.10068874348004286,
               0.018302362891800317,
@@ -3858,7 +3607,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -4100,7 +3849,7 @@
             ],
             "margin": 0.06879906755453757,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.109536+03:00",
+            "observed": "2027-01-01T17:10:07.792117+03:00",
             "difference": [
               -0.01695580346285669,
               0.0067941051681214,
@@ -4126,12 +3875,19 @@
               "option": "1",
               "same": true,
               "choices": 1
+            },
+            {
+              "site": "İddaa",
+              "unit": "alt sınır",
+              "option": "1",
+              "same": true,
+              "choices": 1
             }
           ],
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -4373,7 +4129,7 @@
             ],
             "margin": 0.07389401074719926,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.115205+03:00",
+            "observed": "2027-01-01T17:10:07.796397+03:00",
             "difference": [
               -0.07102519811061725,
               -0.021078347826514215,
@@ -4389,7 +4145,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -4631,7 +4387,7 @@
             ],
             "margin": 0.0708531986343155,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.117018+03:00",
+            "observed": "2027-01-01T17:10:07.797758+03:00",
             "difference": [
               0.005577579590831938,
               -0.014996209533346239,
@@ -4647,7 +4403,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -4889,7 +4645,7 @@
             ],
             "margin": 0.0683422653685597,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.110873+03:00",
+            "observed": "2027-01-01T17:10:07.793151+03:00",
             "difference": [
               -0.03496371461273895,
               -8.177887226562541e-05,
@@ -4905,7 +4661,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -5176,7 +4932,7 @@
             ],
             "margin": 0.06728728817487295,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.105613+03:00",
+            "observed": "2027-01-01T17:10:07.789559+03:00",
             "difference": [
               -0.057365523755528974,
               -0.0386886612183131,
@@ -5221,7 +4977,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -5463,7 +5219,7 @@
             ],
             "margin": 0.07547575695552089,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.112760+03:00",
+            "observed": "2027-01-01T17:10:07.794544+03:00",
             "difference": [
               0.019149457015077753,
               0.017999653851627606,
@@ -5479,7 +5235,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -5721,7 +5477,7 @@
             ],
             "margin": 0.07298734102857818,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.114002+03:00",
+            "observed": "2027-01-01T17:10:07.795446+03:00",
             "difference": [
               0.00418804781675941,
               0.015014106701583319,
@@ -5737,7 +5493,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -5979,7 +5735,7 @@
             ],
             "margin": 0.07294253499353975,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.115812+03:00",
+            "observed": "2027-01-01T17:10:07.796868+03:00",
             "difference": [
               -0.04400046828362647,
               0.00012925596376020532,
@@ -5995,7 +5751,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -6245,7 +6001,7 @@
             ],
             "margin": 0.0679159627999728,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.110217+03:00",
+            "observed": "2027-01-01T17:10:07.792627+03:00",
             "difference": [
               0.03218125886545675,
               -0.008648902953599658,
@@ -6283,7 +6039,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -6525,7 +6281,7 @@
             ],
             "margin": 0.07423323722106989,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.116407+03:00",
+            "observed": "2027-01-01T17:10:07.797323+03:00",
             "difference": [
               0.056730643400418224,
               0.008804715792021078,
@@ -6541,7 +6297,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -6783,7 +6539,7 @@
             ],
             "margin": 0.0669642597831075,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.111501+03:00",
+            "observed": "2027-01-01T17:10:07.793609+03:00",
             "difference": [
               0.07238862753702469,
               -0.025966343078482335,
@@ -6799,7 +6555,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -7063,7 +6819,7 @@
             ],
             "margin": 0.06940115537339642,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.104889+03:00",
+            "observed": "2027-01-01T17:10:07.788983+03:00",
             "difference": [
               0.01086776491541852,
               -0.01825353973624838,
@@ -7108,7 +6864,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -7350,7 +7106,7 @@
             ],
             "margin": 0.06628622757655012,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.106311+03:00",
+            "observed": "2027-01-01T17:10:07.790121+03:00",
             "difference": [
               0.057581185985409844,
               0.010217263977626956,
@@ -7374,7 +7130,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     },
     {
@@ -7645,7 +7401,7 @@
             ],
             "margin": 0.06659572581360296,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-01T14:05:30.103962+03:00",
+            "observed": "2027-01-01T17:10:07.788219+03:00",
             "difference": [
               0.04594335384250714,
               -0.021337079063087377,
@@ -7690,22 +7446,11 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 3
+        "observations": 4
       }
     }
   ],
   "picks": [
-    {
-      "time": "15:30",
-      "league": "E1",
-      "home": "Millwall",
-      "away": "Wolves",
-      "market": "CORNER 9.5",
-      "top": "over",
-      "prob": 0.643617878550127,
-      "reason": "",
-      "listed": true
-    },
     {
       "time": "18:00",
       "league": "E2",
@@ -7940,37 +7685,37 @@
   ],
   "directions": {
     "1X2": {
-      "2": 11,
+      "2": 10,
       "1": 11
     },
     "HTFT": {
-      "2/2": 11,
+      "2/2": 10,
       "1/1": 11
     },
     "BTTS": {
-      "yes": 20,
+      "yes": 19,
       "no": 2
     },
     "OU 1.5": {
-      "over": 22
+      "over": 21
     },
     "OU 2.5": {
-      "over": 15,
-      "under": 7
+      "under": 7,
+      "over": 14
     },
     "OU 3.5": {
-      "under": 22
+      "under": 21
     },
     "CORNER 8.5": {
-      "over": 22
+      "over": 21
     },
     "CORNER 9.5": {
-      "over": 21,
+      "over": 20,
       "under": 1
     },
     "CORNER 10.5": {
-      "over": 7,
-      "under": 15
+      "under": 15,
+      "over": 6
     }
   }
 }

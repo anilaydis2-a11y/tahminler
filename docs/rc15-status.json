@@ -1,6 +1,6 @@
 {
   "day": "2027-01-01",
-  "generated": "2027-01-01T14:05:40.601319+03:00",
+  "generated": "2027-01-01T17:10:17.306189+03:00",
   "active": "Package3",
   "promotion": false,
   "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
@@ -713,142 +713,6 @@
     {
       "fixture": {
         "date": "2027-01-01",
-        "time": "15:30",
-        "home": "Millwall",
-        "away": "Wolves",
-        "league_code": "E1",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
-      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
-      "snapshot": "dfa31cdab7975bcb7e4bf4f45fb254c0dc8740d0427e0afee07f53dc4ae06f8f",
-      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
-      "parent_time": "2027-01-01T08:14:28.463241+03:00",
-      "parent": "d713fb4cd0db49d5858bd0cc61c92a189431d957e7033204b016602f0be772d9",
-      "q": {
-        "1X2": {
-          "1": 0.31803319385729506,
-          "X": 0.23660073480283267,
-          "2": 0.4453660713398722
-        },
-        "HTFT": {
-          "1/1": 0.1869702261038706,
-          "1/X": 0.03660405697623199,
-          "1/2": 0.02329426637190812,
-          "X/1": 0.10191666171984705,
-          "X/X": 0.13242781833140174,
-          "X/2": 0.15027265404093296,
-          "2/1": 0.029146306033577433,
-          "2/X": 0.06756885949519895,
-          "2/2": 0.27179915092703105
-        },
-        "BTTS": {
-          "no": 0.4705660438174306,
-          "yes": 0.5294339561825694
-        },
-        "OU 1.5": {
-          "under": 0.2692716981527714,
-          "over": 0.7307283018472286
-        },
-        "OU 2.5": {
-          "under": 0.5008523331672761,
-          "over": 0.499147666832724
-        },
-        "OU 3.5": {
-          "under": 0.7539245937468727,
-          "over": 0.24607540625312727
-        },
-        "CORNER 8.5": {
-          "under": 0.2755387135434624,
-          "over": 0.7244612864565376
-        },
-        "CORNER 9.5": {
-          "under": 0.3925494275892616,
-          "over": 0.6074505724107384
-        },
-        "CORNER 10.5": {
-          "under": 0.5400939475644997,
-          "over": 0.45990605243550037
-        }
-      },
-      "choices": {
-        "1X2": {
-          "top": "2",
-          "selection": "2",
-          "signals": [
-            "2"
-          ],
-          "why": "İki model aynı yönde"
-        },
-        "HTFT": {
-          "top": "2/2",
-          "selection": "2/2",
-          "signals": [
-            "X/2",
-            "2/2"
-          ],
-          "why": "İki model aynı yönde"
-        },
-        "BTTS": {
-          "top": "yes",
-          "selection": null,
-          "signals": [],
-          "why": "Sabit tercihe karşı yetersiz fark"
-        },
-        "OU 1.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
-        },
-        "OU 2.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Sinyal eşiği karşılanmadı"
-        },
-        "OU 3.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu"
-        },
-        "CORNER 8.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
-        },
-        "CORNER 9.5": {
-          "top": "over",
-          "selection": "over",
-          "signals": [],
-          "why": "İki model aynı yönde"
-        },
-        "CORNER 10.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Sabit tercihe karşı yetersiz fark"
-        }
-      },
-      "captured": "2027-01-01T08:14:35.453038+03:00",
-      "checksum": "c25c47c7e7f7533954e159e5b1b880aa48bbaf1e2e30c18b081cfda1cc68cee0",
-      "context": {
-        "fpl": null,
-        "espn": {},
-        "status": "ESPN · doğrulanmış kadro alınamadı",
-        "manual": {
-          "xg": null,
-          "lineups": 0,
-          "probable": 0,
-          "absences": 0
-        }
-      }
-    },
-    {
-      "fixture": {
-        "date": "2027-01-01",
         "time": "18:00",
         "home": "Birmingham",
         "away": "Portsmouth",
@@ -970,7 +834,7 @@
       "context": {
         "fpl": null,
         "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "status": "ESPN · doğrulanmış kadro alınamadı",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -1105,8 +969,36 @@
       "checksum": "bae3959e3c79b2c03ab60091c2d2c68574fe06bae97381ed86d0e66fce2bfa31",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Bradley Collins",
+            "Luke McNally",
+            "Noah Eile",
+            "Lisav Eissat",
+            "Rio Cardines",
+            "Adam Randell",
+            "Jason Knight",
+            "Elijah Morrison",
+            "Tomi Horvat",
+            "Sam Greenwood",
+            "Dominic Ballard"
+          ],
+          "away": [
+            "Mads Hermansen",
+            "Morato",
+            "Konstantinos Mavropanos",
+            "Soungoutou Magassa",
+            "Oliver Scarles",
+            "Airidas Golambeckis",
+            "Arne Engels",
+            "Tomás Soucek",
+            "Pablo",
+            "Divine Mukasa",
+            "Valentín Castellanos"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401879664",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -1237,7 +1129,7 @@
       "context": {
         "fpl": null,
         "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "status": "ESPN · doğrulanmış kadro alınamadı",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -1373,7 +1265,7 @@
       "context": {
         "fpl": null,
         "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "status": "ESPN · doğrulanmış kadro alınamadı",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -1507,8 +1399,36 @@
       "checksum": "a3128631030eec7bd707af5fed798d214bd881b6b4630fa5222453108e1e105e",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Daniel Grimshaw",
+            "Harry Darling",
+            "Ruairi McConville",
+            "Benjamin Chrisene",
+            "Jack Stacey",
+            "Jacob Wright",
+            "Pelle Mattsson",
+            "Sam Field",
+            "Mathias Kvistgaarden",
+            "Anthony Musaba",
+            "Andre Brooks"
+          ],
+          "away": [
+            "George Wickens",
+            "Sonny Bradley",
+            "Ryley Towler",
+            "Thomas Hamer",
+            "Andrei Coubis",
+            "Ivan Varfolomeev",
+            "Adam Reach",
+            "Daniel Oyegoke",
+            "Robert Street",
+            "Ben House",
+            "Chiedozie Ogbene"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401879659",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -1642,8 +1562,36 @@
       "checksum": "9c1e768b47e321534976087feae526aee895a139ac736a53de3c0e0cdbb17679",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Daniel Peretz",
+            "Cameron Bragg",
+            "Léo Scienza",
+            "Keven Schlotterbeck",
+            "Finn Azaz",
+            "Lewis Dobbin",
+            "Ryan Manning",
+            "Kuryu Matsuki",
+            "Caspar Jander",
+            "Tom Fellows",
+            "Nathan Wood"
+          ],
+          "away": [
+            "Nathan Trott",
+            "Joel Bagan",
+            "Krystian Bielik",
+            "Calum Scanlon",
+            "David Turnbull",
+            "Chris Willock",
+            "Jack Moylan",
+            "Rubin Colwill",
+            "Alex Robertson",
+            "Ollie Tanner",
+            "Isaak Davies"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401879658",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -1778,7 +1726,7 @@
       "context": {
         "fpl": null,
         "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "status": "ESPN · doğrulanmış kadro alınamadı",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -1915,7 +1863,7 @@
       "context": {
         "fpl": null,
         "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "status": "ESPN · doğrulanmış kadro alınamadı",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -2050,7 +1998,7 @@
       "context": {
         "fpl": null,
         "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "status": "ESPN · doğrulanmış kadro alınamadı",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -2181,7 +2129,7 @@
       "context": {
         "fpl": null,
         "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "status": "ESPN · doğrulanmış kadro alınamadı",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -2315,8 +2263,36 @@
       "checksum": "7f5646c739ac10a19d252d3c6c7200eca44a4221b781f50127638c97648aecbd",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Nathan Bishop",
+            "Dan Sweeney",
+            "Steve Seddon",
+            "Isaac Ogundere",
+            "Aron Sasu",
+            "Ryan Johnson",
+            "Ollie Harrison",
+            "Myles Hippolyte",
+            "Callum Maycock",
+            "Jayden Stockley",
+            "Harry Cornick"
+          ],
+          "away": [
+            "Alex Bass",
+            "Lucca Mendonça",
+            "Josh Feeney",
+            "Harley Mills",
+            "James Dornelly",
+            "Harry Ashfield",
+            "Ben Woods",
+            "Harrison Jones",
+            "Harry Leonard",
+            "Owura Edwards",
+            "Ethan Williams"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401880025",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -2450,8 +2426,36 @@
       "checksum": "3e1b9cb56b848e2bcc7cc2b998ca75faf58503e7baefd252b5003ffa331eb3dc",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Cieran Slicker",
+            "Jubril Adesope Okedina",
+            "Isaac Smith",
+            "Connor O'Riordan",
+            "Sam Gale",
+            "Patrick Kelly",
+            "Luke Alker",
+            "Jonathan Bland",
+            "Vimal Yoganathan",
+            "Cameron McGeehan",
+            "Mackenzie Kirk"
+          ],
+          "away": [
+            "James Belshaw",
+            "Lucas Ness",
+            "Jacob Bedeau",
+            "James Gibbons",
+            "Oliver Cooper",
+            "Ishé Samuels-Smith",
+            "Nicholas Tsaroulla",
+            "Scott Robertson",
+            "Rory Finneran",
+            "Conor Grant",
+            "Luka Smyth"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401880024",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -2581,8 +2585,36 @@
       "checksum": "8feb571dfc746f7ca45c35702dc821c11f7f1f7c4e9062ec4589bcf7d939a30d",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Bailey Peacock-Farrell",
+            "Zachary Ashworth",
+            "Andy Lyons",
+            "Jordan Brown",
+            "Oluchukwu Nwankwo",
+            "Jordan Williams",
+            "Karoy Anderson",
+            "Ilmari Niskanen",
+            "Josh Bowler",
+            "Jerry Yates",
+            "Tom Bloxham"
+          ],
+          "away": [
+            "Tommy Simkin",
+            "Neill Byrne",
+            "Jay Mcgrath",
+            "Sean Grehan",
+            "Robbie Gotts",
+            "Owen Bailey",
+            "Jack Senior",
+            "Jamie Sterry",
+            "James Collins",
+            "Leon Ayinde",
+            "Tommi O'Reilly"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401880023",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -2717,8 +2749,36 @@
       "checksum": "f9366bd780d30e0af277d0c33a10db2a20d246d3cbab6a2f78f5f1aad4c6efda",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Shamal George",
+            "Deon Woodman",
+            "Omar Sowunmi",
+            "George Saville",
+            "Chanse Headman",
+            "Markus Ifill",
+            "Mitchell Pinnock",
+            "Jj Mckiernan",
+            "Mickel Miller",
+            "Ethon Archer",
+            "Michael Cheek"
+          ],
+          "away": [
+            "Tommy Setford",
+            "Carl Piergianni",
+            "Kaelan Casey",
+            "Saxon Earley",
+            "Lewis Freestone",
+            "Matthew Smith",
+            "Daniel Phillips",
+            "Michael Mellon",
+            "Jasper Pattenden",
+            "Josh Magennis",
+            "Ben Broggio"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401880022",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -2853,8 +2913,36 @@
       "checksum": "6ab4de2dd74373681823a06251d4c688c08e2979d17b898bef94cb7b2b9a3d0f",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Nathan Baxter",
+            "Rarmani Edmonds-Green",
+            "William Forrester",
+            "Somtochukwu Boniface",
+            "Fin Stevens",
+            "Charlie Wellens",
+            "Alex Gilbert",
+            "Idris El Mizouni",
+            "Dane Scarlett",
+            "Demetri Mitchell",
+            "Yusuf Akhamrich"
+          ],
+          "away": [
+            "Jamie Cumming",
+            "Ciaron Brown",
+            "Sam Long",
+            "Jack Currie",
+            "Brodie Spencer",
+            "Tyler Goodrham",
+            "Cameron Brannagan",
+            "Louie Sibley",
+            "Gatlin O'Donkor",
+            "Se-Jin Jeon",
+            "Mo Missanga"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401880020",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -2988,8 +3076,36 @@
       "checksum": "8c250874803f311bdfd799d2fcbb8e7928198efe7c1804ebcb3084767949005e",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Joel Pereira",
+            "Jeriel Dorsett",
+            "Paudie O'Conner",
+            "Paddy Lane",
+            "Udoka Godwin-Malife",
+            "George Earthy",
+            "Andy Rinomhota",
+            "Lewis Wing",
+            "Jacob Brown",
+            "Charlie Savage",
+            "Kyreece Lisbie"
+          ],
+          "away": [
+            "William Dennis",
+            "Curtis Nelson",
+            "Jack Sanders",
+            "Charlie Goode",
+            "Ryan Wintle",
+            "Daniel Barlaser",
+            "Daniel Crowley",
+            "Elijah Campbell",
+            "Samuel Silvera",
+            "Aaron Collins",
+            "Callum Paterson"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401880018",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -3123,8 +3239,36 @@
       "checksum": "18de898e2bf98acc52d89f644c8952b31af84436484ea4ad9364034e2670737d",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Jordi Liongola",
+            "Joe Lumley",
+            "Ricardo Santos",
+            "Callum Slattery",
+            "Reece James",
+            "Jaden Heskey",
+            "Billy Mitchell",
+            "Barry Bannan",
+            "Sil Swinkels",
+            "Kieran Morrison",
+            "Mason Burstow"
+          ],
+          "away": [
+            "Jak Alnwick",
+            "Murray Wallace",
+            "Sean Roughan",
+            "Jack Whatmough",
+            "Cameron Humphreys",
+            "Sanches Fernandes",
+            "Bali Mumba",
+            "Joseph Taylor",
+            "Ethan Brierley",
+            "Max Murray",
+            "Marcus Myers-Harness"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401880017",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -3259,8 +3403,36 @@
       "checksum": "c3cffa9062b8d8ac89437bbd267b1ba085c1154241d7dcb8a0953e1f45f6f7d4",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Joseph Whitworth",
+            "Jeremiah Mullen",
+            "Finley Burns",
+            "James Carragher",
+            "Fraser Murray",
+            "Charlie Gray",
+            "Jon Mellish",
+            "Reece Greenhalgh",
+            "Bradley Burrowes",
+            "Jensen Weir",
+            "Christian Saydee"
+          ],
+          "away": [
+            "Jon McCracken",
+            "Matthew Pennington",
+            "Macaulay Gillesphey",
+            "George Pratt",
+            "Adam Phillips",
+            "Stephen Humphrys",
+            "Will Swan",
+            "Josh Neufville",
+            "George Lapslie",
+            "Ibou Touray",
+            "Nick Powell"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401880015",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -3394,8 +3566,36 @@
       "checksum": "d9770fcf72f7a48c01659a9eeb984983059b5ece9e686b40ce88c68ac9a06889",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Joe Wildsmith",
+            "Steve Cook",
+            "Connor Taylor",
+            "Dan Casey",
+            "Anders Hagelskjaer",
+            "Fred Onyedinma",
+            "Ewan Henderson",
+            "Caolan Boyd-Munce",
+            "Josh Scowen",
+            "Aaron Morley",
+            "Jayden Wareham"
+          ],
+          "away": [
+            "David Cornell",
+            "Olabade Aluko",
+            "Harry Souttar",
+            "Ilari Akseli Kangasniemi",
+            "John Lundstram",
+            "Liam Cullen",
+            "Jayden Joseph",
+            "Sammy Braybrooke",
+            "Conor Chaplin",
+            "Harry Howell",
+            "Emil Riis Jakobsen"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401880014",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -3797,5 +3997,5 @@
       "hits": 0
     }
   ],
-  "selected": 49
+  "selected": 46
 }
