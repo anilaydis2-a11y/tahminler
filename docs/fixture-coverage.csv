@@ -1,23 +1,23 @@
 ﻿league,home,away,time,sources,status,duplicate_records,cross_source_time_conflict
 E0,Leeds,Everton,23:00,Football-data + PitchAPI,published,0,False
-E1,Birmingham,Portsmouth,18:00,Football-data + PitchAPI,started,0,False
-E1,Bristol City,West Ham,18:00,Football-data + PitchAPI,started,0,False
-E1,Burnley,Sheffield United,20:30,Football-data + PitchAPI,published,0,False
-E1,Derby,Blackburn,18:00,Football-data + PitchAPI,started,0,False
-E1,Middlesbrough,Preston,18:00,Football-data + PitchAPI,started,0,False
+E1,Birmingham,Portsmouth,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E1,Bristol City,West Ham,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E1,Burnley,Sheffield United,20:30,Football-data + PitchAPI,provider_status_excluded,0,False
+E1,Derby,Blackburn,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E1,Middlesbrough,Preston,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
 E1,Millwall,Wolves,15:30,Football-data + PitchAPI,provider_status_excluded,0,False
-E1,Norwich,Lincoln,18:00,Football-data + PitchAPI,started,0,False
-E1,Southampton,Cardiff,18:00,Football-data + PitchAPI,started,0,False
-E1,Swansea,Charlton,18:00,Football-data + PitchAPI,started,0,False
-E1,Watford,QPR,18:00,Football-data + PitchAPI,started,0,False
-E1,West Brom,Stoke,18:00,Football-data + PitchAPI,started,0,False
-E1,Wrexham,Bolton,18:00,Football-data + PitchAPI,started,0,False
-E2,AFC Wimbledon,Peterboro,18:00,Football-data + PitchAPI,started,0,False
-E2,Barnsley,Notts County,18:00,Football-data + PitchAPI,started,0,False
-E2,Blackpool,Doncaster,18:00,Football-data + PitchAPI,started,0,False
-E2,Bromley,Stevenage,18:00,Football-data + PitchAPI,started,0,False
-E2,Leyton Orient,Oxford,18:00,Football-data + PitchAPI,started,0,False
-E2,Reading,Milton Keynes Dons,18:00,Football-data + PitchAPI,started,0,False
-E2,Sheffield Weds,Huddersfield,18:00,Football-data + PitchAPI,started,0,False
-E2,Wigan,Bradford,18:00,Football-data + PitchAPI,started,0,False
-E2,Wycombe,Leicester,18:00,Football-data + PitchAPI,started,0,False
+E1,Norwich,Lincoln,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E1,Southampton,Cardiff,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E1,Swansea,Charlton,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E1,Watford,QPR,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E1,West Brom,Stoke,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E1,Wrexham,Bolton,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E2,AFC Wimbledon,Peterboro,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E2,Barnsley,Notts County,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E2,Blackpool,Doncaster,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E2,Bromley,Stevenage,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E2,Leyton Orient,Oxford,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E2,Reading,Milton Keynes Dons,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E2,Sheffield Weds,Huddersfield,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E2,Wigan,Bradford,18:00,Football-data + PitchAPI,provider_status_excluded,0,False
+E2,Wycombe,Leicester,18:00,Football-data + PitchAPI,provider_status_excluded,0,False

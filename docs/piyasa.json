@@ -1,169 +1,15 @@
 {
   "day": "2027-01-01",
-  "generated": "2027-01-01T20:02:59+03:00",
+  "generated": "2027-01-01T23:04:04+03:00",
   "preview": false,
   "matches": [
-    {
-      "date": "2027-01-01",
-      "time": "20:30",
-      "league_code": "E1",
-      "home": "Burnley",
-      "away": "Sheffield United",
-      "started": false,
-      "rows": [
-        {
-          "site": "Bilyoner",
-          "market": "2,5 gol",
-          "option": "Üst",
-          "unit": "adet",
-          "value": 2855,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "Bilyoner",
-          "market": "Maç sonucu",
-          "option": "2",
-          "unit": "adet",
-          "value": 1553,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "Misli",
-          "market": "2,5 gol",
-          "option": "Üst",
-          "unit": "sıra",
-          "value": 2,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "2,5 gol",
-          "option": "Üst",
-          "unit": "alt sınır",
-          "value": 4200,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "Karşılıklı gol",
-          "option": "Var",
-          "unit": "alt sınır",
-          "value": 3300,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "Maç sonucu",
-          "option": "2",
-          "unit": "alt sınır",
-          "value": 2000,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "Altı/Üstü 2.5 ve Karşılıklı Gol",
-          "option": "Üst ve Var",
-          "unit": "alt sınır",
-          "value": 1300,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "1. Yarı Alt/Üst 1.5",
-          "option": "Üst",
-          "unit": "alt sınır",
-          "value": 700,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "Maç Sonucu ve Karşılıklı Gol",
-          "option": "2 ve Var",
-          "unit": "alt sınır",
-          "value": 600,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "İY/MS",
-          "option": "1/2",
-          "unit": "alt sınır",
-          "value": 1000,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "İki yarıda karşılıklı gol",
-          "option": "Evet / Evet",
-          "unit": "alt sınır",
-          "value": 900,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "1. Yarı Karşılıklı Gol",
-          "option": "Var",
-          "unit": "alt sınır",
-          "value": 600,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "1. Yarı Skoru",
-          "option": "1:2",
-          "unit": "alt sınır",
-          "value": 100,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "1. Yarı Skoru",
-          "option": "2:1",
-          "unit": "alt sınır",
-          "value": 100,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "1. Yarı Skoru",
-          "option": "1:1",
-          "unit": "adet",
-          "value": 87,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "1. Yarı Toplam Korner Sayısı Alt/Üst 4.5",
-          "option": "Üst",
-          "unit": "alt sınır",
-          "value": 300,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "Toplam Korner Sayısı Alt/Üst 9.5",
-          "option": "Üst",
-          "unit": "alt sınır",
-          "value": 200,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "1. Yarı Toplam Korner Sayısı Alt/Üst 3.5",
-          "option": "Üst",
-          "unit": "alt sınır",
-          "value": 100,
-          "observed": "2027-01-01T20:02:59+03:00"
-        }
-      ]
-    },
     {
       "date": "2027-01-01",
       "time": "23:00",
       "league_code": "E0",
       "home": "Leeds",
       "away": "Everton",
-      "started": false,
+      "started": true,
       "rows": [
         {
           "site": "Bilyoner",
@@ -434,40 +280,40 @@
   ],
   "sources": {
     "Bilyoner": {
-      "mode": "Otomatik",
-      "status": "Alındı",
+      "mode": "—",
+      "status": "Bekleyen maç yok",
       "rejected": 0,
-      "read": 12,
-      "linked": 4,
+      "read": 0,
+      "linked": 0,
       "unverified": 0
     },
     "Misli": {
-      "mode": "Otomatik",
-      "status": "Alındı",
+      "mode": "—",
+      "status": "Bekleyen maç yok",
       "rejected": 0,
-      "read": 6,
-      "linked": 2,
+      "read": 0,
+      "linked": 0,
       "unverified": 0
     },
     "Nesine": {
-      "mode": "Otomatik",
-      "status": "Alındı",
+      "mode": "—",
+      "status": "Bekleyen maç yok",
       "rejected": 0,
-      "read": 20,
-      "linked": 7,
+      "read": 0,
+      "linked": 0,
       "unverified": 0
     },
     "İddaa": {
-      "mode": "Otomatik",
-      "status": "Alındı",
+      "mode": "—",
+      "status": "Bekleyen maç yok",
       "rejected": 0,
-      "read": 172,
-      "linked": 38,
+      "read": 0,
+      "linked": 0,
       "unverified": 0
     },
     "Oley": {
-      "mode": "İsteğe bağlı",
-      "status": "JSON veya CSV bekleniyor",
+      "mode": "—",
+      "status": "Bekleyen maç yok",
       "rejected": 0,
       "read": 0,
       "linked": 0,

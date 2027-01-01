@@ -31,6 +31,652 @@
       "corners_source": "PitchAPI",
       "half_source": "ESPN",
       "rc8_event": "401879660"
+    },
+    {
+      "key": "E1|2027-01-01|Birmingham|Portsmouth",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Birmingham",
+        "away": "Portsmouth",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        7,
+        2
+      ],
+      "match_id": "m_1mhPWZ",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214262,
+        "SportAPI": 19602220
+      }
+    },
+    {
+      "key": "E1|2027-01-01|Bristol City|West Ham",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Bristol City",
+        "away": "West Ham",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        2
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        3,
+        5
+      ],
+      "match_id": "m_0zswgb",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214263,
+        "SportAPI": 19602221
+      }
+    },
+    {
+      "key": "E1|2027-01-01|Derby|Blackburn",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Derby",
+        "away": "Blackburn",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        8,
+        6
+      ],
+      "match_id": "m_41dbVg",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214265,
+        "SportAPI": 19602222
+      }
+    },
+    {
+      "key": "E1|2027-01-01|Middlesbrough|Preston",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Middlesbrough",
+        "away": "Preston",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        7,
+        1
+      ],
+      "half": [
+        4,
+        0
+      ],
+      "corners": [
+        11,
+        0
+      ],
+      "match_id": "m_0REzlh",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214266,
+        "SportAPI": 19602223
+      }
+    },
+    {
+      "key": "E1|2027-01-01|Norwich|Lincoln",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Norwich",
+        "away": "Lincoln",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        3,
+        0
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        7,
+        2
+      ],
+      "match_id": "m_2z2ikp",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214268,
+        "SportAPI": 19602224
+      }
+    },
+    {
+      "key": "E1|2027-01-01|Southampton|Cardiff",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Southampton",
+        "away": "Cardiff",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        2,
+        1
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        4,
+        4
+      ],
+      "match_id": "m_2ecA0j",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214269,
+        "SportAPI": 19602225
+      }
+    },
+    {
+      "key": "E1|2027-01-01|Swansea|Charlton",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Swansea",
+        "away": "Charlton",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        3,
+        1
+      ],
+      "half": [
+        3,
+        1
+      ],
+      "corners": [
+        10,
+        2
+      ],
+      "match_id": "m_3W1RrB",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214270,
+        "SportAPI": 19602226
+      }
+    },
+    {
+      "key": "E1|2027-01-01|Watford|QPR",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Watford",
+        "away": "QPR",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        0,
+        1
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        7,
+        4
+      ],
+      "match_id": "m_4DPCKn",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214271,
+        "SportAPI": 19602227
+      }
+    },
+    {
+      "key": "E1|2027-01-01|West Brom|Stoke",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "West Brom",
+        "away": "Stoke",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        2,
+        6
+      ],
+      "match_id": "m_4fKVwW",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214272,
+        "SportAPI": 19602228
+      }
+    },
+    {
+      "key": "E1|2027-01-01|Wrexham|Bolton",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Wrexham",
+        "away": "Bolton",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        2
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        10,
+        4
+      ],
+      "match_id": "m_3IARcZ",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214273,
+        "SportAPI": 19602229
+      }
+    },
+    {
+      "key": "E2|2027-01-01|AFC Wimbledon|Peterboro",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "AFC Wimbledon",
+        "away": "Peterboro",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        0,
+        3
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        7,
+        4
+      ],
+      "match_id": "m_2xSR8r",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224310,
+        "SportAPI": 19602231
+      }
+    },
+    {
+      "key": "E2|2027-01-01|Barnsley|Notts County",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Barnsley",
+        "away": "Notts County",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        2
+      ],
+      "half": [
+        1,
+        1
+      ],
+      "corners": [
+        8,
+        7
+      ],
+      "match_id": "m_0b2ZTc",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224311,
+        "SportAPI": 19602232
+      }
+    },
+    {
+      "key": "E2|2027-01-01|Blackpool|Doncaster",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Blackpool",
+        "away": "Doncaster",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        2,
+        2
+      ],
+      "half": [
+        2,
+        1
+      ],
+      "corners": [
+        10,
+        6
+      ],
+      "match_id": "m_4Dwizf",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224312,
+        "SportAPI": 19602233
+      }
+    },
+    {
+      "key": "E2|2027-01-01|Bromley|Stevenage",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Bromley",
+        "away": "Stevenage",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        2
+      ],
+      "half": [
+        0,
+        2
+      ],
+      "corners": [
+        5,
+        4
+      ],
+      "match_id": "m_1UQSHr",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224313,
+        "SportAPI": 19602234
+      }
+    },
+    {
+      "key": "E2|2027-01-01|Leyton Orient|Oxford",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Leyton Orient",
+        "away": "Oxford",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        0
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        3,
+        5
+      ],
+      "match_id": "m_05hA4F",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224314,
+        "SportAPI": 19602235
+      }
+    },
+    {
+      "key": "E2|2027-01-01|Reading|Milton Keynes Dons",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Reading",
+        "away": "Milton Keynes Dons",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        0,
+        1
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        16,
+        2
+      ],
+      "match_id": "m_3GUlVw",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224315,
+        "SportAPI": 19602236
+      }
+    },
+    {
+      "key": "E2|2027-01-01|Sheffield Weds|Huddersfield",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Sheffield Weds",
+        "away": "Huddersfield",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        0,
+        0
+      ],
+      "corners": [
+        5,
+        8
+      ],
+      "match_id": "m_2tJhaO",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224316,
+        "SportAPI": 19602237
+      }
+    },
+    {
+      "key": "E2|2027-01-01|Wigan|Bradford",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Wigan",
+        "away": "Bradford",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        1,
+        1
+      ],
+      "half": [
+        1,
+        0
+      ],
+      "corners": [
+        3,
+        9
+      ],
+      "match_id": "m_3ym9tv",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224317,
+        "SportAPI": 19602238
+      }
+    },
+    {
+      "key": "E2|2027-01-01|Wycombe|Leicester",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "18:00",
+        "home": "Wycombe",
+        "away": "Leicester",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        0,
+        2
+      ],
+      "half": [
+        0,
+        1
+      ],
+      "corners": [
+        5,
+        7
+      ],
+      "match_id": "m_14OUe8",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 224318,
+        "SportAPI": 19602239
+      }
     }
   ]
 }

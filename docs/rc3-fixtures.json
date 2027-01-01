@@ -1,7 +1,7 @@
 {
-  "matched": 2,
-  "local": 2,
-  "external": 2,
+  "matched": 1,
+  "local": 1,
+  "external": 1,
   "errors": [],
   "rows": [
     {
@@ -21,29 +21,11 @@
         ]
       ],
       "state": "matched"
-    },
-    {
-      "league": "E1",
-      "local": [
-        [
-          "Burnley",
-          "Sheffield United",
-          "20:30"
-        ]
-      ],
-      "espn": [
-        [
-          "Burnley",
-          "Sheffield United",
-          "20:30"
-        ]
-      ],
-      "state": "matched"
     }
   ],
   "all_agree": true,
-  "reference": "2027-01-01T19:52:35.667037+03:00",
+  "reference": "2027-01-01T22:49:55.237359+03:00",
   "provider": "ESPN",
   "leagues": 14,
-  "checked": "2027-01-01T20:00:35.286179+03:00"
+  "checked": "2027-01-01T23:00:52.005692+03:00"
 }

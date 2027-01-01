@@ -2,11 +2,6 @@
   "date": "2027-01-01",
   "matches": [
     [
-      "E1",
-      "Burnley",
-      "Sheffield United"
-    ],
-    [
       "E0",
       "Leeds",
       "Everton"
@@ -65,18 +60,18 @@
     {
       "league": "İngiltere Championship",
       "history": 2496,
-      "fixtures": 11,
-      "usable": 1,
+      "fixtures": 0,
+      "usable": 0,
       "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
-      "status": "ok"
+      "status": "gunluk fikstur yok"
     },
     {
       "league": "İngiltere League One",
       "history": 2464,
-      "fixtures": 9,
+      "fixtures": 0,
       "usable": 0,
       "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
-      "status": "baslamis veya gecmis veri yetersiz"
+      "status": "gunluk fikstur yok"
     },
     {
       "league": "İspanya La Liga",
