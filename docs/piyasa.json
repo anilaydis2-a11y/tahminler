@@ -1,6 +1,6 @@
 {
   "day": "2027-01-02",
-  "generated": "2027-01-02T08:02:28+03:00",
+  "generated": "2027-01-02T11:11:15+03:00",
   "preview": false,
   "matches": [
     {
@@ -13,35 +13,43 @@
       "rows": [
         {
           "site": "Misli",
-          "market": "Maç Sonucu",
-          "option": "0",
+          "market": "2,5 gol",
+          "option": "Üst",
           "unit": "sıra",
-          "value": 19,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 13,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Nesine",
           "market": "İki yarıda karşılıklı gol",
           "option": "Evet/Evet",
           "unit": "adet",
-          "value": 4125,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 5406,
+          "observed": "2027-01-02T11:11:15+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 1300,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılıklı gol",
           "option": "Var",
           "unit": "alt sınır",
-          "value": 600,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 800,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Takım Faul",
           "option": "Cagliari 14+",
           "unit": "adet",
-          "value": 92,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 98,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
@@ -49,7 +57,7 @@
           "option": "diğer",
           "unit": "alt sınır",
           "value": 100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
         }
       ]
     },
@@ -66,16 +74,16 @@
           "market": "Maç sonucu",
           "option": "1",
           "unit": "adet",
-          "value": 2241,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 2810,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Bilyoner",
           "market": "2,5 gol",
           "option": "Üst",
           "unit": "adet",
-          "value": 1599,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 2084,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Misli",
@@ -83,111 +91,119 @@
           "option": "Üst",
           "unit": "sıra",
           "value": 1,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Nesine",
           "market": "İki yarıda karşılıklı gol",
           "option": "Evet/Evet",
           "unit": "adet",
-          "value": 7381,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 9266,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Nesine",
           "market": "Maç sonucu",
           "option": "1",
           "unit": "adet",
-          "value": 6148,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 7321,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Nesine",
           "market": "2,5 gol",
           "option": "Üst",
           "unit": "adet",
-          "value": 5346,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 6880,
+          "observed": "2027-01-02T11:11:15+03:00"
+        },
+        {
+          "site": "Nesine",
+          "market": "2,5 Alt/Üst ve KG",
+          "option": "Üst&Var",
+          "unit": "adet",
+          "value": 5568,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç sonucu",
           "option": "1",
           "unit": "alt sınır",
-          "value": 3400,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 4200,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "2,5 gol",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 2700,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 3500,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
           "option": "Brighton 1+Gol, 5+Korner",
           "unit": "alt sınır",
-          "value": 2100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 2700,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Altı/Üstü 2.5 ve Karşılıklı Gol",
           "option": "Üst ve Var",
           "unit": "alt sınır",
-          "value": 1900,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 2500,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
           "option": "Man. United 1+Gol, 5+Korner",
           "unit": "alt sınır",
-          "value": 1200,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1700,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "İY/MS",
           "option": "2/1",
           "unit": "alt sınır",
-          "value": 800,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1000,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "İki yarıda karşılıklı gol",
           "option": "Evet / Evet",
           "unit": "alt sınır",
-          "value": 600,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 800,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "1. Yarı Alt/Üst 1.5",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 500,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 700,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılıklı gol",
           "option": "Var",
           "unit": "alt sınır",
-          "value": 1900,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 2400,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
           "option": "3+Gol, 9+Korner",
           "unit": "alt sınır",
-          "value": 900,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1300,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
@@ -195,15 +211,23 @@
           "option": "2:1",
           "unit": "alt sınır",
           "value": 100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "2:1",
+          "unit": "adet",
+          "value": 98,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Toplam Korner Sayısı Alt/Üst 9.5",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 200,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
@@ -211,15 +235,15 @@
           "option": "Üst",
           "unit": "alt sınır",
           "value": 100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Ev Sahibi Toplam Korner Altı/Üstü 5.5",
           "option": "Üst",
-          "unit": "adet",
-          "value": 84,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2027-01-02T11:11:15+03:00"
         }
       ]
     },
@@ -236,128 +260,144 @@
           "market": "Maç sonucu",
           "option": "2",
           "unit": "adet",
-          "value": 4540,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 5554,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Bilyoner",
           "market": "2,5 gol",
           "option": "Üst",
           "unit": "adet",
-          "value": 1035,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1408,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Misli",
           "market": "Maç sonucu",
           "option": "2",
           "unit": "sıra",
-          "value": 3,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 2,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç sonucu",
           "option": "2",
           "unit": "alt sınır",
-          "value": 13100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 15100,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "2,5 gol",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 3400,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 4200,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç Sonucu ve Alt/Üst 1.5",
           "option": "2 ve Üst",
           "unit": "alt sınır",
-          "value": 2700,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 3300,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç Sonucu ve Karşılıklı Gol",
           "option": "2 ve Var",
           "unit": "alt sınır",
-          "value": 2500,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 3100,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Deplasman Alt/Üst 1.5",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 1700,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 2100,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç Sonucu ve Alt/Üst 2.5",
           "option": "2 ve Üst",
           "unit": "alt sınır",
-          "value": 1000,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1300,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "İY/MS",
           "option": "1/2",
           "unit": "alt sınır",
-          "value": 1300,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1600,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "1. Yarı Alt/Üst 1.5",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 500,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 600,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılıklı gol",
           "option": "Var",
           "unit": "alt sınır",
-          "value": 1400,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1800,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
-          "market": "Karşılaşma Kombo Bahisleri",
-          "option": "Atl. Madrid 2+Gol, 6+Korner",
-          "unit": "alt sınır",
-          "value": 700,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "market": "Takım Şut",
+          "option": "Atletico Madrid 17+",
+          "unit": "adet",
+          "value": 68,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
           "option": "Atl. Madrid 1+Gol, 5+Korner",
           "unit": "alt sınır",
-          "value": 600,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 900,
+          "observed": "2027-01-02T11:11:15+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Atl. Madrid 2+Gol, 6+Korner",
+          "unit": "alt sınır",
+          "value": 900,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
           "option": "3+Gol, 9+Korner",
           "unit": "alt sınır",
-          "value": 300,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 500,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "1. Yarı Skoru",
           "option": "1:2",
           "unit": "alt sınır",
+          "value": 200,
+          "observed": "2027-01-02T11:11:15+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "1:2",
+          "unit": "alt sınır",
           "value": 100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
@@ -365,15 +405,7 @@
           "option": "2:3",
           "unit": "alt sınır",
           "value": 100,
-          "observed": "2027-01-02T08:02:28+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "Maç Skoru",
-          "option": "1:2",
-          "unit": "alt sınır",
-          "value": 100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
@@ -381,23 +413,23 @@
           "option": "Üst",
           "unit": "alt sınır",
           "value": 100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Toplam Korner Aralığı",
+          "option": "12+",
+          "unit": "adet",
+          "value": 93,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Toplam Korner Sayısı Alt/Üst 10.5",
           "option": "Üst",
           "unit": "adet",
-          "value": 68,
-          "observed": "2027-01-02T08:02:28+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "1. Yarı Kim Daha Çok Korner Kullanır",
-          "option": "2",
-          "unit": "adet",
-          "value": 66,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 83,
+          "observed": "2027-01-02T11:11:15+03:00"
         }
       ]
     },
@@ -414,24 +446,24 @@
           "market": "Maç sonucu",
           "option": "1",
           "unit": "adet",
-          "value": 1065,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1379,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç sonucu",
           "option": "1",
           "unit": "alt sınır",
-          "value": 2700,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 3400,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "İY/MS",
           "option": "2/1",
           "unit": "alt sınır",
-          "value": 600,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 900,
+          "observed": "2027-01-02T11:11:15+03:00"
         }
       ]
     },
@@ -448,136 +480,136 @@
           "market": "Maç sonucu",
           "option": "2",
           "unit": "adet",
-          "value": 5029,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 6128,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Bilyoner",
           "market": "Maç Sonucu ve 1,5 Gol Alt/Üst",
           "option": "MS 2 ve 1,5 Üst",
           "unit": "adet",
-          "value": 919,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1186,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Misli",
           "market": "Maç sonucu",
           "option": "2",
           "unit": "sıra",
-          "value": 2,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 3,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Nesine",
           "market": "Maç sonucu",
           "option": "2",
           "unit": "adet",
-          "value": 15985,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 19336,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç sonucu",
           "option": "2",
           "unit": "alt sınır",
-          "value": 15900,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 18200,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "2,5 gol",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 4500,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 5200,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç Sonucu ve Alt/Üst 1.5",
           "option": "2 ve Üst",
           "unit": "alt sınır",
-          "value": 3700,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 4300,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç Sonucu ve Karşılıklı Gol",
           "option": "2 ve Var",
           "unit": "alt sınır",
-          "value": 2900,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 3500,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Deplasman Alt/Üst 1.5",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 2100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 2500,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
           "option": "Lazio 1+Gol, 5+Korner",
           "unit": "alt sınır",
-          "value": 1900,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 2500,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "İY/MS",
           "option": "1/2",
           "unit": "alt sınır",
-          "value": 1400,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1600,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "İki yarıda karşılıklı gol",
           "option": "Evet / Evet",
           "unit": "alt sınır",
-          "value": 600,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 700,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "1. Yarı Alt/Üst 1.5",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 500,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 600,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Oyuncu Şut Çeker (Uzt. Dahil)",
           "option": "Mattia Zaccagni 3+",
           "unit": "adet",
-          "value": 77,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 81,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılıklı gol",
           "option": "Var",
           "unit": "alt sınır",
-          "value": 1200,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1400,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
           "option": "Lazio 2+Gol, 6+Korner",
           "unit": "alt sınır",
-          "value": 1200,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1500,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Özel Bahisleri",
           "option": "İki Takım da Her Yarı 2+ Korner Kullanır",
           "unit": "alt sınır",
-          "value": 1000,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1200,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
@@ -585,7 +617,7 @@
           "option": "1:2",
           "unit": "alt sınır",
           "value": 200,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
@@ -593,7 +625,7 @@
           "option": "1:2",
           "unit": "alt sınır",
           "value": 100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
@@ -601,7 +633,7 @@
           "option": "2:2",
           "unit": "alt sınır",
           "value": 100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
@@ -609,7 +641,7 @@
           "option": "Üst",
           "unit": "alt sınır",
           "value": 100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
@@ -617,15 +649,15 @@
           "option": "Üst",
           "unit": "alt sınır",
           "value": 100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Toplam Korner Sayısı Alt/Üst 9.5",
           "option": "Üst",
           "unit": "adet",
-          "value": 77,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 98,
+          "observed": "2027-01-02T11:11:15+03:00"
         }
       ]
     },
@@ -642,32 +674,32 @@
           "market": "Maç sonucu",
           "option": "1",
           "unit": "adet",
-          "value": 1500,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1915,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Misli",
           "market": "Maç sonucu",
           "option": "1",
           "unit": "sıra",
-          "value": 17,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 16,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Nesine",
           "market": "Maç sonucu",
           "option": "1",
           "unit": "adet",
-          "value": 5902,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 7394,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç sonucu",
           "option": "1",
           "unit": "alt sınır",
-          "value": 2800,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 3600,
+          "observed": "2027-01-02T11:11:15+03:00"
         }
       ]
     },
@@ -684,48 +716,48 @@
           "market": "2,5 gol",
           "option": "Üst",
           "unit": "adet",
-          "value": 936,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1167,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "2,5 gol",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 1200,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1500,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
           "option": "Arsenal 2+Gol, 6+Korner",
           "unit": "alt sınır",
-          "value": 800,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1100,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç Sonucu ve Alt/Üst 1.5",
           "option": "1 ve Üst",
           "unit": "alt sınır",
-          "value": 800,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 900,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "1. Yarı Sonucu",
           "option": "1",
           "unit": "alt sınır",
-          "value": 700,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 800,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Ev Sahibi Her İki Yarıda da Gol Atar",
           "option": "Evet",
           "unit": "alt sınır",
-          "value": 500,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 700,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
@@ -733,7 +765,7 @@
           "option": "diğer",
           "unit": "alt sınır",
           "value": 200,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
@@ -741,15 +773,23 @@
           "option": "2:0",
           "unit": "alt sınır",
           "value": 100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "1. Yarı Kim Daha Çok Korner Kullanır",
           "option": "1",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2027-01-02T11:11:15+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Ev Sahibi Toplam Korner Altı/Üstü 6.5",
+          "option": "Üst",
           "unit": "adet",
-          "value": 82,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 87,
+          "observed": "2027-01-02T11:11:15+03:00"
         }
       ]
     },
@@ -766,56 +806,56 @@
           "market": "Maç sonucu",
           "option": "1",
           "unit": "adet",
-          "value": 1788,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 2105,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Misli",
           "market": "Maç sonucu",
           "option": "1",
           "unit": "sıra",
-          "value": 10,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 12,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Nesine",
           "market": "Maç sonucu",
           "option": "1",
           "unit": "adet",
-          "value": 5701,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 6624,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç sonucu",
           "option": "1",
           "unit": "alt sınır",
-          "value": 3800,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 4500,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "2,5 gol",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 1200,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1500,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılıklı gol",
           "option": "Var",
           "unit": "alt sınır",
-          "value": 700,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1000,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
           "option": "Brentford 2+Gol, 6+Korner",
           "unit": "alt sınır",
-          "value": 500,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 600,
+          "observed": "2027-01-02T11:11:15+03:00"
         }
       ]
     },
@@ -832,64 +872,64 @@
           "market": "Maç Sonucu ve 2,5 Gol Alt/Üst",
           "option": "MS 1 ve 2,5 Üst",
           "unit": "adet",
-          "value": 874,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1086,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç sonucu",
           "option": "1",
           "unit": "alt sınır",
-          "value": 2700,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 3100,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "2,5 gol",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 1000,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1200,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç Sonucu ve Alt/Üst 2.5",
           "option": "1 ve Üst",
           "unit": "alt sınır",
-          "value": 1000,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1200,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç Sonucu ve Alt/Üst 1.5",
           "option": "1 ve Üst",
           "unit": "alt sınır",
-          "value": 900,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1100,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
           "option": "Liverpool 2+Gol, 6+Korner",
           "unit": "alt sınır",
-          "value": 800,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1100,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "1. Yarı Sonucu",
           "option": "1",
           "unit": "alt sınır",
-          "value": 700,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 900,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Ev Sahibi Her İki Yarıda da Gol Atar",
           "option": "Evet",
           "unit": "alt sınır",
-          "value": 500,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 600,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
@@ -897,39 +937,39 @@
           "option": "5:1",
           "unit": "alt sınır",
           "value": 500,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "1. Yarı Skoru",
           "option": "diğer",
           "unit": "alt sınır",
-          "value": 100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 200,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "1. Yarı Skoru",
           "option": "2:0",
           "unit": "adet",
-          "value": 82,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 93,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "1. Yarı Kim Daha Çok Korner Kullanır",
           "option": "1",
-          "unit": "adet",
-          "value": 92,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "1. Yarı Toplam Korner Sayısı Alt/Üst 4.5",
           "option": "Üst",
           "unit": "adet",
-          "value": 83,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 98,
+          "observed": "2027-01-02T11:11:15+03:00"
         }
       ]
     },
@@ -946,48 +986,40 @@
           "market": "Maç sonucu",
           "option": "1",
           "unit": "adet",
-          "value": 1623,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 2005,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Misli",
           "market": "Maç sonucu",
           "option": "1",
           "unit": "sıra",
-          "value": 8,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 14,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç sonucu",
           "option": "1",
           "unit": "alt sınır",
-          "value": 2600,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 3200,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılıklı gol",
           "option": "Var",
           "unit": "alt sınır",
-          "value": 500,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 600,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
           "option": "Not. Forest 1+Gol, 5+Korner",
           "unit": "alt sınır",
-          "value": 600,
-          "observed": "2027-01-02T08:02:28+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "1. Yarı Kim Daha Çok Korner Kullanır",
-          "option": "1",
-          "unit": "adet",
-          "value": 65,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 900,
+          "observed": "2027-01-02T11:11:15+03:00"
         }
       ]
     },
@@ -1004,32 +1036,32 @@
           "market": "Maç sonucu",
           "option": "1",
           "unit": "adet",
-          "value": 1343,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1544,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Misli",
           "market": "Maç sonucu",
           "option": "1",
           "unit": "sıra",
-          "value": 7,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 8,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılıklı gol",
           "option": "Var",
           "unit": "alt sınır",
-          "value": 800,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1100,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
           "option": "Hull City 1+Gol, 5+Korner",
           "unit": "alt sınır",
-          "value": 500,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 600,
+          "observed": "2027-01-02T11:11:15+03:00"
         }
       ]
     },
@@ -1109,56 +1141,56 @@
           "market": "2,5 gol",
           "option": "Üst",
           "unit": "adet",
-          "value": 1061,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1245,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Bilyoner",
           "market": "Maç sonucu",
           "option": "2",
           "unit": "adet",
-          "value": 924,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1103,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Misli",
           "market": "Maç sonucu",
           "option": "2",
           "unit": "sıra",
-          "value": 9,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 7,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "2,5 gol",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 1600,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1900,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
           "option": "Aston Villa 1+Gol, 5+Korner",
           "unit": "alt sınır",
-          "value": 1100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1400,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılıklı gol",
           "option": "Var",
           "unit": "alt sınır",
-          "value": 1000,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1200,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
           "option": "3+Gol, 9+Korner",
           "unit": "alt sınır",
-          "value": 400,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 600,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
@@ -1166,7 +1198,7 @@
           "option": "Üst",
           "unit": "alt sınır",
           "value": 100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
         }
       ]
     },
@@ -1183,24 +1215,24 @@
           "market": "Maç sonucu",
           "option": "1",
           "unit": "adet",
-          "value": 2000,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 2452,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç sonucu",
           "option": "1",
           "unit": "alt sınır",
-          "value": 3100,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 3700,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Özel Bahisleri",
           "option": "İki Takım da En Az 2 Kart Görür",
           "unit": "alt sınır",
-          "value": 400,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 500,
+          "observed": "2027-01-02T11:11:15+03:00"
         }
       ]
     },
@@ -1298,8 +1330,8 @@
           "market": "Maç sonucu",
           "option": "1",
           "unit": "adet",
-          "value": 975,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "value": 1164,
+          "observed": "2027-01-02T11:11:15+03:00"
         },
         {
           "site": "Misli",
@@ -1307,7 +1339,7 @@
           "option": "1",
           "unit": "sıra",
           "value": 15,
-          "observed": "2027-01-02T08:02:28+03:00"
+          "observed": "2027-01-02T11:11:15+03:00"
         }
       ]
     },
@@ -1379,15 +1411,15 @@
       "status": "Alındı",
       "rejected": 0,
       "read": 20,
-      "linked": 7,
+      "linked": 8,
       "unverified": 0
     },
     "İddaa": {
       "mode": "Otomatik",
       "status": "Alındı",
       "rejected": 0,
-      "read": 183,
-      "linked": 94,
+      "read": 185,
+      "linked": 97,
       "unverified": 0
     },
     "Oley": {
