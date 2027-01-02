@@ -492,6 +492,31 @@ jobs:
           echo '{"available":false}' > docs/rc19-status.json
           echo 'unavailable' > docs/rc19-directions.csv
 
+      - name: RC20 lig secimi ve senaryo modeli
+        id: rc20
+        if: steps.rc19.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 12
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python -m unittest test_rc20
+          python rc20_daily.py
+          for f in rc20.html rc20-status.json rc20-directions.csv; do
+            test -s "docs/$f"
+          done
+          if compgen -G 'rc20_shadow/*.json' > /dev/null; then git add rc20_shadow; fi
+          python -c "import json; d=json.load(open('docs/rc20-status.json')); print('### RC20'); print('Aktif',d['active'],'· Maç',len(d['today']),'· Deneme',d['picked'])" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: RC20 rapor denetimi
+        if: steps.rc20.outcome != 'success'
+        run: |
+          echo '::warning::RC20 günlük deney raporu hazırlanamadı'
+          echo '<meta charset="utf-8"><h1>RC20</h1><p>Bugünkü deney raporu alınamadı. <a href="index.html">Günlük analize dön</a></p>' > docs/rc20.html
+          echo '{"available":false}' > docs/rc20-status.json
+          echo 'unavailable' > docs/rc20-directions.csv
+
       - name: Piyasa temasini tum raporlara uygula
         run: |
           python -m unittest test_site_tema
@@ -505,14 +530,15 @@ jobs:
           git diff --cached --quiet || git commit -m "gunluk futbol analizi guncellendi"
           git push
 
-      - name: RC19 daily artifact
+      - name: RC20 daily artifact
         if: steps.rc13.outcome == 'success'
         uses: actions/upload-artifact@v6
         with:
-          name: v40-rc19-p0
+          name: v40-rc20-p0
           path: |
             docs/*.html
             docs/piyasa.*
+            docs/rc20*
             docs/rc19*
             docs/rc18*
             docs/rc17*
