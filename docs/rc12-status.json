@@ -1,6 +1,6 @@
 {
   "day": "2027-01-02",
-  "generated": "2027-01-02T14:15:30.793526+03:00",
+  "generated": "2027-01-02T14:38:08.091616+03:00",
   "active": "Package3",
   "promotion": false,
   "protocol": "fce16420ce36b08f752e249e36c42d15afbc244dbabb3a3a5e8ba035525ea45e",
@@ -52,7 +52,7 @@
       "T1": "updated",
       "fixtures": "updated"
     },
-    "updated": "2027-01-02T11:07:12.307288+00:00",
+    "updated": "2027-01-02T11:32:33.671402+00:00",
     "price_rows": 132,
     "absence_rows": 0,
     "lineup_rows": 0
@@ -8767,34 +8767,6 @@
       "confidence": "Orta",
       "rank": 0.5059988859633828,
       "reason": "RC10 · eşik %50.0 · ligler geneli fark +2.4 puan"
-    },
-    {
-      "time": "14:30",
-      "league": "I1",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.504559929839094,
-      "confidence": "Orta",
-      "rank": 0.504559929839094,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark -1.6 puan"
-    },
-    {
-      "time": "14:30",
-      "league": "I1",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5033597220826571,
-      "confidence": "Orta",
-      "rank": 0.5033597220826571,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark -1.1 puan"
     },
     {
       "time": "23:00",

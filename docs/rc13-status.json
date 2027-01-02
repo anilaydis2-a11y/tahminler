@@ -1,6 +1,6 @@
 {
   "day": "2027-01-02",
-  "generated": "2027-01-02T14:16:13.212348+03:00",
+  "generated": "2027-01-02T14:38:36.136441+03:00",
   "fit_id": "e1506680baebfb9ec262d71a962b180ca8b5d912d118df17eb293c18f372b63b",
   "prior_groups": {
     "59f1f59dd7f1d3f80eba7aa4afb2f9691160f58cbc29e7991b5ab49f10388feb": {
@@ -6407,20 +6407,6 @@
       "reason": "İki dönemde doğrulandı"
     },
     {
-      "time": "14:30",
-      "league": "I1",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "market": "CORNER 9.5",
-      "model": "RC12",
-      "top": "over",
-      "prob": 0.5033597220826571,
-      "pick": "over",
-      "listed": true,
-      "rank": 0.02385269326014201,
-      "reason": "İki dönemde doğrulandı"
-    },
-    {
       "time": "23:00",
       "league": "F1",
       "home": "Lorient",
@@ -6539,14 +6525,6 @@
       "method": "RC12"
     },
     {
-      "time": "14:30",
-      "league": "I1",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "prob": 0.27476545150494824,
-      "method": "RC12"
-    },
-    {
       "time": "17:00",
       "league": "I1",
       "home": "Torino",
@@ -6556,132 +6534,6 @@
     }
   ],
   "choices": [
-    {
-      "time": "14:30",
-      "league": "I1",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "market": "1X2",
-      "model": "Geçiş",
-      "top": "X",
-      "prob": 0.35343301194932597,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Olasılık eşik altında"
-    },
-    {
-      "time": "14:30",
-      "league": "I1",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "market": "HTFT",
-      "model": "Geçiş",
-      "top": "X/X",
-      "prob": 0.23797631740005784,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Olasılık eşik altında"
-    },
-    {
-      "time": "14:30",
-      "league": "I1",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "market": "BTTS",
-      "model": "RC12",
-      "top": "yes",
-      "prob": 0.504559929839094,
-      "pick": "yes",
-      "listed": false,
-      "rank": -0.035237512350663885,
-      "reason": "Aynı maçta daha yüksek puanlı seçim var"
-    },
-    {
-      "time": "14:30",
-      "league": "I1",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "market": "OU 1.5",
-      "model": "RC12",
-      "top": "over",
-      "prob": 0.7043146980799417,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Olasılık eşik altında"
-    },
-    {
-      "time": "14:30",
-      "league": "I1",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "market": "OU 2.5",
-      "model": "RC12",
-      "top": "under",
-      "prob": 0.5553652368302127,
-      "pick": "under",
-      "listed": false,
-      "rank": 0.014083882915740208,
-      "reason": "Aynı maçta daha yüksek puanlı seçim var"
-    },
-    {
-      "time": "14:30",
-      "league": "I1",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "market": "OU 3.5",
-      "model": "RC12",
-      "top": "under",
-      "prob": 0.7701836309272434,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Doğrulama koşulları sağlanmadı"
-    },
-    {
-      "time": "14:30",
-      "league": "I1",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "market": "CORNER 8.5",
-      "model": "RC12",
-      "top": "over",
-      "prob": 0.631795784529662,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Olasılık eşik altında"
-    },
-    {
-      "time": "14:30",
-      "league": "I1",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "market": "CORNER 9.5",
-      "model": "RC12",
-      "top": "over",
-      "prob": 0.5033597220826571,
-      "pick": "over",
-      "listed": true,
-      "rank": 0.02385269326014201,
-      "reason": "İki dönemde doğrulandı"
-    },
-    {
-      "time": "14:30",
-      "league": "I1",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "market": "CORNER 10.5",
-      "model": "RC12",
-      "top": "under",
-      "prob": 0.6115096738119639,
-      "pick": "PAS",
-      "listed": false,
-      "rank": -1.0,
-      "reason": "Olasılık eşik altında"
-    },
     {
       "time": "15:30",
       "league": "E0",

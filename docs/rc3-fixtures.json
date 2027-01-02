@@ -1,7 +1,7 @@
 {
-  "matched": 22,
-  "local": 35,
-  "external": 35,
+  "matched": 21,
+  "local": 34,
+  "external": 34,
   "errors": [
     [
       "local",
@@ -434,24 +434,6 @@
       "league": "I1",
       "local": [
         [
-          "Cagliari",
-          "Genoa",
-          "14:30"
-        ]
-      ],
-      "espn": [
-        [
-          "Cagliari",
-          "Genoa",
-          "14:30"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "I1",
-      "local": [
-        [
           "Fiorentina",
           "Lazio",
           "17:00"
@@ -720,8 +702,8 @@
     }
   ],
   "all_agree": false,
-  "reference": "2027-01-02T14:07:12.309534+03:00",
+  "reference": "2027-01-02T14:32:33.672854+03:00",
   "provider": "ESPN",
   "leagues": 14,
-  "checked": "2027-01-02T14:13:19.442725+03:00"
+  "checked": "2027-01-02T14:36:36.997865+03:00"
 }
