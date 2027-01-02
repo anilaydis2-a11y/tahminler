@@ -1,6 +1,6 @@
 {
   "day": "2027-01-02",
-  "generated": "2027-01-02T11:12:01.612379+03:00",
+  "generated": "2027-01-02T13:51:49.919023+03:00",
   "active": "Package3",
   "promotion": false,
   "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
@@ -648,10 +648,10 @@
       "hit_X/2": 2,
       "alert_2/2": 13,
       "hit_2/2": 7,
-      "alert_X/1": 4,
-      "hit_X/1": 0,
       "alert_1/1": 7,
       "hit_1/1": 5,
+      "alert_X/1": 4,
+      "hit_X/1": 0,
       "alert_X/X": 1,
       "hit_X/X": 0
     },
@@ -839,8 +839,36 @@
       "checksum": "0e11e169756197160fc9c268b87d4d9165fe26910ac9016035b73743a1a47ebf",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Elia Caprile",
+            "Alessandro Deiola",
+            "Juan Rodríguez",
+            "Zé Pedro",
+            "Adam Obert",
+            "Harry Winks",
+            "Alessandro Romano",
+            "Jacopo Fazzini",
+            "Michel Adopo",
+            "Daniel Maldini",
+            "Alessandro Sugamele"
+          ],
+          "away": [
+            "Justin Bijlow",
+            "Johan Vásquez",
+            "Leo Østigard",
+            "Alessandro Marcandalli",
+            "Samuel Wiafe",
+            "Mario Mitaj",
+            "Hamed Traoré",
+            "Djibril Sow",
+            "Mikael Ellertsson",
+            "Lorenzo Lucca",
+            "Milutin Osmajic"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401875057",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -1110,7 +1138,7 @@
           }
         },
         "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "status": "ESPN · doğrulanmış kadro alınamadı",
         "manual": {
           "xg": null,
           "lineups": 0,

@@ -1,6 +1,6 @@
 {
   "day": "2027-01-02",
-  "generated": "2027-01-02T11:11:53.462415+03:00",
+  "generated": "2027-01-02T13:51:40.043049+03:00",
   "active": "Package3",
   "promotion": false,
   "protocol": "c72ae1e94513209034ebc1a785c2adcc51a7ff21085819bf4a5e36515736a18b",
@@ -1946,7 +1946,7 @@
             ],
             "margin": 0.06547426966503056,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.455792+03:00",
+            "observed": "2027-01-02T13:51:40.034342+03:00",
             "difference": [
               0.01807695005956622,
               -0.01240486099601068,
@@ -1962,7 +1962,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -2226,7 +2226,7 @@
             ],
             "margin": 0.0658426571378361,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.447442+03:00",
+            "observed": "2027-01-02T13:51:40.023052+03:00",
             "difference": [
               0.07082704700248987,
               -0.011384735922810668,
@@ -2242,6 +2242,13 @@
             {
               "site": "Bilyoner",
               "unit": "adet",
+              "option": "1",
+              "same": true,
+              "choices": 1
+            },
+            {
+              "site": "Misli",
+              "unit": "sıra",
               "option": "1",
               "same": true,
               "choices": 1
@@ -2264,7 +2271,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -2528,7 +2535,7 @@
             ],
             "margin": 0.06602127886504072,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.460085+03:00",
+            "observed": "2027-01-02T13:51:40.039948+03:00",
             "difference": [
               0.09187574889141106,
               0.006130721353401175,
@@ -2566,7 +2573,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -2823,7 +2830,7 @@
             ],
             "margin": 0.0926976018586434,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.460562+03:00",
+            "observed": "2027-01-02T13:51:40.040611+03:00",
             "difference": [
               -0.02025278605086256,
               0.008744769433952637,
@@ -2844,6 +2851,13 @@
               "choices": 1
             },
             {
+              "site": "Misli",
+              "unit": "sıra",
+              "option": "1",
+              "same": true,
+              "choices": 1
+            },
+            {
               "site": "İddaa",
               "unit": "alt sınır",
               "option": "1",
@@ -2854,7 +2868,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -3125,7 +3139,7 @@
             ],
             "margin": 0.06277525966645148,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.456257+03:00",
+            "observed": "2027-01-02T13:51:40.034949+03:00",
             "difference": [
               0.023595175779096922,
               0.02271772045110615,
@@ -3170,7 +3184,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -3441,7 +3455,7 @@
             ],
             "margin": 0.06366323188753098,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.457700+03:00",
+            "observed": "2027-01-02T13:51:40.036821+03:00",
             "difference": [
               0.06708440523597331,
               -0.013966873632917487,
@@ -3486,7 +3500,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -3750,7 +3764,7 @@
             ],
             "margin": 0.06475326362563139,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.448457+03:00",
+            "observed": "2027-01-02T13:51:40.024427+03:00",
             "difference": [
               0.02406972856451073,
               -0.01135489212768459,
@@ -3788,7 +3802,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -4030,7 +4044,7 @@
             ],
             "margin": 0.07505963789318093,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.449472+03:00",
+            "observed": "2027-01-02T13:51:40.025772+03:00",
             "difference": [
               -0.008122859976315844,
               -0.0030843109856039663,
@@ -4046,7 +4060,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -4288,7 +4302,7 @@
             ],
             "margin": 0.0771278150148107,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.449933+03:00",
+            "observed": "2027-01-02T13:51:40.026377+03:00",
             "difference": [
               -0.036904713192760785,
               -0.007596847515853877,
@@ -4304,7 +4318,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -4575,7 +4589,7 @@
             ],
             "margin": 0.06364008400332,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.446900+03:00",
+            "observed": "2027-01-02T13:51:40.022345+03:00",
             "difference": [
               0.08147592941388115,
               -0.012150341837650847,
@@ -4620,7 +4634,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -4862,7 +4876,7 @@
             ],
             "margin": 0.07656429984134228,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.450386+03:00",
+            "observed": "2027-01-02T13:51:40.026999+03:00",
             "difference": [
               -0.022263382818731636,
               0.015187974676879129,
@@ -4878,7 +4892,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -5128,7 +5142,7 @@
             ],
             "margin": 0.06893899331762898,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.447969+03:00",
+            "observed": "2027-01-02T13:51:40.023767+03:00",
             "difference": [
               0.02185258082610808,
               -0.0016746880349922943,
@@ -5142,6 +5156,13 @@
           "probable": 0,
           "demand": [
             {
+              "site": "Misli",
+              "unit": "sıra",
+              "option": "1",
+              "same": true,
+              "choices": 1
+            },
+            {
               "site": "İddaa",
               "unit": "alt sınır",
               "option": "1",
@@ -5152,7 +5173,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -5409,7 +5430,7 @@
             ],
             "margin": 0.0678072782612249,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.448978+03:00",
+            "observed": "2027-01-02T13:51:40.025101+03:00",
             "difference": [
               -0.03196600005897493,
               -0.0007597317254649516,
@@ -5435,12 +5456,19 @@
               "option": "1",
               "same": true,
               "choices": 1
+            },
+            {
+              "site": "İddaa",
+              "unit": "alt sınır",
+              "option": "1",
+              "same": true,
+              "choices": 1
             }
           ],
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -5682,7 +5710,7 @@
             ],
             "margin": 0.06394717369071601,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.445634+03:00",
+            "observed": "2027-01-02T13:51:40.020827+03:00",
             "difference": [
               0.03785976711239014,
               -0.011860211282317248,
@@ -5698,7 +5726,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -5940,7 +5968,7 @@
             ],
             "margin": 0.06573031904215743,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.459144+03:00",
+            "observed": "2027-01-02T13:51:40.038704+03:00",
             "difference": [
               0.10445188152696022,
               -0.010627090137539763,
@@ -5956,7 +5984,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -6198,7 +6226,7 @@
             ],
             "margin": 0.09035268037277144,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.461075+03:00",
+            "observed": "2027-01-02T13:51:40.041242+03:00",
             "difference": [
               -0.06198841220570489,
               0.03345292616570833,
@@ -6214,7 +6242,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -6456,7 +6484,7 @@
             ],
             "margin": 0.06714283780927954,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.450818+03:00",
+            "observed": "2027-01-02T13:51:40.027616+03:00",
             "difference": [
               0.10208087437401425,
               0.00786616984763333,
@@ -6472,7 +6500,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -6714,7 +6742,7 @@
             ],
             "margin": 0.06715783008270004,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.457252+03:00",
+            "observed": "2027-01-02T13:51:40.036213+03:00",
             "difference": [
               -0.039619365086400515,
               0.0267149573248823,
@@ -6730,7 +6758,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -6987,7 +7015,7 @@
             ],
             "margin": 0.06518219199232878,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.446325+03:00",
+            "observed": "2027-01-02T13:51:40.021642+03:00",
             "difference": [
               0.07934588868880948,
               -0.003917609306700098,
@@ -7013,12 +7041,19 @@
               "option": "2",
               "same": false,
               "choices": 1
+            },
+            {
+              "site": "İddaa",
+              "unit": "alt sınır",
+              "option": "2",
+              "same": false,
+              "choices": 1
             }
           ],
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -7275,7 +7310,7 @@
             ],
             "margin": 0.0647535102575183,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.459585+03:00",
+            "observed": "2027-01-02T13:51:40.039300+03:00",
             "difference": [
               0.02157554949079943,
               0.008487387597571255,
@@ -7306,7 +7341,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -7548,7 +7583,7 @@
             ],
             "margin": 0.09388027762649043,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.461985+03:00",
+            "observed": "2027-01-02T13:51:40.042455+03:00",
             "difference": [
               -0.09303590677960077,
               0.008827889761662377,
@@ -7564,7 +7599,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -7806,7 +7841,7 @@
             ],
             "margin": 0.09611480251015125,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.454462+03:00",
+            "observed": "2027-01-02T13:51:40.032544+03:00",
             "difference": [
               -0.05275964043056314,
               -0.008019523596416445,
@@ -7822,7 +7857,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -8064,7 +8099,7 @@
             ],
             "margin": 0.09633889953969965,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.453130+03:00",
+            "observed": "2027-01-02T13:51:40.030698+03:00",
             "difference": [
               0.03516918158190585,
               0.02513156702972097,
@@ -8080,7 +8115,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -8322,7 +8357,7 @@
             ],
             "margin": 0.09571686985826156,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.454915+03:00",
+            "observed": "2027-01-02T13:51:40.033142+03:00",
             "difference": [
               0.05003286429410858,
               -0.017145898357992684,
@@ -8338,7 +8373,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -8580,7 +8615,7 @@
             ],
             "margin": 0.0923492697953725,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.454021+03:00",
+            "observed": "2027-01-02T13:51:40.031922+03:00",
             "difference": [
               0.0493025943368825,
               0.0052122967544820376,
@@ -8596,7 +8631,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -8838,7 +8873,7 @@
             ],
             "margin": 0.09391124871001022,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.453568+03:00",
+            "observed": "2027-01-02T13:51:40.031294+03:00",
             "difference": [
               0.08068788368435192,
               0.00836212542781234,
@@ -8854,7 +8889,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -9096,7 +9131,7 @@
             ],
             "margin": 0.0954340565397549,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.455351+03:00",
+            "observed": "2027-01-02T13:51:40.033750+03:00",
             "difference": [
               -0.015627597122640613,
               -0.0049787074241895435,
@@ -9112,7 +9147,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -9354,7 +9389,7 @@
             ],
             "margin": 0.06403722334722506,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.456758+03:00",
+            "observed": "2027-01-02T13:51:40.035612+03:00",
             "difference": [
               0.04573178926816829,
               0.02285899786865042,
@@ -9370,7 +9405,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -9612,7 +9647,7 @@
             ],
             "margin": 0.06734893404630471,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.458655+03:00",
+            "observed": "2027-01-02T13:51:40.038077+03:00",
             "difference": [
               0.003647437370760051,
               0.014369186893624347,
@@ -9628,7 +9663,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -9870,7 +9905,7 @@
             ],
             "margin": 0.09313994878039145,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.461520+03:00",
+            "observed": "2027-01-02T13:51:40.041855+03:00",
             "difference": [
               0.041340566012310176,
               -0.01737030716313609,
@@ -9886,7 +9921,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -10143,7 +10178,7 @@
             ],
             "margin": 0.06965513563702985,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.451721+03:00",
+            "observed": "2027-01-02T13:51:40.028830+03:00",
             "difference": [
               0.006231001700665817,
               0.009262267942130253,
@@ -10174,7 +10209,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -10416,7 +10451,7 @@
             ],
             "margin": 0.07223128636951603,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.452214+03:00",
+            "observed": "2027-01-02T13:51:40.029469+03:00",
             "difference": [
               -0.021447740013484706,
               0.021470186169376182,
@@ -10432,7 +10467,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -10674,7 +10709,7 @@
             ],
             "margin": 0.06449573612874104,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.451288+03:00",
+            "observed": "2027-01-02T13:51:40.028214+03:00",
             "difference": [
               -0.07662384285978124,
               0.01017448541417515,
@@ -10690,7 +10725,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -10932,7 +10967,7 @@
             ],
             "margin": 0.06841593780369282,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.452643+03:00",
+            "observed": "2027-01-02T13:51:40.030080+03:00",
             "difference": [
               -0.02903725520095557,
               -0.02212623802423358,
@@ -10948,7 +10983,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     },
     {
@@ -11190,7 +11225,7 @@
             ],
             "margin": 0.07751349942058772,
             "sha": "887a997b384323ec5a9df8cfac3155b58a6b7b9a840eea8caeb9dd7ba6952a61",
-            "observed": "2027-01-02T11:11:53.458207+03:00",
+            "observed": "2027-01-02T13:51:40.037475+03:00",
             "difference": [
               -0.021492514302125842,
               -0.0020720129704706325,
@@ -11206,7 +11241,7 @@
           "injury": 0,
           "suspension": 0
         },
-        "observations": 2
+        "observations": 3
       }
     }
   ],
