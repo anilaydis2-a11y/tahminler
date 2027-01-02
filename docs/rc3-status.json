@@ -2228,16 +2228,10 @@
   },
   "bootstrap": [],
   "fixtures": {
-    "matched": 21,
+    "matched": 34,
     "local": 34,
     "external": 34,
-    "errors": [
-      [
-        "local",
-        "2027-01-02",
-        "source_warning"
-      ]
-    ],
+    "errors": [],
     "rows": [
       {
         "league": "E0",
@@ -2421,18 +2415,6 @@
       },
       {
         "league": "F1",
-        "local": [],
-        "espn": [
-          [
-            "AS Monaco",
-            "Nice",
-            "23:00"
-          ]
-        ],
-        "state": "external_only"
-      },
-      {
-        "league": "F1",
         "local": [
           [
             "Brest",
@@ -2451,18 +2433,6 @@
       },
       {
         "league": "F1",
-        "local": [],
-        "espn": [
-          [
-            "Lorient",
-            "AJ Auxerre",
-            "23:00"
-          ]
-        ],
-        "state": "external_only"
-      },
-      {
-        "league": "F1",
         "local": [
           [
             "Lorient",
@@ -2470,8 +2440,14 @@
             "23:00"
           ]
         ],
-        "espn": [],
-        "state": "local_only"
+        "espn": [
+          [
+            "Lorient",
+            "AJ Auxerre",
+            "23:00"
+          ]
+        ],
+        "state": "matched"
       },
       {
         "league": "F1",
@@ -2482,8 +2458,14 @@
             "23:00"
           ]
         ],
-        "espn": [],
-        "state": "local_only"
+        "espn": [
+          [
+            "AS Monaco",
+            "Nice",
+            "23:00"
+          ]
+        ],
+        "state": "matched"
       },
       {
         "league": "F1",
@@ -2512,12 +2494,6 @@
             "23:00"
           ]
         ],
-        "espn": [],
-        "state": "local_only"
-      },
-      {
-        "league": "F1",
-        "local": [],
         "espn": [
           [
             "Troyes",
@@ -2525,7 +2501,7 @@
             "23:00"
           ]
         ],
-        "state": "external_only"
+        "state": "matched"
       },
       {
         "league": "F2",
@@ -2554,12 +2530,6 @@
             "21:00"
           ]
         ],
-        "espn": [],
-        "state": "local_only"
-      },
-      {
-        "league": "F2",
-        "local": [],
         "espn": [
           [
             "Dijon FCO",
@@ -2567,7 +2537,7 @@
             "21:00"
           ]
         ],
-        "state": "external_only"
+        "state": "matched"
       },
       {
         "league": "F2",
@@ -2632,12 +2602,6 @@
             "21:00"
           ]
         ],
-        "espn": [],
-        "state": "local_only"
-      },
-      {
-        "league": "F2",
-        "local": [],
         "espn": [
           [
             "Rodez Aveyron",
@@ -2645,19 +2609,7 @@
             "21:00"
           ]
         ],
-        "state": "external_only"
-      },
-      {
-        "league": "I1",
-        "local": [],
-        "espn": [
-          [
-            "AS Roma",
-            "Frosinone",
-            "20:00"
-          ]
-        ],
-        "state": "external_only"
+        "state": "matched"
       },
       {
         "league": "I1",
@@ -2679,18 +2631,6 @@
       },
       {
         "league": "I1",
-        "local": [],
-        "espn": [
-          [
-            "Monza",
-            "AC Milan",
-            "22:45"
-          ]
-        ],
-        "state": "external_only"
-      },
-      {
-        "league": "I1",
         "local": [
           [
             "Monza",
@@ -2698,8 +2638,14 @@
             "22:45"
           ]
         ],
-        "espn": [],
-        "state": "local_only"
+        "espn": [
+          [
+            "Monza",
+            "AC Milan",
+            "22:45"
+          ]
+        ],
+        "state": "matched"
       },
       {
         "league": "I1",
@@ -2710,8 +2656,14 @@
             "20:00"
           ]
         ],
-        "espn": [],
-        "state": "local_only"
+        "espn": [
+          [
+            "AS Roma",
+            "Frosinone",
+            "20:00"
+          ]
+        ],
+        "state": "matched"
       },
       {
         "league": "I1",
@@ -2758,12 +2710,6 @@
             "23:00"
           ]
         ],
-        "espn": [],
-        "state": "local_only"
-      },
-      {
-        "league": "SP1",
-        "local": [],
         "espn": [
           [
             "Espanyol",
@@ -2771,7 +2717,7 @@
             "23:00"
           ]
         ],
-        "state": "external_only"
+        "state": "matched"
       },
       {
         "league": "SP1",
@@ -2793,18 +2739,6 @@
       },
       {
         "league": "SP1",
-        "local": [],
-        "espn": [
-          [
-            "Real Sociedad",
-            "Osasuna",
-            "20:30"
-          ]
-        ],
-        "state": "external_only"
-      },
-      {
-        "league": "SP1",
         "local": [
           [
             "Sociedad",
@@ -2812,8 +2746,14 @@
             "20:30"
           ]
         ],
-        "espn": [],
-        "state": "local_only"
+        "espn": [
+          [
+            "Real Sociedad",
+            "Osasuna",
+            "20:30"
+          ]
+        ],
+        "state": "matched"
       },
       {
         "league": "SP1",
@@ -2824,12 +2764,6 @@
             "16:00"
           ]
         ],
-        "espn": [],
-        "state": "local_only"
-      },
-      {
-        "league": "SP1",
-        "local": [],
         "espn": [
           [
             "Rayo Vallecano",
@@ -2837,19 +2771,7 @@
             "16:00"
           ]
         ],
-        "state": "external_only"
-      },
-      {
-        "league": "SP2",
-        "local": [],
-        "espn": [
-          [
-            "Eibar",
-            "Real Sociedad II",
-            "16:00"
-          ]
-        ],
-        "state": "external_only"
+        "state": "matched"
       },
       {
         "league": "SP2",
@@ -2860,20 +2782,14 @@
             "16:00"
           ]
         ],
-        "espn": [],
-        "state": "local_only"
-      },
-      {
-        "league": "SP2",
-        "local": [],
         "espn": [
           [
-            "Girona",
-            "CD Sabadell",
-            "18:15"
+            "Eibar",
+            "Real Sociedad II",
+            "16:00"
           ]
         ],
-        "state": "external_only"
+        "state": "matched"
       },
       {
         "league": "SP2",
@@ -2884,8 +2800,14 @@
             "18:15"
           ]
         ],
-        "espn": [],
-        "state": "local_only"
+        "espn": [
+          [
+            "Girona",
+            "CD Sabadell",
+            "18:15"
+          ]
+        ],
+        "state": "matched"
       },
       {
         "league": "SP2",
@@ -2907,18 +2829,6 @@
       },
       {
         "league": "SP2",
-        "local": [],
-        "espn": [
-          [
-            "Real Valladolid",
-            "Burgos",
-            "20:30"
-          ]
-        ],
-        "state": "external_only"
-      },
-      {
-        "league": "SP2",
         "local": [
           [
             "Valladolid",
@@ -2926,15 +2836,21 @@
             "20:30"
           ]
         ],
-        "espn": [],
-        "state": "local_only"
+        "espn": [
+          [
+            "Real Valladolid",
+            "Burgos",
+            "20:30"
+          ]
+        ],
+        "state": "matched"
       }
     ],
-    "all_agree": false,
-    "reference": "2027-01-02T14:32:33.672854+03:00",
+    "all_agree": true,
+    "reference": "2027-01-02T15:04:14.042430+03:00",
     "provider": "ESPN",
     "leagues": 14,
-    "checked": "2027-01-02T14:36:36.997865+03:00"
+    "checked": "2027-01-02T15:11:28.592591+03:00"
   },
   "results": [
     {

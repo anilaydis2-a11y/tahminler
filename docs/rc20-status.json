@@ -1,0 +1,5333 @@
+{
+  "day": "2027-01-02",
+  "generated": "2027-01-02T15:19:18.030540+03:00",
+  "active": "Package3",
+  "promotion": false,
+  "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+  "fixtures": {
+    "matched": 34,
+    "local": 34,
+    "external": 34,
+    "confirmed": true,
+    "unresolved": 0
+  },
+  "today": [
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "15:30",
+        "home": "Brighton",
+        "away": "Man United",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.5877938142954336,
+            "X": 0.22175922290824057,
+            "2": 0.19044696279632572
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.598586398668081,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.1950459231811294
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.4616796920758607,
+            "X": 0.35125933500456563,
+            "2": 0.18706097291957352
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.43822888821932593,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.35125933500456563
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.3896217765441211,
+            "1/X": 0.05291489929959746,
+            "1/2": 0.019143016232142082,
+            "X/1": 0.16375422500103648,
+            "X/X": 0.11987023491101323,
+            "X/2": 0.06763487509251592,
+            "2/1": 0.03441781275027596,
+            "2/X": 0.048974088697629856,
+            "2/2": 0.1036690714716677
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.387604115706799,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.3963485295256523,
+            "1/X": 0.05742213689344285,
+            "1/2": 0.016934681048312326,
+            "X/1": 0.17473175002744853,
+            "X/X": 0.10718131125263537,
+            "X/2": 0.0662256191069278,
+            "2/1": 0.03543744191963174,
+            "2/X": 0.047007286860573885,
+            "2/2": 0.09871124336537522
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "0adf8aee6ad3f5dd38541f5a83b7e77f4b36688ef55dc741079a894694b7b5db",
+      "parent_time": "2027-01-02T14:19:35.968737+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:17.990478+03:00",
+      "checksum": "f8f3c85c8ba67ae70aba51d1976045eb6a9ab647136bc4166ef08e89930922ee"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "16:00",
+        "home": "Vallecano",
+        "away": "Ath Madrid",
+        "league_code": "SP1",
+        "source": "Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.2648236253064106,
+            "X": 0.23349357296692985,
+            "2": 0.5016828017266595
+          },
+          "top": "2",
+          "rc17": "2",
+          "rc18": "2",
+          "rc19": "2",
+          "package3": "2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5465961033689885,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.2641123263323235
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.24701426047805516,
+            "X": 0.3803778204612761,
+            "2": 0.37260791906066865
+          },
+          "top": "X",
+          "rc17": "2",
+          "rc18": "2",
+          "rc19": "X",
+          "package3": "2",
+          "votes": 1,
+          "needed": 3,
+          "threshold": 0.4602582128465901,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.3803778204612761
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.14739298141011833,
+            "1/X": 0.057871550940889825,
+            "1/2": 0.041749728127047,
+            "X/1": 0.09665338802348539,
+            "X/X": 0.12357505029169648,
+            "X/2": 0.16014938214609428,
+            "2/1": 0.02077725587280688,
+            "2/X": 0.05204697173434354,
+            "2/2": 0.29978369145351824
+          },
+          "top": "2/2",
+          "rc17": "2/2",
+          "rc18": "2/2",
+          "rc19": "2/2",
+          "package3": "2/2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3639020735653073,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [
+            "2/2"
+          ],
+          "expert": {
+            "1/1": 0.15039055477615618,
+            "1/X": 0.039856688007040106,
+            "1/2": 0.03440090224807154,
+            "X/1": 0.08840613363919654,
+            "X/X": 0.15151636258987253,
+            "X/2": 0.13269249945051184,
+            "2/1": 0.021462818705293894,
+            "2/X": 0.07252926179319887,
+            "2/2": 0.3087447787906585
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "28d6fd31f8f007aa1a0ce9c83181343f4bb67b3f8bf6d6e57fe95e5d3503927d",
+      "parent_time": "2027-01-02T14:19:35.993703+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.025024+03:00",
+      "checksum": "7f7621ba956bc296bd1544c81c6fe9f05c7204371dcf51e84722ba565a3167e0"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "16:00",
+        "home": "Eibar",
+        "away": "Sociedad B",
+        "league_code": "SP2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Form",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.5702898852228464,
+            "X": 0.23370401941615954,
+            "2": 0.19600609536099425
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5135626290905924,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.2389221617936713
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HT": {
+          "q": {
+            "1": 0.4179553811342491,
+            "X": 0.4084560465386783,
+            "2": 0.1735885723270728
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.4537950224904003,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.4084560465386783
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.35333981666843794,
+            "1/X": 0.048629821599344786,
+            "1/2": 0.015985742866466365,
+            "X/1": 0.18719324257843137,
+            "X/X": 0.14449933973804646,
+            "X/2": 0.07676346422220043,
+            "2/1": 0.029756825975977074,
+            "2/X": 0.04057485807876825,
+            "2/2": 0.10325688827232747
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3099197687218913,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.35919584970238894,
+            "1/X": 0.055768889759443725,
+            "1/2": 0.01610253022021337,
+            "X/1": 0.18082195939356918,
+            "X/X": 0.1328740872447474,
+            "X/2": 0.06858279506805524,
+            "2/1": 0.030892664571975398,
+            "2/X": 0.0573077145543641,
+            "2/2": 0.09845350948524272
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "02ceecaa87eb4dcb3d65414d6601be27d5e0e8d1a8644f1937963830c4bf6dd3",
+      "parent_time": "2027-01-02T14:19:35.994590+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.026346+03:00",
+      "checksum": "a2519031a99813fe90e7b1978a500ba2ed61837b6871642ccfcb42f81031a31a"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "17:00",
+        "home": "Fiorentina",
+        "away": "Lazio",
+        "league_code": "I1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Karma",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.2425523896730888,
+            "X": 0.22920549823080139,
+            "2": 0.5282421120961098
+          },
+          "top": "2",
+          "rc17": "2",
+          "rc18": "2",
+          "rc19": "2",
+          "package3": "2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5373993258468649,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.23726311815797874
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.2131410381159164,
+            "X": 0.38762700672179595,
+            "2": 0.3992319551622876
+          },
+          "top": "2",
+          "rc17": "2",
+          "rc18": "2",
+          "rc19": "2",
+          "package3": "2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.44903357783896103,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.38762700672179595
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.12936178293483594,
+            "1/X": 0.04913456685451599,
+            "1/2": 0.03464468832656449,
+            "X/1": 0.09509996918352634,
+            "X/X": 0.12832258260314844,
+            "X/2": 0.16420445493512115,
+            "2/1": 0.018090637554726507,
+            "2/X": 0.05174834877313696,
+            "2/2": 0.32939296883442415
+          },
+          "top": "2/2",
+          "rc17": "2/2",
+          "rc18": "2/2",
+          "rc19": "2/2",
+          "package3": "2/2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.32266611849614735,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [
+            "2/2"
+          ],
+          "expert": {
+            "1/1": 0.14034782110914049,
+            "1/X": 0.039347724163469155,
+            "1/2": 0.03408207660885165,
+            "X/1": 0.08614295848874326,
+            "X/X": 0.11760759833115825,
+            "X/2": 0.15493796771127855,
+            "2/1": 0.020521512488645286,
+            "2/X": 0.06906558383780871,
+            "2/2": 0.3379467572609046
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "80dc367cfba9fe9e8dd1b4aca46420c15f7c4a00d9958acb2611e75d099bd09a",
+      "parent_time": "2027-01-02T14:19:35.986392+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.014422+03:00",
+      "checksum": "71319721536b1fd9374d5394e24c8c366af26d27ab6c1186fa8d579ece278ba7"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "17:00",
+        "home": "Torino",
+        "away": "Venezia",
+        "league_code": "I1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Karma",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.483041869356844,
+            "X": 0.269126303025534,
+            "2": 0.24783182761762196
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5373993258468649,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.29550615201150626
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.34498178418711567,
+            "X": 0.4207262854804444,
+            "2": 0.23429193033243978
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.44903357783896103,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.4207262854804444
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.28287061839582267,
+            "1/X": 0.04820320951850371,
+            "1/2": 0.01390795627278931,
+            "X/1": 0.16534134334866804,
+            "X/X": 0.16134048090866146,
+            "X/2": 0.09404446122311484,
+            "2/1": 0.03482990761235321,
+            "2/X": 0.05958261259836879,
+            "2/2": 0.1398794101217178
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.32266611849614735,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.27923717799498005,
+            "1/X": 0.0591724023354304,
+            "1/2": 0.01896795760409434,
+            "X/1": 0.1520985912555592,
+            "X/X": 0.1812887280210383,
+            "X/2": 0.09765411197880643,
+            "2/1": 0.027937069848728728,
+            "2/X": 0.0552651380348748,
+            "2/2": 0.12837882292648772
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "3f91f30dae92a75758ee9180d30583b3ae15712b9cd1a2ebf0422f4f95050011",
+      "parent_time": "2027-01-02T14:19:35.989065+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.018378+03:00",
+      "checksum": "1891330986a6cb2311c33151ecde8074a08cee96c12f72b9bef908517368d5e2"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "18:00",
+        "home": "Arsenal",
+        "away": "Ipswich",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.829453987025042,
+            "X": 0.11730279117930378,
+            "2": 0.05324322179565458
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.598586398668081,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.0929776545503074
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HT": {
+          "q": {
+            "1": 0.6537719420698377,
+            "X": 0.26454541514578533,
+            "2": 0.08168264278437733
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.43822888821932593,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.26454541514578533
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.6215725833268597,
+            "1/X": 0.02683624344109044,
+            "1/2": 0.00536311530188753,
+            "X/1": 0.17714905491335028,
+            "X/X": 0.06603456172006553,
+            "X/2": 0.021361798512369502,
+            "2/1": 0.030732348784831956,
+            "2/X": 0.024431986018147826,
+            "2/2": 0.026518307981397548
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.387604115706799,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [
+            "1/1",
+            "X/1"
+          ],
+          "expert": {
+            "1/1": 0.5384292671024948,
+            "1/X": 0.036655288515058816,
+            "1/2": 0.010785001886123576,
+            "X/1": 0.2187154858600752,
+            "X/X": 0.04794898151842095,
+            "X/2": 0.040265960184369315,
+            "2/1": 0.035495630298186184,
+            "2/X": 0.02863237166121158,
+            "2/2": 0.0430720129740596
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "369eaa90385a2c4f967eb63ee21db60782145424afec85ee9e5f7ba32c6d2613",
+      "parent_time": "2027-01-02T14:19:35.965457+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:17.986192+03:00",
+      "checksum": "8fab5546412a24ab17f85ab859fea5882428e941e77f954852588fd16ab7b5a3"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "18:00",
+        "home": "Brentford",
+        "away": "Crystal Palace",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.6742950335735156,
+            "X": 0.19935035888291344,
+            "2": 0.1263546075435708
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.598586398668081,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.177853391437863
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HT": {
+          "q": {
+            "1": 0.5134013138900153,
+            "X": 0.3402824893006804,
+            "2": 0.1463161968093042
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.43822888821932593,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.3402824893006804
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.4587358022914038,
+            "1/X": 0.043403176639694556,
+            "1/2": 0.011262334958916946,
+            "X/1": 0.1806356828576448,
+            "X/X": 0.11305845779271433,
+            "X/2": 0.046588348650321236,
+            "2/1": 0.034923548424466974,
+            "2/X": 0.04288872445050457,
+            "2/2": 0.06850392393433263
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.387604115706799,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [
+            "X/1"
+          ],
+          "expert": {
+            "1/1": 0.43288518832752176,
+            "1/X": 0.0543219446827836,
+            "1/2": 0.015099132876794229,
+            "X/1": 0.1944649533686419,
+            "X/X": 0.0985578999548352,
+            "X/2": 0.05921001980243191,
+            "2/1": 0.03659685859043251,
+            "2/X": 0.036373526423491495,
+            "2/2": 0.07249047597306744
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "0a8c29eaf61ebe8716b3258aae3519e8bd1863986ad6f9fbd169aa6f559cd1c5",
+      "parent_time": "2027-01-02T14:19:35.967783+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:17.989094+03:00",
+      "checksum": "663fe55c1d01ebc8a0d11f80c11e9d8be2cb97990bc971ca6a847093582a1f42"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "18:00",
+        "home": "Liverpool",
+        "away": "Coventry",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.7488519571589792,
+            "X": 0.15897745995280851,
+            "2": 0.0921705828882122
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.598586398668081,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.14501879772404916
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HT": {
+          "q": {
+            "1": 0.5716056633140709,
+            "X": 0.30730002170450216,
+            "2": 0.12109431498142681
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.43822888821932593,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.30730002170450216
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.5215276609785817,
+            "1/X": 0.04016712142452844,
+            "1/2": 0.009910880910960748,
+            "X/1": 0.1891610627803194,
+            "X/X": 0.08428618730363935,
+            "X/2": 0.03385277162054342,
+            "2/1": 0.03816323340007805,
+            "2/X": 0.034524151224640726,
+            "2/2": 0.04840693035670803
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.387604115706799,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [
+            "1/1",
+            "X/1"
+          ],
+          "expert": {
+            "1/1": 0.47231009449064437,
+            "1/X": 0.047597392714275176,
+            "1/2": 0.01350234870604841,
+            "X/1": 0.21266397729922928,
+            "X/X": 0.07606001378407629,
+            "X/2": 0.048369780454238155,
+            "2/1": 0.03610463155490163,
+            "2/X": 0.0325375567121465,
+            "2/2": 0.06085420428444015
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "6b13051fa718e36e803d14c989e922f206d217019a0cd769a420cca1a4383667",
+      "parent_time": "2027-01-02T14:19:35.969728+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:17.991852+03:00",
+      "checksum": "3efa0073821f017d1544423a9bb5555ec1a323858d4727664b8d4b8f09e62290"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "18:00",
+        "home": "Nott'm Forest",
+        "away": "Fulham",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.5303124270736752,
+            "X": 0.2511384880112184,
+            "2": 0.21854908491510633
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.598586398668081,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.25158181492421866
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.39864360774736246,
+            "X": 0.40678310840209303,
+            "2": 0.19457328385054448
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.43822888821932593,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.40678310840209303
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.3335797372903061,
+            "1/X": 0.0494647604154784,
+            "1/2": 0.015599110041577942,
+            "X/1": 0.16867711580113892,
+            "X/X": 0.1530089967640563,
+            "X/2": 0.08509699583689782,
+            "2/1": 0.028055573982230183,
+            "2/X": 0.04866473083168374,
+            "2/2": 0.11785297903663056
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.387604115706799,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.32648466261410136,
+            "1/X": 0.056905980770142923,
+            "1/2": 0.017685380655279068,
+            "X/1": 0.17267539582422234,
+            "X/X": 0.14222623930280712,
+            "X/2": 0.09229184750922181,
+            "2/1": 0.030110317268521095,
+            "2/X": 0.0535232679794414,
+            "2/2": 0.10809690807626288
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "ee5891c4a4c041d9a1fe4e7eeb2ea95ba179754bcd1e6fb8125fb6fcbabbbefa",
+      "parent_time": "2027-01-02T14:19:35.970696+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:17.993227+03:00",
+      "checksum": "313bb80ea79432b324947593ab7f0c869d0632a071a776a06f3aac220f1b1e1b"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "18:00",
+        "home": "Sunderland",
+        "away": "Hull",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.4291714307191055,
+            "X": 0.27059301163767036,
+            "2": 0.3002355576432239
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.598586398668081,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.2702508487151405
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.3349272425518571,
+            "X": 0.4295493164061627,
+            "2": 0.23552344104198003
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.43822888821932593,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.4295493164061627
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.2602159431111606,
+            "1/X": 0.05223285381678198,
+            "1/2": 0.02247844562391451,
+            "X/1": 0.14611194691999665,
+            "X/X": 0.1676818018484674,
+            "X/2": 0.11575556763769865,
+            "2/1": 0.022843540687948305,
+            "2/X": 0.05067835597242097,
+            "2/2": 0.16200154438161074
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.387604115706799,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.2603970016872069,
+            "1/X": 0.05650814880822794,
+            "1/2": 0.022146625079747847,
+            "X/1": 0.14607083955010408,
+            "X/X": 0.14954178232223247,
+            "X/2": 0.12320248580481141,
+            "2/1": 0.02860837855268029,
+            "2/X": 0.061116838066091646,
+            "2/2": 0.15240790012889743
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "b175d5adb98368ec2b7dc9a9db7f9c170b496f3c87be77c8e31ce60e146e56de",
+      "parent_time": "2027-01-02T14:19:35.971648+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:17.994574+03:00",
+      "checksum": "28e45c3116cd20efe39a3e22793d173bc41bcd06cb92ca588b2732c4afeeb3e5"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "18:00",
+        "home": "Cambridge",
+        "away": "Mansfield",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Karma",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.4478123691125774,
+            "X": 0.2577388709124011,
+            "2": 0.2944487599750217
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5135626290905924,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.27482057798047643
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.3251809207842936,
+            "X": 0.4158645134070075,
+            "2": 0.2589545658086989
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.43822888821932593,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.4158645134070075
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.25473343449482194,
+            "1/X": 0.052219386984661685,
+            "1/2": 0.018228099304810026,
+            "X/1": 0.1597329863936974,
+            "X/X": 0.1495360172714254,
+            "X/2": 0.10659550974188474,
+            "2/1": 0.033345948224058015,
+            "2/X": 0.055983466656314027,
+            "2/2": 0.1696251509283269
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3099197687218913,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.2473616660941252,
+            "1/X": 0.05374443669770557,
+            "1/2": 0.021602435662090743,
+            "X/1": 0.15337455143081496,
+            "X/X": 0.15304417396086495,
+            "X/2": 0.11398590739690616,
+            "2/1": 0.024636454049155578,
+            "2/X": 0.0640540752888698,
+            "2/2": 0.16819629941946707
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "4e34db99a000615d406293d2f9aa5d0911e3e04ac050d563fdf2c53d22b64f79",
+      "parent_time": "2027-01-02T14:19:35.972588+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:17.995899+03:00",
+      "checksum": "a12a3759619daad58b21053a69cd1836cb5453dfb68498f6b8e1f55210665797"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "18:00",
+        "home": "Plymouth",
+        "away": "Luton",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Karma",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.2662605211962235,
+            "X": 0.22400827806333223,
+            "2": 0.5097312007404442
+          },
+          "top": "2",
+          "rc17": "2",
+          "rc18": "2",
+          "rc19": "2",
+          "package3": "2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5135626290905924,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.22011971391494267
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.25476363674440494,
+            "X": 0.36261330077036874,
+            "2": 0.3826230624852263
+          },
+          "top": "2",
+          "rc17": "2",
+          "rc18": "2",
+          "rc19": "2",
+          "package3": "2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.43822888821932593,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.36261330077036874
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.15798299830439325,
+            "1/X": 0.05868973927907328,
+            "1/2": 0.038090899160938385,
+            "X/1": 0.08902600156947547,
+            "X/X": 0.11402050584214417,
+            "X/2": 0.15956679335874907,
+            "2/1": 0.019251521322354772,
+            "2/X": 0.05129803294211478,
+            "2/2": 0.31207350822075675
+          },
+          "top": "2/2",
+          "rc17": "2/2",
+          "rc18": "2/2",
+          "rc19": "2/2",
+          "package3": "2/2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3099197687218913,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [
+            "2/2"
+          ],
+          "expert": {
+            "1/1": 0.16929801074163958,
+            "1/X": 0.042520397463039684,
+            "1/2": 0.0313122416611136,
+            "X/1": 0.08779467006273325,
+            "X/X": 0.11012128610242417,
+            "X/2": 0.14266452409706842,
+            "2/1": 0.022406173335536798,
+            "2/X": 0.06086619747059536,
+            "2/2": 0.3330164990658492
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "74c8f795bae72126e6e7dff7c04cc5205fa28d92aaf61da6f59dc057e835db05",
+      "parent_time": "2027-01-02T14:19:35.973498+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:17.997220+03:00",
+      "checksum": "9a76ca30d140c140783fcecd49453bb1e1b223677d76ab1e45b3a551c27fb0c1"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "18:00",
+        "home": "Stockport",
+        "away": "Burton",
+        "league_code": "E2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Karma",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.7054001599991089,
+            "X": 0.18206029025196746,
+            "2": 0.1125395497489236
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5135626290905924,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.15979216520909442
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HT": {
+          "q": {
+            "1": 0.501871376642311,
+            "X": 0.3444344009425667,
+            "2": 0.1536942224151222
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.43822888821932593,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.3444344009425667
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.4539141838262669,
+            "1/X": 0.0394292218417521,
+            "1/2": 0.008527970974291957,
+            "X/1": 0.209714987282045,
+            "X/X": 0.09449497607594294,
+            "X/2": 0.04022443758457882,
+            "2/1": 0.041770988890796945,
+            "2/X": 0.048136092334272414,
+            "2/2": 0.06378714119005284
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3099197687218913,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [
+            "X/1"
+          ],
+          "expert": {
+            "1/1": 0.4506869694014915,
+            "1/X": 0.05130319732370981,
+            "1/2": 0.013938369615722122,
+            "X/1": 0.21995849757241948,
+            "X/X": 0.07654107232312075,
+            "X/2": 0.04909214256184536,
+            "2/1": 0.0315022106037306,
+            "2/X": 0.03680673509370316,
+            "2/2": 0.07017080550425726
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "087d70818fd5253cd122f03b7106b913b5f5bfd59bc6750f7f17ca518b200b10",
+      "parent_time": "2027-01-02T14:19:35.974400+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:17.998550+03:00",
+      "checksum": "861542507c7064c45ae93cb71a63537851ec9f6ccb2afa7c0f4f723a3918a030"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "18:15",
+        "home": "Levante",
+        "away": "Valencia",
+        "league_code": "SP1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.4361374926668368,
+            "X": 0.2680001259167293,
+            "2": 0.29586238141643395
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5465961033689885,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.29039940665364733
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.34141347130039484,
+            "X": 0.425671966960702,
+            "2": 0.23291456173890324
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.4602582128465901,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.425671966960702
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.2617670829358905,
+            "1/X": 0.05503034551642978,
+            "1/2": 0.02461604284807458,
+            "X/1": 0.15273510073973984,
+            "X/X": 0.1577351140306996,
+            "X/2": 0.11520175219026255,
+            "2/1": 0.021635308991206473,
+            "2/X": 0.05523466636959992,
+            "2/2": 0.15604458637809684
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3639020735653073,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.26541027368593384,
+            "1/X": 0.0593025399594553,
+            "1/2": 0.021885611448422094,
+            "X/1": 0.14657102605469252,
+            "X/X": 0.17921486654765328,
+            "X/2": 0.10346268227809959,
+            "2/1": 0.02805568660069998,
+            "2/X": 0.050528533081782734,
+            "2/2": 0.1455687803432607
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "1622484db1ca8870716f1bbf9d0c2736041ce00ff90d1b7784f32bb8b7c6a943",
+      "parent_time": "2027-01-02T14:19:35.991808+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.022370+03:00",
+      "checksum": "e3923b600644e1e20284b0cdfa10ef3eade84fcdec8f4391bcf4755347ae8693"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "18:15",
+        "home": "Girona",
+        "away": "Sabadell",
+        "league_code": "SP2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Form",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.4348083937697488,
+            "X": 0.2898184784486222,
+            "2": 0.2753731277816289
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5135626290905924,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.32322336115396133
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.31326590866454274,
+            "X": 0.46270650218756343,
+            "2": 0.22402758914789372
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.4537950224904003,
+          "validation_block": false,
+          "candidate": "X",
+          "signals": [],
+          "expert": {
+            "X": 0.46270650218756343
+          },
+          "recent_block": false,
+          "pick": "X"
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.2469945409048237,
+            "1/X": 0.048783419668481466,
+            "1/2": 0.017487948091237594,
+            "X/1": 0.16076205986154468,
+            "X/X": 0.1925088018151942,
+            "X/2": 0.10943564051082456,
+            "2/1": 0.02705179300338043,
+            "2/X": 0.04852625696494654,
+            "2/2": 0.14844953917956677
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3099197687218913,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.2508745535272412,
+            "1/X": 0.05706128349931996,
+            "1/2": 0.0200226523424694,
+            "X/1": 0.1425725874082596,
+            "X/X": 0.20170069472600863,
+            "X/2": 0.10322434139268626,
+            "2/1": 0.026477248905297603,
+            "2/X": 0.06395091699526805,
+            "2/2": 0.13411572120344942
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "5de63b2e6ec30f0c4ce5c12f0886d8485b929391e27966f2833f2bb761e42d36",
+      "parent_time": "2027-01-02T14:19:35.995466+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.027656+03:00",
+      "checksum": "f48714a98d79d215ba26de0536b2d9b5e05a0fac26b927dae2829691705e8b76"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "19:00",
+        "home": "Brest",
+        "away": "Marseille",
+        "league_code": "F1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.4062875631631724,
+            "X": 0.2484377458189249,
+            "2": 0.34527469101790265
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5399934109927578,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.2557040272759342
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.32572507212772356,
+            "X": 0.38554205473106773,
+            "2": 0.28873287314120855
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.43822888821932593,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.38554205473106773
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.24626673932612453,
+            "1/X": 0.05174538812835502,
+            "1/2": 0.027712944673244033,
+            "X/1": 0.1325869313340372,
+            "X/X": 0.13810115593172567,
+            "X/2": 0.11485396746530485,
+            "2/1": 0.027433892503010635,
+            "2/X": 0.058591201758844184,
+            "2/2": 0.20270777887935376
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.32631220235294334,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.25756781704752607,
+            "1/X": 0.05491366153863984,
+            "1/2": 0.022516466149273152,
+            "X/1": 0.12884688403466907,
+            "X/X": 0.1492018954323585,
+            "X/2": 0.10591655804863963,
+            "2/1": 0.026348582365339324,
+            "2/X": 0.06704544483575212,
+            "2/2": 0.18764269054780236
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "6f61799f0a3255e871be2864a990638d4749f20c560efbd6623f24925483ac76",
+      "parent_time": "2027-01-02T14:19:35.975300+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:17.999925+03:00",
+      "checksum": "2f58f5b35170d4d3c9c52a12f54f6923b2877b9802c3a23e3d0f54b3cf02a6b9"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "20:00",
+        "home": "Roma",
+        "away": "Frosinone",
+        "league_code": "I1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Karma",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.6374981854389553,
+            "X": 0.18394111680563136,
+            "2": 0.17856069775541344
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5373993258468649,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.18223900762250084
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HT": {
+          "q": {
+            "1": 0.4771685292775646,
+            "X": 0.31944872579848793,
+            "2": 0.20338274492394764
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.44903357783896103,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.31944872579848793
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.4141773675416961,
+            "1/X": 0.046449351389780597,
+            "1/2": 0.016541810346087923,
+            "X/1": 0.17689438993110973,
+            "X/X": 0.0859052748010235,
+            "X/2": 0.05664906106635467,
+            "2/1": 0.04642642796614954,
+            "2/X": 0.05158649061482726,
+            "2/2": 0.10536982634297085
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.32266611849614735,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.4101760704936403,
+            "1/X": 0.05569746771049416,
+            "1/2": 0.017733275425113968,
+            "X/1": 0.18231709911060573,
+            "X/X": 0.09101476729975609,
+            "X/2": 0.05984606877157466,
+            "2/1": 0.036646691046894525,
+            "2/X": 0.04313119978307084,
+            "2/2": 0.10343736035884973
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "02965d9b89d95889cb6fa8ed191c1ee30e5843479d4af3a4d45177e79d3db587",
+      "parent_time": "2027-01-02T14:19:35.988189+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.017072+03:00",
+      "checksum": "a854a8d43e78885a0f9100bf6df806f19e56c5aaf0047dba86c055a434928d79"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "20:30",
+        "home": "Bournemouth",
+        "away": "Aston Villa",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.493229074141066,
+            "X": 0.2452904284929709,
+            "2": 0.2614804973659632
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.598586398668081,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.24863216084687176
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.3806481476378282,
+            "X": 0.39940652299147616,
+            "2": 0.2199453293706956
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.43822888821932593,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.39940652299147616
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.30287367781845953,
+            "1/X": 0.0546861374330125,
+            "1/2": 0.02308833238635622,
+            "X/1": 0.16059125604965294,
+            "X/X": 0.14035420773990476,
+            "X/2": 0.0984610592019185,
+            "2/1": 0.029764140272953477,
+            "2/X": 0.050250083320053644,
+            "2/2": 0.13993110577768847
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.387604115706799,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.2852787081940786,
+            "1/X": 0.052930265382019275,
+            "1/2": 0.02203236247976951,
+            "X/1": 0.16318256487616162,
+            "X/X": 0.13573728928279313,
+            "X/2": 0.1077850280858633,
+            "2/1": 0.03215278158324393,
+            "2/X": 0.06112931989819577,
+            "2/2": 0.1397716802178748
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "0d51cbdb49648070745b477fd5ef50a5e01a63f1501ef89d9819551305d013e0",
+      "parent_time": "2027-01-02T14:19:35.966732+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:17.987688+03:00",
+      "checksum": "f25d95c089663227ebf77e0046f223b3581c8df3c25e0d72a49d3c8552a921c2"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "20:30",
+        "home": "Sociedad",
+        "away": "Osasuna",
+        "league_code": "SP1",
+        "source": "Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.5413821838451249,
+            "X": 0.23414881360696577,
+            "2": 0.22446900254790914
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5465961033689885,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.25744475036094977
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.4174538600747205,
+            "X": 0.3936407536948877,
+            "2": 0.18890538623039155
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.4602582128465901,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.3936407536948877
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.3397070879774054,
+            "1/X": 0.054471645002222846,
+            "1/2": 0.023275127095092246,
+            "X/1": 0.17413450461831836,
+            "X/X": 0.1347232826018178,
+            "X/2": 0.08478296647475161,
+            "2/1": 0.027540591249401163,
+            "2/X": 0.044953886002925124,
+            "2/2": 0.11641090897806528
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3639020735653073,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.3063539043012722,
+            "1/X": 0.05709563629664491,
+            "1/2": 0.02056863942963807,
+            "X/1": 0.17875382365552997,
+            "X/X": 0.1386014000123676,
+            "X/2": 0.090110502607527,
+            "2/1": 0.03187087610558963,
+            "2/X": 0.053575736766390776,
+            "2/2": 0.12306948082503971
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "a18630777dfd6cb854185b97994a596dcd739a8b4d16e0487106a9c338564211",
+      "parent_time": "2027-01-02T14:19:35.992748+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.023685+03:00",
+      "checksum": "8914f8b22a0df8705183312e376ed91c4ffea2786a4eb318b76c9df3f82a139c"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "20:30",
+        "home": "Valladolid",
+        "away": "Burgos",
+        "league_code": "SP2",
+        "source": "Football-data.co.uk"
+      },
+      "source": "Form",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.43482111717948035,
+            "X": 0.2821728096224686,
+            "2": 0.28300607319805104
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5135626290905924,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.30079931298883594
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.3185851265540379,
+            "X": 0.44828516900937715,
+            "2": 0.23312970443658487
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.4537950224904003,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.44828516900937715
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.24065140344324434,
+            "1/X": 0.05881961891059164,
+            "1/2": 0.019114104200201945,
+            "X/1": 0.16754584842029802,
+            "X/X": 0.17108109878134345,
+            "X/2": 0.10965822180773571,
+            "2/1": 0.02662386531593801,
+            "2/X": 0.052272091930533476,
+            "2/2": 0.1542337471901134
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "2/2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3099197687218913,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.25434787693757516,
+            "1/X": 0.05535165770535036,
+            "1/2": 0.020920935192201204,
+            "X/1": 0.14376686988453677,
+            "X/X": 0.19224137542128192,
+            "X/2": 0.09669200253050825,
+            "2/1": 0.029786569654703037,
+            "2/X": 0.058798363512983585,
+            "2/2": 0.14809434916085976
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "9551a50ef900360cc2fe8cd602f5fd1e484c0fb8121f6979ecd3de671f93593b",
+      "parent_time": "2027-01-02T14:19:35.997218+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.030307+03:00",
+      "checksum": "b4f87d720a01b377bf687d3541fce2bc5a43a27183304052241d80779c5bcf35"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "21:00",
+        "home": "Clermont",
+        "away": "Pau FC",
+        "league_code": "F2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Karma",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.35486789541435304,
+            "X": 0.27743711029841644,
+            "2": 0.3676949942872303
+          },
+          "top": "2",
+          "rc17": "2",
+          "rc18": "X",
+          "rc19": "2",
+          "package3": "2",
+          "votes": 2,
+          "needed": 3,
+          "threshold": 0.5135626290905924,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.2911731812772059
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.25766738855736504,
+            "X": 0.4414074822923827,
+            "2": 0.30092512915025216
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.440904040567521,
+          "validation_block": false,
+          "candidate": "X",
+          "signals": [],
+          "expert": {
+            "X": 0.4414074822923827
+          },
+          "recent_block": false,
+          "pick": "X"
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.18501318081592094,
+            "1/X": 0.05256822557286007,
+            "1/2": 0.02008598216858402,
+            "X/1": 0.1430221751317702,
+            "X/X": 0.16830107241604378,
+            "X/2": 0.1300842347445687,
+            "2/1": 0.02683253946666194,
+            "2/X": 0.056567812309512626,
+            "2/2": 0.21752477737407758
+          },
+          "top": "2/2",
+          "rc17": "2/2",
+          "rc18": "2/2",
+          "rc19": "2/2",
+          "package3": "2/2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3099197687218913,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.1806330924908959,
+            "1/X": 0.047604578532852306,
+            "1/2": 0.025613872643525003,
+            "X/1": 0.1251857330982499,
+            "X/X": 0.17536433369022447,
+            "X/2": 0.13205824779074452,
+            "2/1": 0.023373313633117315,
+            "2/X": 0.07658094354298776,
+            "2/2": 0.21358588457740277
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "2daaba9e3fa46fc2f882c600588b39489cf5c1696c75b47f3f71e0a6d78278d9",
+      "parent_time": "2027-01-02T14:19:35.979934+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.006525+03:00",
+      "checksum": "2eda7c8c127365d5b41c23b3242cea5c6eec5c3e78773c97fca2485e7ed598f0"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "21:00",
+        "home": "Dijon",
+        "away": "Nantes",
+        "league_code": "F2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Karma",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.3889797829629559,
+            "X": 0.28008415680730525,
+            "2": 0.3309360602297386
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5135626290905924,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.308682569602641
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.29654952535468193,
+            "X": 0.43932342099592303,
+            "2": 0.26412705364939487
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.440904040567521,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.43932342099592303
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.22179835158046918,
+            "1/X": 0.05348899711148556,
+            "1/2": 0.02126217666272715,
+            "X/1": 0.14158715143376316,
+            "X/X": 0.17481829393375065,
+            "X/2": 0.1229179756284092,
+            "2/1": 0.025594279948723552,
+            "2/X": 0.05177686576206906,
+            "2/2": 0.18675590793860225
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3099197687218913,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.21497539802434665,
+            "1/X": 0.05232157033925098,
+            "1/2": 0.023483280767332988,
+            "X/1": 0.1269145449722423,
+            "X/X": 0.19138563302593026,
+            "X/2": 0.12220819049492232,
+            "2/1": 0.02576625236853158,
+            "2/X": 0.0680656948153137,
+            "2/2": 0.17487943519212917
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "f483f5de44e0a0f6f6eb1676277dbbef943c38f69e031a07c44f570528ce66ca",
+      "parent_time": "2027-01-02T14:19:35.980836+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.007835+03:00",
+      "checksum": "3e49bb6933efdd22ac716fcf6232d95c9eb6c9cd1d83cea5709cc81241bb9016"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "21:00",
+        "home": "Dunkerque",
+        "away": "Boulogne",
+        "league_code": "F2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Karma",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.4179816784836925,
+            "X": 0.2759001804300434,
+            "2": 0.306118141086264
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5135626290905924,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.2853102907711476
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.3059188785588066,
+            "X": 0.41655744763936675,
+            "2": 0.2775236738018265
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.440904040567521,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.41655744763936675
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.22774235779524374,
+            "1/X": 0.05751008734283164,
+            "1/2": 0.02066643342073131,
+            "X/1": 0.15693095626661194,
+            "X/X": 0.16369949191220556,
+            "X/2": 0.09592699946054925,
+            "2/1": 0.033308364421836864,
+            "2/X": 0.0546906011750062,
+            "2/2": 0.1895247082049834
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3099197687218913,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.21423349555648874,
+            "1/X": 0.051709883794312496,
+            "1/2": 0.02453258819749631,
+            "X/1": 0.14637946716613817,
+            "X/X": 0.1767728352027729,
+            "X/2": 0.11339578367968356,
+            "2/1": 0.02685911192753074,
+            "2/X": 0.07099964503457909,
+            "2/2": 0.17511718944099805
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "8d5dd02f353766418fa2a8275c6f48fd4620aecd0f4f23d175e7fbd69cf0b213",
+      "parent_time": "2027-01-02T14:19:35.981746+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.009164+03:00",
+      "checksum": "0b40420c63b4c2cddf717912b25cace580c251069d146dc7c934a3994822f7be"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "21:00",
+        "home": "Grenoble",
+        "away": "Sochaux",
+        "league_code": "F2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Karma",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.3421778230980459,
+            "X": 0.2956534092571692,
+            "2": 0.3621687676447849
+          },
+          "top": "2",
+          "rc17": "1",
+          "rc18": "X",
+          "rc19": "2",
+          "package3": "2",
+          "votes": 1,
+          "needed": 3,
+          "threshold": 0.5135626290905924,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.3105382282638061
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.2696200753463984,
+            "X": 0.43846654253748857,
+            "2": 0.2919133821161129
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.440904040567521,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.43846654253748857
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.19463286118297193,
+            "1/X": 0.054156673659132785,
+            "1/2": 0.02083054050429376,
+            "X/1": 0.12495258882241034,
+            "X/X": 0.1900615492256858,
+            "X/2": 0.12345240448939243,
+            "2/1": 0.022592373092663622,
+            "2/X": 0.051435186372350575,
+            "2/2": 0.21788582265109868
+          },
+          "top": "2/2",
+          "rc17": "2/2",
+          "rc18": "2/2",
+          "rc19": "2/2",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3099197687218913,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.1806099229970019,
+            "1/X": 0.0506746945514688,
+            "1/2": 0.024510227523530607,
+            "X/1": 0.11002450976665133,
+            "X/X": 0.20562000944433392,
+            "X/2": 0.13371979418672808,
+            "2/1": 0.02405682433505143,
+            "2/X": 0.0679614628017153,
+            "2/2": 0.20282255439351865
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "c14bd898e7af56db9aec3442cb3ca3d33ac0cdc0cd6f69ba1b3223ed4e444129",
+      "parent_time": "2027-01-02T14:19:35.982647+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.010468+03:00",
+      "checksum": "4fd31bd84508a9d8f43728800ad8019737d207507b54734e7f3ca96a35654698"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "21:00",
+        "home": "Montpellier",
+        "away": "Guingamp",
+        "league_code": "F2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Karma",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.5300059333682178,
+            "X": 0.23783330601898928,
+            "2": 0.2321607606127929
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5135626290905924,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.2333457000713132
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HT": {
+          "q": {
+            "1": 0.3789478166550461,
+            "X": 0.3948724916114555,
+            "2": 0.22617969173349833
+          },
+          "top": "X",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 1,
+          "needed": 3,
+          "threshold": 0.440904040567521,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.3948724916114555
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.3113466531885861,
+            "1/X": 0.05123780124656006,
+            "1/2": 0.016363362219899903,
+            "X/1": 0.17892589017308785,
+            "X/X": 0.13355590719189595,
+            "X/2": 0.08239069424647169,
+            "2/1": 0.03973339000654377,
+            "2/X": 0.05303959758053328,
+            "2/2": 0.13340670414642128
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3099197687218913,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.3236725227034374,
+            "1/X": 0.06380490740849964,
+            "1/2": 0.019886644326669145,
+            "X/1": 0.1771709279481112,
+            "X/X": 0.11440874267424238,
+            "X/2": 0.08380509309453846,
+            "2/1": 0.027398188756980097,
+            "2/X": 0.05276939777875261,
+            "2/2": 0.1370835753087691
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "ccff4f846dc6956e11d7107ca177dd9579038f113c595f5402c7cfd811a97483",
+      "parent_time": "2027-01-02T14:19:35.983619+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.011768+03:00",
+      "checksum": "0ae5f1bfdce1c191753929e9f861495edbde97ab834bda59e7f2b585fea24d63"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "21:00",
+        "home": "Rodez",
+        "away": "Red Star",
+        "league_code": "F2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Karma",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.35078657073103087,
+            "X": 0.25943850939538593,
+            "2": 0.38977491987358304
+          },
+          "top": "2",
+          "rc17": "2",
+          "rc18": "2",
+          "rc19": "2",
+          "package3": "2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5135626290905924,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.253118626666329
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.3072717245574219,
+            "X": 0.3944414460802761,
+            "2": 0.2982868293623018
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.440904040567521,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.3944414460802761
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.2091940832227555,
+            "1/X": 0.06518123432897037,
+            "1/2": 0.03289640700569603,
+            "X/1": 0.11850127134738786,
+            "X/X": 0.14543077992237408,
+            "X/2": 0.13050939481051416,
+            "2/1": 0.023091216160887523,
+            "2/X": 0.04882649514404145,
+            "2/2": 0.2263691180573728
+          },
+          "top": "2/2",
+          "rc17": "2/2",
+          "rc18": "2/2",
+          "rc19": "2/2",
+          "package3": "2/2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3099197687218913,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.20533030648519748,
+            "1/X": 0.04742979566982267,
+            "1/2": 0.02749923149701128,
+            "X/1": 0.11481378693667606,
+            "X/X": 0.15138939823520392,
+            "X/2": 0.13379521329614452,
+            "2/1": 0.028127319658139294,
+            "2/X": 0.07052093261556033,
+            "2/2": 0.22109401560624442
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "428810f46c69fa474b9939ee19163ffd264b55f8d775565d0aa4b63848dceed0",
+      "parent_time": "2027-01-02T14:19:35.984600+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.013084+03:00",
+      "checksum": "8f9ea031819057128090f7cce4839276dc4d8b8a419ec5569ba5d11c59a34028"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "22:45",
+        "home": "Monza",
+        "away": "Milan",
+        "league_code": "I1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Karma",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.23204441541219362,
+            "X": 0.26353750524096387,
+            "2": 0.5044180793468425
+          },
+          "top": "2",
+          "rc17": "2",
+          "rc18": "2",
+          "rc19": "2",
+          "package3": "2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5373993258468649,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.2771136893411432
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.20796516270628684,
+            "X": 0.4087461253912782,
+            "2": 0.38328871190243485
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.44903357783896103,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.4087461253912782
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.12316668881577664,
+            "1/X": 0.05246755251230736,
+            "1/2": 0.03233092137820285,
+            "X/1": 0.08941281516829186,
+            "X/X": 0.1555593927611882,
+            "X/2": 0.1637739174617982,
+            "2/1": 0.019464911428125106,
+            "2/X": 0.05551055996746834,
+            "2/2": 0.3083132405068414
+          },
+          "top": "2/2",
+          "rc17": "2/2",
+          "rc18": "2/2",
+          "rc19": "2/2",
+          "package3": "2/2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.32266611849614735,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [
+            "2/2"
+          ],
+          "expert": {
+            "1/1": 0.12051236730017889,
+            "1/X": 0.039613482471849315,
+            "1/2": 0.03432124963067626,
+            "X/1": 0.08169929408227015,
+            "X/X": 0.1695246900100616,
+            "X/2": 0.16054704767884254,
+            "2/1": 0.01970101071777139,
+            "2/X": 0.0657354719071624,
+            "2/2": 0.3083453862011874
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "2df7858a6aa42ad12312b5abaed6c450c0fd96cfd4ff711cccddbcd7849f04d1",
+      "parent_time": "2027-01-02T14:19:35.987292+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.015736+03:00",
+      "checksum": "3d7fc7514b42df2cf81b803c9ccd9c9896a8984f79c59056d055d8b66e5da379"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "23:00",
+        "home": "Lorient",
+        "away": "Auxerre",
+        "league_code": "F1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.47989214546734743,
+            "X": 0.254670956473662,
+            "2": 0.26543689805899057
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5399934109927578,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.25433644674091044
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.3516152874107885,
+            "X": 0.4041506550327472,
+            "2": 0.24423405755646424
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.43822888821932593,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.4041506550327472
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.2875899185769619,
+            "1/X": 0.04623594637869384,
+            "1/2": 0.01778942245513275,
+            "X/1": 0.16168552408464887,
+            "X/X": 0.15006220611896476,
+            "X/2": 0.09240292482913359,
+            "2/1": 0.030616702805736633,
+            "2/X": 0.05837280397600339,
+            "2/2": 0.1552445507747242
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.32631220235294334,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.2949171549068137,
+            "1/X": 0.05966057352130106,
+            "1/2": 0.02004209216807092,
+            "X/1": 0.16853149193093023,
+            "X/X": 0.13320067689401915,
+            "X/2": 0.10008863056569028,
+            "2/1": 0.02813634134339066,
+            "2/X": 0.05632269098662916,
+            "2/2": 0.13910034768315485
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "4066563c0242078e85bad35d7fd5aca22151c6c8ea0bdf1b500011fb1051c11a",
+      "parent_time": "2027-01-02T14:19:35.976213+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.001239+03:00",
+      "checksum": "7ed24ab1dad2d7348c08ec3d70145ee472a2cc086fbdb2b30e47eb913274f683"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "23:00",
+        "home": "Monaco",
+        "away": "Nice",
+        "league_code": "F1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.4618097684269625,
+            "X": 0.2515293126355788,
+            "2": 0.28666091893745854
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5399934109927578,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.2523026717929537
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.34196399536680133,
+            "X": 0.3884496172212178,
+            "2": 0.2695863874119807
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.43822888821932593,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.3884496172212178
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.2730877331512015,
+            "1/X": 0.04896885316817122,
+            "1/2": 0.019907409047428604,
+            "X/1": 0.15370678218318248,
+            "X/X": 0.13944388548045622,
+            "X/2": 0.09529894955757906,
+            "2/1": 0.035015253092578504,
+            "2/X": 0.06311657398695135,
+            "2/2": 0.17145456033245088
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.32631220235294334,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.29920721186782046,
+            "1/X": 0.06084921999089244,
+            "1/2": 0.020545466382330457,
+            "X/1": 0.1527478325808016,
+            "X/X": 0.1403820332414589,
+            "X/2": 0.08567728825354103,
+            "2/1": 0.027805622129175315,
+            "2/X": 0.058915679814848715,
+            "2/2": 0.1538696457391311
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "e1ec28d09b5192ea8498ab457b77e97bab0a8846e50c20d0d79f09e1c6da343e",
+      "parent_time": "2027-01-02T14:19:35.977139+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.002556+03:00",
+      "checksum": "7e2faca3f24a024069a2c0b6bc9e1068b8b16da3c283183c52b925623263eb14"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "23:00",
+        "home": "Toulouse",
+        "away": "Angers",
+        "league_code": "F1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.5983971103772109,
+            "X": 0.22378502227292066,
+            "2": 0.17781786734986849
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5399934109927578,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.22384617737165133
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HT": {
+          "q": {
+            "1": 0.4373426992949749,
+            "X": 0.375755562926989,
+            "2": 0.18690173777803615
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.43822888821932593,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.375755562926989
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.3815088220283408,
+            "1/X": 0.04293914641274864,
+            "1/2": 0.012894730853885435,
+            "X/1": 0.18001860253856125,
+            "X/X": 0.12879389250023363,
+            "X/2": 0.06694306788819408,
+            "2/1": 0.03686968581030879,
+            "2/X": 0.05205198335993841,
+            "2/2": 0.09798006860778896
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.32631220235294334,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [
+            "X/1"
+          ],
+          "expert": {
+            "1/1": 0.37714482540728494,
+            "1/X": 0.05873516783067149,
+            "1/2": 0.01581773198145153,
+            "X/1": 0.1932356746951491,
+            "X/X": 0.12411332969789185,
+            "X/2": 0.07176253995565947,
+            "2/1": 0.027978958164983015,
+            "2/X": 0.044679110186936946,
+            "2/2": 0.08653266207997154
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "7e8b917c47f20b0493216aa73ab834462010fc6be49409c51e972a44597febbf",
+      "parent_time": "2027-01-02T14:19:35.978018+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.003869+03:00",
+      "checksum": "bf80ae1a7c8d102a232f24c7bbb1b3c98bc913a8dfe13d06df3a1888a6651f20"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "23:00",
+        "home": "Troyes",
+        "away": "Rennes",
+        "league_code": "F1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.24022480096815851,
+            "X": 0.22322781968083788,
+            "2": 0.5365473793510035
+          },
+          "top": "2",
+          "rc17": "2",
+          "rc18": "2",
+          "rc19": "2",
+          "package3": "2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5399934109927578,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.22738205677116768
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.21972865737595007,
+            "X": 0.3746477614783428,
+            "2": 0.405623581145707
+          },
+          "top": "2",
+          "rc17": "2",
+          "rc18": "2",
+          "rc19": "2",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.43822888821932593,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.3746477614783428
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.13276711516214396,
+            "1/X": 0.050346142771254085,
+            "1/2": 0.03661539944255201,
+            "X/1": 0.08715000719677857,
+            "X/X": 0.11917493987909342,
+            "X/2": 0.16832281440247082,
+            "2/1": 0.020307678609235998,
+            "2/X": 0.05370673703049039,
+            "2/2": 0.33160916550598063
+          },
+          "top": "2/2",
+          "rc17": "2/2",
+          "rc18": "2/2",
+          "rc19": "2/2",
+          "package3": "2/2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.32631220235294334,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [
+            "2/2"
+          ],
+          "expert": {
+            "1/1": 0.13837931120430574,
+            "1/X": 0.03906263991314441,
+            "1/2": 0.03379045209721456,
+            "X/1": 0.0802451388840818,
+            "X/X": 0.11775056298813447,
+            "X/2": 0.16220931316656514,
+            "2/1": 0.019205071786068482,
+            "2/X": 0.06348926286324877,
+            "2/2": 0.3458682470972367
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "9b0e613cde78e8a74fc7e3606e514e55917f1f6c97991c157220eb7abd2d3dfd",
+      "parent_time": "2027-01-02T14:19:35.978957+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.005200+03:00",
+      "checksum": "338de47774fb89649b170173e47bc7a3cc7d6fdeb04f83edf869fe04a113eab6"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "23:00",
+        "home": "Espanol",
+        "away": "Barcelona",
+        "league_code": "SP1",
+        "source": "Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.0798701163175886,
+            "X": 0.1375146486753709,
+            "2": 0.7826152350070403
+          },
+          "top": "2",
+          "rc17": "2",
+          "rc18": "2",
+          "rc19": "2",
+          "package3": "2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5465961033689885,
+          "validation_block": false,
+          "candidate": "2",
+          "signals": [],
+          "expert": {
+            "X": 0.13720968170934197
+          },
+          "recent_block": false,
+          "pick": "2"
+        },
+        "HT": {
+          "q": {
+            "1": 0.10574896379764342,
+            "X": 0.28429073908434194,
+            "2": 0.6099602971180144
+          },
+          "top": "2",
+          "rc17": "2",
+          "rc18": "2",
+          "rc19": "2",
+          "package3": "2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.4602582128465901,
+          "validation_block": false,
+          "candidate": "2",
+          "signals": [],
+          "expert": {
+            "X": 0.28429073908434194
+          },
+          "recent_block": false,
+          "pick": "2"
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.03816382579395143,
+            "1/X": 0.028633530397509765,
+            "1/2": 0.03895160760618223,
+            "X/1": 0.02928004742321023,
+            "X/X": 0.06857791495484544,
+            "X/2": 0.18643277670628627,
+            "2/1": 0.01242624310042693,
+            "2/X": 0.040303203323015686,
+            "2/2": 0.5572308506945718
+          },
+          "top": "2/2",
+          "rc17": "2/2",
+          "rc18": "2/2",
+          "rc19": "2/2",
+          "package3": "2/2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3639020735653073,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [
+            "2/2"
+          ],
+          "expert": {
+            "1/1": 0.05944522088098679,
+            "1/X": 0.027252051071348926,
+            "1/2": 0.05163724344783588,
+            "X/1": 0.042158089424732925,
+            "X/X": 0.06969907343206615,
+            "X/2": 0.15527533332610885,
+            "2/1": 0.009615973714422426,
+            "2/X": 0.030759881024395086,
+            "2/2": 0.554157133678103
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "2c8f67153bd83a2fadd5887dd507af41a3b3509456b5f6a07cdc3f0e0228d4e9",
+      "parent_time": "2027-01-02T14:19:35.990947+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.021068+03:00",
+      "checksum": "f0068a1336fd7e4b984d30a0f7c13e5434c7fb8dd6e01c52c794d6c7bb1abded"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "23:00",
+        "home": "Granada",
+        "away": "Almeria",
+        "league_code": "SP2",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "Form",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.3773670704563751,
+            "X": 0.2714839200253918,
+            "2": 0.35114900951823336
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5135626290905924,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.2903144002285243
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HT": {
+          "q": {
+            "1": 0.2927063535258867,
+            "X": 0.44263841362975587,
+            "2": 0.2646552328443576
+          },
+          "top": "X",
+          "rc17": "X",
+          "rc18": "X",
+          "rc19": "X",
+          "package3": "X",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.4537950224904003,
+          "validation_block": false,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "X": 0.44263841362975587
+          },
+          "recent_block": false,
+          "pick": null
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.2121523024844086,
+            "1/X": 0.05587535645310053,
+            "1/2": 0.024678694588377573,
+            "X/1": 0.13921994810204774,
+            "X/X": 0.16944203989195664,
+            "X/2": 0.13397642563575146,
+            "2/1": 0.025994819869918737,
+            "2/X": 0.04616652368033459,
+            "2/2": 0.1924938892941043
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "2/2",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3099197687218913,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [],
+          "expert": {
+            "1/1": 0.22660202735783633,
+            "1/X": 0.055593813802416334,
+            "1/2": 0.02420495861137408,
+            "X/1": 0.13203485545466287,
+            "X/X": 0.1739804123697624,
+            "X/2": 0.1282127899814834,
+            "2/1": 0.024955146817471564,
+            "2/X": 0.061215071265051366,
+            "2/2": 0.17320092433994172
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "dc0e090195bac8d02ff61e01563c4323ae1bd5deede52f7f7d3a00c859ae3f5c",
+      "parent_time": "2027-01-02T14:19:35.996343+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.028994+03:00",
+      "checksum": "44f008657f971035fb798be5389c468899b1bd24244fa096062e8f576a98b81c"
+    },
+    {
+      "fixture": {
+        "date": "2027-01-02",
+        "time": "23:30",
+        "home": "Sp Lisbon",
+        "away": "Santa Clara",
+        "league_code": "P1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "source": "RC19",
+      "markets": {
+        "1X2": {
+          "q": {
+            "1": 0.6324833665756731,
+            "X": 0.20313113548711403,
+            "2": 0.16438549793721266
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.5665725250678754,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.17979503831368376
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HT": {
+          "q": {
+            "1": 0.47193035464584615,
+            "X": 0.35276639344117466,
+            "2": 0.17530325191297885
+          },
+          "top": "1",
+          "rc17": "1",
+          "rc18": "1",
+          "rc19": "1",
+          "package3": "1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.4532350352356374,
+          "validation_block": false,
+          "candidate": "1",
+          "signals": [],
+          "expert": {
+            "X": 0.35276639344117466
+          },
+          "recent_block": false,
+          "pick": "1"
+        },
+        "HTFT": {
+          "q": {
+            "1/1": 0.4103799447445143,
+            "1/X": 0.04615895795765039,
+            "1/2": 0.015391451943681467,
+            "X/1": 0.18461717411085668,
+            "X/X": 0.11340597568150136,
+            "X/2": 0.05474324364881663,
+            "2/1": 0.03748624772030202,
+            "2/X": 0.04356620184796227,
+            "2/2": 0.09425080234471456
+          },
+          "top": "1/1",
+          "rc17": "1/1",
+          "rc18": "1/1",
+          "rc19": "1/1",
+          "package3": "1/1",
+          "votes": 3,
+          "needed": 3,
+          "threshold": 0.3473803200995719,
+          "validation_block": true,
+          "candidate": null,
+          "signals": [
+            "X/1"
+          ],
+          "expert": {
+            "1/1": 0.41598004382358983,
+            "1/X": 0.057718016857840074,
+            "1/2": 0.017333557777522934,
+            "X/1": 0.1965494931047764,
+            "X/X": 0.08182518123045457,
+            "X/2": 0.058520171681630324,
+            "2/1": 0.030811764271747415,
+            "2/X": 0.043788871506569994,
+            "2/2": 0.09747289974586848
+          },
+          "recent_block": false,
+          "pick": null
+        }
+      },
+      "version": "d5b946d1bdd2df66edebcaaacc9948bf0d9098b4c44f3d10481f1192e8bf29b6",
+      "parent": "ac1f20e7beb1a49df08a0cf52f2b5474cf46a230dba5b07ba5cbe0b666d11ff3",
+      "parent_time": "2027-01-02T14:19:35.990040+03:00",
+      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
+      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
+      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
+      "captured": "2027-01-02T15:19:18.019705+03:00",
+      "checksum": "76203b3b2804bf0e061e74d8d59c6f5c55636bf8888a471686fa18cd6960a361"
+    }
+  ],
+  "meta": {
+    "n": 2422,
+    "fit": 1723,
+    "check": 1008,
+    "start": "2026-08-07",
+    "end": "2026-12-30",
+    "leagues": {
+      "D1": {
+        "source": "Karma",
+        "trial": "Karma",
+        "fit": 108,
+        "check": 63,
+        "first": {
+          "RC19": 3.824687669355293,
+          "Skor": 3.828653921655943,
+          "Form": 3.8249437419861323,
+          "Uzman": 3.8276534294550006,
+          "Karma": 3.8219797320376068
+        },
+        "validation": {
+          "1X2": 1.033925579872963,
+          "HT": 1.1237780091729292,
+          "HTFT": 1.8871902347453058
+        },
+        "base": {
+          "1X2": 1.033588595661199,
+          "HT": 1.1272635249360454,
+          "HTFT": 1.8944937057717537
+        },
+        "reason": "İki dönemde geçti",
+        "weight": 0.5192307692307693
+      },
+      "D2": {
+        "source": "Skor",
+        "trial": "Skor",
+        "fit": 90,
+        "check": 63,
+        "first": {
+          "RC19": 4.192337761382621,
+          "Skor": 4.178782041415942,
+          "Form": 4.210379002205043,
+          "Uzman": 4.195667076958402,
+          "Karma": 4.190931872718846
+        },
+        "validation": {
+          "1X2": 1.0185537192249114,
+          "HT": 1.0351410865577064,
+          "HTFT": 1.9215024490580166
+        },
+        "base": {
+          "1X2": 1.018319393994836,
+          "HT": 1.034396131887108,
+          "HTFT": 1.9267652660934926
+        },
+        "reason": "İki dönemde geçti",
+        "weight": 0.47368421052631576
+      },
+      "E0": {
+        "source": "RC19",
+        "trial": "Uzman",
+        "fit": 123,
+        "check": 71,
+        "first": {
+          "RC19": 4.1883329423419,
+          "Skor": 4.1849192530856545,
+          "Form": 4.196372830986549,
+          "Uzman": 4.183520467866638,
+          "Karma": 4.184392824346288
+        },
+        "validation": {
+          "1X2": 0.9855764140591262,
+          "HT": 0.9989511823168996,
+          "HTFT": 1.7806528425870274
+        },
+        "base": {
+          "1X2": 0.9873196916070255,
+          "HT": 0.9989511823109627,
+          "HTFT": 1.7784236847830206
+        },
+        "reason": "RC19 korundu",
+        "weight": 0.0
+      },
+      "E1": {
+        "source": "Skor",
+        "trial": "Skor",
+        "fit": 181,
+        "check": 85,
+        "first": {
+          "RC19": 3.9524988720901097,
+          "Skor": 3.9483699014437112,
+          "Form": 3.959928617542282,
+          "Uzman": 3.957021850866083,
+          "Karma": 3.9560088112205225
+        },
+        "validation": {
+          "1X2": 1.0533108971851768,
+          "HT": 1.0317764167265473,
+          "HTFT": 1.9471518748082113
+        },
+        "base": {
+          "1X2": 1.055989625528766,
+          "HT": 1.0365098330947815,
+          "HTFT": 1.9485582417483045
+        },
+        "reason": "İki dönemde geçti",
+        "weight": 0.6441281138790036
+      },
+      "E2": {
+        "source": "Karma",
+        "trial": "Karma",
+        "fit": 199,
+        "check": 86,
+        "first": {
+          "RC19": 3.9705078936224414,
+          "Skor": 3.9743726937731503,
+          "Form": 3.970489281308512,
+          "Uzman": 3.969886644599934,
+          "Karma": 3.9678045830948188
+        },
+        "validation": {
+          "1X2": 1.005240764674532,
+          "HT": 1.0341154376299369,
+          "HTFT": 1.8985080042566693
+        },
+        "base": {
+          "1X2": 1.007649024497798,
+          "HT": 1.036377718066835,
+          "HTFT": 1.9018277182394383
+        },
+        "reason": "İki dönemde geçti",
+        "weight": 0.6655518394648829
+      },
+      "F1": {
+        "source": "RC19",
+        "trial": "Skor",
+        "fit": 98,
+        "check": 64,
+        "first": {
+          "RC19": 3.801707088585109,
+          "Skor": 3.783784623035314,
+          "Form": 3.8228796965048373,
+          "Uzman": 3.800643478824147,
+          "Karma": 3.797669620750126
+        },
+        "validation": {
+          "1X2": 1.0473215410414123,
+          "HT": 1.0740779926643609,
+          "HTFT": 1.9085313575963863
+        },
+        "base": {
+          "1X2": 1.0469577310562885,
+          "HT": 1.073184460441193,
+          "HTFT": 1.9088316751159722
+        },
+        "reason": "RC19 korundu",
+        "weight": 0.0
+      },
+      "F2": {
+        "source": "Karma",
+        "trial": "Karma",
+        "fit": 99,
+        "check": 54,
+        "first": {
+          "RC19": 3.9951393066870757,
+          "Skor": 3.996073853186533,
+          "Form": 3.997431885201372,
+          "Uzman": 3.998586652812615,
+          "Karma": 3.9912017997196636
+        },
+        "validation": {
+          "1X2": 1.0638055706690415,
+          "HT": 1.120421385421462,
+          "HTFT": 2.105365936318147
+        },
+        "base": {
+          "1X2": 1.062659759662407,
+          "HT": 1.1209233245189023,
+          "HTFT": 2.1096918322283056
+        },
+        "reason": "İki dönemde geçti",
+        "weight": 0.49748743718592964
+      },
+      "I1": {
+        "source": "Karma",
+        "trial": "Karma",
+        "fit": 134,
+        "check": 80,
+        "first": {
+          "RC19": 3.79951676052864,
+          "Skor": 3.791324666615332,
+          "Form": 3.8114134328397444,
+          "Uzman": 3.7991842768608803,
+          "Karma": 3.7888349554535665
+        },
+        "validation": {
+          "1X2": 1.0020005766113829,
+          "HT": 1.0630566960858818,
+          "HTFT": 1.8614890956718184
+        },
+        "base": {
+          "1X2": 1.0024670007404837,
+          "HT": 1.0621196732026532,
+          "HTFT": 1.867499640899025
+        },
+        "reason": "İki dönemde geçti",
+        "weight": 0.5726495726495726
+      },
+      "I2": {
+        "source": "RC19",
+        "trial": "Skor",
+        "fit": 139,
+        "check": 61,
+        "first": {
+          "RC19": 3.9172811900518454,
+          "Skor": 3.917160100623054,
+          "Form": 3.9225633074117816,
+          "Uzman": 3.9177277209573536,
+          "Karma": 3.919312874928936
+        },
+        "validation": {
+          "1X2": 1.0036932042467985,
+          "HT": 1.0400937251659241,
+          "HTFT": 1.9630253002627391
+        },
+        "base": {
+          "1X2": 0.9986492285343432,
+          "HT": 1.0345629284591447,
+          "HTFT": 1.9533390642916442
+        },
+        "reason": "RC19 korundu",
+        "weight": 0.0
+      },
+      "N1": {
+        "source": "Form",
+        "trial": "Form",
+        "fit": 100,
+        "check": 54,
+        "first": {
+          "RC19": 4.134381303560019,
+          "Skor": 4.157169004212518,
+          "Form": 4.1196823236907,
+          "Uzman": 4.1305241354441,
+          "Karma": 4.127158518549866
+        },
+        "validation": {
+          "1X2": 0.924948010618608,
+          "HT": 0.9881980378945013,
+          "HTFT": 1.7215108375912014
+        },
+        "base": {
+          "1X2": 0.9301954263367658,
+          "HT": 0.9866474427579667,
+          "HTFT": 1.7227187651427212
+        },
+        "reason": "İki dönemde geçti",
+        "weight": 0.5
+      },
+      "P1": {
+        "source": "RC19",
+        "trial": "RC19",
+        "fit": 99,
+        "check": 65,
+        "first": {
+          "RC19": 3.6254325647481145,
+          "Skor": 3.62630030945332,
+          "Form": 3.6274487780551614,
+          "Uzman": 3.6255416756180963,
+          "Karma": 3.632761837150099
+        },
+        "validation": {
+          "1X2": 1.0123010284899037,
+          "HT": 0.97016131085952,
+          "HTFT": 1.8723911397580322
+        },
+        "base": {
+          "1X2": 1.0123010284899037,
+          "HT": 0.97016131085952,
+          "HTFT": 1.8723911397580322
+        },
+        "reason": "RC19 korundu",
+        "weight": 0.0
+      },
+      "SP1": {
+        "source": "RC19",
+        "trial": "Uzman",
+        "fit": 119,
+        "check": 90,
+        "first": {
+          "RC19": 3.976901624523121,
+          "Skor": 3.9767366406882996,
+          "Form": 3.9822171470713634,
+          "Uzman": 3.9755357902042046,
+          "Karma": 3.9826824145135236
+        },
+        "validation": {
+          "1X2": 1.0227441599606557,
+          "HT": 1.047716760408777,
+          "HTFT": 1.8977918862535392
+        },
+        "base": {
+          "1X2": 1.0205524169707128,
+          "HT": 1.0477167604096589,
+          "HTFT": 1.8946845628899733
+        },
+        "reason": "RC19 korundu",
+        "weight": 0.0
+      },
+      "SP2": {
+        "source": "Form",
+        "trial": "Form",
+        "fit": 146,
+        "check": 107,
+        "first": {
+          "RC19": 3.904627557757892,
+          "Skor": 3.9104432546642065,
+          "Form": 3.9020356955643196,
+          "Uzman": 3.9128146224177702,
+          "Karma": 3.908187496216934
+        },
+        "validation": {
+          "1X2": 0.9742791752011405,
+          "HT": 1.0523118629250772,
+          "HTFT": 1.8632359745641538
+        },
+        "base": {
+          "1X2": 0.9767778854588617,
+          "HT": 1.0539615564240126,
+          "HTFT": 1.8680405556865287
+        },
+        "reason": "İki dönemde geçti",
+        "weight": 0.5934959349593496
+      },
+      "T1": {
+        "source": "RC19",
+        "trial": "Form",
+        "fit": 88,
+        "check": 65,
+        "first": {
+          "RC19": 3.7501973946213125,
+          "Skor": 3.7752981118806135,
+          "Form": 3.7296645612887365,
+          "Uzman": 3.758381169200188,
+          "Karma": 3.7471831938765208
+        },
+        "validation": {
+          "1X2": 1.0443966512473655,
+          "HT": 1.0809559703941138,
+          "HTFT": 1.9305999431206722
+        },
+        "base": {
+          "1X2": 1.0438716498395324,
+          "HT": 1.0810512298805368,
+          "HTFT": 1.9304013255493455
+        },
+        "reason": "RC19 korundu",
+        "weight": 0.0
+      }
+    },
+    "markets": {
+      "1X2": {
+        "all": {
+          "n": 2422,
+          "rc17": 1198,
+          "rc18": 1191,
+          "rc19": 1200,
+          "rc20": 1194
+        },
+        "changes": {
+          "n": 27,
+          "rc17": 9,
+          "rc18": 5,
+          "rc19": 14,
+          "rc20": 8
+        },
+        "quality": {
+          "rc19": {
+            "loss": 1.013357942711031,
+            "brier": 0.6066874701511302
+          },
+          "rc20": {
+            "loss": 1.0136504668378048,
+            "brier": 0.6069912534964327
+          }
+        },
+        "directions": {
+          "1": {
+            "n": 1673,
+            "correct": 834,
+            "actual": 1035
+          },
+          "X": {
+            "n": 0,
+            "correct": 0,
+            "actual": 626
+          },
+          "2": {
+            "n": 749,
+            "correct": 360,
+            "actual": 761
+          }
+        },
+        "special": {
+          "X": {
+            "rule": {
+              "cut": 0.2925000318906054,
+              "enabled": false,
+              "fit": {
+                "n": 345,
+                "hits": 101,
+                "lower": 0.2472308450414515,
+                "rate": 0.2663958212420197
+              },
+              "validation": {
+                "n": 199,
+                "hits": 63,
+                "lower": 0.25595003682990275,
+                "rate": 0.2748015873015873
+              }
+            },
+            "n": 0,
+            "hits": 0,
+            "actual": 626,
+            "rank_n": 484,
+            "rank_hits": 144,
+            "brier": 0.19046878081371416
+          }
+        },
+        "archive": {
+          "all": {
+            "n": 206,
+            "package3": 105,
+            "rc17": 106,
+            "rc18": 103,
+            "rc19": 103,
+            "rc20": 103
+          },
+          "agree": {
+            "n": 189,
+            "package3": 98,
+            "rc17": 98,
+            "rc18": 98,
+            "rc19": 98,
+            "rc20": 98
+          },
+          "rc19": {
+            "n": 81,
+            "package3": 48,
+            "rc17": 48,
+            "rc18": 48,
+            "rc19": 48,
+            "rc20": 48
+          },
+          "rc20": {
+            "n": 66,
+            "package3": 39,
+            "rc17": 39,
+            "rc18": 39,
+            "rc19": 39,
+            "rc20": 39
+          },
+          "both": {
+            "n": 65,
+            "package3": 38,
+            "rc17": 38,
+            "rc18": 38,
+            "rc19": 38,
+            "rc20": 38
+          }
+        },
+        "conflicts": 0,
+        "rule": {
+          "needed": 3,
+          "by": {
+            "D1": {
+              "cut": 0.5463856325157194,
+              "n": 108
+            },
+            "D2": {
+              "cut": 0.5135626290905924,
+              "n": 90
+            },
+            "E0": {
+              "cut": 0.598586398668081,
+              "n": 123
+            },
+            "E1": {
+              "cut": 0.5135626290905924,
+              "n": 181
+            },
+            "E2": {
+              "cut": 0.5135626290905924,
+              "n": 199
+            },
+            "F1": {
+              "cut": 0.5399934109927578,
+              "n": 98
+            },
+            "F2": {
+              "cut": 0.5135626290905924,
+              "n": 99
+            },
+            "I1": {
+              "cut": 0.5373993258468649,
+              "n": 134
+            },
+            "I2": {
+              "cut": 0.5135626290905924,
+              "n": 139
+            },
+            "N1": {
+              "cut": 0.627572891035109,
+              "n": 100
+            },
+            "P1": {
+              "cut": 0.5665725250678754,
+              "n": 99
+            },
+            "SP1": {
+              "cut": 0.5465961033689885,
+              "n": 119
+            },
+            "SP2": {
+              "cut": 0.5135626290905924,
+              "n": 146
+            },
+            "T1": {
+              "cut": 0.5660504615330875,
+              "n": 88
+            }
+          },
+          "base": 0.5135626290905924,
+          "extra": [
+            {
+              "n": 0,
+              "correct": 0,
+              "base": 0
+            },
+            {
+              "n": 0,
+              "correct": 0,
+              "base": 0
+            }
+          ],
+          "fit": {
+            "n": 563,
+            "hits": 362,
+            "base": 362
+          },
+          "validation": {
+            "n": 319,
+            "hits": 204,
+            "base": 204
+          }
+        },
+        "blocked": false,
+        "validation": {
+          "n": 319,
+          "share": 0.799373040752351,
+          "counts": [
+            255,
+            0,
+            64
+          ],
+          "warnings": [
+            "X yok"
+          ]
+        },
+        "concentration": {
+          "n": 2422,
+          "share": 0.6907514450867052,
+          "counts": [
+            1673,
+            0,
+            749
+          ],
+          "warnings": [
+            "X yok"
+          ]
+        },
+        "leagues": {
+          "D1": {
+            "n": 126,
+            "rc17": 67,
+            "rc18": 67,
+            "rc19": 69,
+            "rc20": 68
+          },
+          "D2": {
+            "n": 144,
+            "rc17": 71,
+            "rc18": 71,
+            "rc19": 74,
+            "rc20": 72
+          },
+          "E0": {
+            "n": 180,
+            "rc17": 86,
+            "rc18": 86,
+            "rc19": 81,
+            "rc20": 81
+          },
+          "E1": {
+            "n": 288,
+            "rc17": 127,
+            "rc18": 127,
+            "rc19": 131,
+            "rc20": 128
+          },
+          "E2": {
+            "n": 256,
+            "rc17": 121,
+            "rc18": 121,
+            "rc19": 124,
+            "rc20": 121
+          },
+          "F1": {
+            "n": 126,
+            "rc17": 62,
+            "rc18": 62,
+            "rc19": 61,
+            "rc20": 61
+          },
+          "F2": {
+            "n": 135,
+            "rc17": 63,
+            "rc18": 60,
+            "rc19": 62,
+            "rc20": 62
+          },
+          "I1": {
+            "n": 160,
+            "rc17": 89,
+            "rc18": 86,
+            "rc19": 88,
+            "rc20": 89
+          },
+          "I2": {
+            "n": 190,
+            "rc17": 73,
+            "rc18": 74,
+            "rc19": 72,
+            "rc20": 72
+          },
+          "N1": {
+            "n": 151,
+            "rc17": 80,
+            "rc18": 80,
+            "rc19": 80,
+            "rc20": 81
+          },
+          "P1": {
+            "n": 141,
+            "rc17": 76,
+            "rc18": 77,
+            "rc19": 76,
+            "rc20": 76
+          },
+          "SP1": {
+            "n": 172,
+            "rc17": 93,
+            "rc18": 92,
+            "rc19": 93,
+            "rc20": 93
+          },
+          "SP2": {
+            "n": 209,
+            "rc17": 107,
+            "rc18": 105,
+            "rc19": 107,
+            "rc20": 108
+          },
+          "T1": {
+            "n": 144,
+            "rc17": 83,
+            "rc18": 83,
+            "rc19": 82,
+            "rc20": 82
+          }
+        },
+        "months": {
+          "2026-08": {
+            "n": 377,
+            "rc17": 177,
+            "rc18": 177,
+            "rc19": 174,
+            "rc20": 174
+          },
+          "2026-09": {
+            "n": 478,
+            "rc17": 219,
+            "rc18": 219,
+            "rc19": 222,
+            "rc20": 221
+          },
+          "2026-10": {
+            "n": 555,
+            "rc17": 297,
+            "rc18": 290,
+            "rc19": 296,
+            "rc20": 295
+          },
+          "2026-11": {
+            "n": 491,
+            "rc17": 262,
+            "rc18": 264,
+            "rc19": 265,
+            "rc20": 263
+          },
+          "2026-12": {
+            "n": 521,
+            "rc17": 243,
+            "rc18": 241,
+            "rc19": 243,
+            "rc20": 241
+          }
+        }
+      },
+      "HT": {
+        "all": {
+          "n": 2422,
+          "rc17": 1056,
+          "rc18": 1056,
+          "rc19": 1058,
+          "rc20": 1054
+        },
+        "changes": {
+          "n": 34,
+          "rc17": 7,
+          "rc18": 7,
+          "rc19": 14,
+          "rc20": 10
+        },
+        "quality": {
+          "rc19": {
+            "loss": 1.0530972941895016,
+            "brier": 0.6375012971556432
+          },
+          "rc20": {
+            "loss": 1.0530030718409402,
+            "brier": 0.6374452911841381
+          }
+        },
+        "directions": {
+          "1": {
+            "n": 641,
+            "correct": 296,
+            "actual": 823
+          },
+          "X": {
+            "n": 1572,
+            "correct": 653,
+            "actual": 946
+          },
+          "2": {
+            "n": 209,
+            "correct": 105,
+            "actual": 653
+          }
+        },
+        "special": {
+          "X": {
+            "rule": {
+              "cut": 0.43861317103186265,
+              "enabled": false,
+              "fit": {
+                "n": 345,
+                "hits": 170,
+                "lower": 0.4403687676351118,
+                "rate": 0.4149738827626233
+              },
+              "validation": {
+                "n": 197,
+                "hits": 91,
+                "lower": 0.39370291764897036,
+                "rate": 0.42063492063492064
+              }
+            },
+            "n": 0,
+            "hits": 0,
+            "actual": 946,
+            "rank_n": 484,
+            "rank_hits": 201,
+            "brier": 0.2361214809943508
+          }
+        },
+        "archive": {
+          "all": {
+            "n": 206,
+            "package3": 88,
+            "rc17": 86,
+            "rc18": 86,
+            "rc19": 91,
+            "rc20": 91
+          },
+          "agree": {
+            "n": 178,
+            "package3": 76,
+            "rc17": 76,
+            "rc18": 76,
+            "rc19": 76,
+            "rc20": 76
+          },
+          "rc19": {
+            "n": 58,
+            "package3": 33,
+            "rc17": 33,
+            "rc18": 33,
+            "rc19": 33,
+            "rc20": 33
+          },
+          "rc20": {
+            "n": 45,
+            "package3": 25,
+            "rc17": 25,
+            "rc18": 25,
+            "rc19": 25,
+            "rc20": 25
+          },
+          "both": {
+            "n": 44,
+            "package3": 25,
+            "rc17": 25,
+            "rc18": 25,
+            "rc19": 25,
+            "rc20": 25
+          }
+        },
+        "conflicts": 0,
+        "rule": {
+          "needed": 3,
+          "by": {
+            "D1": {
+              "cut": 0.43822888821932593,
+              "n": 108
+            },
+            "D2": {
+              "cut": 0.43822888821932593,
+              "n": 90
+            },
+            "E0": {
+              "cut": 0.43822888821932593,
+              "n": 123
+            },
+            "E1": {
+              "cut": 0.43822888821932593,
+              "n": 181
+            },
+            "E2": {
+              "cut": 0.43822888821932593,
+              "n": 199
+            },
+            "F1": {
+              "cut": 0.43822888821932593,
+              "n": 98
+            },
+            "F2": {
+              "cut": 0.440904040567521,
+              "n": 99
+            },
+            "I1": {
+              "cut": 0.44903357783896103,
+              "n": 134
+            },
+            "I2": {
+              "cut": 0.43937302162901826,
+              "n": 139
+            },
+            "N1": {
+              "cut": 0.4889904787120374,
+              "n": 100
+            },
+            "P1": {
+              "cut": 0.4532350352356374,
+              "n": 99
+            },
+            "SP1": {
+              "cut": 0.4602582128465901,
+              "n": 119
+            },
+            "SP2": {
+              "cut": 0.4537950224904003,
+              "n": 146
+            },
+            "T1": {
+              "cut": 0.44872851677117376,
+              "n": 88
+            }
+          },
+          "base": 0.43822888821932593,
+          "extra": [
+            {
+              "n": 0,
+              "correct": 0,
+              "base": 0
+            },
+            {
+              "n": 0,
+              "correct": 0,
+              "base": 0
+            }
+          ],
+          "fit": {
+            "n": 528,
+            "hits": 267,
+            "base": 267
+          },
+          "validation": {
+            "n": 303,
+            "hits": 150,
+            "base": 150
+          }
+        },
+        "blocked": false,
+        "validation": {
+          "n": 303,
+          "share": 0.47854785478547857,
+          "counts": [
+            145,
+            123,
+            35
+          ],
+          "warnings": []
+        },
+        "concentration": {
+          "n": 2422,
+          "share": 0.6490503715937241,
+          "counts": [
+            641,
+            1572,
+            209
+          ],
+          "warnings": []
+        },
+        "leagues": {
+          "D1": {
+            "n": 126,
+            "rc17": 52,
+            "rc18": 52,
+            "rc19": 49,
+            "rc20": 50
+          },
+          "D2": {
+            "n": 144,
+            "rc17": 60,
+            "rc18": 60,
+            "rc19": 61,
+            "rc20": 57
+          },
+          "E0": {
+            "n": 180,
+            "rc17": 78,
+            "rc18": 78,
+            "rc19": 78,
+            "rc20": 78
+          },
+          "E1": {
+            "n": 288,
+            "rc17": 118,
+            "rc18": 118,
+            "rc19": 115,
+            "rc20": 116
+          },
+          "E2": {
+            "n": 256,
+            "rc17": 109,
+            "rc18": 109,
+            "rc19": 115,
+            "rc20": 112
+          },
+          "F1": {
+            "n": 126,
+            "rc17": 58,
+            "rc18": 58,
+            "rc19": 58,
+            "rc20": 58
+          },
+          "F2": {
+            "n": 135,
+            "rc17": 63,
+            "rc18": 63,
+            "rc19": 64,
+            "rc20": 63
+          },
+          "I1": {
+            "n": 160,
+            "rc17": 61,
+            "rc18": 61,
+            "rc19": 64,
+            "rc20": 64
+          },
+          "I2": {
+            "n": 190,
+            "rc17": 80,
+            "rc18": 80,
+            "rc19": 78,
+            "rc20": 78
+          },
+          "N1": {
+            "n": 151,
+            "rc17": 67,
+            "rc18": 67,
+            "rc19": 69,
+            "rc20": 71
+          },
+          "P1": {
+            "n": 141,
+            "rc17": 66,
+            "rc18": 66,
+            "rc19": 67,
+            "rc20": 67
+          },
+          "SP1": {
+            "n": 172,
+            "rc17": 87,
+            "rc18": 87,
+            "rc19": 87,
+            "rc20": 87
+          },
+          "SP2": {
+            "n": 209,
+            "rc17": 87,
+            "rc18": 87,
+            "rc19": 85,
+            "rc20": 85
+          },
+          "T1": {
+            "n": 144,
+            "rc17": 70,
+            "rc18": 70,
+            "rc19": 68,
+            "rc20": 68
+          }
+        },
+        "months": {
+          "2026-08": {
+            "n": 377,
+            "rc17": 185,
+            "rc18": 185,
+            "rc19": 189,
+            "rc20": 187
+          },
+          "2026-09": {
+            "n": 478,
+            "rc17": 224,
+            "rc18": 224,
+            "rc19": 219,
+            "rc20": 218
+          },
+          "2026-10": {
+            "n": 555,
+            "rc17": 220,
+            "rc18": 220,
+            "rc19": 222,
+            "rc20": 221
+          },
+          "2026-11": {
+            "n": 491,
+            "rc17": 214,
+            "rc18": 214,
+            "rc19": 214,
+            "rc20": 213
+          },
+          "2026-12": {
+            "n": 521,
+            "rc17": 213,
+            "rc18": 213,
+            "rc19": 214,
+            "rc20": 215
+          }
+        }
+      },
+      "HTFT": {
+        "all": {
+          "n": 2422,
+          "rc17": 739,
+          "rc18": 739,
+          "rc19": 742,
+          "rc20": 742
+        },
+        "changes": {
+          "n": 26,
+          "rc17": 5,
+          "rc18": 5,
+          "rc19": 6,
+          "rc20": 6
+        },
+        "quality": {
+          "rc19": {
+            "loss": 1.9016627149978274,
+            "brier": 0.8122906007576688
+          },
+          "rc20": {
+            "loss": 1.901528399458619,
+            "brier": 0.8124204255480549
+          }
+        },
+        "directions": {
+          "1/1": {
+            "n": 1656,
+            "correct": 511,
+            "actual": 632
+          },
+          "1/X": {
+            "n": 0,
+            "correct": 0,
+            "actual": 129
+          },
+          "1/2": {
+            "n": 0,
+            "correct": 0,
+            "actual": 62
+          },
+          "X/1": {
+            "n": 0,
+            "correct": 0,
+            "actual": 338
+          },
+          "X/X": {
+            "n": 2,
+            "correct": 0,
+            "actual": 355
+          },
+          "X/2": {
+            "n": 0,
+            "correct": 0,
+            "actual": 253
+          },
+          "2/1": {
+            "n": 0,
+            "correct": 0,
+            "actual": 65
+          },
+          "2/X": {
+            "n": 0,
+            "correct": 0,
+            "actual": 142
+          },
+          "2/2": {
+            "n": 764,
+            "correct": 231,
+            "actual": 446
+          }
+        },
+        "special": {
+          "1/1": {
+            "rule": {
+              "cut": 0.4593724390878115,
+              "enabled": true,
+              "fit": {
+                "n": 87,
+                "hits": 54,
+                "lower": 0.5156742657309596,
+                "rate": 0.2617527568195009
+              },
+              "validation": {
+                "n": 52,
+                "hits": 27,
+                "lower": 0.3868545397052721,
+                "rate": 0.2619047619047619
+              }
+            },
+            "n": 109,
+            "hits": 61,
+            "actual": 632,
+            "rank_n": 484,
+            "rank_hits": 200,
+            "brier": 0.181640375114416
+          },
+          "1/X": {
+            "rule": {
+              "cut": 1.0,
+              "enabled": false,
+              "fit": {
+                "n": 0,
+                "hits": 0,
+                "lower": 0.0,
+                "rate": 0.0632617527568195
+              },
+              "validation": {
+                "n": 0,
+                "hits": 0,
+                "lower": 0.0,
+                "rate": 0.04563492063492063
+              }
+            },
+            "n": 0,
+            "hits": 0,
+            "actual": 129,
+            "rank_n": 484,
+            "rank_hits": 33,
+            "brier": 0.050431612437043166
+          },
+          "1/2": {
+            "rule": {
+              "cut": 1.0,
+              "enabled": false,
+              "fit": {
+                "n": 0,
+                "hits": 0,
+                "lower": 0.0,
+                "rate": 0.02089378990133488
+              },
+              "validation": {
+                "n": 0,
+                "hits": 0,
+                "lower": 0.0,
+                "rate": 0.01984126984126984
+              }
+            },
+            "n": 0,
+            "hits": 0,
+            "actual": 62,
+            "rank_n": 484,
+            "rank_hits": 14,
+            "brier": 0.024959421491396926
+          },
+          "X/1": {
+            "rule": {
+              "cut": 0.18377868990245766,
+              "enabled": true,
+              "fit": {
+                "n": 345,
+                "hits": 68,
+                "lower": 0.15855782883000294,
+                "rate": 0.1474172954149739
+              },
+              "validation": {
+                "n": 199,
+                "hits": 40,
+                "lower": 0.15122676607480934,
+                "rate": 0.14384920634920634
+              }
+            },
+            "n": 347,
+            "hits": 77,
+            "actual": 338,
+            "rank_n": 484,
+            "rank_hits": 103,
+            "brier": 0.11792345399884037
+          },
+          "X/X": {
+            "rule": {
+              "cut": 0.17550336123526344,
+              "enabled": false,
+              "fit": {
+                "n": 345,
+                "hits": 68,
+                "lower": 0.15855782883000294,
+                "rate": 0.16018572257690075
+              },
+              "validation": {
+                "n": 199,
+                "hits": 42,
+                "lower": 0.1601052146878319,
+                "rate": 0.16765873015873015
+              }
+            },
+            "n": 0,
+            "hits": 0,
+            "actual": 355,
+            "rank_n": 484,
+            "rank_hits": 86,
+            "brier": 0.12409046742935094
+          },
+          "X/2": {
+            "rule": {
+              "cut": 0.16918321403042264,
+              "enabled": false,
+              "fit": {
+                "n": 130,
+                "hits": 30,
+                "lower": 0.166699568283682,
+                "rate": 0.1073708647707487
+              },
+              "validation": {
+                "n": 85,
+                "hits": 13,
+                "lower": 0.09161293871665299,
+                "rate": 0.10912698412698413
+              }
+            },
+            "n": 0,
+            "hits": 0,
+            "actual": 253,
+            "rank_n": 484,
+            "rank_hits": 77,
+            "brier": 0.09191394823321686
+          },
+          "2/1": {
+            "rule": {
+              "cut": 1.0,
+              "enabled": false,
+              "fit": {
+                "n": 0,
+                "hits": 0,
+                "lower": 0.0,
+                "rate": 0.02901915264074289
+              },
+              "validation": {
+                "n": 0,
+                "hits": 0,
+                "lower": 0.0,
+                "rate": 0.02976190476190476
+              }
+            },
+            "n": 0,
+            "hits": 0,
+            "actual": 65,
+            "rank_n": 484,
+            "rank_hits": 12,
+            "brier": 0.026131474453247584
+          },
+          "2/X": {
+            "rule": {
+              "cut": 1.0,
+              "enabled": false,
+              "fit": {
+                "n": 0,
+                "hits": 0,
+                "lower": 0.0,
+                "rate": 0.042948345908299476
+              },
+              "validation": {
+                "n": 0,
+                "hits": 0,
+                "lower": 0.0,
+                "rate": 0.061507936507936505
+              }
+            },
+            "n": 0,
+            "hits": 0,
+            "actual": 142,
+            "rank_n": 484,
+            "rank_hits": 46,
+            "brier": 0.05509556191542022
+          },
+          "2/2": {
+            "rule": {
+              "cut": 0.23742282085138539,
+              "enabled": true,
+              "fit": {
+                "n": 345,
+                "hits": 107,
+                "lower": 0.26365030578799536,
+                "rate": 0.16715031921067905
+              },
+              "validation": {
+                "n": 214,
+                "hits": 72,
+                "lower": 0.27652108572634565,
+                "rate": 0.16071428571428573
+              }
+            },
+            "n": 518,
+            "hits": 176,
+            "actual": 446,
+            "rank_n": 484,
+            "rank_hits": 169,
+            "brier": 0.13952242511045204
+          }
+        },
+        "archive": {
+          "all": {
+            "n": 206,
+            "package3": 64,
+            "rc17": 63,
+            "rc18": 63,
+            "rc19": 62,
+            "rc20": 62
+          },
+          "agree": {
+            "n": 187,
+            "package3": 58,
+            "rc17": 58,
+            "rc18": 58,
+            "rc19": 58,
+            "rc20": 58
+          },
+          "rc19": {
+            "n": 0,
+            "package3": 0,
+            "rc17": 0,
+            "rc18": 0,
+            "rc19": 0,
+            "rc20": 0
+          },
+          "rc20": {
+            "n": 0,
+            "package3": 0,
+            "rc17": 0,
+            "rc18": 0,
+            "rc19": 0,
+            "rc20": 0
+          },
+          "both": {
+            "n": 0,
+            "package3": 0,
+            "rc17": 0,
+            "rc18": 0,
+            "rc19": 0,
+            "rc20": 0
+          }
+        },
+        "conflicts": 0,
+        "rule": {
+          "needed": 3,
+          "by": {
+            "D1": {
+              "cut": 0.355335077321718,
+              "n": 108
+            },
+            "D2": {
+              "cut": 0.3099197687218913,
+              "n": 90
+            },
+            "E0": {
+              "cut": 0.387604115706799,
+              "n": 123
+            },
+            "E1": {
+              "cut": 0.3099197687218913,
+              "n": 181
+            },
+            "E2": {
+              "cut": 0.3099197687218913,
+              "n": 199
+            },
+            "F1": {
+              "cut": 0.32631220235294334,
+              "n": 98
+            },
+            "F2": {
+              "cut": 0.3099197687218913,
+              "n": 99
+            },
+            "I1": {
+              "cut": 0.32266611849614735,
+              "n": 134
+            },
+            "I2": {
+              "cut": 0.3099197687218913,
+              "n": 139
+            },
+            "N1": {
+              "cut": 0.39591477451430523,
+              "n": 100
+            },
+            "P1": {
+              "cut": 0.3473803200995719,
+              "n": 99
+            },
+            "SP1": {
+              "cut": 0.3639020735653073,
+              "n": 119
+            },
+            "SP2": {
+              "cut": 0.3099197687218913,
+              "n": 146
+            },
+            "T1": {
+              "cut": 0.3554895287076087,
+              "n": 88
+            }
+          },
+          "base": 0.3099197687218913,
+          "extra": [
+            {
+              "n": 0,
+              "correct": 0,
+              "base": 0
+            },
+            {
+              "n": 0,
+              "correct": 0,
+              "base": 0
+            }
+          ],
+          "fit": {
+            "n": 541,
+            "hits": 225,
+            "base": 225
+          },
+          "validation": {
+            "n": 308,
+            "hits": 124,
+            "base": 124
+          }
+        },
+        "blocked": true,
+        "validation": {
+          "n": 308,
+          "share": 1.0,
+          "counts": [
+            244,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            64
+          ],
+          "warnings": [
+            "Yön yoğunluğu",
+            "Üçten az yön"
+          ]
+        },
+        "concentration": {
+          "n": 2422,
+          "share": 0.9991742361684558,
+          "counts": [
+            1656,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            764
+          ],
+          "warnings": [
+            "Yön yoğunluğu"
+          ]
+        },
+        "leagues": {
+          "D1": {
+            "n": 126,
+            "rc17": 44,
+            "rc18": 44,
+            "rc19": 45,
+            "rc20": 46
+          },
+          "D2": {
+            "n": 144,
+            "rc17": 40,
+            "rc18": 40,
+            "rc19": 42,
+            "rc20": 41
+          },
+          "E0": {
+            "n": 180,
+            "rc17": 58,
+            "rc18": 58,
+            "rc19": 56,
+            "rc20": 56
+          },
+          "E1": {
+            "n": 288,
+            "rc17": 77,
+            "rc18": 77,
+            "rc19": 78,
+            "rc20": 77
+          },
+          "E2": {
+            "n": 256,
+            "rc17": 74,
+            "rc18": 74,
+            "rc19": 76,
+            "rc20": 75
+          },
+          "F1": {
+            "n": 126,
+            "rc17": 43,
+            "rc18": 43,
+            "rc19": 43,
+            "rc20": 43
+          },
+          "F2": {
+            "n": 135,
+            "rc17": 30,
+            "rc18": 30,
+            "rc19": 30,
+            "rc20": 30
+          },
+          "I1": {
+            "n": 160,
+            "rc17": 55,
+            "rc18": 55,
+            "rc19": 55,
+            "rc20": 55
+          },
+          "I2": {
+            "n": 190,
+            "rc17": 38,
+            "rc18": 38,
+            "rc19": 38,
+            "rc20": 38
+          },
+          "N1": {
+            "n": 151,
+            "rc17": 57,
+            "rc18": 57,
+            "rc19": 55,
+            "rc20": 56
+          },
+          "P1": {
+            "n": 141,
+            "rc17": 43,
+            "rc18": 43,
+            "rc19": 43,
+            "rc20": 43
+          },
+          "SP1": {
+            "n": 172,
+            "rc17": 55,
+            "rc18": 55,
+            "rc19": 55,
+            "rc20": 55
+          },
+          "SP2": {
+            "n": 209,
+            "rc17": 66,
+            "rc18": 66,
+            "rc19": 67,
+            "rc20": 68
+          },
+          "T1": {
+            "n": 144,
+            "rc17": 59,
+            "rc18": 59,
+            "rc19": 59,
+            "rc20": 59
+          }
+        },
+        "months": {
+          "2026-08": {
+            "n": 377,
+            "rc17": 107,
+            "rc18": 107,
+            "rc19": 105,
+            "rc20": 106
+          },
+          "2026-09": {
+            "n": 478,
+            "rc17": 136,
+            "rc18": 136,
+            "rc19": 139,
+            "rc20": 139
+          },
+          "2026-10": {
+            "n": 555,
+            "rc17": 192,
+            "rc18": 192,
+            "rc19": 192,
+            "rc20": 192
+          },
+          "2026-11": {
+            "n": 491,
+            "rc17": 152,
+            "rc18": 152,
+            "rc19": 154,
+            "rc20": 153
+          },
+          "2026-12": {
+            "n": 521,
+            "rc17": 152,
+            "rc18": 152,
+            "rc19": 152,
+            "rc20": 152
+          }
+        }
+      }
+    }
+  },
+  "live": {
+    "1X2": {},
+    "HT": {},
+    "HTFT": {}
+  },
+  "recent": {
+    "1X2": {
+      "top": {
+        "n": 0,
+        "share": null,
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "warnings": []
+      },
+      "candidate": {
+        "n": 0,
+        "share": null,
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "warnings": []
+      },
+      "blocked": false
+    },
+    "HT": {
+      "top": {
+        "n": 0,
+        "share": null,
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "warnings": []
+      },
+      "candidate": {
+        "n": 0,
+        "share": null,
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "warnings": []
+      },
+      "blocked": false
+    },
+    "HTFT": {
+      "top": {
+        "n": 0,
+        "share": null,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "warnings": []
+      },
+      "candidate": {
+        "n": 0,
+        "share": null,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "warnings": []
+      },
+      "blocked": false
+    }
+  },
+  "picked": 20
+}

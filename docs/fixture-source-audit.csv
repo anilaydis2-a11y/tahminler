@@ -53,17 +53,17 @@ I1,Roma,Frosinone,Roma,Frosinone,20:00,Football-data,candidate
 I1,Monza,Milan,Monza,Milan,22:45,Football-data,candidate
 P1,Sporting CP,Santa Clara,Sp Lisbon,Santa Clara,23:30,PitchAPI,candidate
 P1,Sp Lisbon,Santa Clara,Sp Lisbon,Santa Clara,23:30,Football-data,candidate
-SP1,Rayo Vallecano,Atlético Madrid,Vallecano,,16:00,PitchAPI,unmatched_team
+SP1,Rayo Vallecano,Atlético Madrid,Vallecano,Ath Madrid,16:00,PitchAPI,candidate
 SP1,Levante,Valencia,Levante,Valencia,18:15,PitchAPI,candidate
-SP1,Real Sociedad,Osasuna,,Osasuna,20:30,PitchAPI,unmatched_team
-SP1,Espanyol,Barcelona,,Barcelona,23:00,PitchAPI,unmatched_team
+SP1,Real Sociedad,Osasuna,Sociedad,Osasuna,20:30,PitchAPI,candidate
+SP1,Espanyol,Barcelona,Espanol,Barcelona,23:00,PitchAPI,candidate
 SP1,Vallecano,Ath Madrid,Vallecano,Ath Madrid,16:00,Football-data,candidate
 SP1,Levante,Valencia,Levante,Valencia,18:15,Football-data,candidate
 SP1,Sociedad,Osasuna,Sociedad,Osasuna,20:30,Football-data,candidate
 SP1,Espanol,Barcelona,Espanol,Barcelona,23:00,Football-data,candidate
 SP2,Eibar,Real Sociedad B,Eibar,Sociedad B,16:00,PitchAPI,candidate
 SP2,Girona,Sabadell,Girona,Sabadell,18:15,PitchAPI,candidate
-SP2,Real Valladolid,Burgos CF,,,20:30,PitchAPI,unmatched_team
+SP2,Real Valladolid,Burgos CF,Valladolid,Burgos,20:30,PitchAPI,candidate
 SP2,Granada,Almería,Granada,Almeria,23:00,PitchAPI,candidate
 SP2,Eibar,Sociedad B,Eibar,Sociedad B,16:00,Football-data,candidate
 SP2,Girona,Sabadell,Girona,Sabadell,18:15,Football-data,candidate
