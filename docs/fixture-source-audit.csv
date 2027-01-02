@@ -1,5 +1,5 @@
 ﻿league,home,away,canonical_home,canonical_away,time,source,status
-E0,Brighton & Hove Albion,Manchester United,Brighton,Man United,15:30,PitchAPI,candidate
+E0,Brighton & Hove Albion,Manchester United,Brighton,Man United,15:30,PitchAPI,started
 E0,Sunderland,Hull City,Sunderland,Hull,18:00,PitchAPI,candidate
 E0,Arsenal,Ipswich Town,Arsenal,Ipswich,18:00,PitchAPI,candidate
 E0,Nottingham Forest,Fulham,Nott'm Forest,Fulham,18:00,PitchAPI,candidate
@@ -41,7 +41,7 @@ F2,Dunkerque,Boulogne,Dunkerque,Boulogne,21:00,Football-data,candidate
 F2,Grenoble,Sochaux,Grenoble,Sochaux,21:00,Football-data,candidate
 F2,Montpellier,Guingamp,Montpellier,Guingamp,21:00,Football-data,candidate
 F2,Rodez,Red Star,Rodez,Red Star,21:00,Football-data,candidate
-I1,Cagliari,Genoa,Cagliari,Genoa,14:30,PitchAPI,started
+I1,Cagliari,Genoa,Cagliari,Genoa,14:30,PitchAPI,provider_not_started_false
 I1,Torino,Venezia,Torino,Venezia,17:00,PitchAPI,candidate
 I1,Fiorentina,Lazio,Fiorentina,Lazio,17:00,PitchAPI,candidate
 I1,Roma,Frosinone,Roma,Frosinone,20:00,PitchAPI,candidate
@@ -53,7 +53,7 @@ I1,Roma,Frosinone,Roma,Frosinone,20:00,Football-data,candidate
 I1,Monza,Milan,Monza,Milan,22:45,Football-data,candidate
 P1,Sporting CP,Santa Clara,Sp Lisbon,Santa Clara,23:30,PitchAPI,candidate
 P1,Sp Lisbon,Santa Clara,Sp Lisbon,Santa Clara,23:30,Football-data,candidate
-SP1,Rayo Vallecano,Atlético Madrid,Vallecano,Ath Madrid,16:00,PitchAPI,candidate
+SP1,Rayo Vallecano,Atlético Madrid,Vallecano,Ath Madrid,16:00,PitchAPI,started
 SP1,Levante,Valencia,Levante,Valencia,18:15,PitchAPI,candidate
 SP1,Real Sociedad,Osasuna,Sociedad,Osasuna,20:30,PitchAPI,candidate
 SP1,Espanyol,Barcelona,Espanol,Barcelona,23:00,PitchAPI,candidate
@@ -61,7 +61,7 @@ SP1,Vallecano,Ath Madrid,Vallecano,Ath Madrid,16:00,Football-data,candidate
 SP1,Levante,Valencia,Levante,Valencia,18:15,Football-data,candidate
 SP1,Sociedad,Osasuna,Sociedad,Osasuna,20:30,Football-data,candidate
 SP1,Espanol,Barcelona,Espanol,Barcelona,23:00,Football-data,candidate
-SP2,Eibar,Real Sociedad B,Eibar,Sociedad B,16:00,PitchAPI,candidate
+SP2,Eibar,Real Sociedad B,Eibar,Sociedad B,16:00,PitchAPI,started
 SP2,Girona,Sabadell,Girona,Sabadell,18:15,PitchAPI,candidate
 SP2,Real Valladolid,Burgos CF,Valladolid,Burgos,20:30,PitchAPI,candidate
 SP2,Granada,Almería,Granada,Almeria,23:00,PitchAPI,candidate

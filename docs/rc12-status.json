@@ -1,6 +1,6 @@
 {
   "day": "2027-01-02",
-  "generated": "2027-01-02T15:13:56.746278+03:00",
+  "generated": "2027-01-02T17:01:13.931760+03:00",
   "active": "Package3",
   "promotion": false,
   "protocol": "fce16420ce36b08f752e249e36c42d15afbc244dbabb3a3a5e8ba035525ea45e",
@@ -52,7 +52,7 @@
       "T1": "updated",
       "fixtures": "updated"
     },
-    "updated": "2027-01-02T12:04:14.040716+00:00",
+    "updated": "2027-01-02T13:51:24.691014+00:00",
     "price_rows": 132,
     "absence_rows": 0,
     "lineup_rows": 0
@@ -7957,20 +7957,6 @@
       "reason": "RC10 · eşik %50.0 · ligler geneli fark +19.1 puan"
     },
     {
-      "time": "16:00",
-      "league": "SP1",
-      "home": "Vallecano",
-      "away": "Ath Madrid",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.6449229619082332,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +12.5 puan"
-    },
-    {
       "time": "23:00",
       "league": "F1",
       "home": "Troyes",
@@ -8013,34 +7999,6 @@
       "reason": "RC10 · eşik %50.0 · ligler geneli fark +8.6 puan"
     },
     {
-      "time": "15:30",
-      "league": "E0",
-      "home": "Brighton",
-      "away": "Man United",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5958581448731314,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +7.6 puan"
-    },
-    {
-      "time": "16:00",
-      "league": "SP2",
-      "home": "Eibar",
-      "away": "Sociedad B",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5949673240277891,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +7.5 puan"
-    },
-    {
       "time": "23:00",
       "league": "F1",
       "home": "Monaco",
@@ -8081,20 +8039,6 @@
       "confidence": "Orta",
       "rank": 0.5348889516035387,
       "reason": "RC10 · eşik %50.0 · ligler geneli fark +5.4 puan"
-    },
-    {
-      "time": "17:00",
-      "league": "I1",
-      "home": "Fiorentina",
-      "away": "Lazio",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5671519832639952,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +4.7 puan"
     },
     {
       "time": "20:30",
@@ -8151,20 +8095,6 @@
       "confidence": "Orta",
       "rank": 0.5348889516035387,
       "reason": "RC10 · eşik %50.0 · ligler geneli fark +2.4 puan"
-    },
-    {
-      "time": "17:00",
-      "league": "I1",
-      "home": "Torino",
-      "away": "Venezia",
-      "market": "BTTS",
-      "model": "RC10",
-      "pick": "yes",
-      "top": "yes",
-      "prob": 0.5431616562857775,
-      "confidence": "Orta",
-      "rank": 0.5348889516035387,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +2.3 puan"
     },
     {
       "time": "22:45",
@@ -8321,20 +8251,6 @@
       "reason": "RC10 · eşik %50.0 · ligler geneli fark +13.3 puan"
     },
     {
-      "time": "16:00",
-      "league": "SP1",
-      "home": "Vallecano",
-      "away": "Ath Madrid",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.6418928530854742,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +12.7 puan"
-    },
-    {
       "time": "20:30",
       "league": "E0",
       "home": "Bournemouth",
@@ -8347,20 +8263,6 @@
       "confidence": "Orta",
       "rank": 0.5270236238751648,
       "reason": "RC10 · eşik %50.0 · ligler geneli fark +11.6 puan"
-    },
-    {
-      "time": "16:00",
-      "league": "SP2",
-      "home": "Eibar",
-      "away": "Sociedad B",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.6227583332854141,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +10.8 puan"
     },
     {
       "time": "23:00",
@@ -8389,20 +8291,6 @@
       "confidence": "Orta",
       "rank": 0.5270236238751648,
       "reason": "RC10 · eşik %50.0 · ligler geneli fark +7.7 puan"
-    },
-    {
-      "time": "17:00",
-      "league": "I1",
-      "home": "Fiorentina",
-      "away": "Lazio",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5755073163788313,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +6.1 puan"
     },
     {
       "time": "18:00",
@@ -8461,20 +8349,6 @@
       "reason": "RC10 · eşik %50.0 · ligler geneli fark +3.9 puan"
     },
     {
-      "time": "15:30",
-      "league": "E0",
-      "home": "Brighton",
-      "away": "Man United",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.553312204563174,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +3.9 puan"
-    },
-    {
       "time": "23:00",
       "league": "F1",
       "home": "Toulouse",
@@ -8487,20 +8361,6 @@
       "confidence": "Orta",
       "rank": 0.5270236238751648,
       "reason": "RC10 · eşik %50.0 · ligler geneli fark +2.3 puan"
-    },
-    {
-      "time": "17:00",
-      "league": "I1",
-      "home": "Torino",
-      "away": "Venezia",
-      "market": "CORNER 9.5",
-      "model": "RC10",
-      "pick": "over",
-      "top": "over",
-      "prob": 0.5355217737934336,
-      "confidence": "Orta",
-      "rank": 0.5270236238751648,
-      "reason": "RC10 · eşik %50.0 · ligler geneli fark +2.1 puan"
     },
     {
       "time": "23:30",

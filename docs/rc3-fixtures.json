@@ -1,7 +1,7 @@
 {
-  "matched": 34,
-  "local": 34,
-  "external": 34,
+  "matched": 31,
+  "local": 31,
+  "external": 31,
   "errors": [],
   "rows": [
     {
@@ -54,24 +54,6 @@
           "Brentford",
           "Crystal Palace",
           "18:00"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "E0",
-      "local": [
-        [
-          "Brighton",
-          "Man United",
-          "15:30"
-        ]
-      ],
-      "espn": [
-        [
-          "Brighton & Hove Albion",
-          "Manchester United",
-          "15:30"
         ]
       ],
       "state": "matched"
@@ -527,42 +509,6 @@
       "state": "matched"
     },
     {
-      "league": "SP1",
-      "local": [
-        [
-          "Vallecano",
-          "Ath Madrid",
-          "16:00"
-        ]
-      ],
-      "espn": [
-        [
-          "Rayo Vallecano",
-          "Atlético Madrid",
-          "16:00"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
-      "league": "SP2",
-      "local": [
-        [
-          "Eibar",
-          "Sociedad B",
-          "16:00"
-        ]
-      ],
-      "espn": [
-        [
-          "Eibar",
-          "Real Sociedad II",
-          "16:00"
-        ]
-      ],
-      "state": "matched"
-    },
-    {
       "league": "SP2",
       "local": [
         [
@@ -618,8 +564,8 @@
     }
   ],
   "all_agree": true,
-  "reference": "2027-01-02T15:04:14.042430+03:00",
+  "reference": "2027-01-02T16:51:24.692748+03:00",
   "provider": "ESPN",
   "leagues": 14,
-  "checked": "2027-01-02T15:11:28.592591+03:00"
+  "checked": "2027-01-02T16:58:45.303869+03:00"
 }

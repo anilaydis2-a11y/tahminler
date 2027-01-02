@@ -2,7 +2,7 @@
 E0,Arsenal,Ipswich,18:00,Football-data + PitchAPI,published,0,False
 E0,Bournemouth,Aston Villa,20:30,Football-data + PitchAPI,published,0,False
 E0,Brentford,Crystal Palace,18:00,Football-data + PitchAPI,published,0,False
-E0,Brighton,Man United,15:30,Football-data + PitchAPI,published,0,False
+E0,Brighton,Man United,15:30,Football-data + PitchAPI,started,0,False
 E0,Liverpool,Coventry,18:00,Football-data + PitchAPI,published,0,False
 E0,Nott'm Forest,Fulham,18:00,Football-data + PitchAPI,published,0,False
 E0,Sunderland,Hull,18:00,Football-data + PitchAPI,published,0,False
@@ -20,7 +20,7 @@ F2,Dunkerque,Boulogne,21:00,Football-data + PitchAPI,published,0,False
 F2,Grenoble,Sochaux,21:00,Football-data + PitchAPI,published,0,False
 F2,Montpellier,Guingamp,21:00,Football-data + PitchAPI,published,0,False
 F2,Rodez,Red Star,21:00,Football-data + PitchAPI,published,0,False
-I1,Cagliari,Genoa,14:30,Football-data + PitchAPI,started,0,False
+I1,Cagliari,Genoa,14:30,Football-data + PitchAPI,provider_status_excluded,0,False
 I1,Fiorentina,Lazio,17:00,Football-data + PitchAPI,published,0,False
 I1,Monza,Milan,22:45,Football-data + PitchAPI,published,0,False
 I1,Roma,Frosinone,20:00,Football-data + PitchAPI,published,0,False
@@ -29,8 +29,8 @@ P1,Sp Lisbon,Santa Clara,23:30,Football-data + PitchAPI,published,0,False
 SP1,Espanol,Barcelona,23:00,Football-data + PitchAPI,published,0,False
 SP1,Levante,Valencia,18:15,Football-data + PitchAPI,published,0,False
 SP1,Sociedad,Osasuna,20:30,Football-data + PitchAPI,published,0,False
-SP1,Vallecano,Ath Madrid,16:00,Football-data + PitchAPI,published,0,False
-SP2,Eibar,Sociedad B,16:00,Football-data + PitchAPI,published,0,False
+SP1,Vallecano,Ath Madrid,16:00,Football-data + PitchAPI,started,0,False
+SP2,Eibar,Sociedad B,16:00,Football-data + PitchAPI,started,0,False
 SP2,Girona,Sabadell,18:15,Football-data + PitchAPI,published,0,False
 SP2,Granada,Almeria,23:00,Football-data + PitchAPI,published,0,False
 SP2,Valladolid,Burgos,20:30,Football-data + PitchAPI,published,0,False

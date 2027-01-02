@@ -1,6 +1,6 @@
 {
   "day": "2027-01-02",
-  "generated": "2027-01-02T15:15:57.900980+03:00",
+  "generated": "2027-01-02T17:03:17.388255+03:00",
   "active": "Package3",
   "promotion": false,
   "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
@@ -712,866 +712,8 @@
       "correct": 0
     }
   },
-  "fpl": "7/7 eşleşme",
+  "fpl": "6/6 eşleşme",
   "today": [
-    {
-      "fixture": {
-        "date": "2027-01-02",
-        "time": "15:30",
-        "home": "Brighton",
-        "away": "Man United",
-        "league_code": "E0",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
-      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
-      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
-      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
-      "parent_time": "2027-01-02T08:03:07.904908+03:00",
-      "parent": "8ee6634fdc573f92dba63e0a54f812530767b4402e8b906a4982fc04312811e8",
-      "q": {
-        "1X2": {
-          "1": 0.6098969565536382,
-          "X": 0.20767436134991749,
-          "2": 0.1824286820964444
-        },
-        "HTFT": {
-          "1/1": 0.38346791109544176,
-          "1/X": 0.04727952194262516,
-          "1/2": 0.020578091853939797,
-          "X/1": 0.19808492566737987,
-          "X/X": 0.1207392498462349,
-          "X/2": 0.07108214696456075,
-          "2/1": 0.028344119790816562,
-          "2/X": 0.0396555895610574,
-          "2/2": 0.09076844327794387
-        },
-        "BTTS": {
-          "no": 0.4217951324425877,
-          "yes": 0.5782048675574123
-        },
-        "OU 1.5": {
-          "under": 0.177352352316841,
-          "over": 0.822647647683159
-        },
-        "OU 2.5": {
-          "under": 0.3751475608970156,
-          "over": 0.6248524391029844
-        },
-        "OU 3.5": {
-          "under": 0.6040434828521859,
-          "over": 0.39595651714781416
-        },
-        "CORNER 8.5": {
-          "under": 0.3374077336281668,
-          "over": 0.6625922663718332
-        },
-        "CORNER 9.5": {
-          "under": 0.4638888504772819,
-          "over": 0.5361111495227181
-        },
-        "CORNER 10.5": {
-          "under": 0.595981743866395,
-          "over": 0.4040182561336049
-        }
-      },
-      "choices": {
-        "1X2": {
-          "top": "1",
-          "selection": "1",
-          "signals": [
-            "1"
-          ],
-          "why": "İki model aynı yönde"
-        },
-        "HTFT": {
-          "top": "1/1",
-          "selection": "1/1",
-          "signals": [
-            "1/1",
-            "X/1"
-          ],
-          "why": "İki model aynı yönde"
-        },
-        "BTTS": {
-          "top": "yes",
-          "selection": null,
-          "signals": [],
-          "why": "Sabit tercihe karşı yetersiz fark"
-        },
-        "OU 1.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
-        },
-        "OU 2.5": {
-          "top": "over",
-          "selection": "over",
-          "signals": [],
-          "why": "İki model aynı yönde"
-        },
-        "OU 3.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu"
-        },
-        "CORNER 8.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
-        },
-        "CORNER 9.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Sinyal eşiği karşılanmadı"
-        },
-        "CORNER 10.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Sabit tercihe karşı yetersiz fark"
-        }
-      },
-      "captured": "2027-01-02T08:03:15.881348+03:00",
-      "checksum": "f4301ef9b598a52fe01135b6fd146c3f790bde85de350b40bcdc4ddd9b4bf48e",
-      "context": {
-        "fpl": {
-          "event": 184,
-          "home": {
-            "flags": [
-              {
-                "name": "Dunk",
-                "code": "i",
-                "reported": "2026-11-29T14:30:05.705898Z"
-              },
-              {
-                "name": "Yalcouyé",
-                "code": "i",
-                "reported": "2026-11-23T14:30:06.034940Z"
-              }
-            ],
-            "regulars": [
-              "De Cuyper",
-              "F.Kadıoğlu",
-              "Verbruggen",
-              "Vuskovic",
-              "Groß",
-              "Gomez",
-              "Andrés",
-              "Struijk",
-              "Hinshelwood",
-              "Kostoulas",
-              "Boscagli"
-            ],
-            "samples": [
-              {
-                "id": 165,
-                "time": "2026-12-26T15:00:00Z",
-                "xg": 3.49
-              },
-              {
-                "id": 154,
-                "time": "2026-12-20T14:00:00Z",
-                "xg": 3.25
-              },
-              {
-                "id": 139,
-                "time": "2026-12-05T17:30:00Z",
-                "xg": 1.56
-              },
-              {
-                "id": 122,
-                "time": "2026-12-02T20:15:00Z",
-                "xg": 1.2
-              },
-              {
-                "id": 112,
-                "time": "2026-11-29T14:05:00Z",
-                "xg": 1.74
-              }
-            ],
-            "xg": 2.248
-          },
-          "away": {
-            "flags": [
-              {
-                "name": "Baleba",
-                "code": "i",
-                "reported": "2026-11-03T22:00:07.995956Z"
-              },
-              {
-                "name": "Andrey Santos",
-                "code": "s",
-                "reported": "2026-12-30T21:00:06.591518Z"
-              },
-              {
-                "name": "De Ligt",
-                "code": "d",
-                "reported": "2026-12-13T19:00:06.276940Z"
-              },
-              {
-                "name": "Yoro",
-                "code": "i",
-                "reported": "2026-12-05T17:00:06.700257Z"
-              },
-              {
-                "name": "Cunha",
-                "code": "d",
-                "reported": "2026-12-27T16:30:06.882567Z"
-              },
-              {
-                "name": "Mount",
-                "code": "i",
-                "reported": "2026-12-29T16:30:06.227838Z"
-              }
-            ],
-            "regulars": [
-              "B.Fernandes",
-              "Shaw",
-              "Lammens",
-              "Tielemans",
-              "Maguire",
-              "Mbeumo",
-              "Mainoo",
-              "Dorgu"
-            ],
-            "samples": [
-              {
-                "id": 178,
-                "time": "2026-12-30T19:30:00Z",
-                "xg": 1.57
-              },
-              {
-                "id": 168,
-                "time": "2026-12-27T16:30:00Z",
-                "xg": 0.62
-              },
-              {
-                "id": 144,
-                "time": "2026-12-13T19:00:00Z",
-                "xg": 2.78
-              },
-              {
-                "id": 137,
-                "time": "2026-12-05T16:35:00Z",
-                "xg": 2.22
-              },
-              {
-                "id": 129,
-                "time": "2026-12-02T20:15:00Z",
-                "xg": 1.42
-              }
-            ],
-            "xg": 1.722
-          }
-        },
-        "espn": {
-          "home": [
-            "Bart Verbruggen",
-            "Luka Vuskovic",
-            "Olivier Boscagli",
-            "Ferdi Kadioglu",
-            "Pascal Struijk",
-            "Pascal Gross",
-            "Jack Hinshelwood",
-            "Maxim De Cuyper",
-            "Chema Andrés",
-            "Diego Gómez",
-            "Charalambos Kostoulas"
-          ],
-          "away": [
-            "Senne Lammens",
-            "Harry Maguire",
-            "Diogo Dalot",
-            "Lisandro Martínez",
-            "Noussair Mazraoui",
-            "Patrick Dorgu",
-            "Kobbie Mainoo",
-            "Bryan Mbeumo",
-            "Bruno Fernandes",
-            "Youri Tielemans",
-            "Marcus Rashford"
-          ]
-        },
-        "status": "ESPN · 2/2",
-        "event": "401878728",
-        "manual": {
-          "xg": null,
-          "lineups": 0,
-          "probable": 0,
-          "absences": 0
-        }
-      }
-    },
-    {
-      "fixture": {
-        "date": "2027-01-02",
-        "time": "16:00",
-        "home": "Vallecano",
-        "away": "Ath Madrid",
-        "league_code": "SP1",
-        "source": "Football-data.co.uk"
-      },
-      "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
-      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
-      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
-      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
-      "parent_time": "2027-01-02T08:03:07.923207+03:00",
-      "parent": "61c002b2148b4e011010fa65247782efa7e9331a787e5d97424aa004cb4fb26c",
-      "q": {
-        "1X2": {
-          "1": 0.2286632202428064,
-          "X": 0.2660568803359883,
-          "2": 0.5052798994212053
-        },
-        "HTFT": {
-          "1/1": 0.11840584034941486,
-          "1/X": 0.06875876002711535,
-          "1/2": 0.03124465297804519,
-          "X/1": 0.08337654859701273,
-          "X/X": 0.1290924134381976,
-          "X/2": 0.1374510026758485,
-          "2/1": 0.026880831296378815,
-          "2/X": 0.06820570687067534,
-          "2/2": 0.33658424376731166
-        },
-        "BTTS": {
-          "no": 0.3926964537337455,
-          "yes": 0.6073035462662545
-        },
-        "OU 1.5": {
-          "under": 0.19677626000986026,
-          "over": 0.8032237399901397
-        },
-        "OU 2.5": {
-          "under": 0.4127825706421143,
-          "over": 0.5872174293578857
-        },
-        "OU 3.5": {
-          "under": 0.6538867754212708,
-          "over": 0.3461132245787292
-        },
-        "CORNER 8.5": {
-          "under": 0.3960654366792491,
-          "over": 0.6039345633207509
-        },
-        "CORNER 9.5": {
-          "under": 0.5156265749496642,
-          "over": 0.4843734250503358
-        },
-        "CORNER 10.5": {
-          "under": 0.6234323975062436,
-          "over": 0.3765676024937564
-        }
-      },
-      "choices": {
-        "1X2": {
-          "top": "2",
-          "selection": "2",
-          "signals": [
-            "2"
-          ],
-          "why": "İki model aynı yönde"
-        },
-        "HTFT": {
-          "top": "2/2",
-          "selection": "2/2",
-          "signals": [
-            "2/2"
-          ],
-          "why": "İki model aynı yönde"
-        },
-        "BTTS": {
-          "top": "yes",
-          "selection": null,
-          "signals": [],
-          "why": "Sabit tercihe karşı yetersiz fark"
-        },
-        "OU 1.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
-        },
-        "OU 2.5": {
-          "top": "over",
-          "selection": "over",
-          "signals": [],
-          "why": "İki model aynı yönde"
-        },
-        "OU 3.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu"
-        },
-        "CORNER 8.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
-        },
-        "CORNER 9.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Sinyal eşiği karşılanmadı"
-        },
-        "CORNER 10.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Sabit tercihe karşı yetersiz fark"
-        }
-      },
-      "captured": "2027-01-02T08:03:15.894182+03:00",
-      "checksum": "91619a7d60e9b2770734cbc743ec07fe49507935e2c6961ac5de466b9f06cbed",
-      "context": {
-        "fpl": null,
-        "espn": {
-          "home": [
-            "Emil Audero",
-            "Adrià Pedrosa",
-            "Marash Kumbulla",
-            "Pathé Ciss",
-            "Andrei Ratiu",
-            "Isi Palazón",
-            "Unai López",
-            "Óscar Valentín",
-            "Sergio Camello",
-            "Álvaro García",
-            "Jorge de Frutos"
-          ],
-          "away": [
-            "Jan Oblak",
-            "Alejandro Grimaldo",
-            "Marcos Llorente",
-            "Marc Pubill",
-            "Cristian Romero",
-            "Johnny Cardoso",
-            "Koke",
-            "Giuliano Simeone",
-            "Pablo Barrios",
-            "Jonathan David",
-            "Julián Álvarez"
-          ]
-        },
-        "status": "ESPN · 2/2",
-        "event": "401882750",
-        "manual": {
-          "xg": null,
-          "lineups": 0,
-          "probable": 0,
-          "absences": 0
-        }
-      }
-    },
-    {
-      "fixture": {
-        "date": "2027-01-02",
-        "time": "16:00",
-        "home": "Eibar",
-        "away": "Sociedad B",
-        "league_code": "SP2",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
-      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
-      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
-      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
-      "parent_time": "2027-01-02T08:03:07.923927+03:00",
-      "parent": "4ca5c36688b9d27b4e0a2d0580975f23f88b2dad08711dd23baeedc32adbdb0a",
-      "q": {
-        "1X2": {
-          "1": 0.5245290661389871,
-          "X": 0.29052196497318294,
-          "2": 0.18494896888782988
-        },
-        "HTFT": {
-          "1/1": 0.3142359932351023,
-          "1/X": 0.07103121094478519,
-          "1/2": 0.023899421935104113,
-          "X/1": 0.18213966048637556,
-          "X/X": 0.17353563480196707,
-          "X/2": 0.07221640434434277,
-          "2/1": 0.02815341241750923,
-          "2/X": 0.045955119226430696,
-          "2/2": 0.08883314260838301
-        },
-        "BTTS": {
-          "no": 0.46244727048452317,
-          "yes": 0.5375527295154768
-        },
-        "OU 1.5": {
-          "under": 0.24129821587132516,
-          "over": 0.7587017841286748
-        },
-        "OU 2.5": {
-          "under": 0.5007600098972862,
-          "over": 0.4992399901027138
-        },
-        "OU 3.5": {
-          "under": 0.6772957016697645,
-          "over": 0.32270429833023545
-        },
-        "CORNER 8.5": {
-          "under": 0.3396223750600257,
-          "over": 0.6603776249399743
-        },
-        "CORNER 9.5": {
-          "under": 0.48908897130456674,
-          "over": 0.5109110286954333
-        },
-        "CORNER 10.5": {
-          "under": 0.6287828771552222,
-          "over": 0.3712171228447778
-        }
-      },
-      "choices": {
-        "1X2": {
-          "top": "1",
-          "selection": null,
-          "signals": [],
-          "why": "Sinyal eşiği karşılanmadı"
-        },
-        "HTFT": {
-          "top": "1/1",
-          "selection": null,
-          "signals": [],
-          "why": "Sinyal eşiği karşılanmadı"
-        },
-        "BTTS": {
-          "top": "yes",
-          "selection": null,
-          "signals": [],
-          "why": "Sabit tercihe karşı yetersiz fark"
-        },
-        "OU 1.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
-        },
-        "OU 2.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Sinyal eşiği karşılanmadı"
-        },
-        "OU 3.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu"
-        },
-        "CORNER 8.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
-        },
-        "CORNER 9.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Sinyal eşiği karşılanmadı"
-        },
-        "CORNER 10.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Sabit tercihe karşı yetersiz fark"
-        }
-      },
-      "captured": "2027-01-02T08:03:15.894635+03:00",
-      "checksum": "50e9449ab266bb48d3073e8c31153299b51ea63cbce0745289c9708c9119f2a0",
-      "context": {
-        "fpl": null,
-        "espn": {},
-        "status": "ESPN · doğrulanmış kadro alınamadı",
-        "manual": {
-          "xg": null,
-          "lineups": 0,
-          "probable": 0,
-          "absences": 0
-        }
-      }
-    },
-    {
-      "fixture": {
-        "date": "2027-01-02",
-        "time": "17:00",
-        "home": "Fiorentina",
-        "away": "Lazio",
-        "league_code": "I1",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
-      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
-      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
-      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
-      "parent_time": "2027-01-02T08:03:07.917717+03:00",
-      "parent": "21d3506cfe057d224897c557540ba036452bf18e23835c31c260d70aecc1b9dc",
-      "q": {
-        "1X2": {
-          "1": 0.21169504989711105,
-          "X": 0.2456992721003521,
-          "2": 0.5426056780025368
-        },
-        "HTFT": {
-          "1/1": 0.09943514402026321,
-          "1/X": 0.0560648441469033,
-          "1/2": 0.03959386302538644,
-          "X/1": 0.09636966589101977,
-          "X/X": 0.13216495836542133,
-          "X/2": 0.15895055050001985,
-          "2/1": 0.015890239985828076,
-          "2/X": 0.05746946958802748,
-          "2/2": 0.3440612644771305
-        },
-        "BTTS": {
-          "no": 0.522917894281089,
-          "yes": 0.47708210571891096
-        },
-        "OU 1.5": {
-          "under": 0.22871268698380598,
-          "over": 0.771287313016194
-        },
-        "OU 2.5": {
-          "under": 0.48582724802002497,
-          "over": 0.514172751979975
-        },
-        "OU 3.5": {
-          "under": 0.7211973408269219,
-          "over": 0.2788026591730781
-        },
-        "CORNER 8.5": {
-          "under": 0.4084379093125251,
-          "over": 0.5915620906874749
-        },
-        "CORNER 9.5": {
-          "under": 0.5027702969321777,
-          "over": 0.4972297030678223
-        },
-        "CORNER 10.5": {
-          "under": 0.5985743548395858,
-          "over": 0.40142564516041424
-        }
-      },
-      "choices": {
-        "1X2": {
-          "top": "2",
-          "selection": "2",
-          "signals": [
-            "2"
-          ],
-          "why": "İki model aynı yönde"
-        },
-        "HTFT": {
-          "top": "2/2",
-          "selection": "2/2",
-          "signals": [
-            "X/2",
-            "2/2"
-          ],
-          "why": "İki model aynı yönde"
-        },
-        "BTTS": {
-          "top": "no",
-          "selection": null,
-          "signals": [],
-          "why": "Sabit tercihe karşı yetersiz fark"
-        },
-        "OU 1.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
-        },
-        "OU 2.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Sinyal eşiği karşılanmadı"
-        },
-        "OU 3.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu"
-        },
-        "CORNER 8.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
-        },
-        "CORNER 9.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Sinyal eşiği karşılanmadı"
-        },
-        "CORNER 10.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Sabit tercihe karşı yetersiz fark"
-        }
-      },
-      "captured": "2027-01-02T08:03:15.890383+03:00",
-      "checksum": "5a774dc34987e35a3ad811c005fdd981db9555b5d6641b5814688c24686805b2",
-      "context": {
-        "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
-        "manual": {
-          "xg": null,
-          "lineups": 0,
-          "probable": 0,
-          "absences": 0
-        }
-      }
-    },
-    {
-      "fixture": {
-        "date": "2027-01-02",
-        "time": "17:00",
-        "home": "Torino",
-        "away": "Venezia",
-        "league_code": "I1",
-        "source": "PitchAPI + Football-data.co.uk"
-      },
-      "version": "c2fcd47f85c63bf5d21309dcde4a051818ff5ca5fb3d7accbc62a9b8f83651ae",
-      "inputs": "d3aa3b27a815da65005d8c1bd376fdcf3e531715b1d8c6a38c400aeacec03c64",
-      "snapshot": "a4755ad356a220fba08ff6f23f1f39539443d32521386d9e88dd7073b332e026",
-      "snapshot_protocol": "bdd9ddd90bad8ef19659c667003c3e5828c1c9b9313da3ba7e9ef2b25176730e",
-      "parent_time": "2027-01-02T08:03:07.919757+03:00",
-      "parent": "3e0b9afccbbccef5e3ea61a0ada90db0e0241d518ca68339d1a9bd2b89f9699c",
-      "q": {
-        "1X2": {
-          "1": 0.478203645946935,
-          "X": 0.300779748508691,
-          "2": 0.2210166055443741
-        },
-        "HTFT": {
-          "1/1": 0.25581876823107724,
-          "1/X": 0.05419473473548771,
-          "1/2": 0.014791146997939101,
-          "X/1": 0.1824450895412351,
-          "X/X": 0.19101405156012538,
-          "X/2": 0.0824928806794795,
-          "2/1": 0.03993978817462268,
-          "2/X": 0.05557096221307789,
-          "2/2": 0.1237325778669555
-        },
-        "BTTS": {
-          "no": 0.4854383813280482,
-          "yes": 0.5145616186719518
-        },
-        "OU 1.5": {
-          "under": 0.26875073120878346,
-          "over": 0.7312492687912165
-        },
-        "OU 2.5": {
-          "under": 0.530370823896356,
-          "over": 0.4696291761036439
-        },
-        "OU 3.5": {
-          "under": 0.7325886128176979,
-          "over": 0.26741138718230206
-        },
-        "CORNER 8.5": {
-          "under": 0.3867733026459561,
-          "over": 0.6132266973540439
-        },
-        "CORNER 9.5": {
-          "under": 0.49021856572528755,
-          "over": 0.5097814342747125
-        },
-        "CORNER 10.5": {
-          "under": 0.6166359195410043,
-          "over": 0.3833640804589958
-        }
-      },
-      "choices": {
-        "1X2": {
-          "top": "1",
-          "selection": null,
-          "signals": [
-            "X"
-          ],
-          "why": "Sinyal eşiği karşılanmadı"
-        },
-        "HTFT": {
-          "top": "1/1",
-          "selection": null,
-          "signals": [
-            "X/X"
-          ],
-          "why": "Sinyal eşiği karşılanmadı"
-        },
-        "BTTS": {
-          "top": "yes",
-          "selection": null,
-          "signals": [],
-          "why": "Sabit tercihe karşı yetersiz fark"
-        },
-        "OU 1.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
-        },
-        "OU 2.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Sinyal eşiği karşılanmadı"
-        },
-        "OU 3.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu"
-        },
-        "CORNER 8.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Tek yön yoğunluğu · Sabit tercihe karşı yetersiz fark"
-        },
-        "CORNER 9.5": {
-          "top": "over",
-          "selection": null,
-          "signals": [],
-          "why": "Sinyal eşiği karşılanmadı"
-        },
-        "CORNER 10.5": {
-          "top": "under",
-          "selection": null,
-          "signals": [],
-          "why": "Sabit tercihe karşı yetersiz fark"
-        }
-      },
-      "captured": "2027-01-02T08:03:15.891788+03:00",
-      "checksum": "1c75148c27cf85d0781afb4f75788bf92e0c0654a9cdf10886d24a0d3c195453",
-      "context": {
-        "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
-        "manual": {
-          "xg": null,
-          "lineups": 0,
-          "probable": 0,
-          "absences": 0
-        }
-      }
-    },
     {
       "fixture": {
         "date": "2027-01-02",
@@ -1700,13 +842,7 @@
         "fpl": {
           "event": 181,
           "home": {
-            "flags": [
-              {
-                "name": "Saka",
-                "code": "d",
-                "reported": "2026-10-21T20:30:09.540957Z"
-              }
-            ],
+            "flags": [],
             "regulars": [
               "Ødegaard",
               "Havertz",
@@ -1809,8 +945,36 @@
             "xg": 0.988
           }
         },
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "David Raya",
+            "Ben White",
+            "Gabriel Magalhães",
+            "Riccardo Calafiori",
+            "Ezri Konsa",
+            "Eberechi Eze",
+            "Martin Ødegaard",
+            "Martín Zubimendi",
+            "Mikel Merino",
+            "Max Dowman",
+            "Viktor Gyökeres"
+          ],
+          "away": [
+            "Christian Walton",
+            "Dara O'Shea",
+            "Leif Davis",
+            "Issa Diop",
+            "Jacob Greaves",
+            "Julio Enciso",
+            "Azor Matusiwa",
+            "Jaden Philogene",
+            "Florentino",
+            "Fatawu Issahaku",
+            "Zian Flemming"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401879185",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -2090,8 +1254,36 @@
             "xg": 1.22
           }
         },
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Caoimhín Kelleher",
+            "Sepp van den Berg",
+            "Michael Kayode",
+            "Keane Lewis-Potter",
+            "Kristoffer Ajer",
+            "Vitaly Janelt",
+            "Mikkel Damsgaard",
+            "Dango Ouattara",
+            "Jaidon Anthony",
+            "Yehor Yarmoliuk",
+            "Igor Thiago"
+          ],
+          "away": [
+            "Dean Henderson",
+            "Chris Richards",
+            "Jefferson Lerma",
+            "Axel Disasi",
+            "Adam Wharton",
+            "Darío Osorio",
+            "Yéremy Pino",
+            "Tyrick Mitchell",
+            "Will Hughes",
+            "Óscar Mingueza",
+            "Jørgen Strand Larsen"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401879184",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -2235,11 +1427,6 @@
                 "reported": "2026-12-10T07:00:06.082425Z"
               },
               {
-                "name": "Kerkez",
-                "code": "d",
-                "reported": "2027-01-01T16:30:07.225323Z"
-              },
-              {
                 "name": "Gakpo",
                 "code": "d",
                 "reported": "2026-12-26T17:30:06.817852Z"
@@ -2253,16 +1440,6 @@
                 "name": "Endo",
                 "code": "i",
                 "reported": "2026-12-15T15:30:05.386794Z"
-              },
-              {
-                "name": "Munoz",
-                "code": "d",
-                "reported": "2026-12-30T19:30:06.537013Z"
-              },
-              {
-                "name": "Barcola",
-                "code": "d",
-                "reported": "2026-12-30T22:00:07.108686Z"
               }
             ],
             "regulars": [
@@ -2273,7 +1450,10 @@
               "Wirtz",
               "Nyoni",
               "Mac Allister",
-              "Araujo"
+              "Araujo",
+              "Kerkez",
+              "Barcola",
+              "Munoz"
             ],
             "samples": [
               {
@@ -2355,8 +1535,36 @@
             "xg": 1.377
           }
         },
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Alisson Becker",
+            "Jérémy Jacquet",
+            "Ronald Araujo",
+            "Milos Kerkez",
+            "Jeremie Frimpong",
+            "Florian Wirtz",
+            "Alexis Mac Allister",
+            "Dominik Szoboszlai",
+            "Alexander Isak",
+            "Bradley Barcola",
+            "Rio Ngumoha"
+          ],
+          "away": [
+            "Carl Rushworth",
+            "Bobby Thomas",
+            "Stephen Mfuni",
+            "Aurèle Amenda",
+            "Caleb Yirenkyi",
+            "Victor Torp",
+            "Jay Da Silva",
+            "Milan van Ewijk",
+            "Brandon Thomas-Asante",
+            "Jack Rudoni",
+            "Gustavo Hamer"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401879181",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -2492,11 +1700,6 @@
           "home": {
             "flags": [
               {
-                "name": "Muñoz",
-                "code": "d",
-                "reported": "2026-12-28T16:00:06.571461Z"
-              },
-              {
                 "name": "Milenković",
                 "code": "d",
                 "reported": "2026-12-31T15:30:07.132035Z"
@@ -2505,20 +1708,17 @@
                 "name": "Ndoye",
                 "code": "d",
                 "reported": "2026-12-30T20:00:07.158787Z"
-              },
-              {
-                "name": "Diomande",
-                "code": "d",
-                "reported": "2026-12-30T21:00:07.162914Z"
               }
             ],
             "regulars": [
               "Schlager",
               "Gibbs-White",
+              "Muñoz",
               "Murillo",
               "Sels",
               "Jair Cunha",
               "Delap",
+              "Diomande",
               "N.Williams",
               "Yates",
               "Igor Jesus"
@@ -2617,8 +1817,36 @@
             "xg": 1.084
           }
         },
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Matz Sels",
+            "Jair Cunha",
+            "Ousmane Diomande",
+            "Murillo",
+            "Luca Netz",
+            "Igor Jesus",
+            "Morgan Gibbs-White",
+            "Ibrahim Sangaré",
+            "Xaver Schlager",
+            "Neco Williams",
+            "Liam Delap"
+          ],
+          "away": [
+            "Bernd Leno",
+            "Calvin Bassey",
+            "David Affengruber",
+            "Joachim Andersen",
+            "Sander Berge",
+            "Antonee Robinson",
+            "Timothy Castagne",
+            "Alex Iwobi",
+            "Tom Cairney",
+            "Shea Charles",
+            "Rodrigo Muniz"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401879179",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -2759,11 +1987,6 @@
                 "reported": "2026-11-30T18:00:06.452930Z"
               },
               {
-                "name": "Meunier",
-                "code": "d",
-                "reported": "2026-12-26T20:30:06.863910Z"
-              },
-              {
                 "name": "Diarra",
                 "code": "i",
                 "reported": "2026-12-30T19:00:07.609742Z"
@@ -2772,11 +1995,6 @@
                 "name": "Xhaka",
                 "code": "i",
                 "reported": "2026-11-08T14:30:09.504002Z"
-              },
-              {
-                "name": "Rigg",
-                "code": "d",
-                "reported": "2026-12-17T06:00:06.941588Z"
               },
               {
                 "name": "Talbi",
@@ -2908,8 +2126,36 @@
             "xg": 1.414
           }
         },
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Robin Roefs",
+            "Luke O'Nien",
+            "Nordi Mukiele",
+            "Kevin Danso",
+            "Noah Sadiki",
+            "Jules Ahoka",
+            "Reinildo Mandava",
+            "Trai Hume",
+            "Wilson Isidor",
+            "Nilson Angulo",
+            "Enzo Le Fée"
+          ],
+          "away": [
+            "Konstantinos Tzolakis",
+            "Semi Ajayi",
+            "John Egan",
+            "Lucas Herrington",
+            "Lewie Coyle",
+            "Brooke Norton-Cuffy",
+            "Regan Slater",
+            "Lucas Gourna-Douath",
+            "Matt Crooks",
+            "Sorba Thomas",
+            "Mohamed-Ali Cho"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401879178",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -3039,8 +2285,36 @@
       "checksum": "dbd54f91a03f09c6c3f149047f4a1035454550272407abbf73e097adb0a656cc",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Jake Eastwood",
+            "Liam Bennett",
+            "Kelland Watts",
+            "Cathal Heffernan",
+            "Callum Perry",
+            "Owen Moxon",
+            "Raees Bangura-Williams",
+            "Ben Knight",
+            "Zak Bradshaw",
+            "Dominic Ball",
+            "Gassan Ahadme"
+          ],
+          "away": [
+            "Liam Roberts",
+            "Deji Oshilaja",
+            "Jordan Bow",
+            "Frazer Blake-Tracy",
+            "Lucas Akins",
+            "Nathan Moriah-Welsh",
+            "Liam Thompson",
+            "Jonathan Russell",
+            "Louis Reed",
+            "David McGoldrick",
+            "Michael Smith"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401880021",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -3174,8 +2448,36 @@
       "checksum": "d2b9e6e1900b8711de86ea4bb8f73e47358c3e3f2a79c5ef73911abb7f5a2b3e",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Murphy Cooper",
+            "Alex Mitchell",
+            "Mathias Ross",
+            "Jack Mackenzie",
+            "Matthew Sorinola",
+            "Harvey White",
+            "Malachi Boateng",
+            "Ronan Curtis",
+            "Xavier Amaechi",
+            "Aribim Pepple",
+            "Tyreeq Bakinson"
+          ],
+          "away": [
+            "James Shea",
+            "George Johnston",
+            "Mads Andersen",
+            "Daniel Gore",
+            "Joseph Johnson",
+            "Isaiah Jones",
+            "Jordan Clark",
+            "Jamie Donley",
+            "Callum Marshall",
+            "Jake Richards",
+            "Nahki Wells"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401880019",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -3310,8 +2612,36 @@
       "checksum": "77ac99a054f2cd240bf82482c987d2e04924b8582a92716d063081ac107e5f8c",
       "context": {
         "fpl": null,
-        "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "espn": {
+          "home": [
+            "Oliver Whatmuff",
+            "Mamadou Jobe",
+            "Ethan Pye",
+            "Eoghan O'Connell",
+            "Joshua Dacres-Cogley",
+            "Oliver Norwood",
+            "Ethan Ennis",
+            "Lewis Bate",
+            "Kyle Wootton",
+            "Jack Diamond",
+            "Harry Wood"
+          ],
+          "away": [
+            "Kamil Dudek",
+            "Toby Sibbick",
+            "Curtis Tilt",
+            "George Evans",
+            "Caylon Vickers",
+            "Kgagelo Chauke",
+            "Raphael Borges Rodrigues",
+            "Kyran Lofthouse",
+            "Emeka Adeile",
+            "Sulyman Krubally",
+            "Matthew Dennis"
+          ]
+        },
+        "status": "ESPN · 2/2",
+        "event": "401880016",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -3444,7 +2774,7 @@
       "context": {
         "fpl": null,
         "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "status": "ESPN · doğrulanmış kadro alınamadı",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -3579,7 +2909,7 @@
       "context": {
         "fpl": null,
         "espn": {},
-        "status": "Kadro saati bekleniyor",
+        "status": "ESPN · doğrulanmış kadro alınamadı",
         "manual": {
           "xg": null,
           "lineups": 0,
@@ -6292,5 +5622,5 @@
       "hits": 122
     }
   ],
-  "selected": 59
+  "selected": 51
 }
