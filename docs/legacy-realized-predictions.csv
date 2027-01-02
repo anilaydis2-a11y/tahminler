@@ -1,24 +1,374 @@
 ﻿date,time,league,home,away,market,prediction,probability,actual,status,score,half,corners,captured_at,version
-2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,1X2,1,0.7064537537810731,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
-2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,BTTS,no,0.6884241825520969,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
-2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,HTFT,1/1,0.44577965801754676,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
-2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,AH -0.5,home_minus_0_5,0.7064537537810731,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
-2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,OU 1.5,over,0.6670025504904152,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
-2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,OU 2.5,under,0.5984986094940754,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
-2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,OU 3.5,under,0.8012290840627608,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
-2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,CORNER 8.5,over,0.6577193219376577,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
-2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,CORNER 9.5,over,0.5316019846219716,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
-2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,CORNER 10.5,under,0.5934643748827504,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
-2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,1X2,2,0.4373450465959483,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
-2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,BTTS,yes,0.609881249216691,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
-2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,HTFT,2/2,0.25943784237697926,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
-2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,AH -0.5,away_plus_0_5,0.6755469244308854,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
-2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,OU 1.5,over,0.8093994439528422,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
-2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,OU 2.5,over,0.5897553777753415,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
-2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,OU 3.5,under,0.6341609459511615,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
-2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,CORNER 8.5,over,0.6671803212492811,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
-2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,CORNER 9.5,over,0.5420702855281477,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
-2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,CORNER 10.5,under,0.5830397501929856,,Bekleyen/eşleşmeyen,,,,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-02,23:30,Portekiz Primeira Liga,Sp Lisbon,Santa Clara,1X2,1,0.4555309883327926,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994021+03:00,poisson-baseline-v3.0
+2027-01-02,23:30,Portekiz Primeira Liga,Sp Lisbon,Santa Clara,BTTS,yes,0.5553706903942573,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994021+03:00,poisson-baseline-v3.0
+2027-01-02,23:30,Portekiz Primeira Liga,Sp Lisbon,Santa Clara,HTFT,1/1,0.26861197685554855,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994021+03:00,poisson-baseline-v3.0
+2027-01-02,23:30,Portekiz Primeira Liga,Sp Lisbon,Santa Clara,AH -0.5,away_plus_0_5,0.5444690116672074,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994021+03:00,poisson-baseline-v3.0
+2027-01-02,23:30,Portekiz Primeira Liga,Sp Lisbon,Santa Clara,OU 1.5,over,0.7648895045330062,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994021+03:00,poisson-baseline-v3.0
+2027-01-02,23:30,Portekiz Primeira Liga,Sp Lisbon,Santa Clara,OU 2.5,over,0.5249249087352799,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994021+03:00,poisson-baseline-v3.0
+2027-01-02,23:30,Portekiz Primeira Liga,Sp Lisbon,Santa Clara,OU 3.5,under,0.69716203490925,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994021+03:00,poisson-baseline-v3.0
+2027-01-02,23:30,Portekiz Primeira Liga,Sp Lisbon,Santa Clara,CORNER 8.5,over,0.6718523456345085,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994021+03:00,poisson-baseline-v3.0
+2027-01-02,23:30,Portekiz Primeira Liga,Sp Lisbon,Santa Clara,CORNER 9.5,over,0.5472722234597912,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994021+03:00,poisson-baseline-v3.0
+2027-01-02,23:30,Portekiz Primeira Liga,Sp Lisbon,Santa Clara,CORNER 10.5,under,0.5778269825573208,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994021+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Lorient,Auxerre,1X2,1,0.4922320108755558,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994010+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Lorient,Auxerre,BTTS,yes,0.6008724125652819,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994010+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Lorient,Auxerre,HTFT,1/1,0.2977454056808937,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994010+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Lorient,Auxerre,AH -0.5,away_plus_0_5,0.5077679891244442,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994010+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Lorient,Auxerre,OU 1.5,over,0.8102615325942213,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994010+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Lorient,Auxerre,OU 2.5,over,0.5910749585277792,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994010+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Lorient,Auxerre,OU 3.5,under,0.6328143760520891,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994010+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Lorient,Auxerre,CORNER 8.5,over,0.6624692015616559,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994010+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Lorient,Auxerre,CORNER 9.5,over,0.5368466284868243,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994010+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Lorient,Auxerre,CORNER 10.5,under,0.5882525172001954,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994010+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Monaco,Nice,1X2,1,0.5434646853794756,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994012+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Monaco,Nice,BTTS,no,0.5984845083457457,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994012+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Monaco,Nice,HTFT,1/1,0.32056818156614275,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994012+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Monaco,Nice,AH -0.5,home_minus_0_5,0.5434646853794756,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994012+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Monaco,Nice,OU 1.5,over,0.6455231688984502,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994012+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Monaco,Nice,OU 2.5,under,0.6226111378491713,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994012+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Monaco,Nice,OU 3.5,under,0.8192771662508209,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994012+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Monaco,Nice,CORNER 8.5,over,0.6432407667833552,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994012+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Monaco,Nice,CORNER 9.5,over,0.5157497014406056,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994012+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Monaco,Nice,CORNER 10.5,under,0.6090853000408366,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994012+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Toulouse,Angers,1X2,1,0.5232391162475575,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994014+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Toulouse,Angers,BTTS,yes,0.5339876395917428,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994014+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Toulouse,Angers,HTFT,1/1,0.3157337703528466,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994014+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Toulouse,Angers,AH -0.5,home_minus_0_5,0.5232391162475575,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994014+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Toulouse,Angers,OU 1.5,over,0.761802575658349,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994014+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Toulouse,Angers,OU 2.5,over,0.5206532151979102,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994014+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Toulouse,Angers,OU 3.5,under,0.7011028293616688,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994014+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Toulouse,Angers,CORNER 8.5,over,0.6234171468771986,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994014+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Toulouse,Angers,CORNER 9.5,under,0.5056332137278075,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994014+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Toulouse,Angers,CORNER 10.5,under,0.6298441858101258,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994014+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Troyes,Rennes,1X2,2,0.6027849906117967,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994016+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Troyes,Rennes,BTTS,yes,0.7362420555003076,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994016+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Troyes,Rennes,HTFT,2/2,0.39371920863942955,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994016+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Troyes,Rennes,AH -0.5,away_plus_0_5,0.7818809268629339,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994016+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Troyes,Rennes,OU 1.5,over,0.9225950276176603,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994016+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Troyes,Rennes,OU 2.5,over,0.7909645717157103,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994016+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Troyes,Rennes,OU 3.5,over,0.6062820378741135,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994016+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Troyes,Rennes,CORNER 8.5,over,0.7077870279151766,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994016+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Troyes,Rennes,CORNER 9.5,over,0.5880234765186239,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994016+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,Fransa Ligue 1,Troyes,Rennes,CORNER 10.5,under,0.5362312080552994,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994016+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya La Liga,Espanol,Barcelona,1X2,2,0.7324459646640769,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994018+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya La Liga,Espanol,Barcelona,BTTS,no,0.5227203375017289,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994018+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya La Liga,Espanol,Barcelona,HTFT,2/2,0.48730565416570837,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994018+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya La Liga,Espanol,Barcelona,AH -0.5,away_plus_0_5,0.8990148638353639,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994018+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya La Liga,Espanol,Barcelona,OU 1.5,over,0.8159242235302461,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994018+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya La Liga,Espanol,Barcelona,OU 2.5,over,0.5998077824945642,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994018+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya La Liga,Espanol,Barcelona,OU 3.5,under,0.6238359250321737,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994018+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya La Liga,Espanol,Barcelona,CORNER 8.5,over,0.538845007592376,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994018+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya La Liga,Espanol,Barcelona,CORNER 9.5,under,0.5928978857623155,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994018+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya La Liga,Espanol,Barcelona,CORNER 10.5,under,0.7109175610592267,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994018+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya Segunda División,Granada,Almeria,1X2,2,0.45397174416442465,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994020+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya Segunda División,Granada,Almeria,BTTS,yes,0.5475457462165878,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994020+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya Segunda División,Granada,Almeria,HTFT,2/2,0.2670227598606206,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994020+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya Segunda División,Granada,Almeria,AH -0.5,away_plus_0_5,0.705736049479395,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994020+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya Segunda División,Granada,Almeria,OU 1.5,over,0.7575941848060023,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994020+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya Segunda División,Granada,Almeria,OU 2.5,over,0.5148734869078196,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994020+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya Segunda División,Granada,Almeria,OU 3.5,under,0.7063947126250856,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994020+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya Segunda División,Granada,Almeria,CORNER 8.5,over,0.597846407852201,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994020+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya Segunda División,Granada,Almeria,CORNER 9.5,under,0.5326820998267279,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994020+03:00,poisson-baseline-v3.0
+2027-01-02,23:00,İspanya Segunda División,Granada,Almeria,CORNER 10.5,under,0.6555964445577193,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994020+03:00,poisson-baseline-v3.0
+2027-01-02,22:45,İtalya Serie A,Monza,Milan,1X2,2,0.5171244495504408,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994008+03:00,poisson-baseline-v3.0
+2027-01-02,22:45,İtalya Serie A,Monza,Milan,BTTS,yes,0.5263669597504834,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994008+03:00,poisson-baseline-v3.0
+2027-01-02,22:45,İtalya Serie A,Monza,Milan,HTFT,2/2,0.3106594089891976,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994008+03:00,poisson-baseline-v3.0
+2027-01-02,22:45,İtalya Serie A,Monza,Milan,AH -0.5,away_plus_0_5,0.7608836892938802,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994008+03:00,poisson-baseline-v3.0
+2027-01-02,22:45,İtalya Serie A,Monza,Milan,OU 1.5,over,0.753335674363537,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994008+03:00,poisson-baseline-v3.0
+2027-01-02,22:45,İtalya Serie A,Monza,Milan,OU 2.5,over,0.5090757075605474,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994008+03:00,poisson-baseline-v3.0
+2027-01-02,22:45,İtalya Serie A,Monza,Milan,OU 3.5,under,0.7116570314591819,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994008+03:00,poisson-baseline-v3.0
+2027-01-02,22:45,İtalya Serie A,Monza,Milan,CORNER 8.5,under,0.6331867005025968,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994008+03:00,poisson-baseline-v3.0
+2027-01-02,22:45,İtalya Serie A,Monza,Milan,CORNER 9.5,under,0.7520902217121289,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994008+03:00,poisson-baseline-v3.0
+2027-01-02,22:45,İtalya Serie A,Monza,Milan,CORNER 10.5,under,0.8437450193111432,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994008+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Clermont,Pau FC,1X2,2,0.4096409565911105,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993997+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Clermont,Pau FC,BTTS,yes,0.5120964257242194,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993997+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Clermont,Pau FC,HTFT,2/2,0.23478407124314107,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993997+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Clermont,Pau FC,AH -0.5,away_plus_0_5,0.6766777226127596,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993997+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Clermont,Pau FC,OU 1.5,over,0.7180710175765552,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993997+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Clermont,Pau FC,OU 2.5,under,0.5370671783653004,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993997+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Clermont,Pau FC,OU 3.5,under,0.7519248981744411,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993997+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Clermont,Pau FC,CORNER 8.5,under,0.5288413854979152,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993997+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Clermont,Pau FC,CORNER 9.5,under,0.6583780291673982,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993997+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Clermont,Pau FC,CORNER 10.5,under,0.7679444402711693,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993997+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dijon,Nantes,1X2,1,0.40589332263254685,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993999+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dijon,Nantes,BTTS,yes,0.514316855009784,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993999+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dijon,Nantes,HTFT,1/1,0.2324367305789959,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993999+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dijon,Nantes,AH -0.5,away_plus_0_5,0.5941066773674532,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993999+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dijon,Nantes,OU 1.5,over,0.7198718422428413,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993999+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dijon,Nantes,OU 2.5,under,0.5347883836038203,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993999+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dijon,Nantes,OU 3.5,under,0.7500024785697249,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993999+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dijon,Nantes,CORNER 8.5,over,0.5583777482287909,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993999+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dijon,Nantes,CORNER 9.5,under,0.5732945513075798,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993999+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dijon,Nantes,CORNER 10.5,under,0.6932103955282031,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993999+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dunkerque,Boulogne,1X2,X,0.3661814939962459,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994001+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dunkerque,Boulogne,BTTS,no,0.7253117133294231,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994001+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dunkerque,Boulogne,HTFT,X/X,0.2939919069272186,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994001+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dunkerque,Boulogne,AH -0.5,away_plus_0_5,0.6375791456810649,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994001+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dunkerque,Boulogne,OU 1.5,under,0.5589741319222152,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994001+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dunkerque,Boulogne,OU 2.5,under,0.8097073939156563,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994001+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dunkerque,Boulogne,OU 3.5,under,0.9347873354185948,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994001+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dunkerque,Boulogne,CORNER 8.5,over,0.5768003204943971,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994001+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dunkerque,Boulogne,CORNER 9.5,under,0.5545068987501869,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994001+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Dunkerque,Boulogne,CORNER 10.5,under,0.675966076551427,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994001+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Grenoble,Sochaux,1X2,1,0.40096094930639853,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994003+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Grenoble,Sochaux,BTTS,no,0.6575874393842225,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994003+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Grenoble,Sochaux,HTFT,X/X,0.24548003260524914,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994003+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Grenoble,Sochaux,AH -0.5,away_plus_0_5,0.5990390506936014,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994003+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Grenoble,Sochaux,OU 1.5,over,0.5321960071966108,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994003+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Grenoble,Sochaux,OU 2.5,under,0.7350708018340666,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994003+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Grenoble,Sochaux,OU 3.5,under,0.8939491037219577,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994003+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Grenoble,Sochaux,CORNER 8.5,over,0.597846407852201,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994003+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Grenoble,Sochaux,CORNER 9.5,under,0.5326820998267279,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994003+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Grenoble,Sochaux,CORNER 10.5,under,0.6555964445577193,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994003+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Montpellier,Guingamp,1X2,1,0.5173590159674625,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994004+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Montpellier,Guingamp,BTTS,no,0.5449194320689459,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994004+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Montpellier,Guingamp,HTFT,1/1,0.30556210614212675,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994004+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Montpellier,Guingamp,AH -0.5,home_minus_0_5,0.5173590159674625,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994004+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Montpellier,Guingamp,OU 1.5,over,0.687512038109612,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994004+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Montpellier,Guingamp,OU 2.5,under,0.5745463135123556,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994004+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Montpellier,Guingamp,OU 3.5,under,0.7825780511771957,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994004+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Montpellier,Guingamp,CORNER 8.5,over,0.5165983164827788,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994004+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Montpellier,Guingamp,CORNER 9.5,under,0.6148350310679116,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994004+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Montpellier,Guingamp,CORNER 10.5,under,0.7303868491228934,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994004+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Rodez,Red Star,1X2,2,0.43327765794744555,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994006+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Rodez,Red Star,BTTS,yes,0.6410618653830877,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994006+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Rodez,Red Star,HTFT,2/2,0.25853357303208446,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994006+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Rodez,Red Star,AH -0.5,away_plus_0_5,0.6642665921553426,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994006+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Rodez,Red Star,OU 1.5,over,0.8341970894075718,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994006+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Rodez,Red Star,OU 2.5,over,0.6287900048580592,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994006+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Rodez,Red Star,OU 3.5,under,0.5931857188846963,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994006+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Rodez,Red Star,CORNER 8.5,over,0.597846407852201,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994006+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Rodez,Red Star,CORNER 9.5,under,0.5326820998267279,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994006+03:00,poisson-baseline-v3.0
+2027-01-02,21:00,Fransa Ligue 2,Rodez,Red Star,CORNER 10.5,under,0.6555964445577193,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.994006+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İngiltere Premier League,Bournemouth,Aston Villa,1X2,1,0.36765477659393364,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993991+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İngiltere Premier League,Bournemouth,Aston Villa,BTTS,yes,0.5192416955978809,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993991+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İngiltere Premier League,Bournemouth,Aston Villa,HTFT,1/1,0.20785741270684777,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993991+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İngiltere Premier League,Bournemouth,Aston Villa,AH -0.5,away_plus_0_5,0.6323452234060664,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993991+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İngiltere Premier League,Bournemouth,Aston Villa,OU 1.5,over,0.7228333441474678,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993991+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İngiltere Premier League,Bournemouth,Aston Villa,OU 2.5,under,0.5310232756853629,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993991+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İngiltere Premier League,Bournemouth,Aston Villa,OU 3.5,under,0.746811287487051,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993991+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İngiltere Premier League,Bournemouth,Aston Villa,CORNER 8.5,over,0.6624692015616556,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993991+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İngiltere Premier League,Bournemouth,Aston Villa,CORNER 9.5,over,0.5368466284868239,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993991+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İngiltere Premier League,Bournemouth,Aston Villa,CORNER 10.5,under,0.588252517200196,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993991+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya La Liga,Sociedad,Osasuna,1X2,1,0.5511315207426288,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993993+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya La Liga,Sociedad,Osasuna,BTTS,yes,0.6957871318933563,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993993+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya La Liga,Sociedad,Osasuna,HTFT,1/1,0.3489563685432977,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993993+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya La Liga,Sociedad,Osasuna,AH -0.5,home_minus_0_5,0.5511315207426288,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993993+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya La Liga,Sociedad,Osasuna,OU 1.5,over,0.8897833962757812,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993993+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya La Liga,Sociedad,Osasuna,OU 2.5,over,0.7257366911277208,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993993+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya La Liga,Sociedad,Osasuna,OU 3.5,over,0.5197469886016562,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993993+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya La Liga,Sociedad,Osasuna,CORNER 8.5,over,0.6671803212492811,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993993+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya La Liga,Sociedad,Osasuna,CORNER 9.5,over,0.5420702855281477,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993993+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya La Liga,Sociedad,Osasuna,CORNER 10.5,under,0.5830397501929856,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993993+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya Segunda División,Valladolid,Burgos,1X2,1,0.5234802615200298,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993995+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya Segunda División,Valladolid,Burgos,BTTS,yes,0.5512790932719396,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993995+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya Segunda División,Valladolid,Burgos,HTFT,1/1,0.3171845624930348,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993995+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya Segunda División,Valladolid,Burgos,AH -0.5,home_minus_0_5,0.5234802615200298,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993995+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya Segunda División,Valladolid,Burgos,OU 1.5,over,0.7766761173998351,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993995+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya Segunda División,Valladolid,Burgos,OU 2.5,over,0.5414915777461441,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993995+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya Segunda División,Valladolid,Burgos,OU 3.5,under,0.6816377224122561,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993995+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya Segunda División,Valladolid,Burgos,CORNER 8.5,over,0.6132912224027584,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993995+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya Segunda División,Valladolid,Burgos,CORNER 9.5,under,0.5164153405532241,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993995+03:00,poisson-baseline-v3.0
+2027-01-02,20:30,İspanya Segunda División,Valladolid,Burgos,CORNER 10.5,under,0.6401770193737241,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993995+03:00,poisson-baseline-v3.0
+2027-01-02,20:00,İtalya Serie A,Roma,Frosinone,1X2,1,0.71794913390345,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993990+03:00,poisson-baseline-v3.0
+2027-01-02,20:00,İtalya Serie A,Roma,Frosinone,BTTS,yes,0.558187473424297,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993990+03:00,poisson-baseline-v3.0
+2027-01-02,20:00,İtalya Serie A,Roma,Frosinone,HTFT,1/1,0.4809000656177508,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993990+03:00,poisson-baseline-v3.0
+2027-01-02,20:00,İtalya Serie A,Roma,Frosinone,AH -0.5,home_minus_0_5,0.71794913390345,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993990+03:00,poisson-baseline-v3.0
+2027-01-02,20:00,İtalya Serie A,Roma,Frosinone,OU 1.5,over,0.8590590538908106,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993990+03:00,poisson-baseline-v3.0
+2027-01-02,20:00,İtalya Serie A,Roma,Frosinone,OU 2.5,over,0.6703702532871677,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993990+03:00,poisson-baseline-v3.0
+2027-01-02,20:00,İtalya Serie A,Roma,Frosinone,OU 3.5,under,0.5468099336458518,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993990+03:00,poisson-baseline-v3.0
+2027-01-02,20:00,İtalya Serie A,Roma,Frosinone,CORNER 8.5,over,0.7528791615574343,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993990+03:00,poisson-baseline-v3.0
+2027-01-02,20:00,İtalya Serie A,Roma,Frosinone,CORNER 9.5,over,0.641131347580401,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993990+03:00,poisson-baseline-v3.0
+2027-01-02,20:00,İtalya Serie A,Roma,Frosinone,CORNER 10.5,over,0.5200712157719484,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993990+03:00,poisson-baseline-v3.0
+2027-01-02,19:00,Fransa Ligue 1,Brest,Marseille,1X2,2,0.37906814087811597,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993988+03:00,poisson-baseline-v3.0
+2027-01-02,19:00,Fransa Ligue 1,Brest,Marseille,BTTS,yes,0.5686758125897448,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993988+03:00,poisson-baseline-v3.0
+2027-01-02,19:00,Fransa Ligue 1,Brest,Marseille,HTFT,2/2,0.21788867919910654,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993988+03:00,poisson-baseline-v3.0
+2027-01-02,19:00,Fransa Ligue 1,Brest,Marseille,AH -0.5,away_plus_0_5,0.6315478702429108,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993988+03:00,poisson-baseline-v3.0
+2027-01-02,19:00,Fransa Ligue 1,Brest,Marseille,OU 1.5,over,0.7699229445376947,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993988+03:00,poisson-baseline-v3.0
+2027-01-02,19:00,Fransa Ligue 1,Brest,Marseille,OU 2.5,over,0.5319494456573062,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993988+03:00,poisson-baseline-v3.0
+2027-01-02,19:00,Fransa Ligue 1,Brest,Marseille,OU 3.5,under,0.6906264681158092,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993988+03:00,poisson-baseline-v3.0
+2027-01-02,19:00,Fransa Ligue 1,Brest,Marseille,CORNER 8.5,under,0.5003105753914392,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993988+03:00,poisson-baseline-v3.0
+2027-01-02,19:00,Fransa Ligue 1,Brest,Marseille,CORNER 9.5,under,0.6312348862366272,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993988+03:00,poisson-baseline-v3.0
+2027-01-02,19:00,Fransa Ligue 1,Brest,Marseille,CORNER 10.5,under,0.7447026223024568,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993988+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya La Liga,Levante,Valencia,1X2,2,0.44874948884466836,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993984+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya La Liga,Levante,Valencia,BTTS,yes,0.672009324596173,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993984+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya La Liga,Levante,Valencia,HTFT,2/2,0.2712789817811286,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993984+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya La Liga,Levante,Valencia,AH -0.5,away_plus_0_5,0.6709516733580232,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993984+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya La Liga,Levante,Valencia,OU 1.5,over,0.8590161596802874,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993984+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya La Liga,Levante,Valencia,OU 2.5,over,0.6702962008533802,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993984+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya La Liga,Levante,Valencia,OU 3.5,under,0.5468951629093333,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993984+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya La Liga,Levante,Valencia,CORNER 8.5,over,0.6481047206916157,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993984+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya La Liga,Levante,Valencia,CORNER 9.5,over,0.5210527478565858,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993984+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya La Liga,Levante,Valencia,CORNER 10.5,under,0.6038816920978602,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993984+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya Segunda División,Girona,Sabadell,1X2,1,0.6056138668324399,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993986+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya Segunda División,Girona,Sabadell,BTTS,no,0.6392709628828702,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993986+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya Segunda División,Girona,Sabadell,HTFT,1/1,0.3647111381767033,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993986+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya Segunda División,Girona,Sabadell,AH -0.5,home_minus_0_5,0.6056138668324399,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993986+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya Segunda División,Girona,Sabadell,OU 1.5,over,0.63862074131675,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993986+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya Segunda División,Girona,Sabadell,OU 2.5,under,0.6301565060767442,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993986+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya Segunda División,Girona,Sabadell,OU 3.5,under,0.8247760399027784,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993986+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya Segunda División,Girona,Sabadell,CORNER 8.5,over,0.6203940369495254,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993986+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya Segunda División,Girona,Sabadell,CORNER 9.5,under,0.5088620601463584,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993986+03:00,poisson-baseline-v3.0
+2027-01-02,18:15,İspanya Segunda División,Girona,Sabadell,CORNER 10.5,under,0.6329479133584069,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993986+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Cambridge,Mansfield,1X2,1,0.4334012193218588,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993969+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Cambridge,Mansfield,BTTS,yes,0.6155732157031126,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993969+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Cambridge,Mansfield,HTFT,1/1,0.25706286368589126,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993969+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Cambridge,Mansfield,AH -0.5,away_plus_0_5,0.5665987806781412,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993969+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Cambridge,Mansfield,OU 1.5,over,0.8137081211556535,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993969+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Cambridge,Mansfield,OU 2.5,over,0.596376636644292,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993969+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Cambridge,Mansfield,OU 3.5,under,0.627377514574115,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993969+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Cambridge,Mansfield,CORNER 8.5,over,0.6990470750737829,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993969+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Cambridge,Mansfield,CORNER 9.5,over,0.5779888427437999,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993969+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Cambridge,Mansfield,CORNER 10.5,under,0.5466002546958075,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993969+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Plymouth,Luton,1X2,2,0.5392611452382976,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993971+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Plymouth,Luton,BTTS,yes,0.6617273107201528,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993971+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Plymouth,Luton,HTFT,2/2,0.3372263858191347,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993971+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Plymouth,Luton,AH -0.5,away_plus_0_5,0.7483928056508629,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993971+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Plymouth,Luton,OU 1.5,over,0.8651432741481626,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993971+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Plymouth,Luton,OU 2.5,over,0.6809604479720504,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993971+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Plymouth,Luton,OU 3.5,under,0.5345207980457132,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993971+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Plymouth,Luton,CORNER 8.5,over,0.6671803212492811,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993971+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Plymouth,Luton,CORNER 9.5,over,0.5420702855281477,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993971+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Plymouth,Luton,CORNER 10.5,under,0.5830397501929856,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993971+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Stockport,Burton,1X2,1,0.6059485491625093,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993973+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Stockport,Burton,BTTS,yes,0.6540915648635965,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993973+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Stockport,Burton,HTFT,1/1,0.38977169813574664,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993973+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Stockport,Burton,AH -0.5,home_minus_0_5,0.6059485491625093,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993973+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Stockport,Burton,OU 1.5,over,0.8760911973423967,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993973+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Stockport,Burton,OU 2.5,over,0.700465823240957,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993973+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Stockport,Burton,OU 3.5,under,0.5113511671450149,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993973+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Stockport,Burton,CORNER 8.5,over,0.6334016202063272,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993973+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Stockport,Burton,CORNER 9.5,over,0.5050907395321969,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993973+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere League One,Stockport,Burton,CORNER 10.5,under,0.6194777404556048,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993973+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Arsenal,Ipswich,1X2,1,0.8000943007057855,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993975+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Arsenal,Ipswich,BTTS,no,0.5149216125923831,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993975+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Arsenal,Ipswich,HTFT,1/1,0.5590594076805212,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993975+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Arsenal,Ipswich,AH -0.5,home_minus_0_5,0.8000943007057855,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993975+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Arsenal,Ipswich,OU 1.5,over,0.8653001439755232,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993975+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Arsenal,Ipswich,OU 2.5,over,0.6812357969819616,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993975+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Arsenal,Ipswich,OU 3.5,under,0.5341985900099966,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993975+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Arsenal,Ipswich,CORNER 8.5,over,0.5768003204943971,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993975+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Arsenal,Ipswich,CORNER 9.5,under,0.5545068987501869,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993975+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Arsenal,Ipswich,CORNER 10.5,under,0.675966076551427,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993975+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Brentford,Crystal Palace,1X2,1,0.718969609220463,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993977+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Brentford,Crystal Palace,BTTS,yes,0.5335956227335593,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993977+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Brentford,Crystal Palace,HTFT,1/1,0.4796011348771846,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993977+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Brentford,Crystal Palace,AH -0.5,home_minus_0_5,0.718969609220463,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993977+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Brentford,Crystal Palace,OU 1.5,over,0.8445207426712172,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993977+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Brentford,Crystal Palace,OU 2.5,over,0.6457389252116629,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993977+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Brentford,Crystal Palace,OU 3.5,under,0.5746340487642652,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993977+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Brentford,Crystal Palace,CORNER 8.5,over,0.7163618479022691,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993977+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Brentford,Crystal Palace,CORNER 9.5,over,0.5979479087766515,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993977+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Brentford,Crystal Palace,CORNER 10.5,under,0.5258933358922235,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993977+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Liverpool,Coventry,1X2,1,0.643381044361767,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993979+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Liverpool,Coventry,BTTS,no,0.5987086004103248,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993979+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Liverpool,Coventry,HTFT,1/1,0.39927437173850866,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993979+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Liverpool,Coventry,AH -0.5,home_minus_0_5,0.643381044361767,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993979+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Liverpool,Coventry,OU 1.5,over,0.6998357782078068,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993979+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Liverpool,Coventry,OU 2.5,under,0.5596973121641232,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993979+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Liverpool,Coventry,OU 3.5,under,0.7706496866721697,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993979+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Liverpool,Coventry,CORNER 8.5,over,0.7390823688318758,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993979+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Liverpool,Coventry,CORNER 9.5,over,0.624636573548294,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993979+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Liverpool,Coventry,CORNER 10.5,over,0.502322629838966,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993979+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Nott'm Forest,Fulham,1X2,1,0.4704727577938532,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993981+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Nott'm Forest,Fulham,BTTS,no,0.682817169447714,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993981+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Nott'm Forest,Fulham,HTFT,1/1,0.26270303957177443,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993981+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Nott'm Forest,Fulham,AH -0.5,away_plus_0_5,0.5295272422061468,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993981+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Nott'm Forest,Fulham,OU 1.5,over,0.5234139676097334,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993981+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Nott'm Forest,Fulham,OU 2.5,under,0.7428375485343579,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993981+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Nott'm Forest,Fulham,OU 3.5,under,0.8985284284224471,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993981+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Nott'm Forest,Fulham,CORNER 8.5,over,0.5606988448417197,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993981+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Nott'm Forest,Fulham,CORNER 9.5,under,0.5709435207559331,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993981+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Nott'm Forest,Fulham,CORNER 10.5,under,0.6910671793637915,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993981+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Sunderland,Hull,1X2,2,0.4713700844246555,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993982+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Sunderland,Hull,BTTS,no,0.5958959569605535,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993982+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Sunderland,Hull,HTFT,2/2,0.26942433810072475,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993982+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Sunderland,Hull,AH -0.5,away_plus_0_5,0.7605227565922146,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993982+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Sunderland,Hull,OU 1.5,over,0.6201784853884018,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993982+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Sunderland,Hull,OU 2.5,under,0.6498482267764385,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993982+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Sunderland,Hull,OU 3.5,under,0.8387946322849631,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993982+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Sunderland,Hull,CORNER 8.5,over,0.6624692015616559,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993982+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Sunderland,Hull,CORNER 9.5,over,0.5368466284868243,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993982+03:00,poisson-baseline-v3.0
+2027-01-02,18:00,İngiltere Premier League,Sunderland,Hull,CORNER 10.5,under,0.5882525172001954,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993982+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Fiorentina,Lazio,1X2,2,0.707105923052874,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993965+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Fiorentina,Lazio,BTTS,yes,0.5234223527367168,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993965+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Fiorentina,Lazio,HTFT,2/2,0.4673753414917431,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993965+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Fiorentina,Lazio,AH -0.5,away_plus_0_5,0.8800673784323645,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993965+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Fiorentina,Lazio,OU 1.5,over,0.8316771402252371,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993965+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Fiorentina,Lazio,OU 2.5,over,0.6247176543850474,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993965+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Fiorentina,Lazio,OU 3.5,under,0.5975731327525711,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993965+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Fiorentina,Lazio,CORNER 8.5,over,0.7077870279151766,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993965+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Fiorentina,Lazio,CORNER 9.5,over,0.5880234765186239,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993965+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Fiorentina,Lazio,CORNER 10.5,under,0.5362312080552994,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993965+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Torino,Venezia,1X2,1,0.5685506844105483,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993967+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Torino,Venezia,BTTS,yes,0.5272352182409781,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993967+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Torino,Venezia,HTFT,1/1,0.3496241074234605,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993967+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Torino,Venezia,AH -0.5,home_minus_0_5,0.5685506844105483,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993967+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Torino,Venezia,OU 1.5,over,0.7711623266654163,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993967+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Torino,Venezia,OU 2.5,over,0.5336904988339328,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993967+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Torino,Venezia,OU 3.5,under,0.6889959417362695,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993967+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Torino,Venezia,CORNER 8.5,over,0.6183716109369051,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993967+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Torino,Venezia,CORNER 9.5,under,0.5110174410799572,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993967+03:00,poisson-baseline-v3.0
+2027-01-02,17:00,İtalya Serie A,Torino,Venezia,CORNER 10.5,under,0.6350152825961168,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993967+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya La Liga,Vallecano,Ath Madrid,1X2,2,0.5721594095000493,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993961+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya La Liga,Vallecano,Ath Madrid,BTTS,yes,0.682025855857705,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993961+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya La Liga,Vallecano,Ath Madrid,HTFT,2/2,0.3645246397755475,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993961+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya La Liga,Vallecano,Ath Madrid,AH -0.5,away_plus_0_5,0.7692364089042523,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993961+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya La Liga,Vallecano,Ath Madrid,OU 1.5,over,0.8853844115351296,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993961+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya La Liga,Vallecano,Ath Madrid,OU 2.5,over,0.7175060056354033,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993961+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya La Liga,Vallecano,Ath Madrid,OU 3.5,over,0.5094801991524015,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993961+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya La Liga,Vallecano,Ath Madrid,CORNER 8.5,over,0.8029237839704448,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993961+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya La Liga,Vallecano,Ath Madrid,CORNER 9.5,over,0.7029478380162921,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993961+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya La Liga,Vallecano,Ath Madrid,CORNER 10.5,over,0.5888086330519678,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993961+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya Segunda División,Eibar,Sociedad B,1X2,1,0.5615972229228647,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993963+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya Segunda División,Eibar,Sociedad B,BTTS,yes,0.5995913901449248,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993963+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya Segunda División,Eibar,Sociedad B,HTFT,1/1,0.3498534852220318,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993963+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya Segunda División,Eibar,Sociedad B,AH -0.5,home_minus_0_5,0.5615972229228647,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993963+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya Segunda División,Eibar,Sociedad B,OU 1.5,over,0.8260390998019479,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993963+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya Segunda División,Eibar,Sociedad B,OU 2.5,over,0.6156953552846254,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993963+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya Segunda División,Eibar,Sociedad B,OU 3.5,under,0.6071985951598605,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993963+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya Segunda División,Eibar,Sociedad B,CORNER 8.5,over,0.6946156174358423,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993963+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya Segunda División,Eibar,Sociedad B,CORNER 9.5,over,0.5729316626244167,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993963+03:00,poisson-baseline-v3.0
+2027-01-02,16:00,İspanya Segunda División,Eibar,Sociedad B,CORNER 10.5,under,0.5517943910572946,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993963+03:00,poisson-baseline-v3.0
+2027-01-02,15:30,İngiltere Premier League,Brighton,Man United,1X2,1,0.7334911512699633,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993958+03:00,poisson-baseline-v3.0
+2027-01-02,15:30,İngiltere Premier League,Brighton,Man United,BTTS,no,0.5866558010765934,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993958+03:00,poisson-baseline-v3.0
+2027-01-02,15:30,İngiltere Premier League,Brighton,Man United,HTFT,1/1,0.48196774167243467,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993958+03:00,poisson-baseline-v3.0
+2027-01-02,15:30,İngiltere Premier League,Brighton,Man United,AH -0.5,home_minus_0_5,0.7334911512699633,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993958+03:00,poisson-baseline-v3.0
+2027-01-02,15:30,İngiltere Premier League,Brighton,Man United,OU 1.5,over,0.7717128047200056,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993958+03:00,poisson-baseline-v3.0
+2027-01-02,15:30,İngiltere Premier League,Brighton,Man United,OU 2.5,over,0.534465254450192,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993958+03:00,poisson-baseline-v3.0
+2027-01-02,15:30,İngiltere Premier League,Brighton,Man United,OU 3.5,under,0.6882690022731605,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993958+03:00,poisson-baseline-v3.0
+2027-01-02,15:30,İngiltere Premier League,Brighton,Man United,CORNER 8.5,over,0.6624692015616559,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993958+03:00,poisson-baseline-v3.0
+2027-01-02,15:30,İngiltere Premier League,Brighton,Man United,CORNER 9.5,over,0.5368466284868243,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993958+03:00,poisson-baseline-v3.0
+2027-01-02,15:30,İngiltere Premier League,Brighton,Man United,CORNER 10.5,under,0.5882525172001954,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993958+03:00,poisson-baseline-v3.0
+2027-01-02,14:30,İtalya Serie A,Cagliari,Genoa,1X2,1,0.4132281003104428,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993952+03:00,poisson-baseline-v3.0
+2027-01-02,14:30,İtalya Serie A,Cagliari,Genoa,BTTS,no,0.7259971762884848,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993952+03:00,poisson-baseline-v3.0
+2027-01-02,14:30,İtalya Serie A,Cagliari,Genoa,HTFT,X/X,0.28539863826584827,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993952+03:00,poisson-baseline-v3.0
+2027-01-02,14:30,İtalya Serie A,Cagliari,Genoa,AH -0.5,away_plus_0_5,0.5867718996895572,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993952+03:00,poisson-baseline-v3.0
+2027-01-02,14:30,İtalya Serie A,Cagliari,Genoa,OU 1.5,under,0.5481957395908261,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993952+03:00,poisson-baseline-v3.0
+2027-01-02,14:30,İtalya Serie A,Cagliari,Genoa,OU 2.5,under,0.8015550955428211,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993952+03:00,poisson-baseline-v3.0
+2027-01-02,14:30,İtalya Serie A,Cagliari,Genoa,OU 3.5,under,0.9306764873231949,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993952+03:00,poisson-baseline-v3.0
+2027-01-02,14:30,İtalya Serie A,Cagliari,Genoa,CORNER 8.5,over,0.603028053214388,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993952+03:00,poisson-baseline-v3.0
+2027-01-02,14:30,İtalya Serie A,Cagliari,Genoa,CORNER 9.5,under,0.5272485816133492,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993952+03:00,poisson-baseline-v3.0
+2027-01-02,14:30,İtalya Serie A,Cagliari,Genoa,CORNER 10.5,under,0.6504685653879174,,Bekleyen/eşleşmeyen,,,,2027-01-02T07:53:37.993952+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,1X2,1,0.7064537537810731,1,Doğru,3–1,3–0,10,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,BTTS,no,0.6884241825520969,yes,Yanlış,3–1,3–0,10,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,HTFT,1/1,0.44577965801754676,1/1,Doğru,3–1,3–0,10,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,AH -0.5,home_minus_0_5,0.7064537537810731,home_minus_0_5,Doğru,3–1,3–0,10,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,OU 1.5,over,0.6670025504904152,over,Doğru,3–1,3–0,10,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,OU 2.5,under,0.5984986094940754,over,Yanlış,3–1,3–0,10,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,OU 3.5,under,0.8012290840627608,over,Yanlış,3–1,3–0,10,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,CORNER 8.5,over,0.6577193219376577,over,Doğru,3–1,3–0,10,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,CORNER 9.5,over,0.5316019846219716,over,Doğru,3–1,3–0,10,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,23:00,İngiltere Premier League,Leeds,Everton,CORNER 10.5,under,0.5934643748827504,under,Doğru,3–1,3–0,10,2027-01-01T08:04:27.868970+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,1X2,2,0.4373450465959483,1,Yanlış,4–2,0–2,11,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,BTTS,yes,0.609881249216691,yes,Doğru,4–2,0–2,11,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,HTFT,2/2,0.25943784237697926,2/1,Yanlış,4–2,0–2,11,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,AH -0.5,away_plus_0_5,0.6755469244308854,home_minus_0_5,Yanlış,4–2,0–2,11,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,OU 1.5,over,0.8093994439528422,over,Doğru,4–2,0–2,11,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,OU 2.5,over,0.5897553777753415,over,Doğru,4–2,0–2,11,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,OU 3.5,under,0.6341609459511615,over,Yanlış,4–2,0–2,11,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,CORNER 8.5,over,0.6671803212492811,over,Doğru,4–2,0–2,11,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,CORNER 9.5,over,0.5420702855281477,over,Doğru,4–2,0–2,11,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
+2027-01-01,20:30,İngiltere Championship,Burnley,Sheffield United,CORNER 10.5,under,0.5830397501929856,over,Yanlış,4–2,0–2,11,2027-01-01T08:04:27.868968+03:00,poisson-baseline-v3.0
 2027-01-01,18:00,İngiltere Championship,Birmingham,Portsmouth,1X2,1,0.44702196461623667,1,Doğru,2–1,0–1,9,2027-01-01T08:04:27.868930+03:00,poisson-baseline-v3.0
 2027-01-01,18:00,İngiltere Championship,Birmingham,Portsmouth,BTTS,yes,0.5716646852878431,yes,Doğru,2–1,0–1,9,2027-01-01T08:04:27.868930+03:00,poisson-baseline-v3.0
 2027-01-01,18:00,İngiltere Championship,Birmingham,Portsmouth,HTFT,1/1,0.26374700089169795,2/1,Yanlış,2–1,0–1,9,2027-01-01T08:04:27.868930+03:00,poisson-baseline-v3.0

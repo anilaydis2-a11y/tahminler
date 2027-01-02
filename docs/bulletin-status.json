@@ -1,139 +1,16 @@
 {
   "window": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03",
     "2027-01-04"
   ],
   "counts": {
-    "2027-01-01": 1,
     "2027-01-02": 35,
     "2027-01-03": 23,
     "2027-01-04": 7
   },
   "external_completeness_verified": false,
   "notes": [
-    {
-      "date": "2027-01-02",
-      "sources": [
-        "2027-01-01: 37 API kaydi",
-        "2027-01-02: 54 API kaydi"
-      ],
-      "leagues": [
-        {
-          "league": "Türkiye Süper Lig",
-          "history": 1483,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "Almanya Bundesliga",
-          "history": 1349,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "Almanya Bundesliga 2",
-          "history": 1368,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "İtalya Serie A",
-          "history": 1680,
-          "fixtures": 5,
-          "usable": 5,
-          "source_notes": "Kayitli API testi",
-          "status": "ok"
-        },
-        {
-          "league": "İtalya Serie B",
-          "history": 1710,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "İngiltere Premier League",
-          "history": 1700,
-          "fixtures": 7,
-          "usable": 7,
-          "source_notes": "Kayitli API testi",
-          "status": "ok"
-        },
-        {
-          "league": "İngiltere Championship",
-          "history": 2496,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        },
-        {
-          "league": "İngiltere League One",
-          "history": 2464,
-          "fixtures": 3,
-          "usable": 3,
-          "source_notes": "Kayitli API testi",
-          "status": "ok"
-        },
-        {
-          "league": "İspanya La Liga",
-          "history": 1692,
-          "fixtures": 4,
-          "usable": 4,
-          "source_notes": "Kayitli API testi; Eslesmedi: Rayo Vallecano - Atlético Madrid; Eslesmedi: Real Sociedad - Osasuna; Eslesmedi: Espanyol - Barcelona",
-          "status": "ok"
-        },
-        {
-          "league": "İspanya Segunda División",
-          "history": 2057,
-          "fixtures": 4,
-          "usable": 4,
-          "source_notes": "Kayitli API testi; Eslesmedi: Real Valladolid - Burgos CF",
-          "status": "ok"
-        },
-        {
-          "league": "Fransa Ligue 1",
-          "history": 1424,
-          "fixtures": 5,
-          "usable": 5,
-          "source_notes": "Kayitli API testi",
-          "status": "ok"
-        },
-        {
-          "league": "Fransa Ligue 2",
-          "history": 1504,
-          "fixtures": 6,
-          "usable": 6,
-          "source_notes": "Kayitli API testi",
-          "status": "ok"
-        },
-        {
-          "league": "Portekiz Primeira Liga",
-          "history": 1365,
-          "fixtures": 1,
-          "usable": 1,
-          "source_notes": "Kayitli API testi",
-          "status": "ok"
-        },
-        {
-          "league": "Hollanda Eredivisie",
-          "history": 1375,
-          "fixtures": 0,
-          "usable": 0,
-          "source_notes": "Kayitli API testi",
-          "status": "gunluk fikstur yok"
-        }
-      ]
-    },
     {
       "date": "2027-01-03",
       "sources": [

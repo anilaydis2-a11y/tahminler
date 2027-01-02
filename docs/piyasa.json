@@ -1,319 +1,1398 @@
 {
-  "day": "2027-01-01",
-  "generated": "2027-01-01T23:04:04+03:00",
+  "day": "2027-01-02",
+  "generated": "2027-01-02T08:02:28+03:00",
   "preview": false,
   "matches": [
     {
-      "date": "2027-01-01",
-      "time": "23:00",
-      "league_code": "E0",
-      "home": "Leeds",
-      "away": "Everton",
-      "started": true,
+      "date": "2027-01-02",
+      "time": "14:30",
+      "league_code": "I1",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "started": false,
       "rows": [
         {
-          "site": "Bilyoner",
-          "market": "Maç sonucu",
-          "option": "1",
-          "unit": "adet",
-          "value": 6790,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "Bilyoner",
-          "market": "2,5 gol",
-          "option": "Üst",
-          "unit": "adet",
-          "value": 2607,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
           "site": "Misli",
-          "market": "Maç sonucu",
-          "option": "1",
+          "market": "Maç Sonucu",
+          "option": "0",
           "unit": "sıra",
-          "value": 1,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "Nesine",
-          "market": "Maç sonucu",
-          "option": "1",
-          "unit": "adet",
-          "value": 19394,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "Nesine",
-          "market": "2,5 gol",
-          "option": "Üst",
-          "unit": "adet",
-          "value": 10205,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "value": 19,
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
           "site": "Nesine",
           "market": "İki yarıda karşılıklı gol",
           "option": "Evet/Evet",
           "unit": "adet",
-          "value": 7249,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "value": 4125,
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
-          "site": "Nesine",
-          "market": "MS&Toplam Gol(1,5)",
-          "option": "1 & Üst",
-          "unit": "adet",
-          "value": 4474,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "Nesine",
+          "site": "İddaa",
           "market": "Karşılıklı gol",
           "option": "Var",
+          "unit": "alt sınır",
+          "value": 600,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Takım Faul",
+          "option": "Cagliari 14+",
           "unit": "adet",
-          "value": 3956,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "value": 92,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Skoru",
+          "option": "diğer",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:30",
+      "league_code": "E0",
+      "home": "Brighton",
+      "away": "Man United",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 2241,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Bilyoner",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 1599,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "3,5 gol",
+          "option": "Üst",
+          "unit": "sıra",
+          "value": 1,
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
           "site": "Nesine",
-          "market": "MS & KG",
-          "option": "1 & Var",
+          "market": "İki yarıda karşılıklı gol",
+          "option": "Evet/Evet",
           "unit": "adet",
-          "value": 3795,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "value": 7381,
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
           "site": "Nesine",
-          "market": "Ev. Gol",
-          "option": "1,5 Üst",
+          "market": "Maç sonucu",
+          "option": "1",
           "unit": "adet",
-          "value": 3594,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "value": 6148,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Nesine",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 5346,
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
           "site": "İddaa",
           "market": "Maç sonucu",
           "option": "1",
           "unit": "alt sınır",
-          "value": 15500,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "value": 3400,
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
           "site": "İddaa",
           "market": "2,5 gol",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 4900,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "value": 2700,
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
           "site": "İddaa",
-          "market": "Maç Sonucu ve Alt/Üst 1.5",
-          "option": "1 ve Üst",
-          "unit": "alt sınır",
-          "value": 4200,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "Maç Sonucu ve Karşılıklı Gol",
-          "option": "1 ve Var",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Brighton 1+Gol, 5+Korner",
           "unit": "alt sınır",
           "value": 2100,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
           "site": "İddaa",
-          "market": "Ev Sahibi Alt/Üst 1.5",
-          "option": "Üst",
+          "market": "Altı/Üstü 2.5 ve Karşılıklı Gol",
+          "option": "Üst ve Var",
           "unit": "alt sınır",
-          "value": 2600,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "Karşılaşma Kombo Bahisleri",
-          "option": "Leeds United 1+Gol, 5+Korner",
-          "unit": "alt sınır",
-          "value": 3000,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "value": 1900,
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
-          "option": "Leeds United 2+Gol, 6+Korner",
+          "option": "Man. United 1+Gol, 5+Korner",
           "unit": "alt sınır",
-          "value": 2600,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "İki yarıda karşılıklı gol",
-          "option": "Evet / Evet",
-          "unit": "alt sınır",
-          "value": 1500,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "value": 1200,
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
           "site": "İddaa",
           "market": "İY/MS",
           "option": "2/1",
           "unit": "alt sınır",
-          "value": 1100,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "value": 800,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "İki yarıda karşılıklı gol",
+          "option": "Evet / Evet",
+          "unit": "alt sınır",
+          "value": 600,
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
           "site": "İddaa",
           "market": "1. Yarı Alt/Üst 1.5",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 700,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "Kaleci Kurtarışı (Uzt. Dahil)",
-          "option": "Toplam 7+",
-          "unit": "alt sınır",
-          "value": 300,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "Oyuncu Kaleyi Bulan Şut Çeker (Uzt. Dahil)",
-          "option": "Dominic Calvert-Lewin 2+",
-          "unit": "adet",
-          "value": 91,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "Oyuncu Şut Çeker (Uzt. Dahil)",
-          "option": "Jack Grealish 2+",
-          "unit": "adet",
-          "value": 75,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "value": 500,
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılıklı gol",
           "option": "Var",
           "unit": "alt sınır",
-          "value": 2400,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "Toplam Gol",
-          "option": "2-3 gol",
-          "unit": "alt sınır",
-          "value": 700,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "Takım Taç Atışı",
-          "option": "Toplam 41+",
-          "unit": "adet",
-          "value": 63,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "value": 1900,
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
           "site": "İddaa",
           "market": "Karşılaşma Kombo Bahisleri",
           "option": "3+Gol, 9+Korner",
           "unit": "alt sınır",
-          "value": 800,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "Maç Skoru",
-          "option": "2:1",
-          "unit": "alt sınır",
-          "value": 200,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "value": 900,
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
           "site": "İddaa",
           "market": "1. Yarı Skoru",
           "option": "2:1",
           "unit": "alt sınır",
-          "value": 200,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "1. Yarı/Maç Sonucu Skorları",
-          "option": "1-0 2-1",
-          "unit": "alt sınır",
           "value": 100,
-          "observed": "2027-01-01T20:02:59+03:00"
-        },
-        {
-          "site": "İddaa",
-          "market": "1. Yarı Toplam Korner Sayısı Alt/Üst 4.5",
-          "option": "Üst",
-          "unit": "alt sınır",
-          "value": 300,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
           "site": "İddaa",
           "market": "Toplam Korner Sayısı Alt/Üst 9.5",
           "option": "Üst",
           "unit": "alt sınır",
-          "value": 300,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "value": 100,
+          "observed": "2027-01-02T08:02:28+03:00"
         },
         {
           "site": "İddaa",
-          "market": "1. Yarı Toplam Korner Sayısı Alt/Üst 3.5",
+          "market": "1. Yarı Toplam Korner Sayısı Alt/Üst 4.5",
           "option": "Üst",
           "unit": "alt sınır",
           "value": 100,
-          "observed": "2027-01-01T20:02:59+03:00"
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Ev Sahibi Toplam Korner Altı/Üstü 5.5",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 84,
+          "observed": "2027-01-02T08:02:28+03:00"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "16:00",
+      "league_code": "SP1",
+      "home": "Vallecano",
+      "away": "Ath Madrid",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "adet",
+          "value": 4540,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Bilyoner",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 1035,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "sıra",
+          "value": 3,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "alt sınır",
+          "value": 13100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 3400,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Alt/Üst 1.5",
+          "option": "2 ve Üst",
+          "unit": "alt sınır",
+          "value": 2700,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Karşılıklı Gol",
+          "option": "2 ve Var",
+          "unit": "alt sınır",
+          "value": 2500,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Deplasman Alt/Üst 1.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 1700,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Alt/Üst 2.5",
+          "option": "2 ve Üst",
+          "unit": "alt sınır",
+          "value": 1000,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "İY/MS",
+          "option": "1/2",
+          "unit": "alt sınır",
+          "value": 1300,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Alt/Üst 1.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 500,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "alt sınır",
+          "value": 1400,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Atl. Madrid 2+Gol, 6+Korner",
+          "unit": "alt sınır",
+          "value": 700,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Atl. Madrid 1+Gol, 5+Korner",
+          "unit": "alt sınır",
+          "value": 600,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "3+Gol, 9+Korner",
+          "unit": "alt sınır",
+          "value": 300,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Skoru",
+          "option": "1:2",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "2:3",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "1:2",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Toplam Korner Sayısı Alt/Üst 4.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Toplam Korner Sayısı Alt/Üst 10.5",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 68,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Kim Daha Çok Korner Kullanır",
+          "option": "2",
+          "unit": "adet",
+          "value": 66,
+          "observed": "2027-01-02T08:02:28+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "16:00",
+      "league_code": "SP2",
+      "home": "Eibar",
+      "away": "Sociedad B",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 1065,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "alt sınır",
+          "value": 2700,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "İY/MS",
+          "option": "2/1",
+          "unit": "alt sınır",
+          "value": 600,
+          "observed": "2027-01-02T08:02:28+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:00",
+      "league_code": "I1",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "adet",
+          "value": 5029,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Bilyoner",
+          "market": "Maç Sonucu ve 1,5 Gol Alt/Üst",
+          "option": "MS 2 ve 1,5 Üst",
+          "unit": "adet",
+          "value": 919,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "sıra",
+          "value": 2,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Nesine",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "adet",
+          "value": 15985,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "alt sınır",
+          "value": 15900,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 4500,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Alt/Üst 1.5",
+          "option": "2 ve Üst",
+          "unit": "alt sınır",
+          "value": 3700,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Karşılıklı Gol",
+          "option": "2 ve Var",
+          "unit": "alt sınır",
+          "value": 2900,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Deplasman Alt/Üst 1.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 2100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Lazio 1+Gol, 5+Korner",
+          "unit": "alt sınır",
+          "value": 1900,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "İY/MS",
+          "option": "1/2",
+          "unit": "alt sınır",
+          "value": 1400,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "İki yarıda karşılıklı gol",
+          "option": "Evet / Evet",
+          "unit": "alt sınır",
+          "value": 600,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Alt/Üst 1.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 500,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Oyuncu Şut Çeker (Uzt. Dahil)",
+          "option": "Mattia Zaccagni 3+",
+          "unit": "adet",
+          "value": 77,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "alt sınır",
+          "value": 1200,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Lazio 2+Gol, 6+Korner",
+          "unit": "alt sınır",
+          "value": 1200,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Özel Bahisleri",
+          "option": "İki Takım da Her Yarı 2+ Korner Kullanır",
+          "unit": "alt sınır",
+          "value": 1000,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Skoru",
+          "option": "1:2",
+          "unit": "alt sınır",
+          "value": 200,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "1:2",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Skoru",
+          "option": "2:2",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Deplasman Toplam Korner Altı/Üstü 4.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Toplam Korner Sayısı Alt/Üst 4.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Toplam Korner Sayısı Alt/Üst 9.5",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 77,
+          "observed": "2027-01-02T08:02:28+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:00",
+      "league_code": "I1",
+      "home": "Torino",
+      "away": "Venezia",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 1500,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "sıra",
+          "value": 17,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Nesine",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 5902,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "alt sınır",
+          "value": 2800,
+          "observed": "2027-01-02T08:02:28+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:00",
+      "league_code": "E0",
+      "home": "Arsenal",
+      "away": "Ipswich",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 936,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 1200,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Arsenal 2+Gol, 6+Korner",
+          "unit": "alt sınır",
+          "value": 800,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Alt/Üst 1.5",
+          "option": "1 ve Üst",
+          "unit": "alt sınır",
+          "value": 800,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Sonucu",
+          "option": "1",
+          "unit": "alt sınır",
+          "value": 700,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Ev Sahibi Her İki Yarıda da Gol Atar",
+          "option": "Evet",
+          "unit": "alt sınır",
+          "value": 500,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Skoru",
+          "option": "diğer",
+          "unit": "alt sınır",
+          "value": 200,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Skoru",
+          "option": "2:0",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Kim Daha Çok Korner Kullanır",
+          "option": "1",
+          "unit": "adet",
+          "value": 82,
+          "observed": "2027-01-02T08:02:28+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:00",
+      "league_code": "E0",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 1788,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "sıra",
+          "value": 10,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Nesine",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 5701,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "alt sınır",
+          "value": 3800,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 1200,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "alt sınır",
+          "value": 700,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Brentford 2+Gol, 6+Korner",
+          "unit": "alt sınır",
+          "value": 500,
+          "observed": "2027-01-02T08:02:28+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:00",
+      "league_code": "E0",
+      "home": "Liverpool",
+      "away": "Coventry",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç Sonucu ve 2,5 Gol Alt/Üst",
+          "option": "MS 1 ve 2,5 Üst",
+          "unit": "adet",
+          "value": 874,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "alt sınır",
+          "value": 2700,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 1000,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Alt/Üst 2.5",
+          "option": "1 ve Üst",
+          "unit": "alt sınır",
+          "value": 1000,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Sonucu ve Alt/Üst 1.5",
+          "option": "1 ve Üst",
+          "unit": "alt sınır",
+          "value": 900,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Liverpool 2+Gol, 6+Korner",
+          "unit": "alt sınır",
+          "value": 800,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Sonucu",
+          "option": "1",
+          "unit": "alt sınır",
+          "value": 700,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Ev Sahibi Her İki Yarıda da Gol Atar",
+          "option": "Evet",
+          "unit": "alt sınır",
+          "value": 500,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç Skoru",
+          "option": "5:1",
+          "unit": "alt sınır",
+          "value": 500,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Skoru",
+          "option": "diğer",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Skoru",
+          "option": "2:0",
+          "unit": "adet",
+          "value": 82,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Kim Daha Çok Korner Kullanır",
+          "option": "1",
+          "unit": "adet",
+          "value": 92,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Toplam Korner Sayısı Alt/Üst 4.5",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 83,
+          "observed": "2027-01-02T08:02:28+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:00",
+      "league_code": "E0",
+      "home": "Nott'm Forest",
+      "away": "Fulham",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 1623,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "sıra",
+          "value": 8,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "alt sınır",
+          "value": 2600,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "alt sınır",
+          "value": 500,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Not. Forest 1+Gol, 5+Korner",
+          "unit": "alt sınır",
+          "value": 600,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "1. Yarı Kim Daha Çok Korner Kullanır",
+          "option": "1",
+          "unit": "adet",
+          "value": 65,
+          "observed": "2027-01-02T08:02:28+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:00",
+      "league_code": "E0",
+      "home": "Sunderland",
+      "away": "Hull",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 1343,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "sıra",
+          "value": 7,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "alt sınır",
+          "value": 800,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Hull City 1+Gol, 5+Korner",
+          "unit": "alt sınır",
+          "value": 500,
+          "observed": "2027-01-02T08:02:28+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:00",
+      "league_code": "E2",
+      "home": "Cambridge",
+      "away": "Mansfield",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:00",
+      "league_code": "E2",
+      "home": "Plymouth",
+      "away": "Luton",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:00",
+      "league_code": "E2",
+      "home": "Stockport",
+      "away": "Burton",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:15",
+      "league_code": "SP1",
+      "home": "Levante",
+      "away": "Valencia",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:15",
+      "league_code": "SP2",
+      "home": "Girona",
+      "away": "Sabadell",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:00",
+      "league_code": "F1",
+      "home": "Brest",
+      "away": "Marseille",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "20:00",
+      "league_code": "I1",
+      "home": "Roma",
+      "away": "Frosinone",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "20:30",
+      "league_code": "E0",
+      "home": "Bournemouth",
+      "away": "Aston Villa",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "adet",
+          "value": 1061,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "adet",
+          "value": 924,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "2",
+          "unit": "sıra",
+          "value": 9,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "2,5 gol",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 1600,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "Aston Villa 1+Gol, 5+Korner",
+          "unit": "alt sınır",
+          "value": 1100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılıklı gol",
+          "option": "Var",
+          "unit": "alt sınır",
+          "value": 1000,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Kombo Bahisleri",
+          "option": "3+Gol, 9+Korner",
+          "unit": "alt sınır",
+          "value": 400,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Toplam Korner Sayısı Alt/Üst 9.5",
+          "option": "Üst",
+          "unit": "alt sınır",
+          "value": 100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "20:30",
+      "league_code": "SP1",
+      "home": "Sociedad",
+      "away": "Osasuna",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 2000,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "alt sınır",
+          "value": 3100,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "İddaa",
+          "market": "Karşılaşma Özel Bahisleri",
+          "option": "İki Takım da En Az 2 Kart Görür",
+          "unit": "alt sınır",
+          "value": 400,
+          "observed": "2027-01-02T08:02:28+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "20:30",
+      "league_code": "SP2",
+      "home": "Valladolid",
+      "away": "Burgos",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:00",
+      "league_code": "F2",
+      "home": "Clermont",
+      "away": "Pau FC",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:00",
+      "league_code": "F2",
+      "home": "Dijon",
+      "away": "Nantes",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:00",
+      "league_code": "F2",
+      "home": "Dunkerque",
+      "away": "Boulogne",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:00",
+      "league_code": "F2",
+      "home": "Grenoble",
+      "away": "Sochaux",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:00",
+      "league_code": "F2",
+      "home": "Montpellier",
+      "away": "Guingamp",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:00",
+      "league_code": "F2",
+      "home": "Rodez",
+      "away": "Red Star",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "22:45",
+      "league_code": "I1",
+      "home": "Monza",
+      "away": "Milan",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "23:00",
+      "league_code": "F1",
+      "home": "Lorient",
+      "away": "Auxerre",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "23:00",
+      "league_code": "F1",
+      "home": "Monaco",
+      "away": "Nice",
+      "started": false,
+      "rows": [
+        {
+          "site": "Bilyoner",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "adet",
+          "value": 975,
+          "observed": "2027-01-02T08:02:28+03:00"
+        },
+        {
+          "site": "Misli",
+          "market": "Maç sonucu",
+          "option": "1",
+          "unit": "sıra",
+          "value": 15,
+          "observed": "2027-01-02T08:02:28+03:00"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "23:00",
+      "league_code": "F1",
+      "home": "Toulouse",
+      "away": "Angers",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "23:00",
+      "league_code": "F1",
+      "home": "Troyes",
+      "away": "Rennes",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "23:00",
+      "league_code": "SP1",
+      "home": "Espanol",
+      "away": "Barcelona",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "23:00",
+      "league_code": "SP2",
+      "home": "Granada",
+      "away": "Almeria",
+      "started": false,
+      "rows": []
+    },
+    {
+      "date": "2027-01-02",
+      "time": "23:30",
+      "league_code": "P1",
+      "home": "Sp Lisbon",
+      "away": "Santa Clara",
+      "started": false,
+      "rows": []
     }
   ],
   "sources": {
     "Bilyoner": {
-      "mode": "—",
-      "status": "Bekleyen maç yok",
+      "mode": "Otomatik",
+      "status": "Alındı",
       "rejected": 0,
-      "read": 0,
-      "linked": 0,
+      "read": 22,
+      "linked": 17,
       "unverified": 0
     },
     "Misli": {
-      "mode": "—",
-      "status": "Bekleyen maç yok",
-      "rejected": 0,
-      "read": 0,
-      "linked": 0,
+      "mode": "Otomatik",
+      "status": "Alındı",
+      "rejected": 2,
+      "read": 17,
+      "linked": 10,
       "unverified": 0
     },
     "Nesine": {
-      "mode": "—",
-      "status": "Bekleyen maç yok",
+      "mode": "Otomatik",
+      "status": "Alındı",
       "rejected": 0,
-      "read": 0,
-      "linked": 0,
+      "read": 20,
+      "linked": 7,
       "unverified": 0
     },
     "İddaa": {
-      "mode": "—",
-      "status": "Bekleyen maç yok",
+      "mode": "Otomatik",
+      "status": "Alındı",
       "rejected": 0,
-      "read": 0,
-      "linked": 0,
+      "read": 183,
+      "linked": 94,
       "unverified": 0
     },
     "Oley": {
-      "mode": "—",
-      "status": "Bekleyen maç yok",
+      "mode": "İsteğe bağlı",
+      "status": "JSON veya CSV bekleniyor",
       "rejected": 0,
       "read": 0,
       "linked": 0,

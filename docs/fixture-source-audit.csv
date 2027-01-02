@@ -1,45 +1,71 @@
 ﻿league,home,away,canonical_home,canonical_away,time,source,status
-E0,Leeds United,Everton,Leeds,Everton,23:00,PitchAPI,candidate
-E0,Leeds,Everton,Leeds,Everton,23:00,Football-data,candidate
-E1,Millwall,Wolverhampton Wanderers,Millwall,Wolves,15:30,PitchAPI,provider_not_started_false
-E1,Swansea City,Charlton Athletic,Swansea,Charlton,18:00,PitchAPI,provider_not_started_false
-E1,Watford,Queens Park Rangers,Watford,QPR,18:00,PitchAPI,provider_not_started_false
-E1,Birmingham City,Portsmouth,Birmingham,Portsmouth,18:00,PitchAPI,provider_not_started_false
-E1,Bristol City,West Ham United,Bristol City,West Ham,18:00,PitchAPI,provider_not_started_false
-E1,Derby County,Blackburn Rovers,Derby,Blackburn,18:00,PitchAPI,provider_not_started_false
-E1,Middlesbrough,Preston North End,Middlesbrough,Preston,18:00,PitchAPI,provider_not_started_false
-E1,Norwich City,Lincoln City,Norwich,Lincoln,18:00,PitchAPI,provider_not_started_false
-E1,Southampton,Cardiff City,Southampton,Cardiff,18:00,PitchAPI,provider_not_started_false
-E1,West Bromwich Albion,Stoke City,West Brom,Stoke,18:00,PitchAPI,provider_not_started_false
-E1,Wrexham,Bolton Wanderers,Wrexham,Bolton,18:00,PitchAPI,provider_not_started_false
-E1,Burnley,Sheffield United,Burnley,Sheffield United,20:30,PitchAPI,provider_not_started_false
-E1,Millwall,Wolves,Millwall,Wolves,15:30,Football-data,candidate
-E1,Birmingham,Portsmouth,Birmingham,Portsmouth,18:00,Football-data,candidate
-E1,Bristol City,West Ham,Bristol City,West Ham,18:00,Football-data,candidate
-E1,Derby,Blackburn,Derby,Blackburn,18:00,Football-data,candidate
-E1,Middlesbrough,Preston,Middlesbrough,Preston,18:00,Football-data,candidate
-E1,Norwich,Lincoln,Norwich,Lincoln,18:00,Football-data,candidate
-E1,Southampton,Cardiff,Southampton,Cardiff,18:00,Football-data,candidate
-E1,Swansea,Charlton,Swansea,Charlton,18:00,Football-data,candidate
-E1,Watford,QPR,Watford,QPR,18:00,Football-data,candidate
-E1,West Brom,Stoke,West Brom,Stoke,18:00,Football-data,candidate
-E1,Wrexham,Bolton,Wrexham,Bolton,18:00,Football-data,candidate
-E1,Burnley,Sheffield United,Burnley,Sheffield United,20:30,Football-data,candidate
-E2,Wigan Athletic,Bradford City,Wigan,Bradford,18:00,PitchAPI,provider_not_started_false
-E2,Wycombe Wanderers,Leicester City,Wycombe,Leicester,18:00,PitchAPI,provider_not_started_false
-E2,Sheffield Wednesday,Huddersfield Town,Sheffield Weds,Huddersfield,18:00,PitchAPI,provider_not_started_false
-E2,AFC Wimbledon,Peterborough United,AFC Wimbledon,Peterboro,18:00,PitchAPI,provider_not_started_false
-E2,Barnsley,Notts County,Barnsley,Notts County,18:00,PitchAPI,provider_not_started_false
-E2,Blackpool,Doncaster Rovers,Blackpool,Doncaster,18:00,PitchAPI,provider_not_started_false
-E2,Bromley,Stevenage,Bromley,Stevenage,18:00,PitchAPI,provider_not_started_false
-E2,Leyton Orient,Oxford United,Leyton Orient,Oxford,18:00,PitchAPI,provider_not_started_false
-E2,Reading,Milton Keynes Dons,Reading,Milton Keynes Dons,18:00,PitchAPI,provider_not_started_false
-E2,AFC Wimbledon,Peterboro,AFC Wimbledon,Peterboro,18:00,Football-data,candidate
-E2,Barnsley,Notts County,Barnsley,Notts County,18:00,Football-data,candidate
-E2,Blackpool,Doncaster,Blackpool,Doncaster,18:00,Football-data,candidate
-E2,Bromley,Stevenage,Bromley,Stevenage,18:00,Football-data,candidate
-E2,Leyton Orient,Oxford,Leyton Orient,Oxford,18:00,Football-data,candidate
-E2,Reading,Milton Keynes Dons,Reading,Milton Keynes Dons,18:00,Football-data,candidate
-E2,Sheffield Weds,Huddersfield,Sheffield Weds,Huddersfield,18:00,Football-data,candidate
-E2,Wigan,Bradford,Wigan,Bradford,18:00,Football-data,candidate
-E2,Wycombe,Leicester,Wycombe,Leicester,18:00,Football-data,candidate
+E0,Brighton & Hove Albion,Manchester United,Brighton,Man United,15:30,PitchAPI,candidate
+E0,Sunderland,Hull City,Sunderland,Hull,18:00,PitchAPI,candidate
+E0,Arsenal,Ipswich Town,Arsenal,Ipswich,18:00,PitchAPI,candidate
+E0,Nottingham Forest,Fulham,Nott'm Forest,Fulham,18:00,PitchAPI,candidate
+E0,Liverpool,Coventry City,Liverpool,Coventry,18:00,PitchAPI,candidate
+E0,Brentford,Crystal Palace,Brentford,Crystal Palace,18:00,PitchAPI,candidate
+E0,AFC Bournemouth,Aston Villa,Bournemouth,Aston Villa,20:30,PitchAPI,candidate
+E0,Brighton,Man United,Brighton,Man United,15:30,Football-data,candidate
+E0,Arsenal,Ipswich,Arsenal,Ipswich,18:00,Football-data,candidate
+E0,Brentford,Crystal Palace,Brentford,Crystal Palace,18:00,Football-data,candidate
+E0,Liverpool,Coventry,Liverpool,Coventry,18:00,Football-data,candidate
+E0,Nott'm Forest,Fulham,Nott'm Forest,Fulham,18:00,Football-data,candidate
+E0,Sunderland,Hull,Sunderland,Hull,18:00,Football-data,candidate
+E0,Bournemouth,Aston Villa,Bournemouth,Aston Villa,20:30,Football-data,candidate
+E2,Cambridge United,Mansfield Town,Cambridge,Mansfield,18:00,PitchAPI,candidate
+E2,Plymouth Argyle,Luton Town,Plymouth,Luton,18:00,PitchAPI,candidate
+E2,Stockport County,Burton Albion,Stockport,Burton,18:00,PitchAPI,candidate
+E2,Cambridge,Mansfield,Cambridge,Mansfield,18:00,Football-data,candidate
+E2,Plymouth,Luton,Plymouth,Luton,18:00,Football-data,candidate
+E2,Stockport,Burton,Stockport,Burton,18:00,Football-data,candidate
+F1,Brest,Marseille,Brest,Marseille,19:00,PitchAPI,candidate
+F1,Lorient,Auxerre,Lorient,Auxerre,23:00,PitchAPI,candidate
+F1,Monaco,Nice,Monaco,Nice,23:00,PitchAPI,candidate
+F1,Troyes,Rennes,Troyes,Rennes,23:00,PitchAPI,candidate
+F1,Toulouse,Angers,Toulouse,Angers,23:00,PitchAPI,candidate
+F1,Brest,Marseille,Brest,Marseille,19:00,Football-data,candidate
+F1,Lorient,Auxerre,Lorient,Auxerre,23:00,Football-data,candidate
+F1,Monaco,Nice,Monaco,Nice,23:00,Football-data,candidate
+F1,Toulouse,Angers,Toulouse,Angers,23:00,Football-data,candidate
+F1,Troyes,Rennes,Troyes,Rennes,23:00,Football-data,candidate
+F2,Dunkerque,Boulogne,Dunkerque,Boulogne,21:00,PitchAPI,candidate
+F2,Grenoble,Sochaux,Grenoble,Sochaux,21:00,PitchAPI,candidate
+F2,Rodez,Red Star,Rodez,Red Star,21:00,PitchAPI,candidate
+F2,Dijon,Nantes,Dijon,Nantes,21:00,PitchAPI,candidate
+F2,Montpellier,Guingamp,Montpellier,Guingamp,21:00,PitchAPI,candidate
+F2,Clermont Foot,Pau,Clermont,Pau FC,21:00,PitchAPI,candidate
+F2,Clermont,Pau FC,Clermont,Pau FC,21:00,Football-data,candidate
+F2,Dijon,Nantes,Dijon,Nantes,21:00,Football-data,candidate
+F2,Dunkerque,Boulogne,Dunkerque,Boulogne,21:00,Football-data,candidate
+F2,Grenoble,Sochaux,Grenoble,Sochaux,21:00,Football-data,candidate
+F2,Montpellier,Guingamp,Montpellier,Guingamp,21:00,Football-data,candidate
+F2,Rodez,Red Star,Rodez,Red Star,21:00,Football-data,candidate
+I1,Cagliari,Genoa,Cagliari,Genoa,14:30,PitchAPI,candidate
+I1,Torino,Venezia,Torino,Venezia,17:00,PitchAPI,candidate
+I1,Fiorentina,Lazio,Fiorentina,Lazio,17:00,PitchAPI,candidate
+I1,Roma,Frosinone,Roma,Frosinone,20:00,PitchAPI,candidate
+I1,Monza,Milan,Monza,Milan,22:45,PitchAPI,candidate
+I1,Cagliari,Genoa,Cagliari,Genoa,14:30,Football-data,candidate
+I1,Fiorentina,Lazio,Fiorentina,Lazio,17:00,Football-data,candidate
+I1,Torino,Venezia,Torino,Venezia,17:00,Football-data,candidate
+I1,Roma,Frosinone,Roma,Frosinone,20:00,Football-data,candidate
+I1,Monza,Milan,Monza,Milan,22:45,Football-data,candidate
+P1,Sporting CP,Santa Clara,Sp Lisbon,Santa Clara,23:30,PitchAPI,candidate
+P1,Sp Lisbon,Santa Clara,Sp Lisbon,Santa Clara,23:30,Football-data,candidate
+SP1,Rayo Vallecano,Atlético Madrid,Vallecano,,16:00,PitchAPI,unmatched_team
+SP1,Levante,Valencia,Levante,Valencia,18:15,PitchAPI,candidate
+SP1,Real Sociedad,Osasuna,,Osasuna,20:30,PitchAPI,unmatched_team
+SP1,Espanyol,Barcelona,,Barcelona,23:00,PitchAPI,unmatched_team
+SP1,Vallecano,Ath Madrid,Vallecano,Ath Madrid,16:00,Football-data,candidate
+SP1,Levante,Valencia,Levante,Valencia,18:15,Football-data,candidate
+SP1,Sociedad,Osasuna,Sociedad,Osasuna,20:30,Football-data,candidate
+SP1,Espanol,Barcelona,Espanol,Barcelona,23:00,Football-data,candidate
+SP2,Eibar,Real Sociedad B,Eibar,Sociedad B,16:00,PitchAPI,candidate
+SP2,Girona,Sabadell,Girona,Sabadell,18:15,PitchAPI,candidate
+SP2,Real Valladolid,Burgos CF,,,20:30,PitchAPI,unmatched_team
+SP2,Granada,Almería,Granada,Almeria,23:00,PitchAPI,candidate
+SP2,Eibar,Sociedad B,Eibar,Sociedad B,16:00,Football-data,candidate
+SP2,Girona,Sabadell,Girona,Sabadell,18:15,Football-data,candidate
+SP2,Valladolid,Burgos,Valladolid,Burgos,20:30,Football-data,candidate
+SP2,Granada,Almeria,Granada,Almeria,23:00,Football-data,candidate

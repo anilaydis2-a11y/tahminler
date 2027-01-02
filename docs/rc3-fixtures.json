@@ -1,31 +1,727 @@
 {
-  "matched": 1,
-  "local": 1,
-  "external": 1,
-  "errors": [],
+  "matched": 22,
+  "local": 35,
+  "external": 35,
+  "errors": [
+    [
+      "local",
+      "2027-01-02",
+      "source_warning"
+    ]
+  ],
   "rows": [
     {
       "league": "E0",
       "local": [
         [
-          "Leeds",
-          "Everton",
+          "Arsenal",
+          "Ipswich",
+          "18:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Arsenal",
+          "Ipswich Town",
+          "18:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E0",
+      "local": [
+        [
+          "Bournemouth",
+          "Aston Villa",
+          "20:30"
+        ]
+      ],
+      "espn": [
+        [
+          "AFC Bournemouth",
+          "Aston Villa",
+          "20:30"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E0",
+      "local": [
+        [
+          "Brentford",
+          "Crystal Palace",
+          "18:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Brentford",
+          "Crystal Palace",
+          "18:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E0",
+      "local": [
+        [
+          "Brighton",
+          "Man United",
+          "15:30"
+        ]
+      ],
+      "espn": [
+        [
+          "Brighton & Hove Albion",
+          "Manchester United",
+          "15:30"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E0",
+      "local": [
+        [
+          "Liverpool",
+          "Coventry",
+          "18:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Liverpool",
+          "Coventry City",
+          "18:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E0",
+      "local": [
+        [
+          "Nott'm Forest",
+          "Fulham",
+          "18:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Nottingham Forest",
+          "Fulham",
+          "18:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E0",
+      "local": [
+        [
+          "Sunderland",
+          "Hull",
+          "18:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Sunderland",
+          "Hull City",
+          "18:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E2",
+      "local": [
+        [
+          "Cambridge",
+          "Mansfield",
+          "18:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Cambridge United",
+          "Mansfield Town",
+          "18:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E2",
+      "local": [
+        [
+          "Plymouth",
+          "Luton",
+          "18:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Plymouth Argyle",
+          "Luton Town",
+          "18:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "E2",
+      "local": [
+        [
+          "Stockport",
+          "Burton",
+          "18:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Stockport County",
+          "Burton Albion",
+          "18:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "F1",
+      "local": [],
+      "espn": [
+        [
+          "AS Monaco",
+          "Nice",
+          "23:00"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "F1",
+      "local": [
+        [
+          "Brest",
+          "Marseille",
+          "19:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Brest",
+          "Marseille",
+          "19:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "F1",
+      "local": [],
+      "espn": [
+        [
+          "Lorient",
+          "AJ Auxerre",
+          "23:00"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "F1",
+      "local": [
+        [
+          "Lorient",
+          "Auxerre",
+          "23:00"
+        ]
+      ],
+      "espn": [],
+      "state": "local_only"
+    },
+    {
+      "league": "F1",
+      "local": [
+        [
+          "Monaco",
+          "Nice",
+          "23:00"
+        ]
+      ],
+      "espn": [],
+      "state": "local_only"
+    },
+    {
+      "league": "F1",
+      "local": [
+        [
+          "Toulouse",
+          "Angers",
           "23:00"
         ]
       ],
       "espn": [
         [
-          "Leeds United",
-          "Everton",
+          "Toulouse",
+          "Angers",
           "23:00"
         ]
       ],
       "state": "matched"
+    },
+    {
+      "league": "F1",
+      "local": [
+        [
+          "Troyes",
+          "Rennes",
+          "23:00"
+        ]
+      ],
+      "espn": [],
+      "state": "local_only"
+    },
+    {
+      "league": "F1",
+      "local": [],
+      "espn": [
+        [
+          "Troyes",
+          "Stade Rennais",
+          "23:00"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "F2",
+      "local": [
+        [
+          "Clermont",
+          "Pau FC",
+          "21:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Clermont Foot",
+          "Pau",
+          "21:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "F2",
+      "local": [
+        [
+          "Dijon",
+          "Nantes",
+          "21:00"
+        ]
+      ],
+      "espn": [],
+      "state": "local_only"
+    },
+    {
+      "league": "F2",
+      "local": [],
+      "espn": [
+        [
+          "Dijon FCO",
+          "Nantes",
+          "21:00"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "F2",
+      "local": [
+        [
+          "Dunkerque",
+          "Boulogne",
+          "21:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Dunkerque",
+          "Boulogne",
+          "21:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "F2",
+      "local": [
+        [
+          "Grenoble",
+          "Sochaux",
+          "21:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Grenoble",
+          "Sochaux",
+          "21:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "F2",
+      "local": [
+        [
+          "Montpellier",
+          "Guingamp",
+          "21:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Montpellier",
+          "Guingamp",
+          "21:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "F2",
+      "local": [
+        [
+          "Rodez",
+          "Red Star",
+          "21:00"
+        ]
+      ],
+      "espn": [],
+      "state": "local_only"
+    },
+    {
+      "league": "F2",
+      "local": [],
+      "espn": [
+        [
+          "Rodez Aveyron",
+          "Red Star FC 93",
+          "21:00"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "I1",
+      "local": [],
+      "espn": [
+        [
+          "AS Roma",
+          "Frosinone",
+          "20:00"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "I1",
+      "local": [
+        [
+          "Cagliari",
+          "Genoa",
+          "14:30"
+        ]
+      ],
+      "espn": [
+        [
+          "Cagliari",
+          "Genoa",
+          "14:30"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "I1",
+      "local": [
+        [
+          "Fiorentina",
+          "Lazio",
+          "17:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Fiorentina",
+          "Lazio",
+          "17:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "I1",
+      "local": [],
+      "espn": [
+        [
+          "Monza",
+          "AC Milan",
+          "22:45"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "I1",
+      "local": [
+        [
+          "Monza",
+          "Milan",
+          "22:45"
+        ]
+      ],
+      "espn": [],
+      "state": "local_only"
+    },
+    {
+      "league": "I1",
+      "local": [
+        [
+          "Roma",
+          "Frosinone",
+          "20:00"
+        ]
+      ],
+      "espn": [],
+      "state": "local_only"
+    },
+    {
+      "league": "I1",
+      "local": [
+        [
+          "Torino",
+          "Venezia",
+          "17:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Torino",
+          "Venezia",
+          "17:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "P1",
+      "local": [
+        [
+          "Sp Lisbon",
+          "Santa Clara",
+          "23:30"
+        ]
+      ],
+      "espn": [
+        [
+          "Sporting CP",
+          "Santa Clara",
+          "23:30"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "SP1",
+      "local": [
+        [
+          "Espanol",
+          "Barcelona",
+          "23:00"
+        ]
+      ],
+      "espn": [],
+      "state": "local_only"
+    },
+    {
+      "league": "SP1",
+      "local": [],
+      "espn": [
+        [
+          "Espanyol",
+          "Barcelona",
+          "23:00"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "SP1",
+      "local": [
+        [
+          "Levante",
+          "Valencia",
+          "18:15"
+        ]
+      ],
+      "espn": [
+        [
+          "Levante",
+          "Valencia",
+          "18:15"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "SP1",
+      "local": [],
+      "espn": [
+        [
+          "Real Sociedad",
+          "Osasuna",
+          "20:30"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "SP1",
+      "local": [
+        [
+          "Sociedad",
+          "Osasuna",
+          "20:30"
+        ]
+      ],
+      "espn": [],
+      "state": "local_only"
+    },
+    {
+      "league": "SP1",
+      "local": [
+        [
+          "Vallecano",
+          "Ath Madrid",
+          "16:00"
+        ]
+      ],
+      "espn": [],
+      "state": "local_only"
+    },
+    {
+      "league": "SP1",
+      "local": [],
+      "espn": [
+        [
+          "Rayo Vallecano",
+          "Atlético Madrid",
+          "16:00"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "SP2",
+      "local": [],
+      "espn": [
+        [
+          "Eibar",
+          "Real Sociedad II",
+          "16:00"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "SP2",
+      "local": [
+        [
+          "Eibar",
+          "Sociedad B",
+          "16:00"
+        ]
+      ],
+      "espn": [],
+      "state": "local_only"
+    },
+    {
+      "league": "SP2",
+      "local": [],
+      "espn": [
+        [
+          "Girona",
+          "CD Sabadell",
+          "18:15"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "SP2",
+      "local": [
+        [
+          "Girona",
+          "Sabadell",
+          "18:15"
+        ]
+      ],
+      "espn": [],
+      "state": "local_only"
+    },
+    {
+      "league": "SP2",
+      "local": [
+        [
+          "Granada",
+          "Almeria",
+          "23:00"
+        ]
+      ],
+      "espn": [
+        [
+          "Granada",
+          "Almería",
+          "23:00"
+        ]
+      ],
+      "state": "matched"
+    },
+    {
+      "league": "SP2",
+      "local": [],
+      "espn": [
+        [
+          "Real Valladolid",
+          "Burgos",
+          "20:30"
+        ]
+      ],
+      "state": "external_only"
+    },
+    {
+      "league": "SP2",
+      "local": [
+        [
+          "Valladolid",
+          "Burgos",
+          "20:30"
+        ]
+      ],
+      "espn": [],
+      "state": "local_only"
     }
   ],
-  "all_agree": true,
-  "reference": "2027-01-01T22:49:55.237359+03:00",
+  "all_agree": false,
+  "reference": "2027-01-02T07:53:40.256310+03:00",
   "provider": "ESPN",
   "leagues": 14,
-  "checked": "2027-01-01T23:00:52.005692+03:00"
+  "checked": "2027-01-02T08:00:17.460580+03:00"
 }

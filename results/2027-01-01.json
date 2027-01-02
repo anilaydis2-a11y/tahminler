@@ -677,6 +677,74 @@
         "BSD": 224318,
         "SportAPI": 19602239
       }
+    },
+    {
+      "key": "E1|2027-01-01|Burnley|Sheffield United",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "20:30",
+        "home": "Burnley",
+        "away": "Sheffield United",
+        "league_code": "E1",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        4,
+        2
+      ],
+      "half": [
+        0,
+        2
+      ],
+      "corners": [
+        8,
+        3
+      ],
+      "match_id": "m_1DDcpX",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 214264,
+        "SportAPI": 19602230
+      }
+    },
+    {
+      "key": "E0|2027-01-01|Leeds|Everton",
+      "fixture": {
+        "date": "2027-01-01",
+        "time": "23:00",
+        "home": "Leeds",
+        "away": "Everton",
+        "league_code": "E0",
+        "source": "PitchAPI + Football-data.co.uk"
+      },
+      "status": "finished",
+      "score": [
+        3,
+        1
+      ],
+      "half": [
+        3,
+        0
+      ],
+      "corners": [
+        9,
+        1
+      ],
+      "match_id": "m_14wGvq",
+      "provider_status": "finished",
+      "source": "PitchAPI",
+      "score_source": "PitchAPI",
+      "corners_source": "PitchAPI",
+      "half_source": "BSD",
+      "supplementary_ids": {
+        "BSD": 209720,
+        "SportAPI": 19602218
+      }
     }
   ]
 }

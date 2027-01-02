@@ -1,10 +1,180 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "matches": [
     [
+      "I1",
+      "Cagliari",
+      "Genoa"
+    ],
+    [
       "E0",
-      "Leeds",
-      "Everton"
+      "Brighton",
+      "Man United"
+    ],
+    [
+      "SP1",
+      "Vallecano",
+      "Ath Madrid"
+    ],
+    [
+      "SP2",
+      "Eibar",
+      "Sociedad B"
+    ],
+    [
+      "I1",
+      "Fiorentina",
+      "Lazio"
+    ],
+    [
+      "I1",
+      "Torino",
+      "Venezia"
+    ],
+    [
+      "E2",
+      "Cambridge",
+      "Mansfield"
+    ],
+    [
+      "E2",
+      "Plymouth",
+      "Luton"
+    ],
+    [
+      "E2",
+      "Stockport",
+      "Burton"
+    ],
+    [
+      "E0",
+      "Arsenal",
+      "Ipswich"
+    ],
+    [
+      "E0",
+      "Brentford",
+      "Crystal Palace"
+    ],
+    [
+      "E0",
+      "Liverpool",
+      "Coventry"
+    ],
+    [
+      "E0",
+      "Nott'm Forest",
+      "Fulham"
+    ],
+    [
+      "E0",
+      "Sunderland",
+      "Hull"
+    ],
+    [
+      "SP1",
+      "Levante",
+      "Valencia"
+    ],
+    [
+      "SP2",
+      "Girona",
+      "Sabadell"
+    ],
+    [
+      "F1",
+      "Brest",
+      "Marseille"
+    ],
+    [
+      "I1",
+      "Roma",
+      "Frosinone"
+    ],
+    [
+      "E0",
+      "Bournemouth",
+      "Aston Villa"
+    ],
+    [
+      "SP1",
+      "Sociedad",
+      "Osasuna"
+    ],
+    [
+      "SP2",
+      "Valladolid",
+      "Burgos"
+    ],
+    [
+      "F2",
+      "Clermont",
+      "Pau FC"
+    ],
+    [
+      "F2",
+      "Dijon",
+      "Nantes"
+    ],
+    [
+      "F2",
+      "Dunkerque",
+      "Boulogne"
+    ],
+    [
+      "F2",
+      "Grenoble",
+      "Sochaux"
+    ],
+    [
+      "F2",
+      "Montpellier",
+      "Guingamp"
+    ],
+    [
+      "F2",
+      "Rodez",
+      "Red Star"
+    ],
+    [
+      "I1",
+      "Monza",
+      "Milan"
+    ],
+    [
+      "F1",
+      "Lorient",
+      "Auxerre"
+    ],
+    [
+      "F1",
+      "Monaco",
+      "Nice"
+    ],
+    [
+      "F1",
+      "Toulouse",
+      "Angers"
+    ],
+    [
+      "F1",
+      "Troyes",
+      "Rennes"
+    ],
+    [
+      "SP1",
+      "Espanol",
+      "Barcelona"
+    ],
+    [
+      "SP2",
+      "Granada",
+      "Almeria"
+    ],
+    [
+      "P1",
+      "Sp Lisbon",
+      "Santa Clara"
     ]
   ],
   "source_errors": [],
@@ -14,7 +184,7 @@
       "history": 1483,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
+      "source_notes": "2027-01-01: 37 API kaydi; 2027-01-02: 54 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -22,7 +192,7 @@
       "history": 1349,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
+      "source_notes": "2027-01-01: 37 API kaydi; 2027-01-02: 54 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
@@ -30,31 +200,31 @@
       "history": 1368,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
+      "source_notes": "2027-01-01: 37 API kaydi; 2027-01-02: 54 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
       "league": "İtalya Serie A",
       "history": 1680,
-      "fixtures": 0,
-      "usable": 0,
-      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
-      "status": "gunluk fikstur yok"
+      "fixtures": 5,
+      "usable": 5,
+      "source_notes": "2027-01-01: 37 API kaydi; 2027-01-02: 54 API kaydi",
+      "status": "ok"
     },
     {
       "league": "İtalya Serie B",
       "history": 1710,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
+      "source_notes": "2027-01-01: 37 API kaydi; 2027-01-02: 54 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
       "league": "İngiltere Premier League",
       "history": 1700,
-      "fixtures": 1,
-      "usable": 1,
-      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
+      "fixtures": 7,
+      "usable": 7,
+      "source_notes": "2027-01-01: 37 API kaydi; 2027-01-02: 54 API kaydi",
       "status": "ok"
     },
     {
@@ -62,63 +232,63 @@
       "history": 2496,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
+      "source_notes": "2027-01-01: 37 API kaydi; 2027-01-02: 54 API kaydi",
       "status": "gunluk fikstur yok"
     },
     {
       "league": "İngiltere League One",
       "history": 2464,
-      "fixtures": 0,
-      "usable": 0,
-      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
-      "status": "gunluk fikstur yok"
+      "fixtures": 3,
+      "usable": 3,
+      "source_notes": "2027-01-01: 37 API kaydi; 2027-01-02: 54 API kaydi",
+      "status": "ok"
     },
     {
       "league": "İspanya La Liga",
       "history": 1692,
-      "fixtures": 0,
-      "usable": 0,
-      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
-      "status": "gunluk fikstur yok"
+      "fixtures": 4,
+      "usable": 4,
+      "source_notes": "2027-01-01: 37 API kaydi; 2027-01-02: 54 API kaydi; Eslesmedi: Rayo Vallecano - Atlético Madrid; Eslesmedi: Real Sociedad - Osasuna; Eslesmedi: Espanyol - Barcelona",
+      "status": "ok"
     },
     {
       "league": "İspanya Segunda División",
       "history": 2057,
-      "fixtures": 0,
-      "usable": 0,
-      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
-      "status": "gunluk fikstur yok"
+      "fixtures": 4,
+      "usable": 4,
+      "source_notes": "2027-01-01: 37 API kaydi; 2027-01-02: 54 API kaydi; Eslesmedi: Real Valladolid - Burgos CF",
+      "status": "ok"
     },
     {
       "league": "Fransa Ligue 1",
       "history": 1424,
-      "fixtures": 0,
-      "usable": 0,
-      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
-      "status": "gunluk fikstur yok"
+      "fixtures": 5,
+      "usable": 5,
+      "source_notes": "2027-01-01: 37 API kaydi; 2027-01-02: 54 API kaydi",
+      "status": "ok"
     },
     {
       "league": "Fransa Ligue 2",
       "history": 1504,
-      "fixtures": 0,
-      "usable": 0,
-      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
-      "status": "gunluk fikstur yok"
+      "fixtures": 6,
+      "usable": 6,
+      "source_notes": "2027-01-01: 37 API kaydi; 2027-01-02: 54 API kaydi",
+      "status": "ok"
     },
     {
       "league": "Portekiz Primeira Liga",
       "history": 1365,
-      "fixtures": 0,
-      "usable": 0,
-      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
-      "status": "gunluk fikstur yok"
+      "fixtures": 1,
+      "usable": 1,
+      "source_notes": "2027-01-01: 37 API kaydi; 2027-01-02: 54 API kaydi",
+      "status": "ok"
     },
     {
       "league": "Hollanda Eredivisie",
       "history": 1375,
       "fixtures": 0,
       "usable": 0,
-      "source_notes": "2026-12-31: 5 API kaydi; 2027-01-01: 37 API kaydi",
+      "source_notes": "2027-01-01: 37 API kaydi; 2027-01-02: 54 API kaydi",
       "status": "gunluk fikstur yok"
     }
   ]
